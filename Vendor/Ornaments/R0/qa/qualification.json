@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "scope": "Linux offline font binary, HarfBuzz nominal and shape, FreeType unhinted raster parity and default raster comparison, SVG outline and manifest verification",
+  "versions": {
+    "python": "3.12.16",
+    "fontTools": "4.61.1",
+    "harfBuzz": "10.2.0",
+    "Pillow": "13.0.0",
+    "freeTypePillow": "2.14.3",
+    "freeTypeSystem": "2.13.3"
+  },
+  "families": [
+    {
+      "family": "ornaments.classic",
+      "codepoints": 63,
+      "asciiMappings": 0,
+      "unicodeCmapSubtables": 4,
+      "privateUse": 0,
+      "bytes": 37880,
+      "exactOutlineMatches": 63,
+      "harfbuzzMatches": 63,
+      "exactUnhintedRasterComparisons": 126,
+      "exactDefaultRasterComparisons": 126,
+      "defaultRasterComparisons": 126,
+      "sha256": "fc11655cb19404b7cdbf8aa02742d3f031604ebc50ccd6a158842efac83f986d"
+    },
+    {
+      "family": "ornaments.historical",
+      "codepoints": 29,
+      "asciiMappings": 0,
+      "unicodeCmapSubtables": 2,
+      "privateUse": 29,
+      "bytes": 44016,
+      "exactOutlineMatches": 29,
+      "harfbuzzMatches": 29,
+      "exactUnhintedRasterComparisons": 58,
+      "exactDefaultRasterComparisons": 0,
+      "defaultRasterComparisons": 58,
+      "sha256": "706df427227ec54766b0f854994a69649b3d5207d81e3b8daa8fe51faca031a5"
+    },
+    {
+      "family": "ornaments.flourish",
+      "codepoints": 11,
+      "asciiMappings": 0,
+      "unicodeCmapSubtables": 2,
+      "privateUse": 11,
+      "bytes": 8352,
+      "exactOutlineMatches": 11,
+      "harfbuzzMatches": 11,
+      "exactUnhintedRasterComparisons": 22,
+      "exactDefaultRasterComparisons": 22,
+      "defaultRasterComparisons": 22,
+      "sha256": "078aa04ef97b301c09edd5ebc4f115587c872b0305133544af0fcbe8f9e81029"
+    }
+  ],
+  "totalOrnaments": 103,
+  "totalPrivateUse": 40,
+  "defaultPicker": 83,
+  "notRun": [
+    "CoreText / Apple platform integration",
+    "Swift engine integration",
+    "EPUB and PDF embedding in actual consumer",
+    "OTS sanitizer"
+  ]
+}

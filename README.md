@@ -31,4 +31,45 @@ A test checks that every file the manifest names exists.
 
 ## Status
 
-Scaffold. No fonts are vendored yet.
+First ornament vendor candidate; other font families remain to be admitted.
+
+## Ornament assets (R0 candidate)
+
+The vendoring boundary is strict: no alphabet or digit may be reinterpreted as
+a decorative glyph. The resource manifest now lists three derived OpenType
+families, Classic (63 Unicode ornaments), Historical (29 PUA glyphs) and
+Flourish (11 PUA glyphs). Their 103 SVG equivalents and full semantic catalog
+live at `Sources/Fonts/Resources/Fonts/Ornaments/`. The upstream release,
+font hashes, source coordinates, PUA scope, categories and vector hashes are
+in `Ornaments/ornaments.json`. Its source paths are relative to the original
+R0 build layout; actual source binaries reside in `Vendor/Ornaments/R0/sources/`.
+These are not included in the SwiftPM resource bundle.
+
+The repository's Apache-2.0 code license does not override the font and
+outline assets' OFL-1.1 terms. Keep the corresponding upstream notices in
+`Ornaments/licenses/`. The preexisting manifest `version` identifies the
+upstream release (the derived font binaries have their own version 1.000).
+
+See [R0 provenance and limitations](Vendor/Ornaments/R0/README.md) and
+[actual glyph specimen](Vendor/Ornaments/R0/Ornament-Specimens.png).
+The original build and offline qualification are replayable:
+`python Vendor/Ornaments/R0/qualify.py` (see pinned requirements and system
+HarfBuzz / FreeType dependencies in the R0 README). The R0 SHA256SUMS
+describes the original reassembled layout, not the new repository layout.
+
+Native registration, shaping and rendering are owned by Swift-Typography.
+Graphics engines may resolve the same stable ornament IDs to the canonical
+SVG resources here rather than fork the catalog. No product typography
+or general font fallback logic belongs in Swift-Fonts.
+
+### Future font admission
+
+This is the asset authority for text, math, symbol and emoji fonts, with
+pinned upstream releases, redistribution notices, exact digests and QA.
+The agreed emoji slots are `emoji.classic` (Twemoji default),
+`emoji.3d` (Noto 3D), `emoji.flat` (Fluent Flat), `emoji.editorial`
+(OpenMoji Color) and `emoji.playful` (Blobmoji 2). These are a selection
+plan, not vendored/qualified font files in this change. Each must still pass
+provenance, license, format, Unicode 17 sequence coverage and platform QA;
+do not infer the font binary's license from the artwork license. No generic
+ASCII-remapped dingbat or monochrome emoji collection is planned.

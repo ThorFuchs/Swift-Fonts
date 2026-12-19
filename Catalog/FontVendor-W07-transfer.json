@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 2,
+  "status": "VERIFIED_SOURCE_BYTES",
+  "sources": [
+    {
+      "type": "gitTree",
+      "repository": "https://github.com/google/fonts",
+      "commit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+    }
+  ],
+  "counts": {
+    "families": 6,
+    "files": 36,
+    "fontFiles": 7,
+    "bytes": 1229726,
+    "fontBytes": 1175916
+  },
+  "files": [
+    {
+      "path": "Vendor/Fonts/script/ballet/Ballet[opsz].ttf",
+      "sha": "2909d80c423b8619b15e9fcee660d445e11d6761",
+      "sha256": "6500b6abb6dd31c3389e8f32a21ae3c66e3257d0afefecf7688aa23f742cb677",
+      "bytes": 134000,
+      "family": "ballet",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "2909d80c423b8619b15e9fcee660d445e11d6761"
+    },
+    {
+      "path": "Vendor/Fonts/script/ballet/DESCRIPTION.en_us.html",
+      "sha": "52e414f74146ba3c66ebccf0bc043a67b18920c4",
+      "sha256": "a5c321a447d4286e642522af2655e62f6c715d235f9f0f28dae3c54be9b89997",
+      "bytes": 422,
+      "family": "ballet",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "52e414f74146ba3c66ebccf0bc043a67b18920c4"
+    },
+    {
+      "path": "Vendor/Fonts/script/ballet/METADATA.pb",
+      "sha": "be155e57a19b37435b6fa8569247a25d8b9bfd8b",
+      "sha256": "c167a4c25d8437ab3f9884b59d505b0d51c40232ce79f7417f23942f05a62927",
+      "bytes": 757,
+      "family": "ballet",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "be155e57a19b37435b6fa8569247a25d8b9bfd8b"
+    },
+    {
+      "path": "Vendor/Fonts/script/ballet/OFL.txt",
+      "sha": "cda46aa50b75a6b73c8f359659f8dca644206052",
+      "sha256": "f916a0e34635667d5b9828401c10d461bb29780beddd45c30c5dc25c037dffbd",
+      "bytes": 4387,
+      "family": "ballet",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "cda46aa50b75a6b73c8f359659f8dca644206052"
+    },
+    {
+      "path": "Vendor/Fonts/script/ballet/config.yaml",
+      "sha": "caa7fcd4390f9f9645c0eaa65b01946e2b366c18",
+      "sha256": "af9cb6fa6cf2af3174cb831f5cf06b54a1b4835dcea5609bd137108a56e8324f",
+      "bytes": 74,
+      "family": "ballet",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "caa7fcd4390f9f9645c0eaa65b01946e2b366c18"
+    },
+    {
+      "path": "Vendor/Fonts/script/ballet/upstream_info.md",
+      "sha": "a094577b8864198c17a163c3dc694fea9d0527b6",
+      "sha256": "2b3513d03ccf3e822a648ed9b7e09d41cde1a6c4b63e8b9ee42f70340169bb5d",
+      "bytes": 3963,
+      "family": "ballet",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "a094577b8864198c17a163c3dc694fea9d0527b6"
+    },
+    {
+      "path": "Vendor/Fonts/script/greatvibes/DESCRIPTION.en_us.html",
+      "sha": "9ae4d2266704b1f638088f171ade877035f150b4",
+      "sha256": "08782c9e096dd820f893a33bde65af0e546a72c997dc451c7123a15825c33a28",
+      "bytes": 483,
+      "family": "greatvibes",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "9ae4d2266704b1f638088f171ade877035f150b4"
+    },
+    {
+      "path": "Vendor/Fonts/script/greatvibes/FONTLOG.txt",
+      "sha": "d1304c4307d4e55583f9f9aff3b23a5ccdf3340e",
+      "sha256": "b29d32007074a5aa3871c77d143a8b51cca4694e1344365c024b8ae4e47cdbea",
+      "bytes": 1258,
+      "family": "greatvibes",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "d1304c4307d4e55583f9f9aff3b23a5ccdf3340e"
+    },
+    {
+      "path": "Vendor/Fonts/script/greatvibes/GreatVibes-Regular.ttf",
+      "sha": "a1327ff3b862246f1f253639040edcc473e5f3a9",
+      "sha256": "8d509802186f1b51572531ecf313e8098f9a5bfdfaca93f0c9b34467f9982d15",
+      "bytes": 457588,
+      "family": "greatvibes",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "a1327ff3b862246f1f253639040edcc473e5f3a9"
+    },
+    {
+      "path": "Vendor/Fonts/script/greatvibes/METADATA.pb",
+      "sha": "afe7a8f5ca5d7d09c1b0ebddda4613c28df8ddd4",
+      "sha256": "9acaa7e4a6ff0598c8ed6f53b6dc572dfdccfeebde4e80d65064c922f4426362",
+      "bytes": 1426,
+      "family": "greatvibes",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "afe7a8f5ca5d7d09c1b0ebddda4613c28df8ddd4"
+    },
+    {
+      "path": "Vendor/Fonts/script/greatvibes/OFL.txt",
+      "sha": "70025926f5684ebed9d119424b178faa4e0a5cc6",
+      "sha256": "61093a21f5e63dedf54222b3c09997e54c0fe43e3851d21386e02ddcbc246d49",
+      "bytes": 4399,
+      "family": "greatvibes",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "70025926f5684ebed9d119424b178faa4e0a5cc6"
+    },
+    {
+      "path": "Vendor/Fonts/script/greatvibes/upstream_info.md",
+      "sha": "8192ed9a0c2a98b45b6ee1fa12f5602a67aa3165",
+      "sha256": "5ef504419312b973422a34251d1b68d6f50bca93d14e96dae8f78f660d7164bf",
+      "bytes": 5521,
+      "family": "greatvibes",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "8192ed9a0c2a98b45b6ee1fa12f5602a67aa3165"
+    },
+    {
+      "path": "Vendor/Fonts/script/mrssaintdelafield/DESCRIPTION.en_us.html",
+      "sha": "84f7582c207d54341ed521fd0ebce26c72d384ae",
+      "sha256": "55c444376db08dbe80bd0b5bc08438c0ae7326e6a77f5ae55cdb2d9eefbb4e79",
+      "bytes": 1107,
+      "family": "mrssaintdelafield",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "84f7582c207d54341ed521fd0ebce26c72d384ae"
+    },
+    {
+      "path": "Vendor/Fonts/script/mrssaintdelafield/METADATA.pb",
+      "sha": "235db0161c6a39ecad8aac21d5f47efda87d8f8b",
+      "sha256": "0f3f9dd8c7a815ba82c81a20017ae9f3c22a0d0c7e3c325b1deba440b9b594b1",
+      "bytes": 626,
+      "family": "mrssaintdelafield",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "235db0161c6a39ecad8aac21d5f47efda87d8f8b"
+    },
+    {
+      "path": "Vendor/Fonts/script/mrssaintdelafield/MrsSaintDelafield-Regular.ttf",
+      "sha": "e290645d06f1ee78bfe9ef2e04a6c6b5365aa43c",
+      "sha256": "67a7abc298ce9d368b2c00fcbff52ec54be948889b8a59032ae80ca3322e5b34",
+      "bytes": 49140,
+      "family": "mrssaintdelafield",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "e290645d06f1ee78bfe9ef2e04a6c6b5365aa43c"
+    },
+    {
+      "path": "Vendor/Fonts/script/mrssaintdelafield/OFL.txt",
+      "sha": "e7178285264278bddd5e1cac2928eb1811fe7559",
+      "sha256": "f354ef1e7256644b320c5e1d9a07a819c2e2b930166003c96680894f9fba81be",
+      "bytes": 4409,
+      "family": "mrssaintdelafield",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "e7178285264278bddd5e1cac2928eb1811fe7559"
+    },
+    {
+      "path": "Vendor/Fonts/script/mrssaintdelafield/upstream_info.md",
+      "sha": "a4c4d3a59ef56337ffecf41f2a85661c8eecb7d4",
+      "sha256": "cca141850c220c52877507fcffcaa63dde9efcf41bc847f54900416ce14f82a7",
+      "bytes": 1266,
+      "family": "mrssaintdelafield",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "a4c4d3a59ef56337ffecf41f2a85661c8eecb7d4"
+    },
+    {
+      "path": "Vendor/Fonts/script/pacifico/DESCRIPTION.en_us.html",
+      "sha": "3d463f27a2d84a3ef7c5c2a736f83651fd07ce81",
+      "sha256": "4c57d0f4b1754ffa2ceb8fab3485e5798e77813b369ee538a984cd9e30737425",
+      "bytes": 757,
+      "family": "pacifico",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "3d463f27a2d84a3ef7c5c2a736f83651fd07ce81"
+    },
+    {
+      "path": "Vendor/Fonts/script/pacifico/METADATA.pb",
+      "sha": "3c5953cc2a04055d0d6f87f60946cb8bf6164594",
+      "sha256": "397f1aaefe8d0e372e23f4959a95498373a7b03b1e373f0799b2896499286ae5",
+      "bytes": 705,
+      "family": "pacifico",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "3c5953cc2a04055d0d6f87f60946cb8bf6164594"
+    },
+    {
+      "path": "Vendor/Fonts/script/pacifico/OFL.txt",
+      "sha": "33864cc8de4dd3ea8f3daab1154be28577918bae",
+      "sha256": "a47e5daeda73568969395c656823102678f2eefb0d7d7ecb47aac4cc17e42204",
+      "bytes": 4389,
+      "family": "pacifico",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "33864cc8de4dd3ea8f3daab1154be28577918bae"
+    },
+    {
+      "path": "Vendor/Fonts/script/pacifico/Pacifico-Regular.ttf",
+      "sha": "27765d02ac13f241b1e207dbda7b2dd1b68280da",
+      "sha256": "5b6c0d5334a7bf77dea52b975c5a0c408878c0f7115ed5b6fb151f634b7bf701",
+      "bytes": 329380,
+      "family": "pacifico",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "27765d02ac13f241b1e207dbda7b2dd1b68280da"
+    },
+    {
+      "path": "Vendor/Fonts/script/pacifico/upstream_info.md",
+      "sha": "079911e40ff335b1b9f9e2bdd9fbaf27543b502d",
+      "sha256": "959f65c4251f50d105f37124d3bcf69e4a23ac7b7ef8a8cdd952e96f765f51d8",
+      "bytes": 1534,
+      "family": "pacifico",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "079911e40ff335b1b9f9e2bdd9fbaf27543b502d"
+    },
+    {
+      "path": "Vendor/Fonts/script/sacramento/DESCRIPTION.en_us.html",
+      "sha": "0fc7d8aabc23e569e545ae153cc1e12fe29013db",
+      "sha256": "8046776d2abb79ee1fd623d25f205d7c81e3a8d7bba294b97a4c150fc4f7338d",
+      "bytes": 381,
+      "family": "sacramento",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "0fc7d8aabc23e569e545ae153cc1e12fe29013db"
+    },
+    {
+      "path": "Vendor/Fonts/script/sacramento/FONTLOG.txt",
+      "sha": "9291b00df420590fe498c85963b46432da9aef7f",
+      "sha256": "cb218892d08342175888380ca5a366c263b200ffb7e10ee3ef5d16e6119cdd2f",
+      "bytes": 1537,
+      "family": "sacramento",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "9291b00df420590fe498c85963b46432da9aef7f"
+    },
+    {
+      "path": "Vendor/Fonts/script/sacramento/METADATA.pb",
+      "sha": "a4a5ef4bff64b4445e42ca3c04f2d82e6a4db9f0",
+      "sha256": "7330a81f2f6597bd68b05b20994c8c225d6713fc38ce275df2577c3b8de56045",
+      "bytes": 777,
+      "family": "sacramento",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "a4a5ef4bff64b4445e42ca3c04f2d82e6a4db9f0"
+    },
+    {
+      "path": "Vendor/Fonts/script/sacramento/OFL.txt",
+      "sha": "ab66add4d8995ca32408b2098794791852644676",
+      "sha256": "2e2cb5a98da665f2ab82a9fd01fb18c2337f845761b0c163f690ed65f3b94677",
+      "bytes": 4431,
+      "family": "sacramento",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "ab66add4d8995ca32408b2098794791852644676"
+    },
+    {
+      "path": "Vendor/Fonts/script/sacramento/Sacramento-Regular.ttf",
+      "sha": "cfd2eabc8699f40b4af3fcd82425c2e434377cd4",
+      "sha256": "9341fda10adbfeb7efc94302b34507a3e227d7e7f5c432df3f5ac8753ff73d24",
+      "bytes": 79696,
+      "family": "sacramento",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "cfd2eabc8699f40b4af3fcd82425c2e434377cd4"
+    },
+    {
+      "path": "Vendor/Fonts/script/sacramento/config.yaml",
+      "sha": "01e7af9bfb3e95db520435f85015326437b74c1c",
+      "sha256": "2d653090e0a630fd332db4c862c343a0da471ea0045a6ddb0b8fcb730edb3faa",
+      "bytes": 62,
+      "family": "sacramento",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "01e7af9bfb3e95db520435f85015326437b74c1c"
+    },
+    {
+      "path": "Vendor/Fonts/script/sacramento/upstream_info.md",
+      "sha": "b22a6480393e66865d959fa41657a238be024734",
+      "sha256": "88df44e197d9f13c5fec0216c900113cbc2a576c41ecd80944949f7f8032db58",
+      "bytes": 2017,
+      "family": "sacramento",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "b22a6480393e66865d959fa41657a238be024734"
+    },
+    {
+      "path": "Vendor/Fonts/script/tangerine/DESCRIPTION.en_us.html",
+      "sha": "ac1ef003895a49fcfc7fa1699fb38d71e16f9e8a",
+      "sha256": "c4e4a2637becfab5b72663779676668193078a535d2ce8534d7249d084d8069d",
+      "bytes": 437,
+      "family": "tangerine",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "ac1ef003895a49fcfc7fa1699fb38d71e16f9e8a"
+    },
+    {
+      "path": "Vendor/Fonts/script/tangerine/METADATA.pb",
+      "sha": "a616b53077701ed1a8eca4f73db6a52ccbd42fdc",
+      "sha256": "109d638404885e6711be6fa3f01daff1fd777b1d1ac0ebcf5383fbb2f4028dc1",
+      "bytes": 749,
+      "family": "tangerine",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "a616b53077701ed1a8eca4f73db6a52ccbd42fdc"
+    },
+    {
+      "path": "Vendor/Fonts/script/tangerine/OFL.txt",
+      "sha": "a2b3e8f6e14ff29a351032c7577614d6c73cb7a0",
+      "sha256": "adadb8d5d34fe2218dca0f4a4919a9b6f81dfaebb289e5446ac7b3063d6965e9",
+      "bytes": 4354,
+      "family": "tangerine",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "a2b3e8f6e14ff29a351032c7577614d6c73cb7a0"
+    },
+    {
+      "path": "Vendor/Fonts/script/tangerine/Tangerine-Bold.ttf",
+      "sha": "246cda8d6ba9608065a0433a44da86f5ff2f21af",
+      "sha256": "a35368c814c71c15928ffc60cbac32bc81461f03b895a4a607df9c64b3d1548b",
+      "bytes": 65464,
+      "family": "tangerine",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "246cda8d6ba9608065a0433a44da86f5ff2f21af"
+    },
+    {
+      "path": "Vendor/Fonts/script/tangerine/Tangerine-Regular.ttf",
+      "sha": "669929e051d8e8aab12defbe57ccb0418712827d",
+      "sha256": "3f5db6010de48f7173939f16621c0e0e794b589eec04e3b04e0a81be848dfab9",
+      "bytes": 60648,
+      "family": "tangerine",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "669929e051d8e8aab12defbe57ccb0418712827d"
+    },
+    {
+      "path": "Vendor/Fonts/script/tangerine/config.yaml",
+      "sha": "1c9e04dffff5bc0158b3ea9529bee4ed06c5c01e",
+      "sha256": "ec2465b3f31db9d46ba691dcf21db78788bee23af48e9669cbed2da683be002c",
+      "bytes": 125,
+      "family": "tangerine",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "1c9e04dffff5bc0158b3ea9529bee4ed06c5c01e"
+    },
+    {
+      "path": "Vendor/Fonts/script/tangerine/upstream_info.md",
+      "sha": "3de25025c48fd802c8937c25df132a72bf3d2d59",
+      "sha256": "2add9081d6a94379e64cda64fdcf0eebbf47e5ca85944f54991e460a93adc33c",
+      "bytes": 1457,
+      "family": "tangerine",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "3de25025c48fd802c8937c25df132a72bf3d2d59"
+    }
+  ]
+}

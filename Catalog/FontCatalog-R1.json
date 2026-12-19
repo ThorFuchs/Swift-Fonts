@@ -1688,14 +1688,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
       "designRationale": "Baseline; R1 default candidate, flowing formal titles, notices, elegant letters",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W07_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/script/greatvibes",
+        "lock": "Catalog/FontVendor-W07-script.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W07_SOURCE_VERIFIED_Q07_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size formal titles and short inscriptions: joins, swashes, glyph semantics, accent placement, advance vs ink overhang, multiline clipping, exact axis instances and native/portable export parity. Preserve semantic source, no implicit fallback/synthetic italic or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q07-script-intake.json"
       }
     },
     {
@@ -1707,14 +1715,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
       "designRationale": "Baseline formerly script.ornamental; expressive Spencerian calligraphy and optical-size axis; unlike standalone ornamental initials",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W07_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/script/ballet",
+        "lock": "Catalog/FontVendor-W07-script.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W07_SOURCE_VERIFIED_Q07_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size formal titles and short inscriptions: joins, swashes, glyph semantics, accent placement, advance vs ink overhang, multiline clipping, exact axis instances and native/portable export parity. Preserve semantic source, no implicit fallback/synthetic italic or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q07-script-intake.json"
       }
     },
     {
@@ -1726,14 +1742,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
       "designRationale": "W2; expressive weighty connected brush script inspired by American surf culture; retro provenance metadata, primary brush lettering",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W07_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/script/pacifico",
+        "lock": "Catalog/FontVendor-W07-script.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W07_SOURCE_VERIFIED_Q07_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size formal titles and short inscriptions: joins, swashes, glyph semantics, accent placement, advance vs ink overhang, multiline clipping, exact axis instances and native/portable export parity. Preserve semantic source, no implicit fallback/synthetic italic or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q07-script-intake.json"
       }
     },
     {
@@ -1745,14 +1769,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
       "designRationale": "New; refined fine, near-constant stroke contrast, partially connected display script, modern elegant stationery",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W07_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/script/sacramento",
+        "lock": "Catalog/FontVendor-W07-script.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W07_SOURCE_VERIFIED_Q07_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size formal titles and short inscriptions: joins, swashes, glyph semantics, accent placement, advance vs ink overhang, multiline clipping, exact axis instances and native/portable export parity. Preserve semantic source, no implicit fallback/synthetic italic or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q07-script-intake.json"
       }
     },
     {
@@ -1764,14 +1796,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
       "designRationale": "New; 16th/17th-century italic chancery inspiration, strong ascenders, lower x-height, short headings at larger size",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W07_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/script/tangerine",
+        "lock": "Catalog/FontVendor-W07-script.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W07_SOURCE_VERIFIED_Q07_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size formal titles and short inscriptions: joins, swashes, glyph semantics, accent placement, advance vs ink overhang, multiline clipping, exact axis instances and native/portable export parity. Preserve semantic source, no implicit fallback/synthetic italic or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q07-script-intake.json"
       }
     },
     {
@@ -1783,14 +1823,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
       "designRationale": "New; delicate signature-like script from the revived Charles Bluemlein collection, use for invented/stylized typeset name lines or decorative inscriptions, not authentic signatures",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W07_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/script/mrssaintdelafield",
+        "lock": "Catalog/FontVendor-W07-script.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W07_SOURCE_VERIFIED_Q07_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size formal titles and short inscriptions: joins, swashes, glyph semantics, accent placement, advance vs ink overhang, multiline clipping, exact axis instances and native/portable export parity. Preserve semantic source, no implicit fallback/synthetic italic or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q07-script-intake.json"
       }
     },
     {
@@ -3511,7 +3559,7 @@
     "acceptedDesignOrAsset": 146,
     "proposals": 3,
     "registeredRuntime": 5,
-    "vendoredSourceFamilies": 54,
+    "vendoredSourceFamilies": 60,
     "categoryCounts": {
       "sans": 11,
       "serif": 10,

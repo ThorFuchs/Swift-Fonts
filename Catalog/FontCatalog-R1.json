@@ -1144,17 +1144,24 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
       "designRationale": "New; narrow half-em cell, fixed/no-ligation terminal family; select exactly one coherent build, no custom variant proliferation",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W04_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/mono/iosevka-fixed-normal-width",
+        "lock": "Catalog/FontVendor-W04-mono.lock.json",
+        "files": 4,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/be5invis/Iosevka",
+        "upstreamCommit": "81f991a8e4bae8c973f070dc3c4e593df0b195ea",
+        "upstreamRelease": "v34.9.2",
+        "archiveSha256": "f49675c7309b3abf235f906698eadba20aac2e3250e9fb3bbeb6ade8683fba02"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "W04_SOURCE_ARCHIVE_HOLD",
-        "nextGate": "Obtain exact upstream v34.9.2 Fixed TTF release archive, verify published checksum and selected normal-width faces; no mirror substitution.",
-        "releaseCandidate": "https://github.com/be5invis/Iosevka/releases/tag/v34.9.2",
-        "archiveCandidate": "PkgTTF-IosevkaFixed-34.9.2.zip",
-        "publishedSha256": "f49675c7309b3abf235f906698eadba20aac2e3250e9fb3bbeb6ade8683fba02"
+        "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only; package size and optional packaging gate.",
+        "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+        "qcEvidence": "Catalog/FontQA-Q04-mono-intake.json"
       }
     },
     {
@@ -1248,14 +1255,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
       "designRationale": "Baseline, group member; neutral everyday diagrams/labels/eyebrows; R1 provisional default",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W05_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/condensed/robotocondensed",
+        "lock": "Catalog/FontVendor-W05-condensed.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W05_SOURCE_VERIFIED_Q05_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen: compare designed narrow shapes vs normal-width sibling where applicable; case distinction, label readability, word fit, explicit Greek/Latin role, shaping, mapping, platform/export. No synthetic scaling or italic.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q05-condensed-intake.json"
       }
     },
     {
@@ -1267,14 +1282,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
       "designRationale": "Baseline, group member; technical graphics and coordinated Plex contexts",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W05_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/condensed/ibmplexsanscondensed",
+        "lock": "Catalog/FontVendor-W05-condensed.lock.json",
+        "files": 14,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W05_SOURCE_VERIFIED_Q05_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen: compare designed narrow shapes vs normal-width sibling where applicable; case distinction, label readability, word fit, explicit Greek/Latin role, shaping, mapping, platform/export. No synthetic scaling or italic.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q05-condensed-intake.json"
       }
     },
     {
@@ -1286,14 +1309,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
       "designRationale": "W2; humanist narrow typography for reading/UI",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W05_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/condensed/firasanscondensed",
+        "lock": "Catalog/FontVendor-W05-condensed.lock.json",
+        "files": 18,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W05_SOURCE_VERIFIED_Q05_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen: compare designed narrow shapes vs normal-width sibling where applicable; case distinction, label readability, word fit, explicit Greek/Latin role, shaping, mapping, platform/export. No synthetic scaling or italic.",
+        "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+        "qcEvidence": "Catalog/FontQA-Q05-condensed-intake.json"
       }
     },
     {
@@ -1305,14 +1336,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
       "designRationale": "W2; Alternate Gothic-inspired narrow headings/section titles, supports case distinction",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W05_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/condensed/oswald",
+        "lock": "Catalog/FontVendor-W05-condensed.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W05_SOURCE_VERIFIED_Q05_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen: compare designed narrow shapes vs normal-width sibling where applicable; case distinction, label readability, word fit, explicit Greek/Latin role, shaping, mapping, platform/export. No synthetic scaling or italic.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q05-condensed-intake.json"
       }
     },
     {
@@ -1324,14 +1363,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
       "designRationale": "New; softer slightly rounded transport/public-signage idiom; broad weight and italic system",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W05_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/condensed/barlowcondensed",
+        "lock": "Catalog/FontVendor-W05-condensed.lock.json",
+        "files": 18,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W05_SOURCE_VERIFIED_Q05_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen: compare designed narrow shapes vs normal-width sibling where applicable; case distinction, label readability, word fit, explicit Greek/Latin role, shaping, mapping, platform/export. No synthetic scaling or italic.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q05-condensed-intake.json"
       }
     },
     {
@@ -1343,14 +1390,23 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
       "designRationale": "New; DIN-derived engineering/transport instrumentation, technical signage; conditional on authoritative exact font/license/coverage qualification",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W05_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/condensed/ddincondensed",
+        "lock": "Catalog/FontVendor-W05-condensed.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/amcchord/datto-d-din",
+        "upstreamCommit": "e199c8441e758d6e492cd01ef52c3c67ba4bae26"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W05_SOURCE_VERIFIED_Q05_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen: compare designed narrow shapes vs normal-width sibling where applicable; case distinction, label readability, word fit, explicit Greek/Latin role, shaping, mapping, platform/export. No synthetic scaling or italic.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q05-condensed-intake.json",
+        "additionalGate": "Provenance/licensing: pinned distribution, upstream corporate archive unavailable, Fedora source-package listing corroboration only; mixed metadata license distinct."
       }
     },
     {
@@ -1362,14 +1418,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
       "designRationale": "New; deliberately redrawn compact Caslon-derived serif for narrow editorial titles and text; qualification required",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W05_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/condensed/librecasloncondensed",
+        "lock": "Catalog/FontVendor-W05-condensed.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W05_SOURCE_VERIFIED_Q05_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen: compare designed narrow shapes vs normal-width sibling where applicable; case distinction, label readability, word fit, explicit Greek/Latin role, shaping, mapping, platform/export. No synthetic scaling or italic.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q05-condensed-intake.json"
       }
     },
     {
@@ -3375,7 +3439,7 @@
     "acceptedDesignOrAsset": 146,
     "proposals": 3,
     "registeredRuntime": 5,
-    "vendoredSourceFamilies": 37,
+    "vendoredSourceFamilies": 45,
     "categoryCounts": {
       "sans": 11,
       "serif": 10,

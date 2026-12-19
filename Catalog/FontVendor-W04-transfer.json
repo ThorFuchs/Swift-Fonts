@@ -11,14 +11,24 @@
       "type": "gitArchive",
       "repository": "https://gitlab.com/velvetyne/compagnon",
       "commit": "4f2344df5adb6eaf9ffd9215c5406c0729fb7aa1"
+    },
+    {
+      "type": "releaseArchive",
+      "repository": "https://github.com/be5invis/Iosevka",
+      "commit": "81f991a8e4bae8c973f070dc3c4e593df0b195ea"
+    },
+    {
+      "type": "gitTree",
+      "repository": "https://github.com/be5invis/Iosevka",
+      "commit": "81f991a8e4bae8c973f070dc3c4e593df0b195ea"
     }
   ],
   "counts": {
-    "families": 10,
-    "files": 74,
-    "fontFiles": 35,
-    "bytes": 5496471,
-    "fontBytes": 5395840
+    "families": 11,
+    "files": 80,
+    "fontFiles": 39,
+    "bytes": 45712574,
+    "fontBytes": 45596764
   },
   "files": [
     {
@@ -592,6 +602,72 @@
       "ok": true,
       "originType": "gitTree",
       "upstreamGitBlobSha": "3d5005e2ff4aa869875e20fded39ac2f12a0c6d5"
+    },
+    {
+      "path": "Vendor/Fonts/mono/iosevka-fixed-normal-width/IosevkaFixed-Bold.ttf",
+      "sha": "620634ae297654f15fea8aaf65d8bd389c762a52",
+      "sha256": "640abfe16c4a4c5ee6ea6693fb885a1f09a088ec547509cafffb61392d8c65cf",
+      "bytes": 9859704,
+      "family": "iosevka-fixed-normal-width",
+      "kind": "font",
+      "ok": true,
+      "originType": "releaseArchive",
+      "archiveSha256": "f49675c7309b3abf235f906698eadba20aac2e3250e9fb3bbeb6ade8683fba02"
+    },
+    {
+      "path": "Vendor/Fonts/mono/iosevka-fixed-normal-width/IosevkaFixed-BoldItalic.ttf",
+      "sha": "4e5d4b3a4a4a8b28f5a465c0051aa08d73bdaa39",
+      "sha256": "78e45461e94250f8cb86b71c3c921b2f00507bbba808dd9a723312ba68331acc",
+      "bytes": 10324192,
+      "family": "iosevka-fixed-normal-width",
+      "kind": "font",
+      "ok": true,
+      "originType": "releaseArchive",
+      "archiveSha256": "f49675c7309b3abf235f906698eadba20aac2e3250e9fb3bbeb6ade8683fba02"
+    },
+    {
+      "path": "Vendor/Fonts/mono/iosevka-fixed-normal-width/IosevkaFixed-Italic.ttf",
+      "sha": "d72eb8956cbc06c2e93153fea68e09d68f629585",
+      "sha256": "03f80695a39e2534110b5cb25b48811af9e10e5527f082432377795fb0cc2851",
+      "bytes": 10245540,
+      "family": "iosevka-fixed-normal-width",
+      "kind": "font",
+      "ok": true,
+      "originType": "releaseArchive",
+      "archiveSha256": "f49675c7309b3abf235f906698eadba20aac2e3250e9fb3bbeb6ade8683fba02"
+    },
+    {
+      "path": "Vendor/Fonts/mono/iosevka-fixed-normal-width/IosevkaFixed-Regular.ttf",
+      "sha": "1eb57fbe1e1b9cdafc587061a9c5a7b9cfb4497c",
+      "sha256": "164189c92ed0c7f0b6937bb044aa40f0d5385528710e727359baa514aac8b693",
+      "bytes": 9771488,
+      "family": "iosevka-fixed-normal-width",
+      "kind": "font",
+      "ok": true,
+      "originType": "releaseArchive",
+      "archiveSha256": "f49675c7309b3abf235f906698eadba20aac2e3250e9fb3bbeb6ade8683fba02"
+    },
+    {
+      "path": "Vendor/Fonts/mono/iosevka-fixed-normal-width/LICENSE.md",
+      "sha": "a6234602b285cb351feaa2a3abd5c5f5797dba98",
+      "sha256": "4ba53c7c1cb39279aae5f8d7d22054c485c71169920e5a36ed098b115e2e3c5d",
+      "bytes": 4493,
+      "family": "iosevka-fixed-normal-width",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "a6234602b285cb351feaa2a3abd5c5f5797dba98"
+    },
+    {
+      "path": "Vendor/Fonts/mono/iosevka-fixed-normal-width/README.md",
+      "sha": "f87b6e09392647e7debd7c4df43642aef2fa28f1",
+      "sha256": "74ff7ce913ebe4c699e28da57bf814234ed41f82ee7adfe769c4c1b8a3d8ea17",
+      "bytes": 10686,
+      "family": "iosevka-fixed-normal-width",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "f87b6e09392647e7debd7c4df43642aef2fa28f1"
     },
     {
       "path": "Vendor/Fonts/mono/jetbrainsmono/DESCRIPTION.en_us.html",

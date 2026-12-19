@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "wave": "Q04",
-  "status": "PARTIAL_10_OF_11_SOURCE_CUSTODY_PASS_CMAP_SPACING_PROBED_DESIGN_NATIVE_HOLD",
+  "status": "11_OF_11_SOURCE_CUSTODY_PASS_CMAP_SPACING_PROBED_DESIGN_NATIVE_HOLD",
   "sourceLock": "Catalog/FontVendor-W04-mono.lock.json",
   "families": [
     {
@@ -473,16 +473,61 @@
       "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
       "reviewRecommendation": "Roman-first historical typewriter comparison; complete source family retained, but LightItalic and Medium have nonuniform ASCII advances. Do not admit them as monospace; Bold/Light/Roman still require full QA.",
       "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only."
-    }
-  ],
-  "pending": [
+    },
     {
-      "status": "W04_SOURCE_ARCHIVE_HOLD",
-      "nextGate": "Obtain exact upstream v34.9.2 Fixed TTF release archive, verify published checksum and selected normal-width faces; no mirror substitution.",
-      "releaseCandidate": "https://github.com/be5invis/Iosevka/releases/tag/v34.9.2",
-      "archiveCandidate": "PkgTTF-IosevkaFixed-34.9.2.zip",
-      "publishedSha256": "f49675c7309b3abf235f906698eadba20aac2e3250e9fb3bbeb6ade8683fba02"
+      "selector": "mono.compact",
+      "family": "Iosevka Fixed (normal width)",
+      "fontFiles": 4,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 34.9.2"
+      ],
+      "nativeItalicCount": 2,
+      "asciiFixedSampledFiles": [
+        "IosevkaFixed-Bold.ttf",
+        "IosevkaFixed-BoldItalic.ttf",
+        "IosevkaFixed-Italic.ttf",
+        "IosevkaFixed-Regular.ttf"
+      ],
+      "asciiNonfixedSampledFiles": [],
+      "observedCellWidths": [
+        {
+          "unitsPerEm": 1000,
+          "advances": [
+            500
+          ]
+        }
+      ],
+      "ligatureFeatureTags": [],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Compact narrow half-em true fixed candidate; all eight nominal probes and ASCII95 pass in all four selected original cuts. Explicitly limited normal-width Regular/Bold and true Italic/BoldItalic; do not automatically ship the 40 MB set. No expanded, oblique, Nerd or custom build.",
+      "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only; package size and optional packaging gate."
     }
   ],
-  "policy": "Source custody is not runtime admission. Fixed-width ASCII is not equivalent to shaping, coverage, or continuous axis guarantees; preserve scalar semantics, no automatic ligation or PUA fallback."
+  "pending": [],
+  "policy": "Source custody is not runtime admission. Fixed-width ASCII is not equivalent to shaping, coverage, or continuous axis guarantees; preserve scalar semantics, no automatic ligation or PUA fallback.",
+  "resolvedSourceGate": {
+    "release": "v34.9.2",
+    "archiveSha256": "f49675c7309b3abf235f906698eadba20aac2e3250e9fb3bbeb6ade8683fba02",
+    "archiveBytes": 149514164,
+    "memberCount": 54,
+    "selectedFiles": 4,
+    "excludedFiles": 50,
+    "sourceNoticeCommit": "81f991a8e4bae8c973f070dc3c4e593df0b195ea"
+  }
 }

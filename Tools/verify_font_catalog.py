@@ -70,8 +70,15 @@ def verify_wave(lock_path, custody):
             require(hashlib.sha256(data).hexdigest()==f["sha256"],f"SHA256 mismatch {relative}")
             require(hashlib.sha1(git_header+data).hexdigest()==f["gitBlobSha"],f"Git blob mismatch {relative}")
             if lock["version"]==2:
-                require(f["originType"]==origin["type"],f"File origin mismatch {relative}")
-                if origin["type"]=="gitTree":
+                notice_origin=origin.get("noticeSource")
+                if f["originType"]=="gitTree" and origin["type"]=="releaseArchive":
+                    require(f["kind"] in ("license","metadata","notice") and notice_origin is not None, f"Unexpected tree-origin file in archive {relative}")
+                    require(notice_origin=={"type":"gitTree","repository":origin["repository"],"commit":origin["commit"]}, f"Notice source differs from release tag {relative}")
+                    require(notice_origin in lock["sources"], f"Undeclared notice source {relative}")
+                    require(f["url"].endswith("/"+origin["commit"]+"/"+f["sourcePath"]),f"Unpinned notice URL {relative}")
+                else:
+                    require(f["originType"]==origin["type"],f"File origin mismatch {relative}")
+                if f["originType"]=="gitTree":
                     require(f["gitBlobSha"]==f["upstreamGitBlobSha"],f"Upstream blob mismatch {relative}")
                 else:
                     require(f["archiveSha256"]==origin["archiveSha256"] and f["archiveMember"]==f["sourcePath"],f"Archive member mismatch {relative}")

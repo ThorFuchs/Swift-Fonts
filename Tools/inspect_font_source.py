@@ -52,7 +52,7 @@ def inspect(path):
             "postScriptName":name.getDebugName(6),"versionName":name.getDebugName(5),
             "fontRevision":head.fontRevision,"fsType":os2.fsType,"weightClass":os2.usWeightClass,
             "italic":bool(os2.fsSelection&1 or head.macStyle&2),
-            "glyphCount":ft["maxp"].numGlyphs,"cmapMappedScalars":len(cm),
+            "unitsPerEm":head.unitsPerEm,"glyphCount":ft["maxp"].numGlyphs,"cmapMappedScalars":len(cm),
             "axes":axes,"missingProbeGlyphs":{k:"".join(c for c in probe if ord(c) not in cm) for k,probe in PROBES.items()},
             "unicodeBlockMappedScalars":dict(sorted(by_block.items())),
             "coreRangeCoverage":{k:{"mapped":sum(a<=c<=b for c in cm),"rangeSlots":b-a+1} for k,(a,b) in RANGES.items()},

@@ -781,14 +781,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
       "designRationale": "From legacy serif.slab; sturdy readable slab; R1 provisional default",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W03_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/slab/bitter",
+        "lock": "Catalog/FontVendor-W03-slab.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W03_SOURCE_VERIFIED_Q03_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q03-slab-intake.json"
       }
     },
     {
@@ -800,14 +808,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
       "designRationale": "Accepted grouping candidate",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W03_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/slab/robotoslab",
+        "lock": "Catalog/FontVendor-W03-slab.lock.json",
+        "files": 1,
+        "license": "Apache-2.0",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W03_SOURCE_VERIFIED_Q03_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q03-slab-intake.json"
       }
     },
     {
@@ -819,14 +835,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
       "designRationale": "New; nearly monolinear, angular/geometric slab",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W03_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/slab/arvo",
+        "lock": "Catalog/FontVendor-W03-slab.lock.json",
+        "files": 4,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W03_SOURCE_VERIFIED_Q03_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q03-slab-intake.json"
       }
     },
     {
@@ -838,14 +862,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
       "designRationale": "New; Clarendon-inspired bracketed antique slab, wide weights/widths (do not simultaneously classify as condensed)",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W03_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/slab/besley",
+        "lock": "Catalog/FontVendor-W03-slab.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W03_SOURCE_VERIFIED_Q03_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q03-slab-intake.json"
       }
     },
     {
@@ -857,14 +889,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
       "designRationale": "New; light, 1930s-inspired geometric/Scandinavian expression",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W03_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/slab/josefinslab",
+        "lock": "Catalog/FontVendor-W03-slab.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W03_SOURCE_VERIFIED_Q03_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q03-slab-intake.json"
       }
     },
     {
@@ -876,14 +916,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
       "designRationale": "New; assertive horizontal slab; compare existing separate Expanded files with modern BioRhyme variable width design and choose one exact artifact/preset",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W03_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/slab/biorhymeexpanded",
+        "lock": "Catalog/FontVendor-W03-slab.lock.json",
+        "files": 5,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W03_SOURCE_VERIFIED_Q03_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q03-slab-intake.json"
       }
     },
     {
@@ -3238,7 +3286,7 @@
     "acceptedDesignOrAsset": 146,
     "proposals": 3,
     "registeredRuntime": 5,
-    "vendoredSourceFamilies": 21,
+    "vendoredSourceFamilies": 27,
     "categoryCounts": {
       "sans": 11,
       "serif": 10,

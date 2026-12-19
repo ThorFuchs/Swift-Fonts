@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "wave": "Q03",
+  "status": "SOURCE_CUSTODY_PASS_CMAP_PROBED_DESIGN_NATIVE_HOLD",
+  "sourceLock": "Catalog/FontVendor-W03-slab.lock.json",
+  "families": [
+    {
+      "selector": "slab.default",
+      "family": "Bitter",
+      "fontFiles": 2,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΕΖΗΘΙΚΛΜΝΞΟΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΕΖΗΘΙΚΛΜΝΞΟΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 3.021"
+      ],
+      "puaMappedScalarsRange": [
+        0,
+        0
+      ],
+      "nativeItalicCount": 1,
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "KEEP_PROVISIONAL_LATIN_DEFAULT_REVIEW: all Western-Latin, ASCII, punctuation and combining probes pass; broad modern Greek gaps in both faces. Keep the existing design default provisional, not a universal Greek-capable default. Compare Roboto Slab as a core comparator; no binding change.",
+      "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback."
+    },
+    {
+      "selector": "slab.roboto",
+      "family": "Roboto Slab",
+      "fontFiles": 1,
+      "license": "Apache-2.0",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": ";",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 2.002"
+      ],
+      "puaMappedScalarsRange": [
+        1,
+        1
+      ],
+      "nativeItalicCount": 0,
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_REDISTRIBUTION_NOTICES",
+      "reviewRecommendation": "CORE_NEAR_COMPLETE: only U+037E Greek question mark absent from expanded probe, canonically equivalent to U+003B. Test normalization/shaping and explicit italic availability (one upright variable binary, no native italic in pinned directory). Separate Apache-2.0 provenance/redistribution review; no automatic replacement of Bitter.",
+      "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback."
+    },
+    {
+      "selector": "slab.geometric",
+      "family": "Arvo",
+      "fontFiles": 4,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞœŒŁł€ŠŽ",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "≤≥",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+      },
+      "versions": [
+        "Version 1.006 2010 beta release; ttfautohint (v1.8.2)"
+      ],
+      "puaMappedScalarsRange": [
+        0,
+        0
+      ],
+      "nativeItalicCount": 2,
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "REVIEW_RESTRICTED_GEOMETRIC: Greek absent, Western-Latin gaps including euro and capital sharp S, combining and math comparison gaps, differing italic coverage. Compare Bitter and Zilla Slab for visual role; no ordinary multilingual default.",
+      "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback."
+    },
+    {
+      "selector": "slab.classical",
+      "family": "Besley",
+      "fontFiles": 2,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 2.001"
+      ],
+      "puaMappedScalarsRange": [
+        3,
+        3
+      ],
+      "nativeItalicCount": 1,
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "REVIEW_RESTRICTED_CLASSICAL: complete Western-Latin/ASCII/punctuation/combining probes, but extensive Greek gaps. Retain distinct Clarendon-inspired candidate pending visuals; PUA 3 per face not implicit fallback.",
+      "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback."
+    },
+    {
+      "selector": "slab.elegant",
+      "family": "Josefin Slab",
+      "fontFiles": 2,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞŠŽŁł",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "≤≥",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+      },
+      "versions": [
+        "Version 2.100"
+      ],
+      "puaMappedScalarsRange": [
+        0,
+        0
+      ],
+      "nativeItalicCount": 1,
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "REVIEW_RESTRICTED_ELEGANT_DISPLAY: Western-Latin gaps, Greek absent, combining and comparison operator gaps. Compare Rokkitt for light/geometric display role; no automatic replacement.",
+      "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback."
+    },
+    {
+      "selector": "slab.expanded",
+      "family": "BioRhyme Expanded",
+      "fontFiles": 5,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "÷",
+        "ascii_printable": "`",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̣"
+      },
+      "versions": [
+        "Version 1.001"
+      ],
+      "puaMappedScalarsRange": [
+        0,
+        0
+      ],
+      "nativeItalicCount": 0,
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "REVIEW_RESTRICTED_WIDE_DISPLAY: Greek gaps, missing ASCII grave accent and division sign, combining dot below missing. Compare modern BioRhyme variable width 100–125, weight 200–800; its one inspected upright cut includes grave and division but still lacks broad Greek. Scope/appearance/preset and source admission remain HOLD; no substitution.",
+      "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback."
+    }
+  ],
+  "alternativeEvidence": {
+    "sourceCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+    "scope": "Representative upright file only, verified source Git blob and SHA-256; not full family intake, license approval, visual comparison or candidate admission.",
+    "records": [
+      {
+        "family": "Zilla Slab",
+        "sourcePath": "ofl/zillaslab/ZillaSlab-Regular.ttf",
+        "upstreamGitBlobSha": "8a9724d1ce0e9d51a6cee6420f8b138c71ad89f1",
+        "sha256": "41a4626844da9216b031308d4423045c765fe4231d99862d85d7d74509d37703",
+        "bytes": 270104,
+        "sourceURL": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/zillaslab/ZillaSlab-Regular.ttf",
+        "face": "ZillaSlab-Regular",
+        "scope": "ONE_UPRIGHT_FACE_ONLY_NOT_VENDORED",
+        "version": "Version 1.1; 2017; ttfautohint (v1.6)",
+        "axes": [],
+        "missingProbeGlyphs": {
+          "latin_basic": "",
+          "latin_western": "ẞ",
+          "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΤΥΦΧΨΩαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋς",
+          "punctuation": "",
+          "ascii_printable": "",
+          "latin1_letters": "",
+          "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΤΥΦΧΨΩαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+          "combining_common": "̧̨̀́̂̃̄̆̇̈̊̋̌"
+        },
+        "puaMappedScalars": 1
+      },
+      {
+        "family": "Crete Round",
+        "sourcePath": "ofl/creteround/CreteRound-Regular.ttf",
+        "upstreamGitBlobSha": "b99e55a16d8608380d07b7422d4d40f58ff2ae5b",
+        "sha256": "2b06ee75c35806b9fab35e054fbb97af98fb6b2419c6105697351dc1a2b306c8",
+        "bytes": 59312,
+        "sourceURL": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/creteround/CreteRound-Regular.ttf",
+        "face": "CreteRound-Regular",
+        "scope": "ONE_UPRIGHT_FACE_ONLY_NOT_VENDORED",
+        "version": "Version 1.001",
+        "axes": [],
+        "missingProbeGlyphs": {
+          "latin_basic": "",
+          "latin_western": "ẞ",
+          "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+          "punctuation": "",
+          "ascii_printable": "",
+          "latin1_letters": "",
+          "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+          "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+        },
+        "puaMappedScalars": 1
+      },
+      {
+        "family": "Rokkitt",
+        "sourcePath": "ofl/rokkitt/Rokkitt[wght].ttf",
+        "upstreamGitBlobSha": "689edc470718a4d1dec4598435d772157e6bd18a",
+        "sha256": "737b2881d2e98f85424b473ab049da3216289a1f84266becb972c87664de2b40",
+        "bytes": 133344,
+        "sourceURL": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/rokkitt/Rokkitt%5Bwght%5D.ttf",
+        "face": "Rokkitt-SemiBold",
+        "scope": "ONE_UPRIGHT_FACE_ONLY_NOT_VENDORED",
+        "version": "Version 3.103",
+        "axes": [
+          {
+            "tag": "wght",
+            "minimum": 100,
+            "default": 600,
+            "maximum": 900
+          }
+        ],
+        "missingProbeGlyphs": {
+          "latin_basic": "",
+          "latin_western": "",
+          "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+          "punctuation": "",
+          "ascii_printable": "",
+          "latin1_letters": "",
+          "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+          "combining_common": ""
+        },
+        "puaMappedScalars": 1
+      },
+      {
+        "family": "BioRhyme",
+        "sourcePath": "ofl/biorhyme/BioRhyme[wdth,wght].ttf",
+        "upstreamGitBlobSha": "f64da1cec447a47bfd5963b9773468fb7de6d5da",
+        "sha256": "3ef9bcf73838d59683b4144ddd4687bc9023340ee8e2bec33bc7b3cead65c9f7",
+        "bytes": 188500,
+        "sourceURL": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/biorhyme/BioRhyme%5Bwdth%2Cwght%5D.ttf",
+        "face": "BioRhyme-ExtraBold",
+        "scope": "ONE_UPRIGHT_FACE_ONLY_NOT_VENDORED",
+        "version": "Version 1.600;gftools[0.9.33]",
+        "axes": [
+          {
+            "tag": "wght",
+            "minimum": 200,
+            "default": 800,
+            "maximum": 800
+          },
+          {
+            "tag": "wdth",
+            "minimum": 100,
+            "default": 100,
+            "maximum": 125
+          }
+        ],
+        "missingProbeGlyphs": {
+          "latin_basic": "",
+          "latin_western": "",
+          "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+          "punctuation": "",
+          "ascii_printable": "",
+          "latin1_letters": "",
+          "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+          "combining_common": "̣"
+        },
+        "puaMappedScalars": 0
+      }
+    ]
+  },
+  "policy": "No source change, replacement, category finalization or runtime admission based on cmap alone. Explicitly decide restricted family scope; keep PUA out of implicit fallback.",
+  "decisionGates": [
+    "No family passes all eight probes. Keep Bitter as provisional Latin-focused design default; compare Roboto Slab only after explicit U+037E normalization/shaping and native italic/Apache-2.0 notice review.",
+    "Retain Arvo, Besley, Josefin Slab, BioRhyme Expanded as restricted-scope review candidates; no unqualified text role.",
+    "Compare BioRhyme Expanded vs BioRhyme variable at explicit width/weight; no replacement without visual/role decision. Four alternative single-face probes are recorded, not vendored or registered.",
+    "Q03 visual/scalar semantic mapping, PUA, shaping, native and export remain HOLD. No synthetic italic or implicit cross-family fallback assumed."
+  ]
+}

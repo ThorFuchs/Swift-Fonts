@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "selector": "slab.expanded",
+  "name": "BioRhyme Variable",
+  "status": "USER_PREFERRED_COMPARISON_CANDIDATE_RUNTIME_HOLD",
+  "decision": {
+    "date": "2026-12-19",
+    "preference": "User explicitly favors this alternative. Preserve original BioRhyme Expanded until controlled role/preset/visual/native QA; no replacement, no extra target identity.",
+    "suggestedPreset": {
+      "wdth": 125,
+      "wght": 400
+    },
+    "scope": "Upright only; Greek and combining gaps remain."
+  },
+  "root": "Vendor/Alternatives/slab/biorhyme",
+  "license": "OFL-1.1",
+  "origin": {
+    "type": "gitTree",
+    "repository": "https://github.com/google/fonts",
+    "commit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+    "sourceDirectory": "ofl/biorhyme"
+  },
+  "counts": {
+    "files": 5,
+    "fontFiles": 1,
+    "bytes": 197236
+  },
+  "files": [
+    {
+      "kind": "font",
+      "filename": "BioRhyme[wdth,wght].ttf",
+      "sourcePath": "ofl/biorhyme/BioRhyme[wdth,wght].ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/biorhyme/BioRhyme%5Bwdth%2Cwght%5D.ttf",
+      "bytes": 188500,
+      "sha256": "3ef9bcf73838d59683b4144ddd4687bc9023340ee8e2bec33bc7b3cead65c9f7",
+      "gitBlobSha": "f64da1cec447a47bfd5963b9773468fb7de6d5da",
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "f64da1cec447a47bfd5963b9773468fb7de6d5da",
+      "font": {
+        "family": "BioRhyme",
+        "style": "ExtraBold",
+        "postScriptName": "BioRhyme-ExtraBold",
+        "versionName": "Version 1.600;gftools[0.9.33]",
+        "fontRevision": 1.600006103515625,
+        "fsType": 0,
+        "weightClass": 800,
+        "italic": false,
+        "unitsPerEm": 1000,
+        "glyphCount": 494,
+        "cmapMappedScalars": 396,
+        "axes": [
+          {
+            "tag": "wght",
+            "minimum": 200.0,
+            "default": 800.0,
+            "maximum": 800.0
+          },
+          {
+            "tag": "wdth",
+            "minimum": 100.0,
+            "default": 100.0,
+            "maximum": 125.0
+          }
+        ],
+        "missingProbeGlyphs": {
+          "latin_basic": "",
+          "latin_western": "",
+          "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+          "punctuation": "",
+          "ascii_printable": "",
+          "latin1_letters": "",
+          "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+          "combining_common": "̣"
+        },
+        "unicodeBlockMappedScalars": {
+          "Alphabetic Presentation Forms": 2,
+          "Basic Latin": 96,
+          "Combining Diacritical Marks": 19,
+          "Currency Symbols": 3,
+          "Emoticons": 7,
+          "General Punctuation": 17,
+          "Geometric Shapes": 1,
+          "Greek and Coptic": 4,
+          "IPA Extensions": 1,
+          "Latin Extended Additional": 10,
+          "Latin Extended-A": 105,
+          "Latin Extended-B": 6,
+          "Latin-1 Supplement": 95,
+          "Letterlike Symbols": 5,
+          "Mathematical Operators": 14,
+          "Spacing Modifier Letters": 11
+        },
+        "coreRangeCoverage": {
+          "basic_latin_printable": {
+            "mapped": 95,
+            "rangeSlots": 95
+          },
+          "latin_1_supplement": {
+            "mapped": 95,
+            "rangeSlots": 128
+          },
+          "latin_extended_a": {
+            "mapped": 105,
+            "rangeSlots": 128
+          },
+          "latin_extended_b": {
+            "mapped": 6,
+            "rangeSlots": 208
+          },
+          "combining_diacritical_marks": {
+            "mapped": 19,
+            "rangeSlots": 112
+          },
+          "greek_and_coptic": {
+            "mapped": 4,
+            "rangeSlots": 144
+          },
+          "greek_extended": {
+            "mapped": 0,
+            "rangeSlots": 256
+          },
+          "general_punctuation": {
+            "mapped": 17,
+            "rangeSlots": 112
+          },
+          "currency_symbols": {
+            "mapped": 3,
+            "rangeSlots": 48
+          },
+          "mathematical_operators": {
+            "mapped": 14,
+            "rangeSlots": 256
+          }
+        },
+        "puaMappedScalars": 0,
+        "features": {
+          "GSUB": [
+            "aalt",
+            "case",
+            "ccmp",
+            "dnom",
+            "frac",
+            "liga",
+            "locl",
+            "mgrk",
+            "numr",
+            "ordn",
+            "rvrn",
+            "ss01",
+            "ss02",
+            "ss03",
+            "ss04",
+            "ss05",
+            "ss06",
+            "ss07",
+            "ss08",
+            "sups",
+            "swsh",
+            "zero"
+          ],
+          "GPOS": [
+            "kern",
+            "mark",
+            "mkmk"
+          ]
+        },
+        "tables": [
+          "GDEF",
+          "GPOS",
+          "GSUB",
+          "HVAR",
+          "OS/2",
+          "STAT",
+          "avar",
+          "cmap",
+          "fvar",
+          "gasp",
+          "glyf",
+          "gvar",
+          "head",
+          "hhea",
+          "hmtx",
+          "loca",
+          "maxp",
+          "name",
+          "post",
+          "prep"
+        ]
+      }
+    },
+    {
+      "kind": "metadata",
+      "filename": "DESCRIPTION.en_us.html",
+      "sourcePath": "ofl/biorhyme/DESCRIPTION.en_us.html",
+      "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/biorhyme/DESCRIPTION.en_us.html",
+      "bytes": 396,
+      "sha256": "773d095e0a07692f2df0551b57a93526bbb9ed88f5152be4749ecdfcafe0fd32",
+      "gitBlobSha": "e310641a34647ef63fd12452fa17810d039a7bd5",
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "e310641a34647ef63fd12452fa17810d039a7bd5"
+    },
+    {
+      "kind": "metadata",
+      "filename": "METADATA.pb",
+      "sourcePath": "ofl/biorhyme/METADATA.pb",
+      "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/biorhyme/METADATA.pb",
+      "bytes": 945,
+      "sha256": "22f516dc8bd786037cfedf63cdab5da5954e8d008834364015d01b57afcfb7aa",
+      "gitBlobSha": "df40a2443ad99af606c69ff25d2d993d9ce88f03",
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "df40a2443ad99af606c69ff25d2d993d9ce88f03"
+    },
+    {
+      "kind": "license",
+      "filename": "OFL.txt",
+      "sourcePath": "ofl/biorhyme/OFL.txt",
+      "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/biorhyme/OFL.txt",
+      "bytes": 4489,
+      "sha256": "b14f883330579c3373e41c7c0acdfde91b2e812edfe1e6c5af91bd32a5fa7d13",
+      "gitBlobSha": "e15cb81324b8e0eb98aae8b76e558f69bd2c6163",
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "e15cb81324b8e0eb98aae8b76e558f69bd2c6163"
+    },
+    {
+      "kind": "metadata",
+      "filename": "upstream_info.md",
+      "sourcePath": "ofl/biorhyme/upstream_info.md",
+      "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/biorhyme/upstream_info.md",
+      "bytes": 2906,
+      "sha256": "d9de86159bc8b54fd796eb7b0e5a66c9d709fb62180d78b931a767c764eb0bf7",
+      "gitBlobSha": "3b686f1646cb5e4e82d28a27277e88e1de109ac7",
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "3b686f1646cb5e4e82d28a27277e88e1de109ac7"
+    }
+  ]
+}

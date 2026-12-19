@@ -50,3 +50,14 @@ jobs:
           persist-credentials: false
       - name: Test
         run: swift test
+
+  catalog:
+    name: Font catalog and pinned source custody
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Verify registry and source bytes
+        run: python3 Tools/verify_font_catalog.py

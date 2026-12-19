@@ -1,0 +1,535 @@
+{
+  "schemaVersion": 1,
+  "wave": "Q05",
+  "status": "SOURCE_CUSTODY_PASS_CMAP_WIDTH_PROBED_DESIGN_NATIVE_HOLD",
+  "sourceLock": "Catalog/FontVendor-W05-condensed.lock.json",
+  "families": [
+    {
+      "selector": "condensed.roboto",
+      "family": "Roboto Condensed",
+      "fontFiles": 2,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞ",
+        "greek": "",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": ";",
+        "combining_common": "̧̨̂̄̆̇̈̊̋̌"
+      },
+      "versions": [
+        "Version 3.008; 2023"
+      ],
+      "nativeItalicCount": 1,
+      "widthClasses": [
+        5
+      ],
+      "nominalSampleAdvanceEmRange": [
+        11.62109,
+        11.97314
+      ],
+      "puaMappedScalarsRange": [
+        3,
+        3
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Provisional neutral diagram/UI label default; verify visual contrast and matching Roboto metrics. No automatic universal default.",
+      "nextGate": "Visual specimen: compare designed narrow shapes vs normal-width sibling where applicable; case distinction, label readability, word fit, explicit Greek/Latin role, shaping, mapping, platform/export. No synthetic scaling or italic.",
+      "siblingWidthComparison": {
+        "family": "Roboto Condensed",
+        "normalFamily": "Roboto",
+        "normalPath": "Vendor/Fonts/sans/roboto/Roboto[wdth,wght].ttf",
+        "normalSHA256": "d7598e12c5dbef095ff8272cfc55da0250bd07fbdecbac8a530b9b277872a134",
+        "normalGitBlobSha": "5522a368d9072fd88c299916e61fcff369949061",
+        "condensedPath": "Vendor/Fonts/condensed/robotocondensed/RobotoCondensed[wght].ttf",
+        "condensedSHA256": "dace262afcee68a5276f200d8026c57221735c0118ab5fda8c2c0d3dc409a8d0",
+        "condensedGitBlobSha": "221055572bc92e324d26337dee7b43b435e39fc8",
+        "normalWitness": {
+          "coordinates": {
+            "wght": 400.0,
+            "wdth": 100.0
+          },
+          "text": "Hamburgefontsiv 0123456789",
+          "missing": "",
+          "nominalAdvanceEm": 13.58691,
+          "sampleAdvanceEm": {
+            " ": 0.24805,
+            "i": 0.24316,
+            "W": 0.88721,
+            "M": 0.87305,
+            "0": 0.56201
+          }
+        },
+        "condensedWitness": {
+          "coordinates": {
+            "wght": 400.0
+          },
+          "text": "Hamburgefontsiv 0123456789",
+          "missing": "",
+          "nominalAdvanceEm": 11.97314,
+          "sampleAdvanceEm": {
+            " ": 0.22949,
+            "i": 0.22949,
+            "W": 0.76172,
+            "M": 0.75537,
+            "0": 0.49365
+          }
+        },
+        "advanceRatio": 0.881226,
+        "widthReductionPercent": 11.88,
+        "scope": "Nominal hmtx at weight 400, upright; normal variable wdth=100 when present. No general shaping or legibility claim."
+      }
+    },
+    {
+      "selector": "condensed.plex",
+      "family": "IBM Plex Sans Condensed",
+      "fontFiles": 14,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 1.3"
+      ],
+      "nativeItalicCount": 7,
+      "widthClasses": [
+        3
+      ],
+      "nominalSampleAdvanceEmRange": [
+        12.241,
+        12.992
+      ],
+      "puaMappedScalarsRange": [
+        4,
+        4
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Preferred technical Plex sibling; compare actual width and coverage to Plex Sans, do not synthesize horizontal scaling.",
+      "nextGate": "Visual specimen: compare designed narrow shapes vs normal-width sibling where applicable; case distinction, label readability, word fit, explicit Greek/Latin role, shaping, mapping, platform/export. No synthetic scaling or italic.",
+      "siblingWidthComparison": {
+        "family": "IBM Plex Sans Condensed",
+        "normalFamily": "IBM Plex Sans",
+        "normalPath": "Vendor/Fonts/sans/ibmplexsans/IBMPlexSans[wdth,wght].ttf",
+        "normalSHA256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+        "normalGitBlobSha": "30f837e8b02e8ecddce6cbebc425b1f422392515",
+        "condensedPath": "Vendor/Fonts/condensed/ibmplexsanscondensed/IBMPlexSansCondensed-Regular.ttf",
+        "condensedSHA256": "e7437c072eef2ef592ae6f2beb0000446287385907abb57ac1cf07bcbaa2aa33",
+        "condensedGitBlobSha": "0aa292f2954da6755b61ca9c67234e1b1e9c41d3",
+        "normalWitness": {
+          "coordinates": {
+            "wght": 400.0,
+            "wdth": 100.0
+          },
+          "text": "Hamburgefontsiv 0123456789",
+          "missing": "",
+          "nominalAdvanceEm": 13.974,
+          "sampleAdvanceEm": {
+            " ": 0.236,
+            "i": 0.25,
+            "W": 0.891,
+            "M": 0.812,
+            "0": 0.6
+          }
+        },
+        "condensedWitness": {
+          "coordinates": {},
+          "text": "Hamburgefontsiv 0123456789",
+          "missing": "",
+          "nominalAdvanceEm": 12.601,
+          "sampleAdvanceEm": {
+            " ": 0.212,
+            "i": 0.228,
+            "W": 0.808,
+            "M": 0.73,
+            "0": 0.54
+          }
+        },
+        "advanceRatio": 0.901746,
+        "widthReductionPercent": 9.83,
+        "scope": "Nominal hmtx at weight 400, upright; normal variable wdth=100 when present. No general shaping or legibility claim."
+      }
+    },
+    {
+      "selector": "condensed.humanist",
+      "family": "Fira Sans Condensed",
+      "fontFiles": 18,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 4.203"
+      ],
+      "nativeItalicCount": 9,
+      "widthClasses": [
+        3
+      ],
+      "nominalSampleAdvanceEmRange": [
+        11.387,
+        12.545
+      ],
+      "puaMappedScalarsRange": [
+        0,
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Humanist typographic role, 18 native cuts. Review readability and Greek variants for small labels and longer text.",
+      "nextGate": "Visual specimen: compare designed narrow shapes vs normal-width sibling where applicable; case distinction, label readability, word fit, explicit Greek/Latin role, shaping, mapping, platform/export. No synthetic scaling or italic.",
+      "siblingWidthComparison": {
+        "family": "Fira Sans Condensed",
+        "normalFamily": "Fira Sans",
+        "normalPath": "Vendor/Fonts/sans/firasans/FiraSans-Regular.ttf",
+        "normalSHA256": "c29556a2719bf613ef3d5e070e40d903a8965d9c081beca1375dc1e6e0f93c23",
+        "normalGitBlobSha": "7544de9cc8d102e1597dac2fb71951c2019a08cd",
+        "condensedPath": "Vendor/Fonts/condensed/firasanscondensed/FiraSansCondensed-Regular.ttf",
+        "condensedSHA256": "c67609f14fc9d328442bfffcc31988b0f76e5575cf460fcc1f3dd8e4912fe257",
+        "condensedGitBlobSha": "019b20ced1c86580e09e216ad13e4e5d4e2dd3b8",
+        "normalWitness": {
+          "coordinates": {},
+          "text": "Hamburgefontsiv 0123456789",
+          "missing": "",
+          "nominalAdvanceEm": 13.151,
+          "sampleAdvanceEm": {
+            " ": 0.265,
+            "i": 0.282,
+            "W": 0.826,
+            "M": 0.778,
+            "0": 0.558
+          }
+        },
+        "condensedWitness": {
+          "coordinates": {},
+          "text": "Hamburgefontsiv 0123456789",
+          "missing": "",
+          "nominalAdvanceEm": 11.911,
+          "sampleAdvanceEm": {
+            " ": 0.235,
+            "i": 0.252,
+            "W": 0.749,
+            "M": 0.711,
+            "0": 0.521
+          }
+        },
+        "advanceRatio": 0.905711,
+        "widthReductionPercent": 9.43,
+        "scope": "Nominal hmtx at weight 400, upright; normal variable wdth=100 when present. No general shaping or legibility claim."
+      }
+    },
+    {
+      "selector": "condensed.editorial",
+      "family": "Oswald",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΡΣΤΥΦΧΨΩαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΡΣΤΥΦΧΨΩαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 4.103;gftools[0.9.33.dev8+g029e19f]"
+      ],
+      "nativeItalicCount": 0,
+      "widthClasses": [
+        5
+      ],
+      "nominalSampleAdvanceEmRange": [
+        11.095,
+        11.095
+      ],
+      "puaMappedScalarsRange": [
+        0,
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Editorial headline specialist, upright variable weights only. No synthetic italic; compare true designed headings, no stretch.",
+      "nextGate": "Visual specimen: compare designed narrow shapes vs normal-width sibling where applicable; case distinction, label readability, word fit, explicit Greek/Latin role, shaping, mapping, platform/export. No synthetic scaling or italic."
+    },
+    {
+      "selector": "condensed.signage",
+      "family": "Barlow Condensed",
+      "fontFiles": 18,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞ",
+        "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 1.408"
+      ],
+      "nativeItalicCount": 9,
+      "widthClasses": [
+        3
+      ],
+      "nominalSampleAdvanceEmRange": [
+        9.275,
+        11.18
+      ],
+      "puaMappedScalarsRange": [
+        0,
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Signage/display role with full 18-cut family; compare DIN-like role and broad weights, validate actual language coverage.",
+      "nextGate": "Visual specimen: compare designed narrow shapes vs normal-width sibling where applicable; case distinction, label readability, word fit, explicit Greek/Latin role, shaping, mapping, platform/export. No synthetic scaling or italic."
+    },
+    {
+      "selector": "condensed.industrial",
+      "family": "D-DIN Condensed",
+      "fontFiles": 2,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞŁł",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "−≤≥",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̧̨̣̄̆̇̋̌"
+      },
+      "versions": [
+        "Version 1.00",
+        "Version 1.10"
+      ],
+      "nativeItalicCount": 0,
+      "widthClasses": [
+        3
+      ],
+      "nominalSampleAdvanceEmRange": [
+        9.84,
+        9.948
+      ],
+      "puaMappedScalarsRange": [
+        0,
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_DISTINCT_METADATA_LICENSE_AND_UPSTREAM_PROVENANCE",
+      "reviewRecommendation": "Engineering/signage conditional candidate; two original distributed OTF cuts, no native Italic. Pinned GitHub distribution from Austin McChord account, original OFL and distinct CC-BY-SA metadata notices preserved. Fedora package corroborates filenames/licensing; no independent byte equality to Fedora or corporate-site archive claimed. Maintain final provenance/license/visual HOLD.",
+      "nextGate": "Visual specimen: compare designed narrow shapes vs normal-width sibling where applicable; case distinction, label readability, word fit, explicit Greek/Latin role, shaping, mapping, platform/export. No synthetic scaling or italic."
+    },
+    {
+      "selector": "condensed.serif",
+      "family": "Libre Caslon Condensed",
+      "fontFiles": 2,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "≤≥",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̣"
+      },
+      "versions": [
+        "Version 2.000"
+      ],
+      "nativeItalicCount": 1,
+      "widthClasses": [
+        5
+      ],
+      "nominalSampleAdvanceEmRange": [
+        11.2795,
+        11.61
+      ],
+      "puaMappedScalarsRange": [
+        0,
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Deliberately designed compact serif for editorial text/headings, not horizontal compression. Compare weight and true Italic; role and Greek coverage remain review gates.",
+      "nextGate": "Visual specimen: compare designed narrow shapes vs normal-width sibling where applicable; case distinction, label readability, word fit, explicit Greek/Latin role, shaping, mapping, platform/export. No synthetic scaling or italic."
+    }
+  ],
+  "policy": "Designed condensed faces only. No synthetic horizontal scale, automatic italic, implicit fallback, PUA, or runtime admission. Typeface size and readability must be reviewed at intended use.",
+  "siblingComparisons": [
+    {
+      "family": "Roboto Condensed",
+      "normalFamily": "Roboto",
+      "normalPath": "Vendor/Fonts/sans/roboto/Roboto[wdth,wght].ttf",
+      "normalSHA256": "d7598e12c5dbef095ff8272cfc55da0250bd07fbdecbac8a530b9b277872a134",
+      "normalGitBlobSha": "5522a368d9072fd88c299916e61fcff369949061",
+      "condensedPath": "Vendor/Fonts/condensed/robotocondensed/RobotoCondensed[wght].ttf",
+      "condensedSHA256": "dace262afcee68a5276f200d8026c57221735c0118ab5fda8c2c0d3dc409a8d0",
+      "condensedGitBlobSha": "221055572bc92e324d26337dee7b43b435e39fc8",
+      "normalWitness": {
+        "coordinates": {
+          "wght": 400.0,
+          "wdth": 100.0
+        },
+        "text": "Hamburgefontsiv 0123456789",
+        "missing": "",
+        "nominalAdvanceEm": 13.58691,
+        "sampleAdvanceEm": {
+          " ": 0.24805,
+          "i": 0.24316,
+          "W": 0.88721,
+          "M": 0.87305,
+          "0": 0.56201
+        }
+      },
+      "condensedWitness": {
+        "coordinates": {
+          "wght": 400.0
+        },
+        "text": "Hamburgefontsiv 0123456789",
+        "missing": "",
+        "nominalAdvanceEm": 11.97314,
+        "sampleAdvanceEm": {
+          " ": 0.22949,
+          "i": 0.22949,
+          "W": 0.76172,
+          "M": 0.75537,
+          "0": 0.49365
+        }
+      },
+      "advanceRatio": 0.881226,
+      "widthReductionPercent": 11.88,
+      "scope": "Nominal hmtx at weight 400, upright; normal variable wdth=100 when present. No general shaping or legibility claim."
+    },
+    {
+      "family": "IBM Plex Sans Condensed",
+      "normalFamily": "IBM Plex Sans",
+      "normalPath": "Vendor/Fonts/sans/ibmplexsans/IBMPlexSans[wdth,wght].ttf",
+      "normalSHA256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+      "normalGitBlobSha": "30f837e8b02e8ecddce6cbebc425b1f422392515",
+      "condensedPath": "Vendor/Fonts/condensed/ibmplexsanscondensed/IBMPlexSansCondensed-Regular.ttf",
+      "condensedSHA256": "e7437c072eef2ef592ae6f2beb0000446287385907abb57ac1cf07bcbaa2aa33",
+      "condensedGitBlobSha": "0aa292f2954da6755b61ca9c67234e1b1e9c41d3",
+      "normalWitness": {
+        "coordinates": {
+          "wght": 400.0,
+          "wdth": 100.0
+        },
+        "text": "Hamburgefontsiv 0123456789",
+        "missing": "",
+        "nominalAdvanceEm": 13.974,
+        "sampleAdvanceEm": {
+          " ": 0.236,
+          "i": 0.25,
+          "W": 0.891,
+          "M": 0.812,
+          "0": 0.6
+        }
+      },
+      "condensedWitness": {
+        "coordinates": {},
+        "text": "Hamburgefontsiv 0123456789",
+        "missing": "",
+        "nominalAdvanceEm": 12.601,
+        "sampleAdvanceEm": {
+          " ": 0.212,
+          "i": 0.228,
+          "W": 0.808,
+          "M": 0.73,
+          "0": 0.54
+        }
+      },
+      "advanceRatio": 0.901746,
+      "widthReductionPercent": 9.83,
+      "scope": "Nominal hmtx at weight 400, upright; normal variable wdth=100 when present. No general shaping or legibility claim."
+    },
+    {
+      "family": "Fira Sans Condensed",
+      "normalFamily": "Fira Sans",
+      "normalPath": "Vendor/Fonts/sans/firasans/FiraSans-Regular.ttf",
+      "normalSHA256": "c29556a2719bf613ef3d5e070e40d903a8965d9c081beca1375dc1e6e0f93c23",
+      "normalGitBlobSha": "7544de9cc8d102e1597dac2fb71951c2019a08cd",
+      "condensedPath": "Vendor/Fonts/condensed/firasanscondensed/FiraSansCondensed-Regular.ttf",
+      "condensedSHA256": "c67609f14fc9d328442bfffcc31988b0f76e5575cf460fcc1f3dd8e4912fe257",
+      "condensedGitBlobSha": "019b20ced1c86580e09e216ad13e4e5d4e2dd3b8",
+      "normalWitness": {
+        "coordinates": {},
+        "text": "Hamburgefontsiv 0123456789",
+        "missing": "",
+        "nominalAdvanceEm": 13.151,
+        "sampleAdvanceEm": {
+          " ": 0.265,
+          "i": 0.282,
+          "W": 0.826,
+          "M": 0.778,
+          "0": 0.558
+        }
+      },
+      "condensedWitness": {
+        "coordinates": {},
+        "text": "Hamburgefontsiv 0123456789",
+        "missing": "",
+        "nominalAdvanceEm": 11.911,
+        "sampleAdvanceEm": {
+          " ": 0.235,
+          "i": 0.252,
+          "W": 0.749,
+          "M": 0.711,
+          "0": 0.521
+        }
+      },
+      "advanceRatio": 0.905711,
+      "widthReductionPercent": 9.43,
+      "scope": "Nominal hmtx at weight 400, upright; normal variable wdth=100 when present. No general shaping or legibility claim."
+    }
+  ]
+}

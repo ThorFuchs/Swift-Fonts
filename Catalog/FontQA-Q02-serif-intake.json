@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "wave": "Q02",
+  "status": "SOURCE_CUSTODY_PASS_CMAP_PROBED_DESIGN_NATIVE_HOLD",
+  "sourceLock": "Catalog/FontVendor-W02-serif.lock.json",
+  "families": [
+    {
+      "selector": "serif.plex",
+      "family": "IBM Plex Serif",
+      "fontFiles": 14,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 2.6"
+      ],
+      "puaMappedScalarsRange": [
+        4,
+        4
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+      "reviewRecommendation": "REVIEW_RESTRICTED_LATIN: current default-candidate does not cover the modern Greek probe. Do not silently change the semantic default; compare Source Serif 4 and Gentium for core role."
+    },
+    {
+      "selector": "serif.source",
+      "family": "Source Serif 4",
+      "fontFiles": 2,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 4.004;hotconv 1.0.116;makeotfexe 2.5.65601"
+      ],
+      "puaMappedScalarsRange": [
+        0,
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+      "reviewRecommendation": "CORE_DEFAULT_COMPARATOR: complete extended core cmap probe; compare variable optical sizes and true italic; no default binding change."
+    },
+    {
+      "selector": "serif.libertinus",
+      "family": "Libertinus Serif",
+      "fontFiles": 6,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": ";",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 7.051;RELEASE"
+      ],
+      "puaMappedScalarsRange": [
+        3,
+        3
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+      "reviewRecommendation": "CORE_NEAR_COMPLETE: only U+037E Greek question mark missing from expanded Greek probe; U+037E canonical decomposition U+003B. Test explicit normalization and shaping before scope classification."
+    },
+    {
+      "selector": "serif.roboto",
+      "family": "Roboto Serif",
+      "fontFiles": 2,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 1.008"
+      ],
+      "puaMappedScalarsRange": [
+        34,
+        34
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+      "reviewRecommendation": "REVIEW_RESTRICTED_LATIN: extensive Greek probe gaps. Compare selected role/axes before retaining."
+    },
+    {
+      "selector": "serif.classical",
+      "family": "EB Garamond",
+      "fontFiles": 2,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 1.003"
+      ],
+      "puaMappedScalarsRange": [
+        3,
+        4
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+      "reviewRecommendation": "CORE_COMPARATOR: complete extended core cmap probe; review classic book-text readability."
+    },
+    {
+      "selector": "serif.english-oldstyle",
+      "family": "Libre Caslon Text",
+      "fontFiles": 2,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞ",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "≤≥",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+      },
+      "versions": [
+        "Version 2.000"
+      ],
+      "puaMappedScalarsRange": [
+        0,
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+      "reviewRecommendation": "REVIEW_RESTRICTED_LATIN: missing capital sharp S, Greek probe and selected math comparison punctuation; no core-default target."
+    },
+    {
+      "selector": "serif.transitional",
+      "family": "Libre Baskerville",
+      "fontFiles": 2,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "≤≥",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 2.005"
+      ],
+      "puaMappedScalarsRange": [
+        1,
+        1
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+      "reviewRecommendation": "REVIEW_RESTRICTED_LATIN: Greek and selected math comparison punctuation gaps."
+    },
+    {
+      "selector": "serif.didone",
+      "family": "Bodoni Moda",
+      "fontFiles": 2,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 2.005"
+      ],
+      "puaMappedScalarsRange": [
+        2,
+        2
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+      "reviewRecommendation": "REVIEW_RESTRICTED_LATIN_DISPLAY: Greek gaps; compare high-contrast large sizes."
+    },
+    {
+      "selector": "serif.literary",
+      "family": "Alegreya",
+      "fontFiles": 2,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 2.009"
+      ],
+      "puaMappedScalarsRange": [
+        0,
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+      "reviewRecommendation": "CORE_COMPARATOR: complete extended core cmap probe; review literary text and italics."
+    },
+    {
+      "selector": "serif.humanist",
+      "family": "Gentium",
+      "fontFiles": 10,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 7.000"
+      ],
+      "puaMappedScalarsRange": [
+        223,
+        223
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+      "reviewRecommendation": "CORE_COMPARATOR: complete extended core cmap probe; v7 changes names and metrics, verify new cut. 223 PUA mappings per face; no implicit PUA fallback, audit mappings separately."
+    }
+  ],
+  "policy": "No source change, replacement, category finalization or runtime admission based on cmap alone. Explicitly decide restricted family scope; keep PUA out of implicit fallback.",
+  "decisionGates": [
+    {
+      "id": "Q02-SERIF-DEFAULT",
+      "status": "HOLD_USER_DECISION",
+      "note": "R1 IBM Plex Serif provisional default is source-verified but has no modern Greek nominal coverage in this cut. Compare Source Serif 4, EB Garamond, Alegreya and Gentium; any default change is explicit, never implicit fallback."
+    },
+    {
+      "id": "Q02-RESTRICTED-SCOPE",
+      "status": "HOLD_USER_DECISION",
+      "note": "Evaluate restricted Western-Latin role for IBM Plex Serif, Roboto Serif, Libre Caslon Text, Libre Baskerville and Bodoni Moda. Libertinus Serif U+037E canonical-equivalence/normalization test separate."
+    },
+    {
+      "id": "Q02-PUA",
+      "status": "HOLD_QC",
+      "note": "Some normal text fonts have source PUA mappings (Gentium 223 each). This is not PUA-only artwork; preserve bytes, prohibit global PUA fallback, validate allowed semantics and actual shaping."
+    }
+  ]
+}

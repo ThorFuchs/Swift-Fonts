@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "wave": "Q09",
+  "status": "SOURCE_CUSTODY_PASS_CMAP_AND_LTR_SHAPING_PROBED_DESIGN_NATIVE_HOLD",
+  "sourceLock": "Catalog/FontVendor-W09-graffiti.lock.json",
+  "families": [
+    {
+      "selector": "graffiti.default",
+      "family": "Sedgwick Ave",
+      "fontFiles": 1,
+      "distinctDesktopPostScriptNames": [
+        "SedgwickAve-Regular"
+      ],
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 1.000"
+      ],
+      "nativeItalicCount": 0,
+      "puaMappedScalarsRange": [
+        0,
+        0
+      ],
+      "sampledShaping": {
+        "urban_de": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "urban_en": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "capital_sharp_s": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "facesWithNominalMissing": 1,
+          "maxGid0": 18
+        }
+      },
+      "caseSummaryByFace": [
+        {
+          "filename": "SedgwickAve-Regular.ttf",
+          "postScriptName": "SedgwickAve-Regular",
+          "mappedPairs": 26,
+          "sharedNominalGlyphPairs": [],
+          "medianLowerToUpperInkHeightRatio": 0.9075
+        }
+      ],
+      "outlineComplexityByFace": [
+        {
+          "filename": "SedgwickAve-Regular.ttf",
+          "mappedUniqueGlyphs": 591,
+          "totalDecomposedCommands": 23738,
+          "maxCommands": 108,
+          "medianCommands": 40,
+          "maxGlyph": "AEacute",
+          "scope": "Drawing-pen command count (decomposed components), not runtime tessellation or render timing."
+        }
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Provisional default urban handstyle specialist; compare legibility at poster and label sizes; no default binding change.",
+      "nextGate": "Review intended-size graffiti/display legibility, case-form differentiation without text rewriting, layer alignment and paint order where applicable, outline/export budgets, semantic mapping and native/portable rendering. No implicit fallback, synthetic italic, duplicate registration or admission."
+    },
+    {
+      "selector": "graffiti.bubble",
+      "family": "Bubblez Graffiti",
+      "fontFiles": 4,
+      "distinctDesktopPostScriptNames": [
+        "BubblezGraffiti-Italic",
+        "BubblezGraffiti-Regular"
+      ],
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "êîôûæœÆŒñåøÅØŁł£¥",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "÷≤≥",
+        "ascii_printable": "#%&[]`{}~",
+        "latin1_letters": "ÂÃÅÆÊÎÐÑÔÕØÛÞâãåæêîðñôõøûþ",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+      },
+      "versions": [
+        "1.00"
+      ],
+      "nativeItalicCount": 2,
+      "puaMappedScalarsRange": [
+        0,
+        0
+      ],
+      "sampledShaping": {
+        "urban_de": {
+          "facesWithoutGid0": 4,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "urban_en": {
+          "facesWithoutGid0": 4,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 4,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 0,
+          "facesWithNominalMissing": 4,
+          "maxGid0": 1
+        },
+        "capital_sharp_s": {
+          "facesWithoutGid0": 4,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "facesWithNominalMissing": 4,
+          "maxGid0": 18
+        }
+      },
+      "caseSummaryByFace": [
+        {
+          "filename": "BubblezGraffiti-Italic.otf",
+          "postScriptName": "BubblezGraffiti-Italic",
+          "mappedPairs": 26,
+          "sharedNominalGlyphPairs": [],
+          "medianLowerToUpperInkHeightRatio": 1.0
+        },
+        {
+          "filename": "BubblezGraffiti-Italic.ttf",
+          "postScriptName": "BubblezGraffiti-Italic",
+          "mappedPairs": 26,
+          "sharedNominalGlyphPairs": [],
+          "medianLowerToUpperInkHeightRatio": 1.0
+        },
+        {
+          "filename": "BubblezGraffiti-Regular.otf",
+          "postScriptName": "BubblezGraffiti-Regular",
+          "mappedPairs": 26,
+          "sharedNominalGlyphPairs": [],
+          "medianLowerToUpperInkHeightRatio": 1.0
+        },
+        {
+          "filename": "BubblezGraffiti-Regular.ttf",
+          "postScriptName": "BubblezGraffiti-Regular",
+          "mappedPairs": 26,
+          "sharedNominalGlyphPairs": [],
+          "medianLowerToUpperInkHeightRatio": 1.0
+        }
+      ],
+      "outlineComplexityByFace": [
+        {
+          "filename": "BubblezGraffiti-Italic.otf",
+          "mappedUniqueGlyphs": 337,
+          "totalDecomposedCommands": 24014,
+          "maxCommands": 142,
+          "medianCommands": 72,
+          "maxGlyph": "uni04C1",
+          "scope": "Drawing-pen command count (decomposed components), not runtime tessellation or render timing."
+        },
+        {
+          "filename": "BubblezGraffiti-Italic.ttf",
+          "mappedUniqueGlyphs": 337,
+          "totalDecomposedCommands": 24014,
+          "maxCommands": 142,
+          "medianCommands": 72,
+          "maxGlyph": "uni04C1",
+          "scope": "Drawing-pen command count (decomposed components), not runtime tessellation or render timing."
+        },
+        {
+          "filename": "BubblezGraffiti-Regular.otf",
+          "mappedUniqueGlyphs": 337,
+          "totalDecomposedCommands": 20543,
+          "maxCommands": 117,
+          "medianCommands": 61,
+          "maxGlyph": "uni04C1",
+          "scope": "Drawing-pen command count (decomposed components), not runtime tessellation or render timing."
+        },
+        {
+          "filename": "BubblezGraffiti-Regular.ttf",
+          "mappedUniqueGlyphs": 337,
+          "totalDecomposedCommands": 20543,
+          "maxCommands": 117,
+          "medianCommands": 61,
+          "maxGlyph": "uni04C1",
+          "scope": "Drawing-pen command count (decomposed components), not runtime tessellation or render timing."
+        }
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Rounded bubble/throw-up-like letterforms, two actual styles with four desktop files and four web files. Preserve all exact package members; same PostScript identities within format pairs, never register both at once. Reserved Font Name; source distribution only.",
+      "nextGate": "Review intended-size graffiti/display legibility, case-form differentiation without text rewriting, layer alignment and paint order where applicable, outline/export budgets, semantic mapping and native/portable rendering. No implicit fallback, synthetic italic, duplicate registration or admission.",
+      "publisherProvenance": {
+        "url": "https://ggbot.itch.io/bubblez-graffiti-font",
+        "acquisitionLocator": "https://ggbot.itch.io/bubblez-graffiti-font/purchase",
+        "acquisitionMethod": "authorHostedDownloadPage",
+        "release": "1.0",
+        "archiveSHA256": "1e6a2afd66c6bed88637e82047219c5dff519f63eda325a9bc020b901aecd383",
+        "archivePath": "Vendor/Archives/graffiti/bubblezgraffiti/BubblezGraffiti_Font_1_0.zip",
+        "scope": "Exact author-distributed ZIP, locally measured digest, not a publisher-signed checksum.",
+        "licenseEvidence": "Original License.txt identifies copyright 2023 GGBotNet, RFN Bubblez Graffiti, SIL OFL 1.1. Original Visit GGBotNet.URL retained as inert metadata; not executed."
+      },
+      "formatNominalComparisons": [
+        {
+          "style": "Regular",
+          "reference": "BubblezGraffiti-Regular.ttf",
+          "comparison": "BubblezGraffiti-Regular.otf",
+          "cmapEqual": true,
+          "glyphOrderEqual": true,
+          "horizontalMetricsEqual": true,
+          "unitsPerEmEqual": true,
+          "postScriptNameEqual": true,
+          "sfntVersionEqual": true,
+          "scope": "Nominal metadata only; OTF-named files have TrueType glyf outlines. Same PS identity is not a distinct style or evidence of complete rendering parity."
+        },
+        {
+          "style": "Regular",
+          "reference": "BubblezGraffiti-Regular.ttf",
+          "comparison": "BubblezGraffiti-Regular.woff",
+          "cmapEqual": true,
+          "glyphOrderEqual": true,
+          "horizontalMetricsEqual": true,
+          "unitsPerEmEqual": true,
+          "postScriptNameEqual": true,
+          "sfntVersionEqual": true,
+          "scope": "Nominal metadata only; OTF-named files have TrueType glyf outlines. Same PS identity is not a distinct style or evidence of complete rendering parity."
+        },
+        {
+          "style": "Regular",
+          "reference": "BubblezGraffiti-Regular.ttf",
+          "comparison": "BubblezGraffiti-Regular.woff2",
+          "cmapEqual": true,
+          "glyphOrderEqual": true,
+          "horizontalMetricsEqual": true,
+          "unitsPerEmEqual": true,
+          "postScriptNameEqual": true,
+          "sfntVersionEqual": true,
+          "scope": "Nominal metadata only; OTF-named files have TrueType glyf outlines. Same PS identity is not a distinct style or evidence of complete rendering parity."
+        },
+        {
+          "style": "Italic",
+          "reference": "BubblezGraffiti-Italic.ttf",
+          "comparison": "BubblezGraffiti-Italic.otf",
+          "cmapEqual": true,
+          "glyphOrderEqual": true,
+          "horizontalMetricsEqual": true,
+          "unitsPerEmEqual": true,
+          "postScriptNameEqual": true,
+          "sfntVersionEqual": true,
+          "scope": "Nominal metadata only; OTF-named files have TrueType glyf outlines. Same PS identity is not a distinct style or evidence of complete rendering parity."
+        },
+        {
+          "style": "Italic",
+          "reference": "BubblezGraffiti-Italic.ttf",
+          "comparison": "BubblezGraffiti-Italic.woff",
+          "cmapEqual": true,
+          "glyphOrderEqual": true,
+          "horizontalMetricsEqual": true,
+          "unitsPerEmEqual": true,
+          "postScriptNameEqual": true,
+          "sfntVersionEqual": true,
+          "scope": "Nominal metadata only; OTF-named files have TrueType glyf outlines. Same PS identity is not a distinct style or evidence of complete rendering parity."
+        },
+        {
+          "style": "Italic",
+          "reference": "BubblezGraffiti-Italic.ttf",
+          "comparison": "BubblezGraffiti-Italic.woff2",
+          "cmapEqual": true,
+          "glyphOrderEqual": true,
+          "horizontalMetricsEqual": true,
+          "unitsPerEmEqual": true,
+          "postScriptNameEqual": true,
+          "sfntVersionEqual": true,
+          "scope": "Nominal metadata only; OTF-named files have TrueType glyf outlines. Same PS identity is not a distinct style or evidence of complete rendering parity."
+        }
+      ]
+    },
+    {
+      "selector": "graffiti.angular",
+      "family": "Graffiti Treat",
+      "fontFiles": 3,
+      "distinctDesktopPostScriptNames": [
+        "GraffitiTreat-Regular",
+        "GraffitiTreatBack-Regular",
+        "GraffitiTreatFront-Regular"
+      ],
+      "license": "CC0-1.0",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞ€£¥",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "‘’“”•−×÷≤≥",
+        "ascii_printable": "[\\]^{|}~",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+      },
+      "versions": [
+        "Version 3.002"
+      ],
+      "nativeItalicCount": 0,
+      "puaMappedScalarsRange": [
+        0,
+        0
+      ],
+      "sampledShaping": {
+        "urban_de": {
+          "facesWithoutGid0": 3,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "urban_en": {
+          "facesWithoutGid0": 3,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 3,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 3,
+          "facesWithNominalMissing": 3,
+          "maxGid0": 0
+        },
+        "capital_sharp_s": {
+          "facesWithoutGid0": 0,
+          "facesWithNominalMissing": 3,
+          "maxGid0": 1
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "facesWithNominalMissing": 3,
+          "maxGid0": 18
+        }
+      },
+      "caseSummaryByFace": [
+        {
+          "filename": "Graffiti Treat Back.otf",
+          "postScriptName": "GraffitiTreatBack-Regular",
+          "mappedPairs": 26,
+          "sharedNominalGlyphPairs": [],
+          "medianLowerToUpperInkHeightRatio": 1.0
+        },
+        {
+          "filename": "Graffiti Treat Front.otf",
+          "postScriptName": "GraffitiTreatFront-Regular",
+          "mappedPairs": 26,
+          "sharedNominalGlyphPairs": [],
+          "medianLowerToUpperInkHeightRatio": 1.0
+        },
+        {
+          "filename": "Graffiti Treat.otf",
+          "postScriptName": "GraffitiTreat-Regular",
+          "mappedPairs": 26,
+          "sharedNominalGlyphPairs": [],
+          "medianLowerToUpperInkHeightRatio": 1.0
+        }
+      ],
+      "outlineComplexityByFace": [
+        {
+          "filename": "Graffiti Treat Back.otf",
+          "mappedUniqueGlyphs": 176,
+          "totalDecomposedCommands": 3907,
+          "maxCommands": 41,
+          "medianCommands": 23.0,
+          "maxGlyph": "Ntilde",
+          "scope": "Drawing-pen command count (decomposed components), not runtime tessellation or render timing."
+        },
+        {
+          "filename": "Graffiti Treat Front.otf",
+          "mappedUniqueGlyphs": 176,
+          "totalDecomposedCommands": 4915,
+          "maxCommands": 58,
+          "medianCommands": 29.5,
+          "maxGlyph": "germandbls",
+          "scope": "Drawing-pen command count (decomposed components), not runtime tessellation or render timing."
+        },
+        {
+          "filename": "Graffiti Treat.otf",
+          "mappedUniqueGlyphs": 176,
+          "totalDecomposedCommands": 8695,
+          "maxCommands": 96,
+          "medianCommands": 54.0,
+          "maxGlyph": "germandbls",
+          "scope": "Drawing-pen command count (decomposed components), not runtime tessellation or render timing."
+        }
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Angular, interlocking display lettering. Composite, Front and Back original files require explicit layer paint order/alignment and exposed semantic role decisions. Do not present layers as normal text families or silently compose all text. Preserve CC0 author notice and source package; final legal/semantic/runtime gate remains HOLD.",
+      "nextGate": "Review intended-size graffiti/display legibility, case-form differentiation without text rewriting, layer alignment and paint order where applicable, outline/export budgets, semantic mapping and native/portable rendering. No implicit fallback, synthetic italic, duplicate registration or admission.",
+      "publisherProvenance": {
+        "url": "https://www.dafont.com/graffiti-treat.font",
+        "acquisitionLocator": "https://dl.dafont.com/dl/?f=graffiti_treat",
+        "acquisitionMethod": "authorUploadDirectLink",
+        "release": "3.002",
+        "archiveSHA256": "7248aefe001defb6ba2ac2f818a0510c452466130db48f24c5216562216e3b84",
+        "archivePath": "Vendor/Archives/graffiti/graffititreat/graffiti_treat.zip",
+        "scope": "Exact author-distributed ZIP, locally measured digest, not a publisher-signed checksum.",
+        "licenseEvidence": "Original license.txt and license.pdf retained, author Raymond Larabie explicitly releases under CC0, original internal font name table records 2020 CC0. Creator history: https://typodermicfonts.com/between-the-lines/stories/graffiti-treat/; exact ZIP from author-upload distribution page, not publisher server."
+      },
+      "layerAlignmentWitness": {
+        "reference": "Graffiti Treat.otf",
+        "comparisons": [
+          {
+            "layer": "Front",
+            "sameCmapScalarSet": true,
+            "sameUnitsPerEm": true,
+            "sharedCodepoints": 176,
+            "nominalAdvanceMismatchCodepoints": [],
+            "shapedProbes": {
+              "urban_de": {
+                "sameClusterAndAdvanceSequence": true,
+                "referenceGid0": 0,
+                "layerGid0": 0
+              },
+              "urban_en": {
+                "sameClusterAndAdvanceSequence": true,
+                "referenceGid0": 0,
+                "layerGid0": 0
+              },
+              "case_digits": {
+                "sameClusterAndAdvanceSequence": true,
+                "referenceGid0": 0,
+                "layerGid0": 0
+              },
+              "combining": {
+                "sameClusterAndAdvanceSequence": true,
+                "referenceGid0": 0,
+                "layerGid0": 0
+              },
+              "capital_sharp_s": {
+                "sameClusterAndAdvanceSequence": true,
+                "referenceGid0": 1,
+                "layerGid0": 1
+              },
+              "greek": {
+                "sameClusterAndAdvanceSequence": true,
+                "referenceGid0": 18,
+                "layerGid0": 18
+              }
+            }
+          },
+          {
+            "layer": "Back",
+            "sameCmapScalarSet": true,
+            "sameUnitsPerEm": true,
+            "sharedCodepoints": 176,
+            "nominalAdvanceMismatchCodepoints": [],
+            "shapedProbes": {
+              "urban_de": {
+                "sameClusterAndAdvanceSequence": true,
+                "referenceGid0": 0,
+                "layerGid0": 0
+              },
+              "urban_en": {
+                "sameClusterAndAdvanceSequence": true,
+                "referenceGid0": 0,
+                "layerGid0": 0
+              },
+              "case_digits": {
+                "sameClusterAndAdvanceSequence": true,
+                "referenceGid0": 0,
+                "layerGid0": 0
+              },
+              "combining": {
+                "sameClusterAndAdvanceSequence": true,
+                "referenceGid0": 0,
+                "layerGid0": 0
+              },
+              "capital_sharp_s": {
+                "sameClusterAndAdvanceSequence": true,
+                "referenceGid0": 1,
+                "layerGid0": 1
+              },
+              "greek": {
+                "sameClusterAndAdvanceSequence": true,
+                "referenceGid0": 18,
+                "layerGid0": 18
+              }
+            }
+          }
+        ],
+        "scope": "Scalar/advance/position agreement only; explicit visual registration, paint order, baseline and native/export parity remain HOLD, no automatic composite support."
+      }
+    },
+    {
+      "selector": "graffiti.spray",
+      "family": "Rubik Spray Paint",
+      "fontFiles": 1,
+      "distinctDesktopPostScriptNames": [
+        "RubikSprayPaint-Regular"
+      ],
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞ",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̣"
+      },
+      "versions": [
+        "Version 2.200"
+      ],
+      "nativeItalicCount": 0,
+      "puaMappedScalarsRange": [
+        0,
+        0
+      ],
+      "sampledShaping": {
+        "urban_de": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "urban_en": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "capital_sharp_s": {
+          "facesWithoutGid0": 0,
+          "facesWithNominalMissing": 1,
+          "maxGid0": 1
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "facesWithNominalMissing": 1,
+          "maxGid0": 18
+        }
+      },
+      "caseSummaryByFace": [
+        {
+          "filename": "RubikSprayPaint-Regular.ttf",
+          "postScriptName": "RubikSprayPaint-Regular",
+          "mappedPairs": 26,
+          "sharedNominalGlyphPairs": [],
+          "medianLowerToUpperInkHeightRatio": 0.8749
+        }
+      ],
+      "outlineComplexityByFace": [
+        {
+          "filename": "RubikSprayPaint-Regular.ttf",
+          "mappedUniqueGlyphs": 689,
+          "totalDecomposedCommands": 553967,
+          "maxCommands": 1768,
+          "medianCommands": 831,
+          "maxGlyph": "perthousand",
+          "scope": "Drawing-pen command count (decomposed components), not runtime tessellation or render timing."
+        }
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Sprayed silhouette specialist, not a generic distressed text face. Profile dense outlines, memory, rendering and vector export before runtime adoption.",
+      "nextGate": "Review intended-size graffiti/display legibility, case-form differentiation without text rewriting, layer alignment and paint order where applicable, outline/export budgets, semantic mapping and native/portable rendering. No implicit fallback, synthetic italic, duplicate registration or admission."
+    }
+  ],
+  "measurement": {
+    "fontToolsVersion": "4.60.2",
+    "pythonUnicodeVersion": "13.0.0",
+    "harfBuzzVersion": "hb-shape (HarfBuzz) 15.2.0",
+    "cmap": "Best Unicode cmap; .notdef excluded. Raw codepoint slots, not assigned or required characters, semantic or shaping proof.",
+    "graffiti": "Default-coordinate LTR HarfBuzz OpenType shaping, explicit script/language, exact desktop files. Case/ink and decomposed drawing-pen command counts. Format and layer probes nominal, not runtime benchmark, native/export or complete visual qualification."
+  },
+  "policy": "Preserve semantic Unicode and intentional case styling; no forced uppercase source text, synthetic italic, implicit fallback, unscoped PUA, duplicate registration or runtime admission. Separate layer/font format and display roles."
+}

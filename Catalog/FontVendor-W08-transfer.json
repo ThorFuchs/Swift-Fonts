@@ -1,0 +1,388 @@
+{
+  "schemaVersion": 2,
+  "status": "VERIFIED_SOURCE_BYTES",
+  "sources": [
+    {
+      "type": "gitTree",
+      "repository": "https://github.com/google/fonts",
+      "commit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+    },
+    {
+      "type": "publisherArchive",
+      "repository": "https://www.casper.tw/free-fonts/balloon-talk/",
+      "release": "1.000",
+      "archiveURL": "https://www.casper.tw/free-fonts/files/balloon-talk/BalloonTalk-1.000.9a033092.zip",
+      "archiveSha256": "0c554d3cfaf4f9c6dcc2041959f7493b8a61b1da89c1bac276058fee05f61c33",
+      "archiveBytes": 60193,
+      "archivePath": "Vendor/Archives/comic/balloontalk/BalloonTalk-1.000.9a033092.zip",
+      "archiveFilename": "BalloonTalk-1.000.9a033092.zip",
+      "archiveGitBlobSha": "344d8bb739cd2784b26d9511e7cf939a2c5c9eff"
+    }
+  ],
+  "counts": {
+    "families": 5,
+    "files": 32,
+    "fontFiles": 10,
+    "bytes": 694705,
+    "fontBytes": 628264
+  },
+  "files": [
+    {
+      "path": "Vendor/Fonts/comic/balloontalk/BalloonTalk-Regular.ttf",
+      "sha": "a72ebd3c4db35816d028d2c37ac0e42905bb5fa2",
+      "sha256": "679595af1b6343c7ac1c0d19b08b4c5e9fcca3e6a28e3eefe3c1f02c04021fcc",
+      "bytes": 85564,
+      "family": "balloontalk",
+      "kind": "font",
+      "ok": true,
+      "originType": "publisherArchive",
+      "archiveMember": "BalloonTalk-1.000/BalloonTalk-Regular.ttf",
+      "archiveSha256": "0c554d3cfaf4f9c6dcc2041959f7493b8a61b1da89c1bac276058fee05f61c33"
+    },
+    {
+      "path": "Vendor/Fonts/comic/balloontalk/BalloonTalk-Regular.woff2",
+      "sha": "c70b5680e5616e19d2256058a2396b10ca447004",
+      "sha256": "addbaa72e55937ef3a6e6d251e314f4b2a9ebe79c4ac96d45287414816b15b79",
+      "bytes": 23272,
+      "family": "balloontalk",
+      "kind": "webfont",
+      "ok": true,
+      "originType": "publisherArchive",
+      "archiveMember": "BalloonTalk-1.000/web/BalloonTalk-Regular.woff2",
+      "archiveSha256": "0c554d3cfaf4f9c6dcc2041959f7493b8a61b1da89c1bac276058fee05f61c33"
+    },
+    {
+      "path": "Vendor/Fonts/comic/balloontalk/FONTLOG.txt",
+      "sha": "9beb3249757b0efed696f8a5bce8bdac58f14cee",
+      "sha256": "f153f06be51f7f0f2fced607ff98900bdf5f1bfb2aa762f29a2ecd5f8d02b4e5",
+      "bytes": 863,
+      "family": "balloontalk",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "publisherArchive",
+      "archiveMember": "BalloonTalk-1.000/FONTLOG.txt",
+      "archiveSha256": "0c554d3cfaf4f9c6dcc2041959f7493b8a61b1da89c1bac276058fee05f61c33"
+    },
+    {
+      "path": "Vendor/Fonts/comic/balloontalk/OFL.txt",
+      "sha": "33b7c1bbd50bd9706c5c40f61939bb098960a7a7",
+      "sha256": "ece165bd9f665b9eec4c92adddef7eac9a507a9c81914970fb32bf0c1f3ec4b8",
+      "bytes": 4361,
+      "family": "balloontalk",
+      "kind": "license",
+      "ok": true,
+      "originType": "publisherArchive",
+      "archiveMember": "BalloonTalk-1.000/OFL.txt",
+      "archiveSha256": "0c554d3cfaf4f9c6dcc2041959f7493b8a61b1da89c1bac276058fee05f61c33"
+    },
+    {
+      "path": "Vendor/Fonts/comic/balloontalk/README.txt",
+      "sha": "0ceb333d0f8497e0073c70977633b78a294a8dc4",
+      "sha256": "38fafadd3fc9ea60dff8a3950dfc06f953e76fd6f6f3200f3d55e92dd2652b26",
+      "bytes": 1138,
+      "family": "balloontalk",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "publisherArchive",
+      "archiveMember": "BalloonTalk-1.000/README.txt",
+      "archiveSha256": "0c554d3cfaf4f9c6dcc2041959f7493b8a61b1da89c1bac276058fee05f61c33"
+    },
+    {
+      "path": "Vendor/Fonts/comic/bangers/Bangers-Regular.ttf",
+      "sha": "9b0f8c1f1b45e7bb4971b7d6a8604f9aacacdd32",
+      "sha256": "4160a7311de9342674cce9160cde9fcbb30f48190397d86ff1b70b455af65824",
+      "bytes": 93148,
+      "family": "bangers",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "9b0f8c1f1b45e7bb4971b7d6a8604f9aacacdd32"
+    },
+    {
+      "path": "Vendor/Fonts/comic/bangers/DESCRIPTION.en_us.html",
+      "sha": "42a55facbc5953d3a760a03f635ca51312ac264b",
+      "sha256": "2c051e664e14c1547021d5edb6273fa0e4e12e159169f08ab30adf3127ec230e",
+      "bytes": 265,
+      "family": "bangers",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "42a55facbc5953d3a760a03f635ca51312ac264b"
+    },
+    {
+      "path": "Vendor/Fonts/comic/bangers/METADATA.pb",
+      "sha": "c543d25f2b3ebbbc2ee6fc271ba8b071252a6e7f",
+      "sha256": "7ba1f04a4b76f07c7e40686df10cccdb7627655b34dfe75a628873b7ba42cda3",
+      "bytes": 782,
+      "family": "bangers",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "c543d25f2b3ebbbc2ee6fc271ba8b071252a6e7f"
+    },
+    {
+      "path": "Vendor/Fonts/comic/bangers/OFL.txt",
+      "sha": "bf717d4be410cf7616b9bd345b40ab4817a26e6f",
+      "sha256": "630dd5a307c0657b094d324e069b390edf90182fe5003639e06c02a0e5769af7",
+      "bytes": 4479,
+      "family": "bangers",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "bf717d4be410cf7616b9bd345b40ab4817a26e6f"
+    },
+    {
+      "path": "Vendor/Fonts/comic/bangers/upstream_info.md",
+      "sha": "882077888cd0d368d9f2a0e48a1c2e7117d3ed18",
+      "sha256": "ea29dcd289d133bbb1db689f3f17c887fe52ad994b535de3e415d8ce78602704",
+      "bytes": 3200,
+      "family": "bangers",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "882077888cd0d368d9f2a0e48a1c2e7117d3ed18"
+    },
+    {
+      "path": "Vendor/Fonts/comic/bubblegumsans/BubblegumSans-Regular.ttf",
+      "sha": "0bc52756af0ca0650295aecc15a68bc107182952",
+      "sha256": "db8d1c71c398266ecabe9ae4923c4feb1323441a4f056a9339e41d8f847bd0c0",
+      "bytes": 38844,
+      "family": "bubblegumsans",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "0bc52756af0ca0650295aecc15a68bc107182952"
+    },
+    {
+      "path": "Vendor/Fonts/comic/bubblegumsans/DESCRIPTION.en_us.html",
+      "sha": "1f8b271c7f4c84127fad050866d53ac66a40ad0c",
+      "sha256": "1805afdd16b189f31afcaf2fadf364620f64bab22b83ec6e0fa9bdd9b9d529bb",
+      "bytes": 396,
+      "family": "bubblegumsans",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "1f8b271c7f4c84127fad050866d53ac66a40ad0c"
+    },
+    {
+      "path": "Vendor/Fonts/comic/bubblegumsans/FONTLOG.txt",
+      "sha": "cfa70d28bf96618dbd1a87cc9d932b7e6742dae6",
+      "sha256": "2ec8b6105b6f56ec356a2344aa2e67f43db1342a947b877655505f8e543e2f88",
+      "bytes": 1626,
+      "family": "bubblegumsans",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "cfa70d28bf96618dbd1a87cc9d932b7e6742dae6"
+    },
+    {
+      "path": "Vendor/Fonts/comic/bubblegumsans/METADATA.pb",
+      "sha": "17718a0d3b633cd0a1bc9496331513ca76c44336",
+      "sha256": "a252f5695087c143762ca0975938056b41f15776268b08493d74a748ebae0d84",
+      "bytes": 934,
+      "family": "bubblegumsans",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "17718a0d3b633cd0a1bc9496331513ca76c44336"
+    },
+    {
+      "path": "Vendor/Fonts/comic/bubblegumsans/OFL.txt",
+      "sha": "a2da89d2dec649ad4968e9f64cf82ac9d4e20eaa",
+      "sha256": "26daffa24723bb188643085cfc5423f9d78d22a395df4a7928380e430545a201",
+      "bytes": 4463,
+      "family": "bubblegumsans",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "a2da89d2dec649ad4968e9f64cf82ac9d4e20eaa"
+    },
+    {
+      "path": "Vendor/Fonts/comic/bubblegumsans/upstream_info.md",
+      "sha": "6553d5ceab1330372343b35fedad5baced79f6dd",
+      "sha256": "f83ab5896fb6d6666512c8f77b427aaa8ca7b22edabf92824b02847df7b5fe0c",
+      "bytes": 2447,
+      "family": "bubblegumsans",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "6553d5ceab1330372343b35fedad5baced79f6dd"
+    },
+    {
+      "path": "Vendor/Fonts/comic/comicneue/ComicNeue-Bold.ttf",
+      "sha": "378eb2004a5bdb5ff06e97fc709ec4f1fc205d80",
+      "sha256": "3e7e5fccfd7e0788f317b43312151c1bd5cf058c9697a8d83eac3939050bd61e",
+      "bytes": 55716,
+      "family": "comicneue",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "378eb2004a5bdb5ff06e97fc709ec4f1fc205d80"
+    },
+    {
+      "path": "Vendor/Fonts/comic/comicneue/ComicNeue-BoldItalic.ttf",
+      "sha": "8c437a3532cf2ddb9bb1148b624740040e0afb82",
+      "sha256": "5c312c2a2fa64eee82f3b87fcfab8f3b12a5e59b043124401d322eb323cfbf16",
+      "bytes": 55928,
+      "family": "comicneue",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "8c437a3532cf2ddb9bb1148b624740040e0afb82"
+    },
+    {
+      "path": "Vendor/Fonts/comic/comicneue/ComicNeue-Italic.ttf",
+      "sha": "72d9b0b829fc8ab058865463187a303ea723c4f8",
+      "sha256": "e06bfd1552f5c9464c5665733ffd69239b0593885dbb9e059688a5900f78cf98",
+      "bytes": 54392,
+      "family": "comicneue",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "72d9b0b829fc8ab058865463187a303ea723c4f8"
+    },
+    {
+      "path": "Vendor/Fonts/comic/comicneue/ComicNeue-Light.ttf",
+      "sha": "42448d3709fc5cb9380b4390195986a8647b6531",
+      "sha256": "efb91c06dccc264f07f800c0691d40c94e8cfce6183daade0709268bec178f76",
+      "bytes": 55816,
+      "family": "comicneue",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "42448d3709fc5cb9380b4390195986a8647b6531"
+    },
+    {
+      "path": "Vendor/Fonts/comic/comicneue/ComicNeue-LightItalic.ttf",
+      "sha": "a966eb75a5e8c87b5bc3120f3721f577ca2ce315",
+      "sha256": "a6d36baee09c7025916ddb517835458d15ef890291507197a54875ccc096b927",
+      "bytes": 54120,
+      "family": "comicneue",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "a966eb75a5e8c87b5bc3120f3721f577ca2ce315"
+    },
+    {
+      "path": "Vendor/Fonts/comic/comicneue/ComicNeue-Regular.ttf",
+      "sha": "88e9417f0e247c141adbcaa2464107d8d5b55aa1",
+      "sha256": "a0ee5a37c8b27c4db0700137d928598b1e23b0089e1546a8961909176b779360",
+      "bytes": 57248,
+      "family": "comicneue",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "88e9417f0e247c141adbcaa2464107d8d5b55aa1"
+    },
+    {
+      "path": "Vendor/Fonts/comic/comicneue/DESCRIPTION.en_us.html",
+      "sha": "388a0402bf93db1276280540a3afb3fefd62772b",
+      "sha256": "43b5451b5166cf6b2570c5dad0687568c699288cbedef1b64f5f6fc0084199a0",
+      "bytes": 676,
+      "family": "comicneue",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "388a0402bf93db1276280540a3afb3fefd62772b"
+    },
+    {
+      "path": "Vendor/Fonts/comic/comicneue/METADATA.pb",
+      "sha": "2b486ade925711c30877e990334bbe39e0e1cec9",
+      "sha256": "ae29bc6e5492754bc210fde594e2119442a2152ba999acf954bb7dbdb2ef7e68",
+      "bytes": 1937,
+      "family": "comicneue",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "2b486ade925711c30877e990334bbe39e0e1cec9"
+    },
+    {
+      "path": "Vendor/Fonts/comic/comicneue/OFL.txt",
+      "sha": "1a1fefa43bba6bb1b5a2530d780b3fa0d122cb43",
+      "sha256": "7c38a22e5878e60fe423360553e63dd7be23d29f1f60336034935dbfc96e8320",
+      "bytes": 4390,
+      "family": "comicneue",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "1a1fefa43bba6bb1b5a2530d780b3fa0d122cb43"
+    },
+    {
+      "path": "Vendor/Fonts/comic/comicneue/config.yaml",
+      "sha": "9316199ee5d8e088f96e73c70709317b7d73606e",
+      "sha256": "9ef0ed080be513cade8762f91a2ec6da06be7166e16235b4bd25f0f560837a8f",
+      "bytes": 116,
+      "family": "comicneue",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "9316199ee5d8e088f96e73c70709317b7d73606e"
+    },
+    {
+      "path": "Vendor/Fonts/comic/comicneue/upstream_info.md",
+      "sha": "d6584cb4611629d09d7b0b1e9d7f8e3b1103a234",
+      "sha256": "d3b469e1d879d82c7f2c759975c8ed371cf001d6a1233b8bde9531a8dcc23c59",
+      "bytes": 3149,
+      "family": "comicneue",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "d6584cb4611629d09d7b0b1e9d7f8e3b1103a234"
+    },
+    {
+      "path": "Vendor/Fonts/comic/delius/DESCRIPTION.en_us.html",
+      "sha": "feb4c10bd60653d22399afc764fc91b60ccaa82f",
+      "sha256": "5426e043b2615b1f1e1ee4edd7b0ff74f9a8cc8dd332468440cdd12f40e04aa9",
+      "bytes": 366,
+      "family": "delius",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "feb4c10bd60653d22399afc764fc91b60ccaa82f"
+    },
+    {
+      "path": "Vendor/Fonts/comic/delius/Delius-Regular.ttf",
+      "sha": "1564fde4878cb417568a9c8781329ec386802974",
+      "sha256": "c0fd66626926b637d64eb13de013b3318dbd72cdf92c33e41a29a03828bab6f6",
+      "bytes": 77488,
+      "family": "delius",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "1564fde4878cb417568a9c8781329ec386802974"
+    },
+    {
+      "path": "Vendor/Fonts/comic/delius/METADATA.pb",
+      "sha": "d505fcd03213180f243d2d71b25c5d2c4be25213",
+      "sha256": "7705c66a612245e67164842a7307f904d1dca4342e931b6b7ce9c056ef8d40e8",
+      "bytes": 793,
+      "family": "delius",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "d505fcd03213180f243d2d71b25c5d2c4be25213"
+    },
+    {
+      "path": "Vendor/Fonts/comic/delius/OFL.txt",
+      "sha": "5905a5a28c0ca8d83857a0b0b363336003d7ac61",
+      "sha256": "d8eb8611f8c98d20cbf18a28425652d6022dc2a5cca15026b920f1f2bc92a612",
+      "bytes": 4500,
+      "family": "delius",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "5905a5a28c0ca8d83857a0b0b363336003d7ac61"
+    },
+    {
+      "path": "Vendor/Fonts/comic/delius/upstream_info.md",
+      "sha": "fc1ce6dcd552632e43d6549157241af1f167acd5",
+      "sha256": "508fdfb5e32d740dd6eca98da5f86c7387d0796a4e2e1d8f8af3e6c89c63b0dd",
+      "bytes": 2288,
+      "family": "delius",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "fc1ce6dcd552632e43d6549157241af1f167acd5"
+    }
+  ]
+}

@@ -1,0 +1,946 @@
+{
+  "schemaVersion": 1,
+  "wave": "Q06",
+  "status": "SOURCE_CUSTODY_PASS_CMAP_AND_LTR_SHAPING_PROBED_DESIGN_NATIVE_HOLD",
+  "sourceLock": "Catalog/FontVendor-W06-handwritten.lock.json",
+  "families": [
+    {
+      "selector": "handwritten.default",
+      "family": "Caveat",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞ",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 2.000"
+      ],
+      "nativeItalicCount": 0,
+      "puaMappedScalarsRange": [
+        1,
+        1
+      ],
+      "axesByFace": [
+        {
+          "postScriptName": "Caveat-Regular",
+          "axes": [
+            {
+              "tag": "wght",
+              "minimum": 400.0,
+              "default": 400.0,
+              "maximum": 700.0
+            }
+          ]
+        }
+      ],
+      "shapingDefaultAxisWitness": {
+        "notes_de": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "calendar_en": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "contextual": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "facesWithNominalMissing": 1,
+          "maxGid0": 16
+        }
+      },
+      "contextualDifferenceFaces": 1,
+      "sharedCaseGlyphPairsByFace": [
+        {
+          "postScriptName": "Caveat-Regular",
+          "pairs": []
+        }
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Provisional everyday handwriting/default candidate; compare note-size legibility and weights, without changing the configured default.",
+      "nextGate": "Review intended-size notes and calendar labels, actual glyph semantics (including case), accent positioning, line fit/overhang/clipping, contextual joins, variable instances, native/portable parity and export. No implicit fallback, synthetic italic or automatic admission.",
+      "representativeVisualObservation": "Readable informal slanted pen style; calendar-time and words at 28 px visible, similar O/0 and I/l/1 require context. Greek missing glyph boxes."
+    },
+    {
+      "selector": "handwritten.sketch",
+      "family": "Architects Daughter",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞ",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "≤≥",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+      },
+      "versions": [
+        "Version 1.003 2010"
+      ],
+      "nativeItalicCount": 0,
+      "puaMappedScalarsRange": [
+        0,
+        0
+      ],
+      "axesByFace": [
+        {
+          "postScriptName": "ArchitectsDaughter-Regular",
+          "axes": []
+        }
+      ],
+      "shapingDefaultAxisWitness": {
+        "notes_de": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "calendar_en": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "contextual": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 1,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "facesWithNominalMissing": 1,
+          "maxGid0": 18
+        }
+      },
+      "contextualDifferenceFaces": 0,
+      "sharedCaseGlyphPairsByFace": [
+        {
+          "postScriptName": "ArchitectsDaughter-Regular",
+          "pairs": []
+        }
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Sketch and diagram annotation specialist. Verify compact upright lettering and ambiguity of similar glyphs.",
+      "nextGate": "Review intended-size notes and calendar labels, actual glyph semantics (including case), accent positioning, line fit/overhang/clipping, contextual joins, variable instances, native/portable parity and export. No implicit fallback, synthetic italic or automatic admission.",
+      "representativeVisualObservation": "Distinct upright architectural lettering; narrow strokes and close I/l/1 shapes need small-size verification. Greek letters may disappear rather than show a visible placeholder."
+    },
+    {
+      "selector": "handwritten.playful",
+      "family": "Mali",
+      "fontFiles": 12,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 1.000; ttfautohint (v1.6)"
+      ],
+      "nativeItalicCount": 6,
+      "puaMappedScalarsRange": [
+        1,
+        1
+      ],
+      "axesByFace": [
+        {
+          "postScriptName": "Mali-Bold",
+          "axes": []
+        },
+        {
+          "postScriptName": "Mali-BoldItalic",
+          "axes": []
+        },
+        {
+          "postScriptName": "Mali-ExtraLight",
+          "axes": []
+        },
+        {
+          "postScriptName": "Mali-ExtraLightItalic",
+          "axes": []
+        },
+        {
+          "postScriptName": "Mali-Italic",
+          "axes": []
+        },
+        {
+          "postScriptName": "Mali-Light",
+          "axes": []
+        },
+        {
+          "postScriptName": "Mali-LightItalic",
+          "axes": []
+        },
+        {
+          "postScriptName": "Mali-Medium",
+          "axes": []
+        },
+        {
+          "postScriptName": "Mali-MediumItalic",
+          "axes": []
+        },
+        {
+          "postScriptName": "Mali-Regular",
+          "axes": []
+        },
+        {
+          "postScriptName": "Mali-SemiBold",
+          "axes": []
+        },
+        {
+          "postScriptName": "Mali-SemiBoldItalic",
+          "axes": []
+        }
+      ],
+      "shapingDefaultAxisWitness": {
+        "notes_de": {
+          "facesWithoutGid0": 12,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "calendar_en": {
+          "facesWithoutGid0": 12,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 12,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "contextual": {
+          "facesWithoutGid0": 12,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 12,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "facesWithNominalMissing": 12,
+          "maxGid0": 16
+        }
+      },
+      "contextualDifferenceFaces": 0,
+      "sharedCaseGlyphPairsByFace": [
+        {
+          "postScriptName": "Mali-Bold",
+          "pairs": []
+        },
+        {
+          "postScriptName": "Mali-BoldItalic",
+          "pairs": []
+        },
+        {
+          "postScriptName": "Mali-ExtraLight",
+          "pairs": []
+        },
+        {
+          "postScriptName": "Mali-ExtraLightItalic",
+          "pairs": []
+        },
+        {
+          "postScriptName": "Mali-Italic",
+          "pairs": []
+        },
+        {
+          "postScriptName": "Mali-Light",
+          "pairs": []
+        },
+        {
+          "postScriptName": "Mali-LightItalic",
+          "pairs": []
+        },
+        {
+          "postScriptName": "Mali-Medium",
+          "pairs": []
+        },
+        {
+          "postScriptName": "Mali-MediumItalic",
+          "pairs": []
+        },
+        {
+          "postScriptName": "Mali-Regular",
+          "pairs": []
+        },
+        {
+          "postScriptName": "Mali-SemiBold",
+          "pairs": []
+        },
+        {
+          "postScriptName": "Mali-SemiBoldItalic",
+          "pairs": []
+        }
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Friendly informal notes; review consistency of all six upright weights and their six native italics.",
+      "nextGate": "Review intended-size notes and calendar labels, actual glyph semantics (including case), accent positioning, line fit/overhang/clipping, contextual joins, variable instances, native/portable parity and export. No implicit fallback, synthetic italic or automatic admission.",
+      "representativeVisualObservation": "Rounded and clear letterforms; friendly notes, comfortable sampled size; Greek absent except isolated characters."
+    },
+    {
+      "selector": "handwritten.connected",
+      "family": "Pecita",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 5.4 "
+      ],
+      "nativeItalicCount": 0,
+      "puaMappedScalarsRange": [
+        1746,
+        1746
+      ],
+      "axesByFace": [
+        {
+          "postScriptName": "Pecita",
+          "axes": []
+        }
+      ],
+      "shapingDefaultAxisWitness": {
+        "notes_de": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "calendar_en": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "contextual": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        }
+      },
+      "contextualDifferenceFaces": 1,
+      "sharedCaseGlyphPairsByFace": [
+        {
+          "postScriptName": "Pecita",
+          "pairs": []
+        }
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Connected everyday handwriting. Preserve contextual substitutions, joining and accents; broad cmap alone is not semantic or shaping qualification.",
+      "nextGate": "Review intended-size notes and calendar labels, actual glyph semantics (including case), accent positioning, line fit/overhang/clipping, contextual joins, variable instances, native/portable parity and export. No implicit fallback, synthetic italic or automatic admission.",
+      "historicalW2Comparison": {
+        "priorSHA256": "0fd219fa9e1414750db7d99eec3e2fbf4c7aacc2bd21a56228f962084c97eade",
+        "exactMatch": true,
+        "priorVersion": "5.4",
+        "rule": "Pinned project distribution is a separate explicit candidate if not byte-identical to prior Font Squirrel witness; never silently equate cuts."
+      },
+      "representativeVisualObservation": "Distinct connected pen motion and contextual joins; Greek sample visibly coherent; distinguish handwritten similar glyphs and verify PUA/semantic mappings independently."
+    },
+    {
+      "selector": "handwritten.tall-caps",
+      "family": "Amatic SC",
+      "fontFiles": 2,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 2.505"
+      ],
+      "nativeItalicCount": 0,
+      "puaMappedScalarsRange": [
+        0,
+        0
+      ],
+      "axesByFace": [
+        {
+          "postScriptName": "AmaticSC-Bold",
+          "axes": []
+        },
+        {
+          "postScriptName": "AmaticSC-Regular",
+          "axes": []
+        }
+      ],
+      "shapingDefaultAxisWitness": {
+        "notes_de": {
+          "facesWithoutGid0": 2,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "calendar_en": {
+          "facesWithoutGid0": 2,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 2,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "contextual": {
+          "facesWithoutGid0": 2,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 2,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "facesWithNominalMissing": 2,
+          "maxGid0": 16
+        }
+      },
+      "contextualDifferenceFaces": 2,
+      "sharedCaseGlyphPairsByFace": [
+        {
+          "postScriptName": "AmaticSC-Bold",
+          "pairs": []
+        },
+        {
+          "postScriptName": "AmaticSC-Regular",
+          "pairs": []
+        }
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Small-cap hand-lettered titles and calendar labels only; do not treat capital-styled lowercase glyphs as full case contrast or body-text qualification.",
+      "nextGate": "Review intended-size notes and calendar labels, actual glyph semantics (including case), accent positioning, line fit/overhang/clipping, contextual joins, variable instances, native/portable parity and export. No implicit fallback, synthetic italic or automatic admission.",
+      "representativeVisualObservation": "Tall, narrow small-cap lettering; lowercase appears as smaller capitals, weak ordinary case contrast; thin strokes support heading/label specialist, not body default."
+    },
+    {
+      "selector": "handwritten.pen",
+      "family": "Kalam",
+      "fontFiles": 3,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞ",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+      },
+      "versions": [
+        "Version 2.001;PS 1.0;hotconv 1.0.79;makeotf.lib2.5.61930; ttfautohint (v1.3)"
+      ],
+      "nativeItalicCount": 0,
+      "puaMappedScalarsRange": [
+        592,
+        592
+      ],
+      "axesByFace": [
+        {
+          "postScriptName": "Kalam-Bold",
+          "axes": []
+        },
+        {
+          "postScriptName": "Kalam-Light",
+          "axes": []
+        },
+        {
+          "postScriptName": "Kalam-Regular",
+          "axes": []
+        }
+      ],
+      "shapingDefaultAxisWitness": {
+        "notes_de": {
+          "facesWithoutGid0": 3,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "calendar_en": {
+          "facesWithoutGid0": 3,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 3,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "contextual": {
+          "facesWithoutGid0": 3,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 3,
+          "facesWithNominalMissing": 3,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "facesWithNominalMissing": 3,
+          "maxGid0": 18
+        }
+      },
+      "contextualDifferenceFaces": 0,
+      "sharedCaseGlyphPairsByFace": [
+        {
+          "postScriptName": "Kalam-Bold",
+          "pairs": []
+        },
+        {
+          "postScriptName": "Kalam-Light",
+          "pairs": []
+        },
+        {
+          "postScriptName": "Kalam-Regular",
+          "pairs": []
+        }
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Pen-like everyday notes; compare all three weights at small note sizes and accent positioning.",
+      "nextGate": "Review intended-size notes and calendar labels, actual glyph semantics (including case), accent positioning, line fit/overhang/clipping, contextual joins, variable instances, native/portable parity and export. No implicit fallback, synthetic italic or automatic admission.",
+      "representativeVisualObservation": "Readable bold slanted handwriting character; true pen-like word rhythm; Greek sample missing glyph boxes."
+    },
+    {
+      "selector": "handwritten.marker",
+      "family": "Shantell Sans",
+      "fontFiles": 2,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 1.011;[c5ecc13dd]"
+      ],
+      "nativeItalicCount": 1,
+      "puaMappedScalarsRange": [
+        2,
+        2
+      ],
+      "axesByFace": [
+        {
+          "postScriptName": "ShantellSans-LightItalic",
+          "axes": [
+            {
+              "tag": "wght",
+              "minimum": 300.0,
+              "default": 300.0,
+              "maximum": 800.0
+            },
+            {
+              "tag": "INFM",
+              "minimum": 0.0,
+              "default": 0.0,
+              "maximum": 100.0
+            },
+            {
+              "tag": "BNCE",
+              "minimum": -100.0,
+              "default": 0.0,
+              "maximum": 100.0
+            },
+            {
+              "tag": "SPAC",
+              "minimum": 0.0,
+              "default": 0.0,
+              "maximum": 100.0
+            }
+          ]
+        },
+        {
+          "postScriptName": "ShantellSans-Light",
+          "axes": [
+            {
+              "tag": "wght",
+              "minimum": 300.0,
+              "default": 300.0,
+              "maximum": 800.0
+            },
+            {
+              "tag": "INFM",
+              "minimum": 0.0,
+              "default": 0.0,
+              "maximum": 100.0
+            },
+            {
+              "tag": "BNCE",
+              "minimum": -100.0,
+              "default": 0.0,
+              "maximum": 100.0
+            },
+            {
+              "tag": "SPAC",
+              "minimum": 0.0,
+              "default": 0.0,
+              "maximum": 100.0
+            }
+          ]
+        }
+      ],
+      "shapingDefaultAxisWitness": {
+        "notes_de": {
+          "facesWithoutGid0": 2,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "calendar_en": {
+          "facesWithoutGid0": 2,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 2,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "contextual": {
+          "facesWithoutGid0": 2,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 2,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "facesWithNominalMissing": 2,
+          "maxGid0": 18
+        }
+      },
+      "contextualDifferenceFaces": 2,
+      "sharedCaseGlyphPairsByFace": [
+        {
+          "postScriptName": "ShantellSans-LightItalic",
+          "pairs": []
+        },
+        {
+          "postScriptName": "ShantellSans-Light",
+          "pairs": []
+        }
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Expressive marker specialist; inspect weight, informality, bounce and spacing axes and true italic; sampled default run only.",
+      "nextGate": "Review intended-size notes and calendar labels, actual glyph semantics (including case), accent positioning, line fit/overhang/clipping, contextual joins, variable instances, native/portable parity and export. No implicit fallback, synthetic italic or automatic admission.",
+      "representativeVisualObservation": "Friendly marker appearance, readable sample; compare variable informal/bounce/spacing settings separately."
+    },
+    {
+      "selector": "handwritten.school-grundschrift",
+      "family": "Playwrite DE Grund",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 1.003"
+      ],
+      "nativeItalicCount": 0,
+      "puaMappedScalarsRange": [
+        0,
+        0
+      ],
+      "axesByFace": [
+        {
+          "postScriptName": "PlaywriteDEGrund-Regular",
+          "axes": [
+            {
+              "tag": "wght",
+              "minimum": 100.0,
+              "default": 400.0,
+              "maximum": 400.0
+            }
+          ]
+        }
+      ],
+      "shapingDefaultAxisWitness": {
+        "notes_de": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "calendar_en": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "contextual": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "facesWithNominalMissing": 1,
+          "maxGid0": 18
+        }
+      },
+      "contextualDifferenceFaces": 1,
+      "sharedCaseGlyphPairsByFace": [
+        {
+          "postScriptName": "PlaywriteDEGrund-Regular",
+          "pairs": []
+        }
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Specifically German Grundschrift pedagogical model, not a universal school script. Review glyph forms against school-hand intent and language-specific variants.",
+      "nextGate": "Review intended-size notes and calendar labels, actual glyph semantics (including case), accent positioning, line fit/overhang/clipping, contextual joins, variable instances, native/portable parity and export. No implicit fallback, synthetic italic or automatic admission.",
+      "representativeVisualObservation": "Deliberately careful upright school-hand forms; inspect I/l/1 and prescribed school-context variants; no automatic general handwriting default."
+    },
+    {
+      "selector": "handwritten.uncial",
+      "family": "Uncial Antiqua",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞ",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "≤≥",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+      },
+      "versions": [
+        "Version 1.000"
+      ],
+      "nativeItalicCount": 0,
+      "puaMappedScalarsRange": [
+        0,
+        0
+      ],
+      "axesByFace": [
+        {
+          "postScriptName": "UncialAntiqua-Regular",
+          "axes": []
+        }
+      ],
+      "shapingDefaultAxisWitness": {
+        "notes_de": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "calendar_en": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "contextual": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 1,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "facesWithNominalMissing": 1,
+          "maxGid0": 18
+        }
+      },
+      "contextualDifferenceFaces": 0,
+      "sharedCaseGlyphPairsByFace": [
+        {
+          "postScriptName": "UncialAntiqua-Regular",
+          "pairs": []
+        }
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Historical rounded manuscript hand; use for period-appropriate headings or inscriptions, not automatically for note/body defaults.",
+      "nextGate": "Review intended-size notes and calendar labels, actual glyph semantics (including case), accent positioning, line fit/overhang/clipping, contextual joins, variable instances, native/portable parity and export. No implicit fallback, synthetic italic or automatic admission.",
+      "representativeVisualObservation": "Distinct historical manuscript shapes; visually different capital/letter construction, useful stylistic role; Greek may disappear, not a Greek script font."
+    }
+  ],
+  "measurement": {
+    "fontToolsVersion": "4.60.2",
+    "pythonUnicodeVersion": "13.0.0",
+    "harfBuzzVersion": "hb-shape (HarfBuzz) 15.2.0",
+    "cmap": "Best Unicode cmap; .notdef excluded. Raw codepoint slots, not assigned or required characters, semantic or shaping proof.",
+    "handwriting": "Default-coordinate LTR HarfBuzz OpenType shaping with explicit script/language, exact font file only; no fallback, no cross-platform/continuous-axis/visual or export claim."
+  },
+  "policy": "Preserve semantic Unicode, contextual shaping and real axes; no false case distinction, synthetic italic, implicit fallback, unscoped PUA or runtime admission. Role-specific visual/legibility review required.",
+  "representativeVisualReview": {
+    "status": "NINE_REPRESENTATIVE_DEFAULT_CUTS_OBSERVED_FULL_VISUAL_HOLD",
+    "specimen": "Catalog/Specimens/Q06-handwritten.png",
+    "renderer": "hb-view (HarfBuzz 15.2.0) exact files, explicit Latin/German and Greek script/language, no fallback",
+    "samples": [
+      "German note, 28 px",
+      "Case/digits, 26 px",
+      "Greek text, 26 px"
+    ],
+    "scope": "One upright/default-coordinate cut per family, visually inspected; missing Greek may appear as tofu or blank glyphs. No full-size/face/axis, small-text, native/export or final design approval."
+  }
+}

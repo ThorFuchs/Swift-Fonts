@@ -1,0 +1,750 @@
+{
+  "schemaVersion": 1,
+  "wave": "Q07",
+  "status": "SOURCE_CUSTODY_PASS_CMAP_AND_LTR_SHAPING_PROBED_DESIGN_NATIVE_HOLD",
+  "sourceLock": "Catalog/FontVendor-W07-script.lock.json",
+  "families": [
+    {
+      "selector": "script.calligraphic",
+      "family": "Great Vibes",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικμνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικμνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 1.103; ttfautohint (v1.8.4.7-5d5b)"
+      ],
+      "nativeItalicCount": 0,
+      "puaMappedScalarsRange": [
+        2,
+        2
+      ],
+      "axesByFace": [
+        {
+          "postScriptName": "GreatVibes-Regular",
+          "axes": [],
+          "axisProbes": []
+        }
+      ],
+      "shapingDefaultAxisWitness": {
+        "invitation_de": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "celebration_en": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "contextual": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "swash": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "facesWithNominalMissing": 1,
+          "maxGid0": 17
+        }
+      },
+      "featureDifferenceByFace": [
+        {
+          "postScriptName": "GreatVibes-Regular",
+          "tested": [
+            "calt",
+            "liga",
+            "kern",
+            "mark",
+            "mkmk",
+            "salt",
+            "ss01",
+            "ss02",
+            "ss03",
+            "ss04",
+            "dlig"
+          ],
+          "changed": [
+            "calt",
+            "liga",
+            "salt",
+            "ss01",
+            "ss02"
+          ]
+        }
+      ],
+      "nominalOverhangByFace": [
+        {
+          "postScriptName": "GreatVibes-Regular",
+          "unitsPerEm": 1000,
+          "largestLeft": 38,
+          "largestRight": 128,
+          "largestAboveHhea": 54,
+          "largestBelowHhea": 0
+        }
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Provisional flowing formal script/default candidate. Preserve contextual shaping and test swash/ligature behavior with exact-layout margins; no default binding change.",
+      "nextGate": "Review intended-size formal titles and short inscriptions: joins, swashes, glyph semantics, accent placement, advance vs ink overhang, multiline clipping, exact axis instances and native/portable export parity. Preserve semantic source, no implicit fallback/synthetic italic or admission.",
+      "representativeVisualObservation": "Flowing formal lettering with legible joins on both Latin lines and clear capital flourishes. Sampled Greek mostly renders missing-glyph boxes. Review tall ascenders and overhang at target sizes."
+    },
+    {
+      "selector": "script.spencerian",
+      "family": "Ballet",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 1.100"
+      ],
+      "nativeItalicCount": 0,
+      "puaMappedScalarsRange": [
+        3,
+        3
+      ],
+      "axesByFace": [
+        {
+          "postScriptName": "Ballet-Regular",
+          "axes": [
+            {
+              "tag": "opsz",
+              "minimum": 16.0,
+              "default": 16.0,
+              "maximum": 72.0
+            }
+          ],
+          "axisProbes": [
+            {
+              "coordinates": {
+                "opsz": 16.0
+              },
+              "sample": "swash",
+              "gid0Count": 0,
+              "glyphCount": 37,
+              "advance": 16273,
+              "glyphRunSHA256": "0387ace031bc377cae1976b0fc991d5e5fc6b57f95b4482ddef64aae49f542ac",
+              "inkBoundsFontUnits": [
+                -42,
+                -765,
+                16287,
+                961
+              ],
+              "inkGlyphCount": 31,
+              "leftOverhang": 42,
+              "rightOverhang": 14,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0,
+              "unitsPerEm": 1000,
+              "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof."
+            },
+            {
+              "coordinates": {
+                "opsz": 72.0
+              },
+              "sample": "swash",
+              "gid0Count": 0,
+              "glyphCount": 37,
+              "advance": 14297,
+              "glyphRunSHA256": "82be062915ec1dd4714b435b3ada0769af123a8b1cd4482dd2aae63206d41225",
+              "inkBoundsFontUnits": [
+                -40,
+                -702,
+                14308,
+                959
+              ],
+              "inkGlyphCount": 31,
+              "leftOverhang": 40,
+              "rightOverhang": 11,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0,
+              "unitsPerEm": 1000,
+              "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof."
+            }
+          ]
+        }
+      ],
+      "shapingDefaultAxisWitness": {
+        "invitation_de": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "celebration_en": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "contextual": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "swash": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "facesWithNominalMissing": 1,
+          "maxGid0": 16
+        }
+      },
+      "featureDifferenceByFace": [
+        {
+          "postScriptName": "Ballet-Regular",
+          "tested": [
+            "liga",
+            "kern",
+            "mark",
+            "mkmk",
+            "salt",
+            "ss01",
+            "ss02"
+          ],
+          "changed": [
+            "liga",
+            "salt",
+            "ss01",
+            "ss02"
+          ]
+        }
+      ],
+      "nominalOverhangByFace": [
+        {
+          "postScriptName": "Ballet-Regular",
+          "unitsPerEm": 1000,
+          "largestLeft": 62,
+          "largestRight": 230,
+          "largestAboveHhea": 0,
+          "largestBelowHhea": 143
+        }
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Expressive Spencerian calligraphy specialist. Deliberate optical size based on intended point-size policy, not one static cut or accidental CSS default; inspect overhang and extravagant strokes.",
+      "nextGate": "Review intended-size formal titles and short inscriptions: joins, swashes, glyph semantics, accent placement, advance vs ink overhang, multiline clipping, exact axis instances and native/portable export parity. Preserve semantic source, no implicit fallback/synthetic italic or admission.",
+      "representativeVisualObservation": "Highly ornamental Spencerian forms with long thin flourishes. Both optical-size endpoints visibly differ in width, stroke/detail and fit; 72 is more compact in the fixed-size samples. Greek missing glyphs look like dark loops; do not mistake them for script letters."
+    },
+    {
+      "selector": "script.brush",
+      "family": "Pacifico",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 3.001"
+      ],
+      "nativeItalicCount": 0,
+      "puaMappedScalarsRange": [
+        0,
+        0
+      ],
+      "axesByFace": [
+        {
+          "postScriptName": "Pacifico-Regular",
+          "axes": [],
+          "axisProbes": []
+        }
+      ],
+      "shapingDefaultAxisWitness": {
+        "invitation_de": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "celebration_en": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "contextual": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "swash": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "facesWithNominalMissing": 1,
+          "maxGid0": 16
+        }
+      },
+      "featureDifferenceByFace": [
+        {
+          "postScriptName": "Pacifico-Regular",
+          "tested": [
+            "calt",
+            "liga",
+            "kern",
+            "mark",
+            "mkmk",
+            "salt",
+            "ss01",
+            "ss02",
+            "dlig"
+          ],
+          "changed": [
+            "calt",
+            "liga",
+            "kern",
+            "salt",
+            "ss01",
+            "ss02"
+          ]
+        }
+      ],
+      "nominalOverhangByFace": [
+        {
+          "postScriptName": "Pacifico-Regular",
+          "unitsPerEm": 1000,
+          "largestLeft": 16,
+          "largestRight": 26,
+          "largestAboveHhea": 0,
+          "largestBelowHhea": 2
+        }
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Connected weighted brush script for informal short headings, signage or invitations; verify actual word joins and legibility at intended role size.",
+      "nextGate": "Review intended-size formal titles and short inscriptions: joins, swashes, glyph semantics, accent placement, advance vs ink overhang, multiline clipping, exact axis instances and native/portable export parity. Preserve semantic source, no implicit fallback/synthetic italic or admission.",
+      "representativeVisualObservation": "Thick rounded brush lettering with strong visual contrast and connected word forms. Suitable expressive short titles; Greek mostly blank with isolated mu-like glyphs."
+    },
+    {
+      "selector": "script.monoline",
+      "family": "Sacramento",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞ",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+      },
+      "versions": [
+        "Version 1.000"
+      ],
+      "nativeItalicCount": 0,
+      "puaMappedScalarsRange": [
+        0,
+        0
+      ],
+      "axesByFace": [
+        {
+          "postScriptName": "Sacramento-Regular",
+          "axes": [],
+          "axisProbes": []
+        }
+      ],
+      "shapingDefaultAxisWitness": {
+        "invitation_de": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "celebration_en": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "contextual": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "swash": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 1,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "facesWithNominalMissing": 1,
+          "maxGid0": 16
+        }
+      },
+      "featureDifferenceByFace": [
+        {
+          "postScriptName": "Sacramento-Regular",
+          "tested": [
+            "liga",
+            "kern"
+          ],
+          "changed": []
+        }
+      ],
+      "nominalOverhangByFace": [
+        {
+          "postScriptName": "Sacramento-Regular",
+          "unitsPerEm": 2048,
+          "largestLeft": 100,
+          "largestRight": 110,
+          "largestAboveHhea": 0,
+          "largestBelowHhea": 0
+        }
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Elegant monoline stationery/title specialist; compare finer stroke contrast and joins rather than promote as body text.",
+      "nextGate": "Review intended-size formal titles and short inscriptions: joins, swashes, glyph semantics, accent placement, advance vs ink overhang, multiline clipping, exact axis instances and native/portable export parity. Preserve semantic source, no implicit fallback/synthetic italic or admission.",
+      "representativeVisualObservation": "Fine monoline stationery letterforms and airy word rhythm; accents visible in tested Latin strings. Greek mostly blank. Test small-size and standalone combining marks separately."
+    },
+    {
+      "selector": "script.chancery",
+      "family": "Tangerine",
+      "fontFiles": 2,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞ",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "≤≥",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+      },
+      "versions": [
+        "Version 1.3"
+      ],
+      "nativeItalicCount": 0,
+      "puaMappedScalarsRange": [
+        0,
+        0
+      ],
+      "axesByFace": [
+        {
+          "postScriptName": "Tangerine-Bold",
+          "axes": [],
+          "axisProbes": []
+        },
+        {
+          "postScriptName": "Tangerine-Regular",
+          "axes": [],
+          "axisProbes": []
+        }
+      ],
+      "shapingDefaultAxisWitness": {
+        "invitation_de": {
+          "facesWithoutGid0": 2,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "celebration_en": {
+          "facesWithoutGid0": 2,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "contextual": {
+          "facesWithoutGid0": 2,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "swash": {
+          "facesWithoutGid0": 2,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 2,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 2,
+          "facesWithNominalMissing": 2,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "facesWithNominalMissing": 2,
+          "maxGid0": 16
+        }
+      },
+      "featureDifferenceByFace": [
+        {
+          "postScriptName": "Tangerine-Bold",
+          "tested": [],
+          "changed": []
+        },
+        {
+          "postScriptName": "Tangerine-Regular",
+          "tested": [],
+          "changed": []
+        }
+      ],
+      "nominalOverhangByFace": [
+        {
+          "postScriptName": "Tangerine-Bold",
+          "unitsPerEm": 1000,
+          "largestLeft": 0,
+          "largestRight": 136,
+          "largestAboveHhea": 6,
+          "largestBelowHhea": 0
+        },
+        {
+          "postScriptName": "Tangerine-Regular",
+          "unitsPerEm": 1000,
+          "largestLeft": 0,
+          "largestRight": 133,
+          "largestAboveHhea": 6,
+          "largestBelowHhea": 0
+        }
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Chancery-inspired short headings; two original native weights, strong ascenders and lower x-height; visual check at larger intended size.",
+      "nextGate": "Review intended-size formal titles and short inscriptions: joins, swashes, glyph semantics, accent placement, advance vs ink overhang, multiline clipping, exact axis instances and native/portable export parity. Preserve semantic source, no implicit fallback/synthetic italic or admission.",
+      "representativeVisualObservation": "Both original weights show the delicate chancery character and low x-height at the same pixel size; bold visibly stronger. Greek mostly blank; compare larger heading sizes, descender/ascender room."
+    },
+    {
+      "selector": "script.signature",
+      "family": "Mrs Saint Delafield",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞ",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+      },
+      "versions": [
+        "Version 1.001"
+      ],
+      "nativeItalicCount": 0,
+      "puaMappedScalarsRange": [
+        1,
+        1
+      ],
+      "axesByFace": [
+        {
+          "postScriptName": "MrsSaintDelafield-Regular",
+          "axes": [],
+          "axisProbes": []
+        }
+      ],
+      "shapingDefaultAxisWitness": {
+        "invitation_de": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "celebration_en": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "contextual": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "swash": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 1,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "facesWithNominalMissing": 1,
+          "maxGid0": 18
+        }
+      },
+      "featureDifferenceByFace": [
+        {
+          "postScriptName": "MrsSaintDelafield-Regular",
+          "tested": [
+            "kern"
+          ],
+          "changed": [
+            "kern"
+          ]
+        }
+      ],
+      "nominalOverhangByFace": [
+        {
+          "postScriptName": "MrsSaintDelafield-Regular",
+          "unitsPerEm": 1000,
+          "largestLeft": 100,
+          "largestRight": 191,
+          "largestAboveHhea": 0,
+          "largestBelowHhea": 0
+        }
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Delicate signature-like lettering for invented typeset labels or decorative name lines; not an authentic signature, body face or generic fallback.",
+      "nextGate": "Review intended-size formal titles and short inscriptions: joins, swashes, glyph semantics, accent placement, advance vs ink overhang, multiline clipping, exact axis instances and native/portable export parity. Preserve semantic source, no implicit fallback/synthetic italic or admission.",
+      "representativeVisualObservation": "Fine slanted signature-like display lettering and occasional generous capital flourishes. Use for decorative typeset text; Greek effectively blank apart from punctuation/digits, not international fallback."
+    }
+  ],
+  "measurement": {
+    "fontToolsVersion": "4.60.2",
+    "pythonUnicodeVersion": "13.0.0",
+    "harfBuzzVersion": "hb-shape (HarfBuzz) 15.2.0",
+    "cmap": "Best Unicode cmap; .notdef excluded. Raw codepoint slots, not assigned or required characters, semantic or shaping proof.",
+    "script": "Default and sampled one-axis extrema LTR HarfBuzz OpenType shaping with explicit script/language, exact font file only; independent feature comparisons and positioned extents; no fallback, no cross-platform/continuous-axis/visual or export claim."
+  },
+  "policy": "Preserve semantic Unicode, required/default contextual shaping, explicit features and real axes; prevent glyph-ink clipping and unscoped PUA fallback. Role-specific visual/legibility review required. No runtime admission.",
+  "representativeVisualReview": {
+    "status": "SEVEN_ORIGINAL_CUTS_AND_BALLET_TWO_OPTICAL_ENDPOINTS_OBSERVED_FULL_VISUAL_HOLD",
+    "specimen": "Catalog/Specimens/Q07-script.png",
+    "renderer": "hb-view (HarfBuzz 15.2.0), exact files, explicit Latin/German, Latin/English and Greek script/language, no fallback",
+    "samples": [
+      "German invitation, 42 px",
+      "English swash specimen, 38 px",
+      "Greek text, 30 px"
+    ],
+    "scope": "All seven original cuts at default coordinate plus Ballet opsz=72, visually inspected; Greek missing glyphs may be boxes, dark loops or blanks. No complete face/axis, small-text, native/export or final design approval."
+  },
+  "engineWitness": {
+    "BalletOpticalSize": {
+      "sample": "Beautiful Welcome – Anna, Felix & Zoe",
+      "unitsPerEm": 1000,
+      "minimum": 16,
+      "default": 16,
+      "maximum": 72,
+      "advanceAt16": 16273,
+      "advanceAt72": 14297,
+      "reductionPercent": 12.1428,
+      "scope": "Same string, exact variable font, HB OT at default em; not an app automatic optical-size recommendation."
+    },
+    "layout": "All seven cuts have nonzero sampled left or right ink overhang. Ballet may exceed advance by 230 font units (0.23 em) and hhea descent by 143 (0.143 em) at default opsz for sampled strings with no gid0; Great Vibes reaches 54 font units above hhea ascent. Ink rectangles and advances are distinct; use measured bounds and explicit line policy, not arbitrary padding. No native clipping claim."
+  }
+}

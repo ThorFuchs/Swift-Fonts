@@ -1,0 +1,2462 @@
+{
+  "version": 2,
+  "wave": "FV-W10",
+  "category": "blackletter",
+  "status": "PARTIAL_VENDORED_CANDIDATES_RUNTIME_HOLD",
+  "sources": [
+    {
+      "type": "gitTree",
+      "repository": "https://github.com/google/fonts",
+      "commit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+    }
+  ],
+  "root": "Vendor/Fonts/blackletter",
+  "probes": {
+    "latin_basic": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789",
+    "latin_western": "ÄÖÜäöüßẞÀéèêëîïôöùûüÿæœÆŒñçåøÅØŠŽŁł€£¥",
+    "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+    "punctuation": "–—‘’“”…•−×÷≤≥",
+    "ascii_printable": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~",
+    "latin1_letters": "ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿ",
+    "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+    "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+  },
+  "rangeDefinitions": {
+    "basic_latin_printable": [
+      32,
+      126
+    ],
+    "latin_1_supplement": [
+      128,
+      255
+    ],
+    "latin_extended_a": [
+      256,
+      383
+    ],
+    "latin_extended_b": [
+      384,
+      591
+    ],
+    "combining_diacritical_marks": [
+      768,
+      879
+    ],
+    "greek_and_coptic": [
+      880,
+      1023
+    ],
+    "greek_extended": [
+      7936,
+      8191
+    ],
+    "general_punctuation": [
+      8192,
+      8303
+    ],
+    "currency_symbols": [
+      8352,
+      8399
+    ],
+    "mathematical_operators": [
+      8704,
+      8959
+    ]
+  },
+  "measurement": {
+    "fontToolsVersion": "4.60.2",
+    "pythonUnicodeVersion": "13.0.0",
+    "harfBuzzVersion": "hb-shape (HarfBuzz) 15.2.0",
+    "cmap": "Best Unicode cmap; .notdef excluded. Raw codepoint slots, not assigned or required characters, semantic or shaping proof.",
+    "blackletter": "Default and sampled axis-coordinate LTR HarfBuzz OpenType shaping, fixed input scalars, explicit script/language, exact desktop files. Explicit per-feature on/off tests. Not historical correctness, native/export qualification or general text admission."
+  },
+  "counts": {
+    "families": 5,
+    "files": 28,
+    "fontFiles": 5,
+    "bytes": 466022,
+    "fontBytes": 414244
+  },
+  "families": [
+    {
+      "id": "unifrakturmaguntia",
+      "selector": "blackletter.fraktur",
+      "family": "UnifrakturMaguntia",
+      "license": "OFL-1.1",
+      "sourceDirectory": "ofl/unifrakturmaguntia",
+      "origin": {
+        "type": "gitTree",
+        "repository": "https://github.com/google/fonts",
+        "commit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+        "sourceDirectory": "ofl/unifrakturmaguntia",
+        "scope": "All direct regular files in pinned Google Fonts family directory; nested article assets excluded."
+      },
+      "status": "VENDORED_CANDIDATE",
+      "files": [
+        {
+          "kind": "metadata",
+          "filename": "DESCRIPTION.en_us.html",
+          "sourcePath": "ofl/unifrakturmaguntia/DESCRIPTION.en_us.html",
+          "bytes": 1458,
+          "sha256": "84c348fab460b76adcfc7d0a22e6fbcc2f9e68ecf6f8e8d6a995cf23800acd4c",
+          "gitBlobSha": "248a6b345e4f292606c97caf3a760e4b3e71d307",
+          "originType": "gitTree",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/unifrakturmaguntia/DESCRIPTION.en_us.html",
+          "upstreamGitBlobSha": "248a6b345e4f292606c97caf3a760e4b3e71d307"
+        },
+        {
+          "kind": "metadata",
+          "filename": "METADATA.pb",
+          "sourcePath": "ofl/unifrakturmaguntia/METADATA.pb",
+          "bytes": 787,
+          "sha256": "555063583c63e67f4c85448953c432f79317bd3a841bee2835ab6f8ca3931a16",
+          "gitBlobSha": "930fd3648e8d831fab71dfab3fd5515da8733415",
+          "originType": "gitTree",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/unifrakturmaguntia/METADATA.pb",
+          "upstreamGitBlobSha": "930fd3648e8d831fab71dfab3fd5515da8733415"
+        },
+        {
+          "kind": "license",
+          "filename": "OFL.txt",
+          "sourcePath": "ofl/unifrakturmaguntia/OFL.txt",
+          "bytes": 4511,
+          "sha256": "96199bf9ff12dd471a66911dee95440737b437e7f5a6fd30e9e950c16d66e8df",
+          "gitBlobSha": "2794d29c2d604ba1b2fc485f1819b5400d51d8d2",
+          "originType": "gitTree",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/unifrakturmaguntia/OFL.txt",
+          "upstreamGitBlobSha": "2794d29c2d604ba1b2fc485f1819b5400d51d8d2"
+        },
+        {
+          "kind": "font",
+          "filename": "UnifrakturMaguntia-Book.ttf",
+          "sourcePath": "ofl/unifrakturmaguntia/UnifrakturMaguntia-Book.ttf",
+          "bytes": 88508,
+          "sha256": "d64afc0547059dd2e4a78da48bda0aba0a9901be58c7f8c201a8b2b6b4492cc8",
+          "gitBlobSha": "6429ce25445be1568534f5bd7f2b42f42fb6ff17",
+          "originType": "gitTree",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/unifrakturmaguntia/UnifrakturMaguntia-Book.ttf",
+          "upstreamGitBlobSha": "6429ce25445be1568534f5bd7f2b42f42fb6ff17",
+          "font": {
+            "family": "UnifrakturMaguntia",
+            "style": "Book",
+            "postScriptName": "UnifrakturMaguntia",
+            "versionName": "Version 2010-11-24 ",
+            "fontRevision": 2010.0,
+            "fsType": 0,
+            "weightClass": 400,
+            "italic": false,
+            "unitsPerEm": 2048,
+            "glyphCount": 270,
+            "cmapMappedScalars": 247,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "Łł",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "−÷≤≥",
+              "ascii_printable": "",
+              "latin1_letters": "",
+              "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̨̣̆̇̋"
+            },
+            "unicodeBlockMappedScalars": {
+              "Alphabetic Presentation Forms": 6,
+              "Basic Latin": 95,
+              "CJK Compatibility": 1,
+              "Combining Diacritical Marks": 9,
+              "Currency Symbols": 2,
+              "Dingbats": 1,
+              "General Punctuation": 17,
+              "Latin Extended Additional": 1,
+              "Latin Extended-A": 8,
+              "Latin Extended-B": 1,
+              "Latin Extended-D": 1,
+              "Latin-1 Supplement": 95,
+              "Letterlike Symbols": 4,
+              "Private Use Area": 2,
+              "Spacing Modifier Letters": 4
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 95,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 95,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 8,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 1,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 9,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 0,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 17,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 2,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 0,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 2,
+            "features": {
+              "GSUB": [
+                "hlig",
+                "liga",
+                "rlig"
+              ],
+              "GPOS": []
+            },
+            "tables": [
+              "FFTM",
+              "GDEF",
+              "GPOS",
+              "GSUB",
+              "OS/2",
+              "cmap",
+              "cvt ",
+              "fpgm",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post",
+              "prep"
+            ],
+            "blackletterWitness": {
+              "probes": {
+                "german": {
+                  "gid0Count": 0,
+                  "glyphCount": 58,
+                  "advance": 50339,
+                  "glyphRunSHA256": "729e8c24091f0ce77f0187886f90cdb4737bb52b2a80da327d85de072a203a70",
+                  "inkBoundsFontUnits": [
+                    67,
+                    -421,
+                    50272,
+                    1503
+                  ],
+                  "inkGlyphCount": 50,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 2048,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": []
+                },
+                "long_s": {
+                  "gid0Count": 0,
+                  "glyphCount": 40,
+                  "advance": 37116,
+                  "glyphRunSHA256": "8898a4db8bf04a0ced5385d84bc10e9b1a7a476bde245e384a3a7ebcbf1fd2dd",
+                  "inkBoundsFontUnits": [
+                    56,
+                    -461,
+                    37078,
+                    1503
+                  ],
+                  "inkGlyphCount": 32,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 2048,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": []
+                },
+                "ligatures": {
+                  "gid0Count": 0,
+                  "glyphCount": 33,
+                  "advance": 30961,
+                  "glyphRunSHA256": "2706ca622208dd1f189ef3dbf2ef7a31fc0b27447c929f383424af192ea3bb6c",
+                  "inkBoundsFontUnits": [
+                    46,
+                    -407,
+                    30908,
+                    1459
+                  ],
+                  "inkGlyphCount": 29,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 2048,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": []
+                },
+                "case_digits": {
+                  "gid0Count": 0,
+                  "glyphCount": 33,
+                  "advance": 30958,
+                  "glyphRunSHA256": "cc4ba39f587a5fd70a5390c31516265309b9b8fdb87bb95d901a59f24c5169bb",
+                  "inkBoundsFontUnits": [
+                    46,
+                    -240,
+                    30904,
+                    1503
+                  ],
+                  "inkGlyphCount": 25,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 2048,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": []
+                },
+                "combining": {
+                  "gid0Count": 0,
+                  "glyphCount": 9,
+                  "advance": 7815,
+                  "glyphRunSHA256": "3c18d08028541285e8a6fccb383e9fce9a469c70ec3aea09a580f969ad93ac1c",
+                  "inkBoundsFontUnits": [
+                    46,
+                    -41,
+                    7753,
+                    1815
+                  ],
+                  "inkGlyphCount": 5,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 208,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 2048,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": []
+                },
+                "greek": {
+                  "gid0Count": 18,
+                  "glyphCount": 27,
+                  "advance": 33820,
+                  "glyphRunSHA256": "4a1b3321e93e3a24110549dc0ff89a28ad895f3488967bec88fb73f080fd2613",
+                  "inkBoundsFontUnits": [
+                    -100,
+                    -243,
+                    33744,
+                    1688
+                  ],
+                  "inkGlyphCount": 24,
+                  "leftOverhang": 100,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 81,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 2048,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": [
+                    "U+039A",
+                    "U+03B1",
+                    "U+03BB",
+                    "U+03B7",
+                    "U+03BC",
+                    "U+03AD",
+                    "U+03C1",
+                    "U+03BA",
+                    "U+03CC",
+                    "U+03C3",
+                    "U+03B5",
+                    "U+0391",
+                    "U+03B8",
+                    "U+03AE",
+                    "U+03BD"
+                  ]
+                }
+              },
+              "historicScalarMapping": {
+                "U+017F": "longs",
+                "U+0073": "s",
+                "U+00DF": "germandbls",
+                "U+1E9E": "uni1E9E",
+                "U+210C": null,
+                "U+1D504": null,
+                "U+1D51E": null
+              },
+              "featureToggles": [
+                {
+                  "sample": "long_s",
+                  "tag": "hlig",
+                  "on": {
+                    "gid0Count": 0,
+                    "glyphCount": 40,
+                    "advance": 37116,
+                    "glyphRunSHA256": "8898a4db8bf04a0ced5385d84bc10e9b1a7a476bde245e384a3a7ebcbf1fd2dd",
+                    "inkBoundsFontUnits": [
+                      56,
+                      -461,
+                      37078,
+                      1503
+                    ],
+                    "inkGlyphCount": 32,
+                    "leftOverhang": 0,
+                    "rightOverhang": 0,
+                    "aboveHheaAscent": 0,
+                    "belowHheaDescent": 0,
+                    "unitsPerEm": 2048,
+                    "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                    "nominalMissingScalars": []
+                  },
+                  "off": {
+                    "gid0Count": 0,
+                    "glyphCount": 40,
+                    "advance": 37116,
+                    "glyphRunSHA256": "8898a4db8bf04a0ced5385d84bc10e9b1a7a476bde245e384a3a7ebcbf1fd2dd",
+                    "inkBoundsFontUnits": [
+                      56,
+                      -461,
+                      37078,
+                      1503
+                    ],
+                    "inkGlyphCount": 32,
+                    "leftOverhang": 0,
+                    "rightOverhang": 0,
+                    "aboveHheaAscent": 0,
+                    "belowHheaDescent": 0,
+                    "unitsPerEm": 2048,
+                    "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                    "nominalMissingScalars": []
+                  },
+                  "changesRun": false
+                },
+                {
+                  "sample": "ligatures",
+                  "tag": "hlig",
+                  "on": {
+                    "gid0Count": 0,
+                    "glyphCount": 32,
+                    "advance": 29929,
+                    "glyphRunSHA256": "69167f6ef891d73a0193fa34d98749ea0920ec33796f16d60d2c2a7f2b7c0ee2",
+                    "inkBoundsFontUnits": [
+                      46,
+                      -407,
+                      29876,
+                      1459
+                    ],
+                    "inkGlyphCount": 28,
+                    "leftOverhang": 0,
+                    "rightOverhang": 0,
+                    "aboveHheaAscent": 0,
+                    "belowHheaDescent": 0,
+                    "unitsPerEm": 2048,
+                    "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                    "nominalMissingScalars": []
+                  },
+                  "off": {
+                    "gid0Count": 0,
+                    "glyphCount": 33,
+                    "advance": 30961,
+                    "glyphRunSHA256": "2706ca622208dd1f189ef3dbf2ef7a31fc0b27447c929f383424af192ea3bb6c",
+                    "inkBoundsFontUnits": [
+                      46,
+                      -407,
+                      30908,
+                      1459
+                    ],
+                    "inkGlyphCount": 29,
+                    "leftOverhang": 0,
+                    "rightOverhang": 0,
+                    "aboveHheaAscent": 0,
+                    "belowHheaDescent": 0,
+                    "unitsPerEm": 2048,
+                    "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                    "nominalMissingScalars": []
+                  },
+                  "changesRun": true
+                },
+                {
+                  "sample": "long_s",
+                  "tag": "liga",
+                  "on": {
+                    "gid0Count": 0,
+                    "glyphCount": 40,
+                    "advance": 37116,
+                    "glyphRunSHA256": "8898a4db8bf04a0ced5385d84bc10e9b1a7a476bde245e384a3a7ebcbf1fd2dd",
+                    "inkBoundsFontUnits": [
+                      56,
+                      -461,
+                      37078,
+                      1503
+                    ],
+                    "inkGlyphCount": 32,
+                    "leftOverhang": 0,
+                    "rightOverhang": 0,
+                    "aboveHheaAscent": 0,
+                    "belowHheaDescent": 0,
+                    "unitsPerEm": 2048,
+                    "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                    "nominalMissingScalars": []
+                  },
+                  "off": {
+                    "gid0Count": 0,
+                    "glyphCount": 40,
+                    "advance": 37116,
+                    "glyphRunSHA256": "8898a4db8bf04a0ced5385d84bc10e9b1a7a476bde245e384a3a7ebcbf1fd2dd",
+                    "inkBoundsFontUnits": [
+                      56,
+                      -461,
+                      37078,
+                      1503
+                    ],
+                    "inkGlyphCount": 32,
+                    "leftOverhang": 0,
+                    "rightOverhang": 0,
+                    "aboveHheaAscent": 0,
+                    "belowHheaDescent": 0,
+                    "unitsPerEm": 2048,
+                    "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                    "nominalMissingScalars": []
+                  },
+                  "changesRun": false
+                },
+                {
+                  "sample": "ligatures",
+                  "tag": "liga",
+                  "on": {
+                    "gid0Count": 0,
+                    "glyphCount": 33,
+                    "advance": 30961,
+                    "glyphRunSHA256": "2706ca622208dd1f189ef3dbf2ef7a31fc0b27447c929f383424af192ea3bb6c",
+                    "inkBoundsFontUnits": [
+                      46,
+                      -407,
+                      30908,
+                      1459
+                    ],
+                    "inkGlyphCount": 29,
+                    "leftOverhang": 0,
+                    "rightOverhang": 0,
+                    "aboveHheaAscent": 0,
+                    "belowHheaDescent": 0,
+                    "unitsPerEm": 2048,
+                    "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                    "nominalMissingScalars": []
+                  },
+                  "off": {
+                    "gid0Count": 0,
+                    "glyphCount": 35,
+                    "advance": 31054,
+                    "glyphRunSHA256": "8bbe5ebb799bce06f9dcd3c2b55b8bd9d65f773a63b1d0d11036b96f31f5b8bd",
+                    "inkBoundsFontUnits": [
+                      46,
+                      -407,
+                      31001,
+                      1459
+                    ],
+                    "inkGlyphCount": 31,
+                    "leftOverhang": 0,
+                    "rightOverhang": 0,
+                    "aboveHheaAscent": 0,
+                    "belowHheaDescent": 0,
+                    "unitsPerEm": 2048,
+                    "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                    "nominalMissingScalars": []
+                  },
+                  "changesRun": true
+                }
+              ],
+              "axisProbes": [],
+              "scope": "Nominal cmap and exact-font OT shaping; does not prove historical correctness, semantics, native/export parity or absence of clipped ink."
+            }
+          }
+        },
+        {
+          "kind": "metadata",
+          "filename": "upstream_info.md",
+          "sourcePath": "ofl/unifrakturmaguntia/upstream_info.md",
+          "bytes": 1217,
+          "sha256": "27ff2b4d48c60a430b2b1ca3726dd3f14b56bbb2ac7cedafd609ddf6d65d20b4",
+          "gitBlobSha": "1c2ba4c754297a05f074d62fabebd4acfc06b617",
+          "originType": "gitTree",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/unifrakturmaguntia/upstream_info.md",
+          "upstreamGitBlobSha": "1c2ba4c754297a05f074d62fabebd4acfc06b617"
+        }
+      ]
+    },
+    {
+      "id": "pirataone",
+      "selector": "blackletter.textura",
+      "family": "Pirata One",
+      "license": "OFL-1.1",
+      "sourceDirectory": "ofl/pirataone",
+      "origin": {
+        "type": "gitTree",
+        "repository": "https://github.com/google/fonts",
+        "commit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+        "sourceDirectory": "ofl/pirataone",
+        "scope": "All direct regular files in pinned Google Fonts family directory; nested article assets excluded."
+      },
+      "status": "VENDORED_CANDIDATE",
+      "files": [
+        {
+          "kind": "metadata",
+          "filename": "DESCRIPTION.en_us.html",
+          "sourcePath": "ofl/pirataone/DESCRIPTION.en_us.html",
+          "bytes": 419,
+          "sha256": "1f5145aaed2ded2ad8e234340f182c157d76b637c53e2e9e864c0a0da27c5ed2",
+          "gitBlobSha": "66851d185fa13d222b0cc0d818e69d713171dae4",
+          "originType": "gitTree",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/pirataone/DESCRIPTION.en_us.html",
+          "upstreamGitBlobSha": "66851d185fa13d222b0cc0d818e69d713171dae4"
+        },
+        {
+          "kind": "metadata",
+          "filename": "FONTLOG.txt",
+          "sourcePath": "ofl/pirataone/FONTLOG.txt",
+          "bytes": 1451,
+          "sha256": "72234287f66d780d8b580f35bf5fd5bd61b7ead497e2dad19e5b1be467727ef5",
+          "gitBlobSha": "f30aa23b38fb05fc6fa68fa41fc6b3b48536db04",
+          "originType": "gitTree",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/pirataone/FONTLOG.txt",
+          "upstreamGitBlobSha": "f30aa23b38fb05fc6fa68fa41fc6b3b48536db04"
+        },
+        {
+          "kind": "metadata",
+          "filename": "METADATA.pb",
+          "sourcePath": "ofl/pirataone/METADATA.pb",
+          "bytes": 666,
+          "sha256": "215590938e7a4835384dc9da315b63909473554bcae4c1fab414b2599534c1e6",
+          "gitBlobSha": "541e112258613c616ebd743a10b517eaa6179eff",
+          "originType": "gitTree",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/pirataone/METADATA.pb",
+          "upstreamGitBlobSha": "541e112258613c616ebd743a10b517eaa6179eff"
+        },
+        {
+          "kind": "license",
+          "filename": "OFL.txt",
+          "sourcePath": "ofl/pirataone/OFL.txt",
+          "bytes": 4427,
+          "sha256": "e8ad3f3de5baeff6bac6e711d8c406e0a6b8a61d2944741532d8965d893a2681",
+          "gitBlobSha": "95567022273df256dff774d71cfec7ff7db639ca",
+          "originType": "gitTree",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/pirataone/OFL.txt",
+          "upstreamGitBlobSha": "95567022273df256dff774d71cfec7ff7db639ca"
+        },
+        {
+          "kind": "font",
+          "filename": "PirataOne-Regular.ttf",
+          "sourcePath": "ofl/pirataone/PirataOne-Regular.ttf",
+          "bytes": 56316,
+          "sha256": "5347a2e155589ecf667d4b766613c8ee003edde9f83717fd24c09599a4b1ecc0",
+          "gitBlobSha": "fadd34f3634d524a4f1ec6295c3ca273ed1db7d5",
+          "originType": "gitTree",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/pirataone/PirataOne-Regular.ttf",
+          "upstreamGitBlobSha": "fadd34f3634d524a4f1ec6295c3ca273ed1db7d5",
+          "font": {
+            "family": "Pirata One",
+            "style": "Regular",
+            "postScriptName": "PirataOne-Regular",
+            "versionName": "Version 1.001",
+            "fontRevision": 1.001007080078125,
+            "fsType": 0,
+            "weightClass": 400,
+            "italic": false,
+            "unitsPerEm": 1000,
+            "glyphCount": 386,
+            "cmapMappedScalars": 382,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "ẞ",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "≤≥",
+              "ascii_printable": "",
+              "latin1_letters": "",
+              "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+            },
+            "unicodeBlockMappedScalars": {
+              "Alphabetic Presentation Forms": 4,
+              "Basic Latin": 97,
+              "Currency Symbols": 1,
+              "General Punctuation": 16,
+              "Greek and Coptic": 1,
+              "IPA Extensions": 1,
+              "Latin Extended Additional": 14,
+              "Latin Extended-A": 127,
+              "Latin Extended-B": 12,
+              "Latin-1 Supplement": 94,
+              "Letterlike Symbols": 1,
+              "Mathematical Operators": 3,
+              "Number Forms": 2,
+              "Spacing Modifier Letters": 9
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 95,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 94,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 127,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 12,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 1,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 16,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 1,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 3,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [],
+              "GPOS": [
+                "kern"
+              ]
+            },
+            "tables": [
+              "DSIG",
+              "FFTM",
+              "GDEF",
+              "GPOS",
+              "GSUB",
+              "OS/2",
+              "cmap",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post",
+              "prep"
+            ],
+            "blackletterWitness": {
+              "probes": {
+                "german": {
+                  "gid0Count": 0,
+                  "glyphCount": 60,
+                  "advance": 21674,
+                  "glyphRunSHA256": "225a27949ae83e66e1279966953a85151aafaf7a0fac7e13b58ef4cb74779928",
+                  "inkBoundsFontUnits": [
+                    -10,
+                    -180,
+                    21624,
+                    793
+                  ],
+                  "inkGlyphCount": 52,
+                  "leftOverhang": 10,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": []
+                },
+                "long_s": {
+                  "gid0Count": 2,
+                  "glyphCount": 41,
+                  "advance": 14372,
+                  "glyphRunSHA256": "bb2d0338ffa928052b52042f3fe402043169234e535d77023eee5ae09578c9ec",
+                  "inkBoundsFontUnits": [
+                    38,
+                    -180,
+                    13925,
+                    771
+                  ],
+                  "inkGlyphCount": 31,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": [
+                    "U+017F",
+                    "U+1E9E"
+                  ]
+                },
+                "ligatures": {
+                  "gid0Count": 0,
+                  "glyphCount": 36,
+                  "advance": 12879,
+                  "glyphRunSHA256": "b763dbd5d1b9156b217b94c68bfa57f8696e15334052ec002f36bb396211b9d7",
+                  "inkBoundsFontUnits": [
+                    -10,
+                    -180,
+                    12834,
+                    790
+                  ],
+                  "inkGlyphCount": 32,
+                  "leftOverhang": 10,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": [
+                    "U+200C"
+                  ]
+                },
+                "case_digits": {
+                  "gid0Count": 0,
+                  "glyphCount": 33,
+                  "advance": 10744,
+                  "glyphRunSHA256": "380508dff2f7b261b3815ee02a3dd67821c21c55c353183b6d1d95569a3cf2a5",
+                  "inkBoundsFontUnits": [
+                    -10,
+                    -32,
+                    10694,
+                    793
+                  ],
+                  "inkGlyphCount": 25,
+                  "leftOverhang": 10,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": []
+                },
+                "combining": {
+                  "gid0Count": 0,
+                  "glyphCount": 9,
+                  "advance": 2891,
+                  "glyphRunSHA256": "15d28373472d640f498535b33ced905679e53cf642ef7f6da6fb14218ed5ef75",
+                  "inkBoundsFontUnits": [
+                    -10,
+                    -32,
+                    2890,
+                    953
+                  ],
+                  "inkGlyphCount": 5,
+                  "leftOverhang": 10,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": [
+                    "U+0308",
+                    "U+0301",
+                    "U+0303"
+                  ]
+                },
+                "greek": {
+                  "gid0Count": 16,
+                  "glyphCount": 27,
+                  "advance": 7028,
+                  "glyphRunSHA256": "c8a8b8f4fcb83a98c213c67f13acf23b631eebc19b1c70182fa148bc2ef0283f",
+                  "inkBoundsFontUnits": [
+                    870,
+                    -179,
+                    7019,
+                    770
+                  ],
+                  "inkGlyphCount": 8,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": [
+                    "U+039A",
+                    "U+03B1",
+                    "U+03BB",
+                    "U+03B7",
+                    "U+03AD",
+                    "U+03C1",
+                    "U+03BA",
+                    "U+03CC",
+                    "U+03C3",
+                    "U+03B5",
+                    "U+0391",
+                    "U+03B8",
+                    "U+03AE",
+                    "U+03BD"
+                  ]
+                }
+              },
+              "historicScalarMapping": {
+                "U+017F": null,
+                "U+0073": "s",
+                "U+00DF": "germandbls",
+                "U+1E9E": null,
+                "U+210C": null,
+                "U+1D504": null,
+                "U+1D51E": null
+              },
+              "featureToggles": [],
+              "axisProbes": [],
+              "scope": "Nominal cmap and exact-font OT shaping; does not prove historical correctness, semantics, native/export parity or absence of clipped ink."
+            }
+          }
+        },
+        {
+          "kind": "metadata",
+          "filename": "upstream_info.md",
+          "sourcePath": "ofl/pirataone/upstream_info.md",
+          "bytes": 1513,
+          "sha256": "4c2b07ba2ad444be577b8311325d416449c1b9ef5e2829e113180798b575cd12",
+          "gitBlobSha": "4637e06b39aa45a319a0f561047d3d35999a46a1",
+          "originType": "gitTree",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/pirataone/upstream_info.md",
+          "upstreamGitBlobSha": "4637e06b39aa45a319a0f561047d3d35999a46a1"
+        }
+      ]
+    },
+    {
+      "id": "unifrakturcook",
+      "selector": "blackletter.heavy",
+      "family": "UnifrakturCook",
+      "license": "OFL-1.1",
+      "sourceDirectory": "ofl/unifrakturcook",
+      "origin": {
+        "type": "gitTree",
+        "repository": "https://github.com/google/fonts",
+        "commit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+        "sourceDirectory": "ofl/unifrakturcook",
+        "scope": "All direct regular files in pinned Google Fonts family directory; nested article assets excluded."
+      },
+      "status": "VENDORED_CANDIDATE",
+      "files": [
+        {
+          "kind": "metadata",
+          "filename": "DESCRIPTION.en_us.html",
+          "sourcePath": "ofl/unifrakturcook/DESCRIPTION.en_us.html",
+          "bytes": 2108,
+          "sha256": "87f1af2497ccc098ce9e366831033569831c8b9b6af6276ab8be5457f9095b9b",
+          "gitBlobSha": "d094b456b23625653cbb18871f2f540b234ccce5",
+          "originType": "gitTree",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/unifrakturcook/DESCRIPTION.en_us.html",
+          "upstreamGitBlobSha": "d094b456b23625653cbb18871f2f540b234ccce5"
+        },
+        {
+          "kind": "metadata",
+          "filename": "FONTLOG.txt",
+          "sourcePath": "ofl/unifrakturcook/FONTLOG.txt",
+          "bytes": 5786,
+          "sha256": "1621cacaf4aba0f1886a03ddb87e8f195bfa8f58a859211d019b3b69f8f8617e",
+          "gitBlobSha": "c40e2ca66e62078cdb4cfa0fd21cba7631107d9e",
+          "originType": "gitTree",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/unifrakturcook/FONTLOG.txt",
+          "upstreamGitBlobSha": "c40e2ca66e62078cdb4cfa0fd21cba7631107d9e"
+        },
+        {
+          "kind": "metadata",
+          "filename": "METADATA.pb",
+          "sourcePath": "ofl/unifrakturcook/METADATA.pb",
+          "bytes": 768,
+          "sha256": "ade869b802697401d588145bd13c4af8e3d03aaacac8bed126562c84c1b5cc01",
+          "gitBlobSha": "b27a45b6144166563ec1965f3b30aa2a6b215e8a",
+          "originType": "gitTree",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/unifrakturcook/METADATA.pb",
+          "upstreamGitBlobSha": "b27a45b6144166563ec1965f3b30aa2a6b215e8a"
+        },
+        {
+          "kind": "license",
+          "filename": "OFL.txt",
+          "sourcePath": "ofl/unifrakturcook/OFL.txt",
+          "bytes": 4413,
+          "sha256": "99d2f30e282d6174af8ff68597f58bb53c0dcb2b104a4c1b8d19da49021d00d3",
+          "gitBlobSha": "2c2ff5d3ca7bbf02cdbe68ee55e85303aea8820f",
+          "originType": "gitTree",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/unifrakturcook/OFL.txt",
+          "upstreamGitBlobSha": "2c2ff5d3ca7bbf02cdbe68ee55e85303aea8820f"
+        },
+        {
+          "kind": "font",
+          "filename": "UnifrakturCook-Bold.ttf",
+          "sourcePath": "ofl/unifrakturcook/UnifrakturCook-Bold.ttf",
+          "bytes": 42688,
+          "sha256": "ea002fa9c65f1a612af100e00d87ab65f16381f450020ec3d021f3dbf79a6dcd",
+          "gitBlobSha": "cf9a8f9d6f089a380e917fa7f557e6075b3f260c",
+          "originType": "gitTree",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/unifrakturcook/UnifrakturCook-Bold.ttf",
+          "upstreamGitBlobSha": "cf9a8f9d6f089a380e917fa7f557e6075b3f260c",
+          "font": {
+            "family": "UnifrakturCook",
+            "style": "Bold",
+            "postScriptName": "UnifrakturCook-Bold",
+            "versionName": "Version 2011-09-01 ",
+            "fontRevision": 2011.0,
+            "fsType": 0,
+            "weightClass": 700,
+            "italic": false,
+            "unitsPerEm": 2048,
+            "glyphCount": 271,
+            "cmapMappedScalars": 246,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "Łł",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "−÷≤≥",
+              "ascii_printable": "",
+              "latin1_letters": "",
+              "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̨̣̆̇̋"
+            },
+            "unicodeBlockMappedScalars": {
+              "Alphabetic Presentation Forms": 6,
+              "Basic Latin": 95,
+              "CJK Compatibility": 1,
+              "Combining Diacritical Marks": 9,
+              "Currency Symbols": 2,
+              "General Punctuation": 17,
+              "Latin Extended Additional": 1,
+              "Latin Extended-A": 8,
+              "Latin Extended-B": 1,
+              "Latin Extended-D": 1,
+              "Latin-1 Supplement": 95,
+              "Letterlike Symbols": 4,
+              "Private Use Area": 2,
+              "Spacing Modifier Letters": 4
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 95,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 95,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 8,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 1,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 9,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 0,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 17,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 2,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 0,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 2,
+            "features": {
+              "GSUB": [],
+              "GPOS": [
+                "kern"
+              ]
+            },
+            "tables": [
+              "DSIG",
+              "FFTM",
+              "GDEF",
+              "GPOS",
+              "GSUB",
+              "OS/2",
+              "cmap",
+              "cvt ",
+              "fpgm",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post",
+              "prep"
+            ],
+            "blackletterWitness": {
+              "probes": {
+                "german": {
+                  "gid0Count": 0,
+                  "glyphCount": 60,
+                  "advance": 47819,
+                  "glyphRunSHA256": "bf344c9ece5518f53da0242d3abda6e5ad12c3bde647ed524d6fdc79d269cd91",
+                  "inkBoundsFontUnits": [
+                    26,
+                    -398,
+                    47806,
+                    1562
+                  ],
+                  "inkGlyphCount": 52,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 2048,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": []
+                },
+                "long_s": {
+                  "gid0Count": 0,
+                  "glyphCount": 41,
+                  "advance": 35171,
+                  "glyphRunSHA256": "0ef0764095068e02bb1b599e6bbf9ab21779f9455681c8cb4db14b86480c9d0b",
+                  "inkBoundsFontUnits": [
+                    41,
+                    -479,
+                    35140,
+                    1605
+                  ],
+                  "inkGlyphCount": 33,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 2048,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": []
+                },
+                "ligatures": {
+                  "gid0Count": 0,
+                  "glyphCount": 36,
+                  "advance": 29531,
+                  "glyphRunSHA256": "33c2d4c8b1aef4247912e9de89dac6ca058b6db070d57019a2446fbe53763073",
+                  "inkBoundsFontUnits": [
+                    16,
+                    -395,
+                    29511,
+                    1564
+                  ],
+                  "inkGlyphCount": 32,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 2048,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": []
+                },
+                "case_digits": {
+                  "gid0Count": 0,
+                  "glyphCount": 33,
+                  "advance": 29208,
+                  "glyphRunSHA256": "319feada7da629e072361cd77a1568a0d0e4a9b07c4f7b6c8b55d62440390d2c",
+                  "inkBoundsFontUnits": [
+                    16,
+                    -349,
+                    29164,
+                    1562
+                  ],
+                  "inkGlyphCount": 25,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 2048,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": []
+                },
+                "combining": {
+                  "gid0Count": 0,
+                  "glyphCount": 9,
+                  "advance": 7018,
+                  "glyphRunSHA256": "ed671d38f89ec0d9e700c2e8856d9b129de4ac70c7a8215476413a63543d1f5d",
+                  "inkBoundsFontUnits": [
+                    27,
+                    -349,
+                    6983,
+                    1562
+                  ],
+                  "inkGlyphCount": 5,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 2048,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": []
+                },
+                "greek": {
+                  "gid0Count": 18,
+                  "glyphCount": 27,
+                  "advance": 43123,
+                  "glyphRunSHA256": "4b570d2e6bee3d6c4b6102d05ec4c17d3b51dfe6d24e2de38bb6a9005befe905",
+                  "inkBoundsFontUnits": [
+                    -125,
+                    -510,
+                    43105,
+                    2110
+                  ],
+                  "inkGlyphCount": 24,
+                  "leftOverhang": 125,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 2048,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": [
+                    "U+039A",
+                    "U+03B1",
+                    "U+03BB",
+                    "U+03B7",
+                    "U+03BC",
+                    "U+03AD",
+                    "U+03C1",
+                    "U+03BA",
+                    "U+03CC",
+                    "U+03C3",
+                    "U+03B5",
+                    "U+0391",
+                    "U+03B8",
+                    "U+03AE",
+                    "U+03BD"
+                  ]
+                }
+              },
+              "historicScalarMapping": {
+                "U+017F": "longs",
+                "U+0073": "s",
+                "U+00DF": "germandbls",
+                "U+1E9E": "uni1E9E",
+                "U+210C": null,
+                "U+1D504": null,
+                "U+1D51E": null
+              },
+              "featureToggles": [],
+              "axisProbes": [],
+              "scope": "Nominal cmap and exact-font OT shaping; does not prove historical correctness, semantics, native/export parity or absence of clipped ink."
+            }
+          }
+        },
+        {
+          "kind": "metadata",
+          "filename": "upstream_info.md",
+          "sourcePath": "ofl/unifrakturcook/upstream_info.md",
+          "bytes": 2000,
+          "sha256": "ae02bd16c63fd70e0b4810b11b44add93b5344f5614a85879231cf45b1c0516b",
+          "gitBlobSha": "9521734065b386b04b318501a027999535ed6ef5",
+          "originType": "gitTree",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/unifrakturcook/upstream_info.md",
+          "upstreamGitBlobSha": "9521734065b386b04b318501a027999535ed6ef5"
+        }
+      ]
+    },
+    {
+      "id": "germaniaone",
+      "selector": "blackletter.geometric",
+      "family": "Germania One",
+      "license": "OFL-1.1",
+      "sourceDirectory": "ofl/germaniaone",
+      "origin": {
+        "type": "gitTree",
+        "repository": "https://github.com/google/fonts",
+        "commit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+        "sourceDirectory": "ofl/germaniaone",
+        "scope": "All direct regular files in pinned Google Fonts family directory; nested article assets excluded."
+      },
+      "status": "VENDORED_CANDIDATE",
+      "files": [
+        {
+          "kind": "metadata",
+          "filename": "DESCRIPTION.en_us.html",
+          "sourcePath": "ofl/germaniaone/DESCRIPTION.en_us.html",
+          "bytes": 395,
+          "sha256": "380022d683291c3e6f9b33dfc72ef2e5ae87d34db36cc90ce6628823d0785dc9",
+          "gitBlobSha": "ef0e74bdac9811fe754857deb5fd1fd39d6aaa98",
+          "originType": "gitTree",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/germaniaone/DESCRIPTION.en_us.html",
+          "upstreamGitBlobSha": "ef0e74bdac9811fe754857deb5fd1fd39d6aaa98"
+        },
+        {
+          "kind": "metadata",
+          "filename": "FONTLOG.txt",
+          "sourcePath": "ofl/germaniaone/FONTLOG.txt",
+          "bytes": 1654,
+          "sha256": "eba502b8e32f3de25e6603e9987cd7ff874edb80aa3034fd146c500d72cb3ca0",
+          "gitBlobSha": "722481e9d230081783ff7e5b308a8b51809edffe",
+          "originType": "gitTree",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/germaniaone/FONTLOG.txt",
+          "upstreamGitBlobSha": "722481e9d230081783ff7e5b308a8b51809edffe"
+        },
+        {
+          "kind": "font",
+          "filename": "GermaniaOne-Regular.ttf",
+          "sourcePath": "ofl/germaniaone/GermaniaOne-Regular.ttf",
+          "bytes": 33240,
+          "sha256": "3ee3d56584bab8c9e3f59cc3360aa8a36e219dcf0a9f3c8928e3da5a19277e3f",
+          "gitBlobSha": "bd83f36e4de3b73028b0ab07b5129674fb4c5000",
+          "originType": "gitTree",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/germaniaone/GermaniaOne-Regular.ttf",
+          "upstreamGitBlobSha": "bd83f36e4de3b73028b0ab07b5129674fb4c5000",
+          "font": {
+            "family": "Germania One",
+            "style": "Regular",
+            "postScriptName": "GermaniaOne-Regular",
+            "versionName": "Version 1.001",
+            "fontRevision": 1.001007080078125,
+            "fsType": 0,
+            "weightClass": 400,
+            "italic": false,
+            "unitsPerEm": 1000,
+            "glyphCount": 282,
+            "cmapMappedScalars": 274,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "ẞŠŽ",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "…−≤≥",
+              "ascii_printable": "",
+              "latin1_letters": "",
+              "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̧̨̣̀́̂̃̄̆̈̊̋̌"
+            },
+            "unicodeBlockMappedScalars": {
+              "Alphabetic Presentation Forms": 6,
+              "Basic Latin": 95,
+              "Combining Diacritical Marks": 1,
+              "Currency Symbols": 1,
+              "General Punctuation": 12,
+              "Greek and Coptic": 1,
+              "Latin Extended-A": 44,
+              "Latin Extended-B": 3,
+              "Latin-1 Supplement": 96,
+              "Private Use Area": 9,
+              "Spacing Modifier Letters": 6
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 95,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 96,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 44,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 3,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 1,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 1,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 12,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 1,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 0,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 9,
+            "features": {
+              "GSUB": [],
+              "GPOS": [
+                "kern"
+              ]
+            },
+            "tables": [
+              "DSIG",
+              "FFTM",
+              "GDEF",
+              "GPOS",
+              "GSUB",
+              "OS/2",
+              "cmap",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post",
+              "prep"
+            ],
+            "blackletterWitness": {
+              "probes": {
+                "german": {
+                  "gid0Count": 0,
+                  "glyphCount": 60,
+                  "advance": 24400,
+                  "glyphRunSHA256": "1cd9ee111eac212f786211d19018ee19a9aa09836aeaeb659e4e534d97ed9d35",
+                  "inkBoundsFontUnits": [
+                    70,
+                    -250,
+                    24345,
+                    750
+                  ],
+                  "inkGlyphCount": 52,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": []
+                },
+                "long_s": {
+                  "gid0Count": 1,
+                  "glyphCount": 41,
+                  "advance": 16665,
+                  "glyphRunSHA256": "9a48833fe73ab8a4b906e789c66707c544f6e0f33d85a58c132d279fdce0d359",
+                  "inkBoundsFontUnits": [
+                    20,
+                    -13,
+                    16135,
+                    750
+                  ],
+                  "inkGlyphCount": 32,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": [
+                    "U+1E9E"
+                  ]
+                },
+                "ligatures": {
+                  "gid0Count": 0,
+                  "glyphCount": 36,
+                  "advance": 14554,
+                  "glyphRunSHA256": "d87cbb91e52fe40d6ac875792f1111229f7b531eade8ab9acb4821f2b4e9a14d",
+                  "inkBoundsFontUnits": [
+                    50,
+                    -250,
+                    14514,
+                    750
+                  ],
+                  "inkGlyphCount": 32,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": [
+                    "U+200C"
+                  ]
+                },
+                "case_digits": {
+                  "gid0Count": 0,
+                  "glyphCount": 33,
+                  "advance": 12480,
+                  "glyphRunSHA256": "f395d0808f97bb2f48cba108571ce25506e38640206da1afe898acd19e2bbbc1",
+                  "inkBoundsFontUnits": [
+                    50,
+                    -12,
+                    12443,
+                    750
+                  ],
+                  "inkGlyphCount": 25,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": []
+                },
+                "combining": {
+                  "gid0Count": 0,
+                  "glyphCount": 9,
+                  "advance": 3422,
+                  "glyphRunSHA256": "1e9cbaaa7ce7063909215a5cf562f116a9440325fbbf9c00ee505bf863e87034",
+                  "inkBoundsFontUnits": [
+                    50,
+                    -12,
+                    3357,
+                    880
+                  ],
+                  "inkGlyphCount": 5,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": [
+                    "U+0308",
+                    "U+0301",
+                    "U+0303"
+                  ]
+                },
+                "greek": {
+                  "gid0Count": 16,
+                  "glyphCount": 27,
+                  "advance": 8217,
+                  "glyphRunSHA256": "76915cb7aa4124a98637792b3ce57eafd67f25c28c9d2ce6a74608e00aa537ba",
+                  "inkBoundsFontUnits": [
+                    1015,
+                    -250,
+                    8162,
+                    712
+                  ],
+                  "inkGlyphCount": 8,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": [
+                    "U+039A",
+                    "U+03B1",
+                    "U+03BB",
+                    "U+03B7",
+                    "U+03AD",
+                    "U+03C1",
+                    "U+03BA",
+                    "U+03CC",
+                    "U+03C3",
+                    "U+03B5",
+                    "U+0391",
+                    "U+03B8",
+                    "U+03AE",
+                    "U+03BD"
+                  ]
+                }
+              },
+              "historicScalarMapping": {
+                "U+017F": "longs",
+                "U+0073": "s",
+                "U+00DF": "germandbls",
+                "U+1E9E": null,
+                "U+210C": null,
+                "U+1D504": null,
+                "U+1D51E": null
+              },
+              "featureToggles": [],
+              "axisProbes": [],
+              "scope": "Nominal cmap and exact-font OT shaping; does not prove historical correctness, semantics, native/export parity or absence of clipped ink."
+            }
+          }
+        },
+        {
+          "kind": "metadata",
+          "filename": "METADATA.pb",
+          "sourcePath": "ofl/germaniaone/METADATA.pb",
+          "bytes": 828,
+          "sha256": "f87f938c722e0ef40fc978984ff37abb6717151f3220c4fa29e673485378ac1b",
+          "gitBlobSha": "abd309f7b0d78aa7631d887bed65d13e4d190f1c",
+          "originType": "gitTree",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/germaniaone/METADATA.pb",
+          "upstreamGitBlobSha": "abd309f7b0d78aa7631d887bed65d13e4d190f1c"
+        },
+        {
+          "kind": "license",
+          "filename": "OFL.txt",
+          "sourcePath": "ofl/germaniaone/OFL.txt",
+          "bytes": 4439,
+          "sha256": "b7574cd4c76770e5e3915d16bd93f09663bd77cb041a4ec09d824c52b540529a",
+          "gitBlobSha": "1b7d360a5db16e87a0f061f68652db86a36b273a",
+          "originType": "gitTree",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/germaniaone/OFL.txt",
+          "upstreamGitBlobSha": "1b7d360a5db16e87a0f061f68652db86a36b273a"
+        },
+        {
+          "kind": "metadata",
+          "filename": "upstream_info.md",
+          "sourcePath": "ofl/germaniaone/upstream_info.md",
+          "bytes": 2338,
+          "sha256": "c97b8073fe879cf4879d4b4c3475617d9366f263c68c978fb1de362b8cf91b6d",
+          "gitBlobSha": "8a0e6c741f2603ce2485785108ba0f9bf33021fa",
+          "originType": "gitTree",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/germaniaone/upstream_info.md",
+          "upstreamGitBlobSha": "8a0e6c741f2603ce2485785108ba0f9bf33021fa"
+        }
+      ]
+    },
+    {
+      "id": "grenzegotisch",
+      "selector": "blackletter.hybrid",
+      "family": "Grenze Gotisch",
+      "license": "OFL-1.1",
+      "sourceDirectory": "ofl/grenzegotisch",
+      "origin": {
+        "type": "gitTree",
+        "repository": "https://github.com/google/fonts",
+        "commit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+        "sourceDirectory": "ofl/grenzegotisch",
+        "scope": "All direct regular files in pinned Google Fonts family directory; nested article assets excluded."
+      },
+      "status": "VENDORED_CANDIDATE",
+      "files": [
+        {
+          "kind": "metadata",
+          "filename": "DESCRIPTION.en_us.html",
+          "sourcePath": "ofl/grenzegotisch/DESCRIPTION.en_us.html",
+          "bytes": 295,
+          "sha256": "4602258c542194fe1db2458951e3ddcd5a78f8c7cb0c3ab76e019978e6ecaa99",
+          "gitBlobSha": "2f6d8dced6cfc26727d3ba0fa0aa18dea84b6dc9",
+          "originType": "gitTree",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/grenzegotisch/DESCRIPTION.en_us.html",
+          "upstreamGitBlobSha": "2f6d8dced6cfc26727d3ba0fa0aa18dea84b6dc9"
+        },
+        {
+          "kind": "font",
+          "filename": "GrenzeGotisch[wght].ttf",
+          "sourcePath": "ofl/grenzegotisch/GrenzeGotisch[wght].ttf",
+          "bytes": 193492,
+          "sha256": "701b299d8dc002a2b4bea2ff0f1272c0e4081a2835914354804565c410d0c637",
+          "gitBlobSha": "5d093c0a18ebe84b594dd0175e435693d1a48c43",
+          "originType": "gitTree",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/grenzegotisch/GrenzeGotisch%5Bwght%5D.ttf",
+          "upstreamGitBlobSha": "5d093c0a18ebe84b594dd0175e435693d1a48c43",
+          "font": {
+            "family": "Grenze Gotisch",
+            "style": "Regular",
+            "postScriptName": "GrenzeGotisch-Regular",
+            "versionName": "Version 1.002",
+            "fontRevision": 1.0019989013671875,
+            "fsType": 0,
+            "weightClass": 400,
+            "italic": false,
+            "unitsPerEm": 1000,
+            "glyphCount": 1111,
+            "cmapMappedScalars": 643,
+            "axes": [
+              {
+                "tag": "wght",
+                "minimum": 100.0,
+                "default": 400.0,
+                "maximum": 900.0
+              }
+            ],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "",
+              "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+              "punctuation": "",
+              "ascii_printable": "",
+              "latin1_letters": "",
+              "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": ""
+            },
+            "unicodeBlockMappedScalars": {
+              "Alphabetic Presentation Forms": 3,
+              "Arabic Presentation Forms-B": 1,
+              "Basic Latin": 106,
+              "Combining Diacritical Marks": 27,
+              "Currency Symbols": 16,
+              "General Punctuation": 22,
+              "Geometric Shapes": 1,
+              "Greek and Coptic": 4,
+              "IPA Extensions": 2,
+              "Latin Extended Additional": 102,
+              "Latin Extended-A": 128,
+              "Latin Extended-B": 79,
+              "Latin-1 Supplement": 96,
+              "Letterlike Symbols": 6,
+              "Mathematical Operators": 15,
+              "Miscellaneous Mathematical Symbols-A": 2,
+              "Private Use Area": 2,
+              "Spacing Modifier Letters": 12,
+              "Superscripts and Subscripts": 19
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 95,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 96,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 128,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 79,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 27,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 4,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 22,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 16,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 15,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 2,
+            "features": {
+              "GSUB": [
+                "aalt",
+                "case",
+                "ccmp",
+                "dlig",
+                "dnom",
+                "frac",
+                "liga",
+                "lnum",
+                "locl",
+                "numr",
+                "onum",
+                "ordn",
+                "pnum",
+                "salt",
+                "sinf",
+                "ss01",
+                "subs",
+                "sups",
+                "tnum",
+                "zero"
+              ],
+              "GPOS": [
+                "kern",
+                "mark"
+              ]
+            },
+            "tables": [
+              "DSIG",
+              "GDEF",
+              "GPOS",
+              "GSUB",
+              "HVAR",
+              "OS/2",
+              "STAT",
+              "cmap",
+              "fvar",
+              "gasp",
+              "glyf",
+              "gvar",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post",
+              "prep"
+            ],
+            "blackletterWitness": {
+              "probes": {
+                "german": {
+                  "gid0Count": 0,
+                  "glyphCount": 60,
+                  "advance": 21852,
+                  "glyphRunSHA256": "8aaf44bafcf2df38b128782ba168c25beb33b1a6a253a745902e630aec99efa9",
+                  "inkBoundsFontUnits": [
+                    30,
+                    -189,
+                    21816,
+                    653
+                  ],
+                  "inkGlyphCount": 52,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": []
+                },
+                "long_s": {
+                  "gid0Count": 0,
+                  "glyphCount": 41,
+                  "advance": 15160,
+                  "glyphRunSHA256": "7390cf8939c57f5c78d008361ab937d669a74da64b1a5eb62fa98cb00dbd9942",
+                  "inkBoundsFontUnits": [
+                    46,
+                    -151,
+                    15154,
+                    646
+                  ],
+                  "inkGlyphCount": 33,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": []
+                },
+                "ligatures": {
+                  "gid0Count": 0,
+                  "glyphCount": 34,
+                  "advance": 13356,
+                  "glyphRunSHA256": "4d52b01bc439e428e4aa6181eed8df2e18677aec2200177d3ecd96669aa8a14b",
+                  "inkBoundsFontUnits": [
+                    48,
+                    -181,
+                    13321,
+                    653
+                  ],
+                  "inkGlyphCount": 30,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": [
+                    "U+200C"
+                  ]
+                },
+                "case_digits": {
+                  "gid0Count": 0,
+                  "glyphCount": 33,
+                  "advance": 11744,
+                  "glyphRunSHA256": "48955902806013eaf30d190e91c1ab0d901339cacab0739be26d15a8b3cf9b27",
+                  "inkBoundsFontUnits": [
+                    48,
+                    -99,
+                    11699,
+                    653
+                  ],
+                  "inkGlyphCount": 25,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": []
+                },
+                "combining": {
+                  "gid0Count": 0,
+                  "glyphCount": 9,
+                  "advance": 2989,
+                  "glyphRunSHA256": "1eadc282472c272d9cdd4e269c9e74870339b167bbdea0fc07e2e255a739962c",
+                  "inkBoundsFontUnits": [
+                    48,
+                    -9,
+                    2955,
+                    775
+                  ],
+                  "inkGlyphCount": 5,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": []
+                },
+                "greek": {
+                  "gid0Count": 16,
+                  "glyphCount": 27,
+                  "advance": 12217,
+                  "glyphRunSHA256": "f044474d766d7f5b6b39b00421055c5f3200919ddb4fdfd96b4550f2f47bd204",
+                  "inkBoundsFontUnits": [
+                    57,
+                    -240,
+                    12148,
+                    624
+                  ],
+                  "inkGlyphCount": 24,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "nominalMissingScalars": [
+                    "U+039A",
+                    "U+03B1",
+                    "U+03BB",
+                    "U+03B7",
+                    "U+03AD",
+                    "U+03C1",
+                    "U+03BA",
+                    "U+03CC",
+                    "U+03C3",
+                    "U+03B5",
+                    "U+0391",
+                    "U+03B8",
+                    "U+03AE",
+                    "U+03BD"
+                  ]
+                }
+              },
+              "historicScalarMapping": {
+                "U+017F": "longs",
+                "U+0073": "s",
+                "U+00DF": "germandbls",
+                "U+1E9E": "uni1E9E",
+                "U+210C": null,
+                "U+1D504": null,
+                "U+1D51E": null
+              },
+              "featureToggles": [
+                {
+                  "sample": "long_s",
+                  "tag": "dlig",
+                  "on": {
+                    "gid0Count": 0,
+                    "glyphCount": 41,
+                    "advance": 15160,
+                    "glyphRunSHA256": "7390cf8939c57f5c78d008361ab937d669a74da64b1a5eb62fa98cb00dbd9942",
+                    "inkBoundsFontUnits": [
+                      46,
+                      -151,
+                      15154,
+                      646
+                    ],
+                    "inkGlyphCount": 33,
+                    "leftOverhang": 0,
+                    "rightOverhang": 0,
+                    "aboveHheaAscent": 0,
+                    "belowHheaDescent": 0,
+                    "unitsPerEm": 1000,
+                    "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                    "nominalMissingScalars": []
+                  },
+                  "off": {
+                    "gid0Count": 0,
+                    "glyphCount": 41,
+                    "advance": 15160,
+                    "glyphRunSHA256": "7390cf8939c57f5c78d008361ab937d669a74da64b1a5eb62fa98cb00dbd9942",
+                    "inkBoundsFontUnits": [
+                      46,
+                      -151,
+                      15154,
+                      646
+                    ],
+                    "inkGlyphCount": 33,
+                    "leftOverhang": 0,
+                    "rightOverhang": 0,
+                    "aboveHheaAscent": 0,
+                    "belowHheaDescent": 0,
+                    "unitsPerEm": 1000,
+                    "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                    "nominalMissingScalars": []
+                  },
+                  "changesRun": false
+                },
+                {
+                  "sample": "ligatures",
+                  "tag": "dlig",
+                  "on": {
+                    "gid0Count": 0,
+                    "glyphCount": 34,
+                    "advance": 13356,
+                    "glyphRunSHA256": "4d52b01bc439e428e4aa6181eed8df2e18677aec2200177d3ecd96669aa8a14b",
+                    "inkBoundsFontUnits": [
+                      48,
+                      -181,
+                      13321,
+                      653
+                    ],
+                    "inkGlyphCount": 30,
+                    "leftOverhang": 0,
+                    "rightOverhang": 0,
+                    "aboveHheaAscent": 0,
+                    "belowHheaDescent": 0,
+                    "unitsPerEm": 1000,
+                    "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                    "nominalMissingScalars": [
+                      "U+200C"
+                    ]
+                  },
+                  "off": {
+                    "gid0Count": 0,
+                    "glyphCount": 34,
+                    "advance": 13356,
+                    "glyphRunSHA256": "4d52b01bc439e428e4aa6181eed8df2e18677aec2200177d3ecd96669aa8a14b",
+                    "inkBoundsFontUnits": [
+                      48,
+                      -181,
+                      13321,
+                      653
+                    ],
+                    "inkGlyphCount": 30,
+                    "leftOverhang": 0,
+                    "rightOverhang": 0,
+                    "aboveHheaAscent": 0,
+                    "belowHheaDescent": 0,
+                    "unitsPerEm": 1000,
+                    "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                    "nominalMissingScalars": [
+                      "U+200C"
+                    ]
+                  },
+                  "changesRun": false
+                },
+                {
+                  "sample": "long_s",
+                  "tag": "liga",
+                  "on": {
+                    "gid0Count": 0,
+                    "glyphCount": 41,
+                    "advance": 15160,
+                    "glyphRunSHA256": "7390cf8939c57f5c78d008361ab937d669a74da64b1a5eb62fa98cb00dbd9942",
+                    "inkBoundsFontUnits": [
+                      46,
+                      -151,
+                      15154,
+                      646
+                    ],
+                    "inkGlyphCount": 33,
+                    "leftOverhang": 0,
+                    "rightOverhang": 0,
+                    "aboveHheaAscent": 0,
+                    "belowHheaDescent": 0,
+                    "unitsPerEm": 1000,
+                    "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                    "nominalMissingScalars": []
+                  },
+                  "off": {
+                    "gid0Count": 0,
+                    "glyphCount": 41,
+                    "advance": 15160,
+                    "glyphRunSHA256": "7390cf8939c57f5c78d008361ab937d669a74da64b1a5eb62fa98cb00dbd9942",
+                    "inkBoundsFontUnits": [
+                      46,
+                      -151,
+                      15154,
+                      646
+                    ],
+                    "inkGlyphCount": 33,
+                    "leftOverhang": 0,
+                    "rightOverhang": 0,
+                    "aboveHheaAscent": 0,
+                    "belowHheaDescent": 0,
+                    "unitsPerEm": 1000,
+                    "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                    "nominalMissingScalars": []
+                  },
+                  "changesRun": false
+                },
+                {
+                  "sample": "ligatures",
+                  "tag": "liga",
+                  "on": {
+                    "gid0Count": 0,
+                    "glyphCount": 34,
+                    "advance": 13356,
+                    "glyphRunSHA256": "4d52b01bc439e428e4aa6181eed8df2e18677aec2200177d3ecd96669aa8a14b",
+                    "inkBoundsFontUnits": [
+                      48,
+                      -181,
+                      13321,
+                      653
+                    ],
+                    "inkGlyphCount": 30,
+                    "leftOverhang": 0,
+                    "rightOverhang": 0,
+                    "aboveHheaAscent": 0,
+                    "belowHheaDescent": 0,
+                    "unitsPerEm": 1000,
+                    "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                    "nominalMissingScalars": [
+                      "U+200C"
+                    ]
+                  },
+                  "off": {
+                    "gid0Count": 0,
+                    "glyphCount": 36,
+                    "advance": 13365,
+                    "glyphRunSHA256": "e7099d3f3da0b7688ed78db099685641cefbfaef3056646f4291f1c64bcf1ce1",
+                    "inkBoundsFontUnits": [
+                      48,
+                      -181,
+                      13330,
+                      653
+                    ],
+                    "inkGlyphCount": 32,
+                    "leftOverhang": 0,
+                    "rightOverhang": 0,
+                    "aboveHheaAscent": 0,
+                    "belowHheaDescent": 0,
+                    "unitsPerEm": 1000,
+                    "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                    "nominalMissingScalars": [
+                      "U+200C"
+                    ]
+                  },
+                  "changesRun": true
+                },
+                {
+                  "sample": "long_s",
+                  "tag": "locl",
+                  "on": {
+                    "gid0Count": 0,
+                    "glyphCount": 41,
+                    "advance": 15160,
+                    "glyphRunSHA256": "7390cf8939c57f5c78d008361ab937d669a74da64b1a5eb62fa98cb00dbd9942",
+                    "inkBoundsFontUnits": [
+                      46,
+                      -151,
+                      15154,
+                      646
+                    ],
+                    "inkGlyphCount": 33,
+                    "leftOverhang": 0,
+                    "rightOverhang": 0,
+                    "aboveHheaAscent": 0,
+                    "belowHheaDescent": 0,
+                    "unitsPerEm": 1000,
+                    "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                    "nominalMissingScalars": []
+                  },
+                  "off": {
+                    "gid0Count": 0,
+                    "glyphCount": 41,
+                    "advance": 15160,
+                    "glyphRunSHA256": "7390cf8939c57f5c78d008361ab937d669a74da64b1a5eb62fa98cb00dbd9942",
+                    "inkBoundsFontUnits": [
+                      46,
+                      -151,
+                      15154,
+                      646
+                    ],
+                    "inkGlyphCount": 33,
+                    "leftOverhang": 0,
+                    "rightOverhang": 0,
+                    "aboveHheaAscent": 0,
+                    "belowHheaDescent": 0,
+                    "unitsPerEm": 1000,
+                    "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                    "nominalMissingScalars": []
+                  },
+                  "changesRun": false
+                },
+                {
+                  "sample": "ligatures",
+                  "tag": "locl",
+                  "on": {
+                    "gid0Count": 0,
+                    "glyphCount": 34,
+                    "advance": 13356,
+                    "glyphRunSHA256": "4d52b01bc439e428e4aa6181eed8df2e18677aec2200177d3ecd96669aa8a14b",
+                    "inkBoundsFontUnits": [
+                      48,
+                      -181,
+                      13321,
+                      653
+                    ],
+                    "inkGlyphCount": 30,
+                    "leftOverhang": 0,
+                    "rightOverhang": 0,
+                    "aboveHheaAscent": 0,
+                    "belowHheaDescent": 0,
+                    "unitsPerEm": 1000,
+                    "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                    "nominalMissingScalars": [
+                      "U+200C"
+                    ]
+                  },
+                  "off": {
+                    "gid0Count": 0,
+                    "glyphCount": 34,
+                    "advance": 13356,
+                    "glyphRunSHA256": "4d52b01bc439e428e4aa6181eed8df2e18677aec2200177d3ecd96669aa8a14b",
+                    "inkBoundsFontUnits": [
+                      48,
+                      -181,
+                      13321,
+                      653
+                    ],
+                    "inkGlyphCount": 30,
+                    "leftOverhang": 0,
+                    "rightOverhang": 0,
+                    "aboveHheaAscent": 0,
+                    "belowHheaDescent": 0,
+                    "unitsPerEm": 1000,
+                    "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                    "nominalMissingScalars": [
+                      "U+200C"
+                    ]
+                  },
+                  "changesRun": false
+                },
+                {
+                  "sample": "long_s",
+                  "tag": "ss01",
+                  "on": {
+                    "gid0Count": 0,
+                    "glyphCount": 41,
+                    "advance": 15073,
+                    "glyphRunSHA256": "df9ab824dc20547ce3b538b55d5cbc7ad4cbf334362e8052e08fdd878676d3d9",
+                    "inkBoundsFontUnits": [
+                      44,
+                      -151,
+                      15067,
+                      646
+                    ],
+                    "inkGlyphCount": 33,
+                    "leftOverhang": 0,
+                    "rightOverhang": 0,
+                    "aboveHheaAscent": 0,
+                    "belowHheaDescent": 0,
+                    "unitsPerEm": 1000,
+                    "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                    "nominalMissingScalars": []
+                  },
+                  "off": {
+                    "gid0Count": 0,
+                    "glyphCount": 41,
+                    "advance": 15160,
+                    "glyphRunSHA256": "7390cf8939c57f5c78d008361ab937d669a74da64b1a5eb62fa98cb00dbd9942",
+                    "inkBoundsFontUnits": [
+                      46,
+                      -151,
+                      15154,
+                      646
+                    ],
+                    "inkGlyphCount": 33,
+                    "leftOverhang": 0,
+                    "rightOverhang": 0,
+                    "aboveHheaAscent": 0,
+                    "belowHheaDescent": 0,
+                    "unitsPerEm": 1000,
+                    "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                    "nominalMissingScalars": []
+                  },
+                  "changesRun": true
+                },
+                {
+                  "sample": "ligatures",
+                  "tag": "ss01",
+                  "on": {
+                    "gid0Count": 0,
+                    "glyphCount": 34,
+                    "advance": 13418,
+                    "glyphRunSHA256": "f01bfae3b743292809f53f8c73db459820f458999829932a9f900ae545c3d1f5",
+                    "inkBoundsFontUnits": [
+                      6,
+                      -181,
+                      13383,
+                      653
+                    ],
+                    "inkGlyphCount": 30,
+                    "leftOverhang": 0,
+                    "rightOverhang": 0,
+                    "aboveHheaAscent": 0,
+                    "belowHheaDescent": 0,
+                    "unitsPerEm": 1000,
+                    "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                    "nominalMissingScalars": [
+                      "U+200C"
+                    ]
+                  },
+                  "off": {
+                    "gid0Count": 0,
+                    "glyphCount": 34,
+                    "advance": 13356,
+                    "glyphRunSHA256": "4d52b01bc439e428e4aa6181eed8df2e18677aec2200177d3ecd96669aa8a14b",
+                    "inkBoundsFontUnits": [
+                      48,
+                      -181,
+                      13321,
+                      653
+                    ],
+                    "inkGlyphCount": 30,
+                    "leftOverhang": 0,
+                    "rightOverhang": 0,
+                    "aboveHheaAscent": 0,
+                    "belowHheaDescent": 0,
+                    "unitsPerEm": 1000,
+                    "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                    "nominalMissingScalars": [
+                      "U+200C"
+                    ]
+                  },
+                  "changesRun": true
+                }
+              ],
+              "axisProbes": [
+                {
+                  "axis": "wght",
+                  "coordinate": 100.0,
+                  "german": {
+                    "gid0Count": 0,
+                    "glyphCount": 60,
+                    "advance": 20641,
+                    "glyphRunSHA256": "71418dfb65787143a08b6d04d76960f125c0865ce1e7a9a650ae68105c5f089b",
+                    "inkBoundsFontUnits": [
+                      37,
+                      -179,
+                      20594,
+                      637
+                    ],
+                    "inkGlyphCount": 52,
+                    "leftOverhang": 0,
+                    "rightOverhang": 0,
+                    "aboveHheaAscent": 0,
+                    "belowHheaDescent": 0,
+                    "unitsPerEm": 1000,
+                    "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                    "nominalMissingScalars": []
+                  }
+                },
+                {
+                  "axis": "wght",
+                  "coordinate": 400.0,
+                  "german": {
+                    "gid0Count": 0,
+                    "glyphCount": 60,
+                    "advance": 21852,
+                    "glyphRunSHA256": "8aaf44bafcf2df38b128782ba168c25beb33b1a6a253a745902e630aec99efa9",
+                    "inkBoundsFontUnits": [
+                      30,
+                      -189,
+                      21816,
+                      653
+                    ],
+                    "inkGlyphCount": 52,
+                    "leftOverhang": 0,
+                    "rightOverhang": 0,
+                    "aboveHheaAscent": 0,
+                    "belowHheaDescent": 0,
+                    "unitsPerEm": 1000,
+                    "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                    "nominalMissingScalars": []
+                  }
+                },
+                {
+                  "axis": "wght",
+                  "coordinate": 900.0,
+                  "german": {
+                    "gid0Count": 0,
+                    "glyphCount": 60,
+                    "advance": 24407,
+                    "glyphRunSHA256": "2e899f2a911c6bd877f2bf006461581ca4e8f5868d79576373103e68fabd1da8",
+                    "inkBoundsFontUnits": [
+                      25,
+                      -197,
+                      24377,
+                      718
+                    ],
+                    "inkGlyphCount": 52,
+                    "leftOverhang": 0,
+                    "rightOverhang": 0,
+                    "aboveHheaAscent": 0,
+                    "belowHheaDescent": 0,
+                    "unitsPerEm": 1000,
+                    "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                    "nominalMissingScalars": []
+                  }
+                }
+              ],
+              "scope": "Nominal cmap and exact-font OT shaping; does not prove historical correctness, semantics, native/export parity or absence of clipped ink."
+            }
+          }
+        },
+        {
+          "kind": "metadata",
+          "filename": "METADATA.pb",
+          "sourcePath": "ofl/grenzegotisch/METADATA.pb",
+          "bytes": 757,
+          "sha256": "fd6c689c4bb9e5f3680ddb66d594ced26c29b4a93fdd62bd8b8212ef76b8411b",
+          "gitBlobSha": "70af86c46aafa3b338238ac7c5a33006b4c70f03",
+          "originType": "gitTree",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/grenzegotisch/METADATA.pb",
+          "upstreamGitBlobSha": "70af86c46aafa3b338238ac7c5a33006b4c70f03"
+        },
+        {
+          "kind": "license",
+          "filename": "OFL.txt",
+          "sourcePath": "ofl/grenzegotisch/OFL.txt",
+          "bytes": 4402,
+          "sha256": "bca29af2c3c9e142d11f523f414902ab8fb9ab8ffa3c34c63b6b72aa4e7d6acc",
+          "gitBlobSha": "03e84a8b44d4ec69dfe1a3e66481623c898c5a81",
+          "originType": "gitTree",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/grenzegotisch/OFL.txt",
+          "upstreamGitBlobSha": "03e84a8b44d4ec69dfe1a3e66481623c898c5a81"
+        },
+        {
+          "kind": "metadata",
+          "filename": "upstream_info.md",
+          "sourcePath": "ofl/grenzegotisch/upstream_info.md",
+          "bytes": 5146,
+          "sha256": "2f94845cd72e15fd5f5ba52edb9d9b63b45511c789656fb0dc52a3614e70b335",
+          "gitBlobSha": "5105582730a6b7522a4e92c9f15e35a8ac6930b8",
+          "originType": "gitTree",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/grenzegotisch/upstream_info.md",
+          "upstreamGitBlobSha": "5105582730a6b7522a4e92c9f15e35a8ac6930b8"
+        }
+      ]
+    }
+  ]
+}

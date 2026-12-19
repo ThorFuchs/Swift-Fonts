@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 2,
+  "status": "VERIFIED_SOURCE_BYTES",
+  "sources": [
+    {
+      "type": "gitTree",
+      "repository": "https://github.com/google/fonts",
+      "commit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+    }
+  ],
+  "counts": {
+    "families": 5,
+    "files": 28,
+    "fontFiles": 5,
+    "bytes": 466022,
+    "fontBytes": 414244
+  },
+  "files": [
+    {
+      "path": "Vendor/Fonts/blackletter/germaniaone/DESCRIPTION.en_us.html",
+      "sha": "ef0e74bdac9811fe754857deb5fd1fd39d6aaa98",
+      "sha256": "380022d683291c3e6f9b33dfc72ef2e5ae87d34db36cc90ce6628823d0785dc9",
+      "bytes": 395,
+      "family": "germaniaone",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "ef0e74bdac9811fe754857deb5fd1fd39d6aaa98"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/germaniaone/FONTLOG.txt",
+      "sha": "722481e9d230081783ff7e5b308a8b51809edffe",
+      "sha256": "eba502b8e32f3de25e6603e9987cd7ff874edb80aa3034fd146c500d72cb3ca0",
+      "bytes": 1654,
+      "family": "germaniaone",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "722481e9d230081783ff7e5b308a8b51809edffe"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/germaniaone/GermaniaOne-Regular.ttf",
+      "sha": "bd83f36e4de3b73028b0ab07b5129674fb4c5000",
+      "sha256": "3ee3d56584bab8c9e3f59cc3360aa8a36e219dcf0a9f3c8928e3da5a19277e3f",
+      "bytes": 33240,
+      "family": "germaniaone",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "bd83f36e4de3b73028b0ab07b5129674fb4c5000"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/germaniaone/METADATA.pb",
+      "sha": "abd309f7b0d78aa7631d887bed65d13e4d190f1c",
+      "sha256": "f87f938c722e0ef40fc978984ff37abb6717151f3220c4fa29e673485378ac1b",
+      "bytes": 828,
+      "family": "germaniaone",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "abd309f7b0d78aa7631d887bed65d13e4d190f1c"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/germaniaone/OFL.txt",
+      "sha": "1b7d360a5db16e87a0f061f68652db86a36b273a",
+      "sha256": "b7574cd4c76770e5e3915d16bd93f09663bd77cb041a4ec09d824c52b540529a",
+      "bytes": 4439,
+      "family": "germaniaone",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "1b7d360a5db16e87a0f061f68652db86a36b273a"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/germaniaone/upstream_info.md",
+      "sha": "8a0e6c741f2603ce2485785108ba0f9bf33021fa",
+      "sha256": "c97b8073fe879cf4879d4b4c3475617d9366f263c68c978fb1de362b8cf91b6d",
+      "bytes": 2338,
+      "family": "germaniaone",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "8a0e6c741f2603ce2485785108ba0f9bf33021fa"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/grenzegotisch/DESCRIPTION.en_us.html",
+      "sha": "2f6d8dced6cfc26727d3ba0fa0aa18dea84b6dc9",
+      "sha256": "4602258c542194fe1db2458951e3ddcd5a78f8c7cb0c3ab76e019978e6ecaa99",
+      "bytes": 295,
+      "family": "grenzegotisch",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "2f6d8dced6cfc26727d3ba0fa0aa18dea84b6dc9"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/grenzegotisch/GrenzeGotisch[wght].ttf",
+      "sha": "5d093c0a18ebe84b594dd0175e435693d1a48c43",
+      "sha256": "701b299d8dc002a2b4bea2ff0f1272c0e4081a2835914354804565c410d0c637",
+      "bytes": 193492,
+      "family": "grenzegotisch",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "5d093c0a18ebe84b594dd0175e435693d1a48c43"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/grenzegotisch/METADATA.pb",
+      "sha": "70af86c46aafa3b338238ac7c5a33006b4c70f03",
+      "sha256": "fd6c689c4bb9e5f3680ddb66d594ced26c29b4a93fdd62bd8b8212ef76b8411b",
+      "bytes": 757,
+      "family": "grenzegotisch",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "70af86c46aafa3b338238ac7c5a33006b4c70f03"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/grenzegotisch/OFL.txt",
+      "sha": "03e84a8b44d4ec69dfe1a3e66481623c898c5a81",
+      "sha256": "bca29af2c3c9e142d11f523f414902ab8fb9ab8ffa3c34c63b6b72aa4e7d6acc",
+      "bytes": 4402,
+      "family": "grenzegotisch",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "03e84a8b44d4ec69dfe1a3e66481623c898c5a81"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/grenzegotisch/upstream_info.md",
+      "sha": "5105582730a6b7522a4e92c9f15e35a8ac6930b8",
+      "sha256": "2f94845cd72e15fd5f5ba52edb9d9b63b45511c789656fb0dc52a3614e70b335",
+      "bytes": 5146,
+      "family": "grenzegotisch",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "5105582730a6b7522a4e92c9f15e35a8ac6930b8"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/pirataone/DESCRIPTION.en_us.html",
+      "sha": "66851d185fa13d222b0cc0d818e69d713171dae4",
+      "sha256": "1f5145aaed2ded2ad8e234340f182c157d76b637c53e2e9e864c0a0da27c5ed2",
+      "bytes": 419,
+      "family": "pirataone",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "66851d185fa13d222b0cc0d818e69d713171dae4"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/pirataone/FONTLOG.txt",
+      "sha": "f30aa23b38fb05fc6fa68fa41fc6b3b48536db04",
+      "sha256": "72234287f66d780d8b580f35bf5fd5bd61b7ead497e2dad19e5b1be467727ef5",
+      "bytes": 1451,
+      "family": "pirataone",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "f30aa23b38fb05fc6fa68fa41fc6b3b48536db04"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/pirataone/METADATA.pb",
+      "sha": "541e112258613c616ebd743a10b517eaa6179eff",
+      "sha256": "215590938e7a4835384dc9da315b63909473554bcae4c1fab414b2599534c1e6",
+      "bytes": 666,
+      "family": "pirataone",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "541e112258613c616ebd743a10b517eaa6179eff"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/pirataone/OFL.txt",
+      "sha": "95567022273df256dff774d71cfec7ff7db639ca",
+      "sha256": "e8ad3f3de5baeff6bac6e711d8c406e0a6b8a61d2944741532d8965d893a2681",
+      "bytes": 4427,
+      "family": "pirataone",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "95567022273df256dff774d71cfec7ff7db639ca"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/pirataone/PirataOne-Regular.ttf",
+      "sha": "fadd34f3634d524a4f1ec6295c3ca273ed1db7d5",
+      "sha256": "5347a2e155589ecf667d4b766613c8ee003edde9f83717fd24c09599a4b1ecc0",
+      "bytes": 56316,
+      "family": "pirataone",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "fadd34f3634d524a4f1ec6295c3ca273ed1db7d5"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/pirataone/upstream_info.md",
+      "sha": "4637e06b39aa45a319a0f561047d3d35999a46a1",
+      "sha256": "4c2b07ba2ad444be577b8311325d416449c1b9ef5e2829e113180798b575cd12",
+      "bytes": 1513,
+      "family": "pirataone",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "4637e06b39aa45a319a0f561047d3d35999a46a1"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/unifrakturcook/DESCRIPTION.en_us.html",
+      "sha": "d094b456b23625653cbb18871f2f540b234ccce5",
+      "sha256": "87f1af2497ccc098ce9e366831033569831c8b9b6af6276ab8be5457f9095b9b",
+      "bytes": 2108,
+      "family": "unifrakturcook",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "d094b456b23625653cbb18871f2f540b234ccce5"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/unifrakturcook/FONTLOG.txt",
+      "sha": "c40e2ca66e62078cdb4cfa0fd21cba7631107d9e",
+      "sha256": "1621cacaf4aba0f1886a03ddb87e8f195bfa8f58a859211d019b3b69f8f8617e",
+      "bytes": 5786,
+      "family": "unifrakturcook",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "c40e2ca66e62078cdb4cfa0fd21cba7631107d9e"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/unifrakturcook/METADATA.pb",
+      "sha": "b27a45b6144166563ec1965f3b30aa2a6b215e8a",
+      "sha256": "ade869b802697401d588145bd13c4af8e3d03aaacac8bed126562c84c1b5cc01",
+      "bytes": 768,
+      "family": "unifrakturcook",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "b27a45b6144166563ec1965f3b30aa2a6b215e8a"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/unifrakturcook/OFL.txt",
+      "sha": "2c2ff5d3ca7bbf02cdbe68ee55e85303aea8820f",
+      "sha256": "99d2f30e282d6174af8ff68597f58bb53c0dcb2b104a4c1b8d19da49021d00d3",
+      "bytes": 4413,
+      "family": "unifrakturcook",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "2c2ff5d3ca7bbf02cdbe68ee55e85303aea8820f"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/unifrakturcook/UnifrakturCook-Bold.ttf",
+      "sha": "cf9a8f9d6f089a380e917fa7f557e6075b3f260c",
+      "sha256": "ea002fa9c65f1a612af100e00d87ab65f16381f450020ec3d021f3dbf79a6dcd",
+      "bytes": 42688,
+      "family": "unifrakturcook",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "cf9a8f9d6f089a380e917fa7f557e6075b3f260c"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/unifrakturcook/upstream_info.md",
+      "sha": "9521734065b386b04b318501a027999535ed6ef5",
+      "sha256": "ae02bd16c63fd70e0b4810b11b44add93b5344f5614a85879231cf45b1c0516b",
+      "bytes": 2000,
+      "family": "unifrakturcook",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "9521734065b386b04b318501a027999535ed6ef5"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/unifrakturmaguntia/DESCRIPTION.en_us.html",
+      "sha": "248a6b345e4f292606c97caf3a760e4b3e71d307",
+      "sha256": "84c348fab460b76adcfc7d0a22e6fbcc2f9e68ecf6f8e8d6a995cf23800acd4c",
+      "bytes": 1458,
+      "family": "unifrakturmaguntia",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "248a6b345e4f292606c97caf3a760e4b3e71d307"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/unifrakturmaguntia/METADATA.pb",
+      "sha": "930fd3648e8d831fab71dfab3fd5515da8733415",
+      "sha256": "555063583c63e67f4c85448953c432f79317bd3a841bee2835ab6f8ca3931a16",
+      "bytes": 787,
+      "family": "unifrakturmaguntia",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "930fd3648e8d831fab71dfab3fd5515da8733415"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/unifrakturmaguntia/OFL.txt",
+      "sha": "2794d29c2d604ba1b2fc485f1819b5400d51d8d2",
+      "sha256": "96199bf9ff12dd471a66911dee95440737b437e7f5a6fd30e9e950c16d66e8df",
+      "bytes": 4511,
+      "family": "unifrakturmaguntia",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "2794d29c2d604ba1b2fc485f1819b5400d51d8d2"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/unifrakturmaguntia/UnifrakturMaguntia-Book.ttf",
+      "sha": "6429ce25445be1568534f5bd7f2b42f42fb6ff17",
+      "sha256": "d64afc0547059dd2e4a78da48bda0aba0a9901be58c7f8c201a8b2b6b4492cc8",
+      "bytes": 88508,
+      "family": "unifrakturmaguntia",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "6429ce25445be1568534f5bd7f2b42f42fb6ff17"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/unifrakturmaguntia/upstream_info.md",
+      "sha": "1c2ba4c754297a05f074d62fabebd4acfc06b617",
+      "sha256": "27ff2b4d48c60a430b2b1ca3726dd3f14b56bbb2ac7cedafd609ddf6d65d20b4",
+      "bytes": 1217,
+      "family": "unifrakturmaguntia",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "1c2ba4c754297a05f074d62fabebd4acfc06b617"
+    }
+  ]
+}

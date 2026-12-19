@@ -31,7 +31,17 @@ A test checks that every file the manifest names exists.
 
 ## Status
 
-First ornament vendor candidate; other font families remain to be admitted.
+Ornament vendor candidate (R0), plus the two UI families that the widget engine in
+Swift-Composition-Graphics draws with. Other families remain to be admitted.
+
+## UI families
+
+| id | Family | Upstream | Files | Licence |
+| --- | --- | --- | --- | --- |
+| `source-sans-3` | Source Sans 3 | Adobe, release `3.052R` (npm `source-sans@3.52.0`, sha256 `49cf78dd…fdfa88`) | `SourceSans3/`: Regular, It, Medium, Semibold, SemiboldIt, Bold, BoldIt (OTF, unmodified) | OFL-1.1, `SourceSans3/LICENSE.md` |
+| `cascadia-mono` | Cascadia Mono | Microsoft, release `v2407.24` (`CascadiaCode-2407.24.zip`, sha256 `e67a68ee…c8474`) | `CascadiaMono/CascadiaMono-Regular.otf` (from `otf/static/`, unmodified) | OFL-1.1, `CascadiaMono/LICENSE` |
+
+The ids match the font candidates in Swift-Graphics-Design's `fonts.json` (`sans`, `mono.cascadia`).
 
 ## Ornament assets (R0 candidate)
 

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "15d27ccc569bb18cfa3be6450ecacc14c1fdacab",
+  "sourceCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
   "status": "PASS_SIZE_SHA256_GIT_BLOB",
   "counts": {
     "families": 11,
@@ -712,5 +712,14 @@
       "kind": "metadata",
       "ok": true
     }
-  ]
+  ],
+  "designReferenceCommit": "15d27ccc569bb18cfa3be6450ecacc14c1fdacab",
+  "sourceRepository": "https://github.com/google/fonts",
+  "sourceReconciliation": {
+    "previousMislabelledSourceCommit": "15d27ccc569bb18cfa3be6450ecacc14c1fdacab",
+    "verifiedUpstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+    "verifiedDirectories": 11,
+    "verifiedBlobIdentities": 78,
+    "method": "Pinned upstream contents API: sourcePath, SHA-1 Git blob and byte length match every lock file; transfer SHA-256 and Git blob entries match lock. No asset modification."
+  }
 }

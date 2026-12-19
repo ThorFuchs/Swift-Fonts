@@ -26,6 +26,9 @@ Swift-Fonts depends on nothing.
   `displayName`, the upstream `version`, the SPDX `license` and its `files`.
 - The font files and each family's licence text sit next to it.
 - `FontLibrary` reads the manifest and returns file URLs.
+- `FontCatalog` is the provider API: tagged selector/family-ID lookup with
+  typed outcomes and exact, byte-verified face descriptors, read from
+  `catalog-projection.json`. See [Docs/Provider-API.md](Docs/Provider-API.md).
 
 A test checks that every file the manifest names exists.
 

@@ -1,0 +1,1524 @@
+{
+  "schemaVersion": 1,
+  "catalogRevision": "R1-VENDOR-R0",
+  "catalogSource": {
+    "path": "Catalog/FontCatalog-R1.json",
+    "commit": "1716bcdac8901acdfb5b7cc816693329890470cb"
+  },
+  "aliases": {},
+  "families": [
+    {
+      "familyID": "source-sans-3",
+      "selector": "sans.source",
+      "displayName": "Source Sans 3",
+      "category": "sans",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "runtime",
+      "runtime": {
+        "admission": "candidate",
+        "version": "3.052R",
+        "license": "OFL-1.1",
+        "scope": "broad-probe",
+        "faces": [
+          {
+            "faceID": "source-sans-3/regular",
+            "path": "SourceSans3/SourceSans3-Regular.otf",
+            "sha256": "08df266400933d3178d081a45f94a08814c3e55b4b7dd2e0ff69cb1329f13ab6",
+            "faceIndex": 0,
+            "postScriptName": "SourceSans3-Regular",
+            "weight": 400,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 2478,
+            "variationAxes": []
+          },
+          {
+            "faceID": "source-sans-3/italic",
+            "path": "SourceSans3/SourceSans3-It.otf",
+            "sha256": "430b9f0eb1170be0981706d14b6cf87122efba9d86c373bbdf69daf276421462",
+            "faceIndex": 0,
+            "postScriptName": "SourceSans3-It",
+            "weight": 400,
+            "style": "italic",
+            "unitsPerEm": 1000,
+            "glyphCount": 1998,
+            "variationAxes": []
+          },
+          {
+            "faceID": "source-sans-3/medium",
+            "path": "SourceSans3/SourceSans3-Medium.otf",
+            "sha256": "02607dc31274d1589a996b8a78e71f256f56d1633a797fe8103dbd8fa9893db6",
+            "faceIndex": 0,
+            "postScriptName": "SourceSans3-Medium",
+            "weight": 500,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 2478,
+            "variationAxes": []
+          },
+          {
+            "faceID": "source-sans-3/semibold",
+            "path": "SourceSans3/SourceSans3-Semibold.otf",
+            "sha256": "36f1cd2c344aa3109e64429bce41a41e4b2b923beb2db19b8dbf9bb56f05a4f9",
+            "faceIndex": 0,
+            "postScriptName": "SourceSans3-Semibold",
+            "weight": 600,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 2478,
+            "variationAxes": []
+          },
+          {
+            "faceID": "source-sans-3/semibold-italic",
+            "path": "SourceSans3/SourceSans3-SemiboldIt.otf",
+            "sha256": "81204ed282543df2d93db214c98b5ec1c9ce735c4c82e4323d5ae5ee69c6b8b7",
+            "faceIndex": 0,
+            "postScriptName": "SourceSans3-SemiboldIt",
+            "weight": 600,
+            "style": "italic",
+            "unitsPerEm": 1000,
+            "glyphCount": 1998,
+            "variationAxes": []
+          },
+          {
+            "faceID": "source-sans-3/bold",
+            "path": "SourceSans3/SourceSans3-Bold.otf",
+            "sha256": "7776ddb9f3eb58683e59f28d558d8896b768c2d0c80799fb3f1c56c54dfd98c9",
+            "faceIndex": 0,
+            "postScriptName": "SourceSans3-Bold",
+            "weight": 700,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 2478,
+            "variationAxes": []
+          },
+          {
+            "faceID": "source-sans-3/bold-italic",
+            "path": "SourceSans3/SourceSans3-BoldIt.otf",
+            "sha256": "05e97d9adc01059607e97b167a68afb25680db904db7aba831dc2510f14b6515",
+            "faceIndex": 0,
+            "postScriptName": "SourceSans3-BoldIt",
+            "weight": 700,
+            "style": "italic",
+            "unitsPerEm": 1000,
+            "glyphCount": 1998,
+            "variationAxes": []
+          }
+        ]
+      }
+    },
+    {
+      "familyID": "ibm-plex-sans",
+      "selector": "sans.plex",
+      "displayName": "IBM Plex Sans",
+      "category": "sans",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "libertinus-sans",
+      "selector": "sans.libertinus",
+      "displayName": "Libertinus Sans",
+      "category": "sans",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "roboto",
+      "selector": "sans.roboto",
+      "displayName": "Roboto",
+      "category": "sans",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "inter",
+      "selector": "sans.interface",
+      "displayName": "Inter",
+      "category": "sans",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "montserrat",
+      "selector": "sans.geometric",
+      "displayName": "Montserrat",
+      "category": "sans",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "space-grotesk",
+      "selector": "sans.grotesque",
+      "displayName": "Space Grotesk",
+      "category": "sans",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "fira-sans",
+      "selector": "sans.humanist",
+      "displayName": "Fira Sans",
+      "category": "sans",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "quicksand",
+      "selector": "sans.rounded",
+      "displayName": "Quicksand",
+      "category": "sans",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "encode-sans-expanded",
+      "selector": "sans.expanded",
+      "displayName": "Encode Sans Expanded",
+      "category": "sans",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "atkinson-hyperlegible-next",
+      "selector": "sans.accessible",
+      "displayName": "Atkinson Hyperlegible Next",
+      "category": "sans",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "ibm-plex-serif",
+      "selector": "serif.plex",
+      "displayName": "IBM Plex Serif",
+      "category": "serif",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "source-serif-4",
+      "selector": "serif.source",
+      "displayName": "Source Serif 4",
+      "category": "serif",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "libertinus-serif",
+      "selector": "serif.libertinus",
+      "displayName": "Libertinus Serif",
+      "category": "serif",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "roboto-serif",
+      "selector": "serif.roboto",
+      "displayName": "Roboto Serif",
+      "category": "serif",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "eb-garamond",
+      "selector": "serif.classical",
+      "displayName": "EB Garamond",
+      "category": "serif",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "libre-caslon-text",
+      "selector": "serif.english-oldstyle",
+      "displayName": "Libre Caslon Text",
+      "category": "serif",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "libre-baskerville",
+      "selector": "serif.transitional",
+      "displayName": "Libre Baskerville",
+      "category": "serif",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "bodoni-moda",
+      "selector": "serif.didone",
+      "displayName": "Bodoni Moda",
+      "category": "serif",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "alegreya",
+      "selector": "serif.literary",
+      "displayName": "Alegreya",
+      "category": "serif",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "gentium",
+      "selector": "serif.humanist",
+      "displayName": "Gentium",
+      "category": "serif",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "bitter",
+      "selector": "slab.default",
+      "displayName": "Bitter",
+      "category": "slab",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "roboto-slab",
+      "selector": "slab.roboto",
+      "displayName": "Roboto Slab",
+      "category": "slab",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "arvo",
+      "selector": "slab.geometric",
+      "displayName": "Arvo",
+      "category": "slab",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "besley",
+      "selector": "slab.classical",
+      "displayName": "Besley",
+      "category": "slab",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "josefin-slab",
+      "selector": "slab.elegant",
+      "displayName": "Josefin Slab",
+      "category": "slab",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "biorhyme-expanded",
+      "selector": "slab.expanded",
+      "displayName": "BioRhyme Expanded",
+      "category": "slab",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "cascadia-mono",
+      "selector": "mono.default",
+      "displayName": "Cascadia Mono",
+      "category": "mono",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "runtime",
+      "runtime": {
+        "admission": "candidate",
+        "version": "2407.24",
+        "license": "OFL-1.1",
+        "scope": null,
+        "faces": [
+          {
+            "faceID": "cascadia-mono/regular",
+            "path": "CascadiaMono/CascadiaMono-Regular.otf",
+            "sha256": "7498d9174e5d41203ed3025415ee5a19069f4bb87b06828596991e4c8ced67d1",
+            "faceIndex": 0,
+            "postScriptName": "CascadiaMono-Regular",
+            "weight": 400,
+            "style": "upright",
+            "unitsPerEm": 2048,
+            "glyphCount": 4319,
+            "variationAxes": []
+          }
+        ]
+      }
+    },
+    {
+      "familyID": "ibm-plex-mono",
+      "selector": "mono.plex",
+      "displayName": "IBM Plex Mono",
+      "category": "mono",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "source-code-pro",
+      "selector": "mono.source",
+      "displayName": "Source Code Pro",
+      "category": "mono",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "libertinus-mono",
+      "selector": "mono.libertinus",
+      "displayName": "Libertinus Mono",
+      "category": "mono",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "roboto-mono",
+      "selector": "mono.roboto",
+      "displayName": "Roboto Mono",
+      "category": "mono",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "jetbrains-mono",
+      "selector": "mono.programming",
+      "displayName": "JetBrains Mono",
+      "category": "mono",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "fira-code",
+      "selector": "mono.operators",
+      "displayName": "Fira Code",
+      "category": "mono",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "iosevka-fixed-normal-width",
+      "selector": "mono.compact",
+      "displayName": "Iosevka Fixed (normal width)",
+      "category": "mono",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "atkinson-hyperlegible-mono",
+      "selector": "mono.accessible",
+      "displayName": "Atkinson Hyperlegible Mono",
+      "category": "mono",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "courier-prime",
+      "selector": "mono.typewriter",
+      "displayName": "Courier Prime",
+      "category": "mono",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "compagnon",
+      "selector": "mono.literary",
+      "displayName": "Compagnon",
+      "category": "mono",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "roboto-condensed",
+      "selector": "condensed.roboto",
+      "displayName": "Roboto Condensed",
+      "category": "condensed",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "ibm-plex-sans-condensed",
+      "selector": "condensed.plex",
+      "displayName": "IBM Plex Sans Condensed",
+      "category": "condensed",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "fira-sans-condensed",
+      "selector": "condensed.humanist",
+      "displayName": "Fira Sans Condensed",
+      "category": "condensed",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "oswald",
+      "selector": "condensed.editorial",
+      "displayName": "Oswald",
+      "category": "condensed",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "barlow-condensed",
+      "selector": "condensed.signage",
+      "displayName": "Barlow Condensed",
+      "category": "condensed",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "d-din-condensed",
+      "selector": "condensed.industrial",
+      "displayName": "D-DIN Condensed",
+      "category": "condensed",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "libre-caslon-condensed",
+      "selector": "condensed.serif",
+      "displayName": "Libre Caslon Condensed",
+      "category": "condensed",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "caveat",
+      "selector": "handwritten.default",
+      "displayName": "Caveat",
+      "category": "handwritten",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "architects-daughter",
+      "selector": "handwritten.sketch",
+      "displayName": "Architects Daughter",
+      "category": "handwritten",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "mali",
+      "selector": "handwritten.playful",
+      "displayName": "Mali",
+      "category": "handwritten",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "pecita",
+      "selector": "handwritten.connected",
+      "displayName": "Pecita",
+      "category": "handwritten",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "amatic-sc",
+      "selector": "handwritten.tall-caps",
+      "displayName": "Amatic SC",
+      "category": "handwritten",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "kalam",
+      "selector": "handwritten.pen",
+      "displayName": "Kalam",
+      "category": "handwritten",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "shantell-sans",
+      "selector": "handwritten.marker",
+      "displayName": "Shantell Sans",
+      "category": "handwritten",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "playwrite-de-grund",
+      "selector": "handwritten.school-grundschrift",
+      "displayName": "Playwrite DE Grund",
+      "category": "handwritten",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "uncial-antiqua",
+      "selector": "handwritten.uncial",
+      "displayName": "Uncial Antiqua",
+      "category": "handwritten",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "great-vibes",
+      "selector": "script.calligraphic",
+      "displayName": "Great Vibes",
+      "category": "script",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "ballet",
+      "selector": "script.spencerian",
+      "displayName": "Ballet",
+      "category": "script",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "pacifico",
+      "selector": "script.brush",
+      "displayName": "Pacifico",
+      "category": "script",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "sacramento",
+      "selector": "script.monoline",
+      "displayName": "Sacramento",
+      "category": "script",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "tangerine",
+      "selector": "script.chancery",
+      "displayName": "Tangerine",
+      "category": "script",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "mrs-saint-delafield",
+      "selector": "script.signature",
+      "displayName": "Mrs Saint Delafield",
+      "category": "script",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "sourceOnly"
+    },
+    {
+      "familyID": "comic-neue",
+      "selector": "comic.default",
+      "displayName": "Comic Neue",
+      "category": "comic",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "delius",
+      "selector": "comic.dialogue",
+      "displayName": "Delius",
+      "category": "comic",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "balloon-talk",
+      "selector": "comic.classic",
+      "displayName": "Balloon Talk",
+      "category": "comic",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "bangers",
+      "selector": "comic.action",
+      "displayName": "Bangers",
+      "category": "comic",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "bubblegum-sans",
+      "selector": "comic.cartoon",
+      "displayName": "Bubblegum Sans",
+      "category": "comic",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "sedgwick-ave",
+      "selector": "graffiti.default",
+      "displayName": "Sedgwick Ave",
+      "category": "graffiti",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "bubblez-graffiti",
+      "selector": "graffiti.bubble",
+      "displayName": "Bubblez Graffiti",
+      "category": "graffiti",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "graffiti-treat",
+      "selector": "graffiti.angular",
+      "displayName": "Graffiti Treat",
+      "category": "graffiti",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "rubik-spray-paint",
+      "selector": "graffiti.spray",
+      "displayName": "Rubik Spray Paint",
+      "category": "graffiti",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "unifrakturmaguntia",
+      "selector": "blackletter.fraktur",
+      "displayName": "UnifrakturMaguntia",
+      "category": "blackletter",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "pirata-one",
+      "selector": "blackletter.textura",
+      "displayName": "Pirata One",
+      "category": "blackletter",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "offenbacher-schwabacher-cat",
+      "selector": "blackletter.schwabacher",
+      "displayName": "Offenbacher Schwabacher CAT",
+      "category": "blackletter",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "mala-tempora-currunt",
+      "selector": "blackletter.rotunda",
+      "displayName": "Mala Tempora Currunt",
+      "category": "blackletter",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "unifrakturcook",
+      "selector": "blackletter.heavy",
+      "displayName": "UnifrakturCook",
+      "category": "blackletter",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "germania-one",
+      "selector": "blackletter.geometric",
+      "displayName": "Germania One",
+      "category": "blackletter",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "grenze-gotisch",
+      "selector": "blackletter.hybrid",
+      "displayName": "Grenze Gotisch",
+      "category": "blackletter",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "missaali",
+      "selector": "blackletter.manuscript",
+      "displayName": "Missaali",
+      "category": "blackletter",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "archivo-black",
+      "selector": "display.black",
+      "displayName": "Archivo Black",
+      "category": "display",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "anton",
+      "selector": "display.condensed-black",
+      "displayName": "Anton",
+      "category": "display",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "bebas-neue",
+      "selector": "display.tall-caps",
+      "displayName": "Bebas Neue",
+      "category": "display",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "bungee",
+      "selector": "display.block",
+      "displayName": "Bungee",
+      "category": "display",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "ultra",
+      "selector": "display.slab-vintage",
+      "displayName": "Ultra",
+      "category": "display",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "alfa-slab-one",
+      "selector": "display.slab-black",
+      "displayName": "Alfa Slab One",
+      "category": "display",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "syncopate",
+      "selector": "display.wide-caps",
+      "displayName": "Syncopate",
+      "category": "display",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "playfair-display",
+      "selector": "display.editorial",
+      "displayName": "Playfair Display",
+      "category": "display",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "cinzel",
+      "selector": "display.inscriptional",
+      "displayName": "Cinzel",
+      "category": "display",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "libertinus-serif-display",
+      "selector": "display.libertinus",
+      "displayName": "Libertinus Serif Display",
+      "category": "display",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "instrument-serif",
+      "selector": "display.fine",
+      "displayName": "Instrument Serif",
+      "category": "display",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "abril-fatface",
+      "selector": "display.fatface",
+      "displayName": "Abril Fatface",
+      "category": "display",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "gfs-nicefore",
+      "selector": "display.byzantine",
+      "displayName": "GFS Nicefore",
+      "category": "display",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "black-ops-one",
+      "selector": "stencil.military",
+      "displayName": "Black Ops One",
+      "category": "stencil",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "allerta-stencil",
+      "selector": "stencil.signage",
+      "displayName": "Allerta Stencil",
+      "category": "stencil",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "saira-stencil-one",
+      "selector": "stencil.industrial",
+      "displayName": "Saira Stencil One",
+      "category": "stencil",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "stardos-stencil",
+      "selector": "stencil.serif",
+      "displayName": "Stardos Stencil",
+      "category": "stencil",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "big-shoulders-stencil",
+      "selector": "stencil.condensed",
+      "displayName": "Big Shoulders Stencil",
+      "category": "stencil",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "libertinus-serif-initials",
+      "selector": "ornamental.libertinus",
+      "displayName": "Libertinus Serif Initials",
+      "category": "ornamental",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "eb-garamond-initials",
+      "selector": "ornamental.renaissance",
+      "displayName": "EB Garamond Initials",
+      "category": "ornamental",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "gfs-eustace",
+      "selector": "ornamental.byzantine",
+      "displayName": "GFS Eustace",
+      "category": "ornamental",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "cinzel-decorative",
+      "selector": "ornamental.inscriptional",
+      "displayName": "Cinzel Decorative",
+      "category": "ornamental",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "morris-jenson-initialen",
+      "selector": "ornamental.floral",
+      "displayName": "Morris Jenson Initialen",
+      "category": "ornamental",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "fontdiner-swanky",
+      "selector": "retro.googie",
+      "displayName": "Fontdiner Swanky",
+      "category": "retro",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "atomic-age",
+      "selector": "retro.atomic",
+      "displayName": "Atomic Age",
+      "category": "retro",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "cherry-cream-soda",
+      "selector": "retro.diner",
+      "displayName": "Cherry Cream Soda",
+      "category": "retro",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "ranchers",
+      "selector": "retro.signage",
+      "displayName": "Ranchers",
+      "category": "retro",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "carter-one",
+      "selector": "retro.pulp",
+      "displayName": "Carter One",
+      "category": "retro",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "michroma",
+      "selector": "retro.space-age",
+      "displayName": "Michroma",
+      "category": "retro",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "deftone-stylus",
+      "selector": "retro.automotive",
+      "displayName": "Deftone Stylus",
+      "category": "retro",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "rubik-distressed",
+      "selector": "grunge.distressed",
+      "displayName": "Rubik Distressed",
+      "category": "grunge",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "special-elite",
+      "selector": "grunge.typewriter",
+      "displayName": "Special Elite",
+      "category": "grunge",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "frijole",
+      "selector": "grunge.stamp",
+      "displayName": "Frijole",
+      "category": "grunge",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "road-rage",
+      "selector": "grunge.dry-brush",
+      "displayName": "Road Rage",
+      "category": "grunge",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "oxanium",
+      "selector": "techno.futuristic",
+      "displayName": "Oxanium",
+      "category": "techno",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "orbitron",
+      "selector": "techno.sci-fi",
+      "displayName": "Orbitron",
+      "category": "techno",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "audiowide",
+      "selector": "techno.tubular",
+      "displayName": "Audiowide",
+      "category": "techno",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "press-start-2p",
+      "selector": "techno.pixel",
+      "displayName": "Press Start 2P",
+      "category": "techno",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "tiny5",
+      "selector": "techno.micro-pixel",
+      "displayName": "Tiny5",
+      "category": "techno",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "vt323",
+      "selector": "techno.terminal",
+      "displayName": "VT323",
+      "category": "techno",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "dseg7-classic",
+      "selector": "techno.digital",
+      "displayName": "DSEG7 Classic",
+      "category": "techno",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "rubik-glitch",
+      "selector": "techno.glitch",
+      "displayName": "Rubik Glitch",
+      "category": "techno",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "monoton",
+      "selector": "effects.multiline",
+      "displayName": "Monoton",
+      "category": "effects",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "alumni-sans-inline-one",
+      "selector": "effects.inline",
+      "displayName": "Alumni Sans Inline One",
+      "category": "effects",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "londrina-outline",
+      "selector": "effects.outline",
+      "displayName": "Londrina Outline",
+      "category": "effects",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "rampart-one",
+      "selector": "effects.extruded",
+      "displayName": "Rampart One",
+      "category": "effects",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "tilt-prism",
+      "selector": "effects.wireframe",
+      "displayName": "Tilt Prism",
+      "category": "effects",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "codystar",
+      "selector": "effects.dotted",
+      "displayName": "Codystar",
+      "category": "effects",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "hovden-stitch",
+      "selector": "effects.stitched",
+      "displayName": "Hovden Stitch",
+      "category": "effects",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "faster-one",
+      "selector": "effects.motion",
+      "displayName": "Faster One",
+      "category": "effects",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "fredericka-the-great",
+      "selector": "effects.sketch",
+      "displayName": "Fredericka the Great",
+      "category": "effects",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "rye",
+      "selector": "tuscan.inline",
+      "displayName": "Rye",
+      "category": "tuscan",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "sancreek",
+      "selector": "tuscan.split",
+      "displayName": "Sancreek",
+      "category": "tuscan",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "ewert",
+      "selector": "tuscan.shaded",
+      "displayName": "Ewert",
+      "category": "tuscan",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "arbutus",
+      "selector": "tuscan.spiked",
+      "displayName": "Arbutus",
+      "category": "tuscan",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "stix-two-math",
+      "selector": "math.default",
+      "displayName": "STIX Two Math",
+      "category": "math",
+      "resourceKind": "math",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "ibm-plex-math",
+      "selector": "math.plex",
+      "displayName": "IBM Plex Math",
+      "category": "math",
+      "resourceKind": "math",
+      "designStatus": "ACCEPTED_DESIGN",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "libertinus-math",
+      "selector": "math.libertinus",
+      "displayName": "Libertinus Math",
+      "category": "math",
+      "resourceKind": "math",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "lete-sans-math",
+      "selector": "math.sans",
+      "displayName": "Lete Sans Math",
+      "category": "math",
+      "resourceKind": "math",
+      "designStatus": "PROPOSED_REVIEW_REQUIRED",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "monofett",
+      "selector": "effects.enclosed",
+      "displayName": "Monofett",
+      "category": "effects",
+      "resourceKind": "text",
+      "designStatus": "PROPOSED_REVIEW_REQUIRED",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "zilla-slab-highlight",
+      "selector": "effects.highlight",
+      "displayName": "Zilla Slab Highlight",
+      "category": "effects",
+      "resourceKind": "text",
+      "designStatus": "PROPOSED_REVIEW_REQUIRED",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "twemoji",
+      "selector": "emoji.classic",
+      "displayName": "Twemoji",
+      "category": "emoji",
+      "resourceKind": "emoji",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "noto-3d-emoji",
+      "selector": "emoji.3d",
+      "displayName": "Noto 3D Emoji",
+      "category": "emoji",
+      "resourceKind": "emoji",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "fluent-flat",
+      "selector": "emoji.flat",
+      "displayName": "Fluent Flat",
+      "category": "emoji",
+      "resourceKind": "emoji",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "openmoji-color",
+      "selector": "emoji.editorial",
+      "displayName": "OpenMoji Color",
+      "category": "emoji",
+      "resourceKind": "emoji",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "blobmoji-2",
+      "selector": "emoji.playful",
+      "displayName": "Blobmoji 2",
+      "category": "emoji",
+      "resourceKind": "emoji",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "ibm-plex-sans-arabic",
+      "selector": "language.arabic",
+      "displayName": "IBM Plex Sans Arabic",
+      "category": "language",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "ibm-plex-sans-hebrew",
+      "selector": "language.hebrew",
+      "displayName": "IBM Plex Sans Hebrew",
+      "category": "language",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "adobe-source-han-sans",
+      "selector": "language.cjk",
+      "displayName": "Adobe Source Han Sans",
+      "category": "language",
+      "resourceKind": "text",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "state": "catalogOnly"
+    },
+    {
+      "familyID": "ornaments.classic",
+      "selector": "ornaments.classic",
+      "displayName": "Ornaments Classic",
+      "category": "unicode-ornaments",
+      "resourceKind": "unicodeOrnament",
+      "designStatus": "ACCEPTED_ASSET_CANDIDATE",
+      "state": "runtime",
+      "runtime": {
+        "admission": "candidate",
+        "version": "NotoSansSymbols2-v2.008",
+        "license": "OFL-1.1",
+        "scope": null,
+        "faces": [
+          {
+            "faceID": "ornaments.classic/regular",
+            "path": "Ornaments/fonts/OrnamentsClassic-Regular.ttf",
+            "sha256": "fc11655cb19404b7cdbf8aa02742d3f031604ebc50ccd6a158842efac83f986d",
+            "faceIndex": 0,
+            "postScriptName": "OrnamentsClassic-Regular",
+            "weight": 400,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 64,
+            "variationAxes": []
+          }
+        ]
+      }
+    },
+    {
+      "familyID": "ornaments.historical",
+      "selector": "ornaments.historical",
+      "displayName": "Ornaments Historical",
+      "category": "pua-ornaments",
+      "resourceKind": "puaOrnament",
+      "designStatus": "ACCEPTED_ASSET_CANDIDATE",
+      "state": "runtime",
+      "runtime": {
+        "admission": "candidate",
+        "version": "v2.226",
+        "license": "OFL-1.1",
+        "scope": null,
+        "faces": [
+          {
+            "faceID": "ornaments.historical/regular",
+            "path": "Ornaments/fonts/OrnamentsHistorical-Regular.ttf",
+            "sha256": "706df427227ec54766b0f854994a69649b3d5207d81e3b8daa8fe51faca031a5",
+            "faceIndex": 0,
+            "postScriptName": "OrnamentsHistorical-Regular",
+            "weight": 400,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 30,
+            "variationAxes": []
+          }
+        ]
+      }
+    },
+    {
+      "familyID": "ornaments.flourish",
+      "selector": "ornaments.flourish",
+      "displayName": "Ornaments Flourish",
+      "category": "pua-ornaments",
+      "resourceKind": "puaOrnament",
+      "designStatus": "ACCEPTED_ASSET_CANDIDATE",
+      "state": "runtime",
+      "runtime": {
+        "admission": "candidate",
+        "version": "0.871",
+        "license": "OFL-1.1",
+        "scope": null,
+        "faces": [
+          {
+            "faceID": "ornaments.flourish/medium",
+            "path": "Ornaments/fonts/OrnamentsFlourish-Regular.otf",
+            "sha256": "078aa04ef97b301c09edd5ebc4f115587c872b0305133544af0fcbe8f9e81029",
+            "faceIndex": 0,
+            "postScriptName": "OrnamentsFlourish-Regular",
+            "weight": 500,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 12,
+            "variationAxes": []
+          }
+        ]
+      }
+    }
+  ]
+}

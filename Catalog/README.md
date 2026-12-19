@@ -28,3 +28,12 @@ Files:
 Continue with serif and slab next; mono, condensed, and successive categories follow. CJK/color emoji have separate size, color-format, license and sequence-coverage gates. Deco Stamp stays excluded; no ASCII-remapped decorative font or global PUA fallback.
 
 Run `python3 Tools/verify_font_catalog.py` from the repository root. This is custody / registry verification, not a visual or platform certification.
+
+## FV-W02 — Serif (source custody, 19 Dec 2026)
+
+- **10 Serif source families / 44 desktop font binaries / 90 exact files**, 29,890,728 font bytes (30,115,658 total). Together W01+W02: 21 source families, 88 font binaries, 168 exact files. Runtime manifest remains unchanged, 5 registered families/11 files.
+- Nine families are the exact flat source-directory files of Google Fonts commit `9710da1eacb3be272583c3224dcb70f9da6eadbb`; nested article assets are outside font-source custody.
+- Gentium is the exact **SIL Gentium v7.000** release (commit `75fb5e07fcc24e51dc82799d739655ec2de67c54`, official ZIP SHA-256 `313e64963ba27851356060a725d36ce01680e5c5c63f46e4b40f15741c043e21`, verified before extraction). Ten desktop TTF faces and five root notice/metadata files copied intact. No old Gentium Plus, Gentium Book or web-font copies. Archive member paths and digest are locked; extracted byte identities verified in Git.
+- [W02 lock](FontVendor-W02-serif.lock.json), [transfer evidence](FontVendor-W02-transfer.json), [Q02 intake and decision gates](FontQA-Q02-serif-intake.json). Coverage is measured from best cmap with .notdef excluded; raw range-slot and block mapping counts plus finite extended core probes. It is not complete language/shaping/semantic coverage. Reproduce nominal inspection using `python3 Tools/inspect_font_source.py <font>` with fontTools 4.61.1.
+- Source Serif 4, EB Garamond, Alegreya and Gentium pass the extended core cmap probe in every face. Libertinus Serif lacks only the expanded Greek probe's U+037E (canonical decomposition U+003B); explicit normalization/shaping test remains open. IBM Plex Serif has no modern Greek probe characters. Default, restricted-scope, PUA and visual category decisions are HOLD, not automatic replacements.
+- The verifier automatically discovers declared W01/W02 (and future version-compatible) wave locks, independently checks exact byte/transfer evidence, registry counts, provenance and the registered runtime manifest. No fixed 149 build requirement after an explicitly recorded design change.

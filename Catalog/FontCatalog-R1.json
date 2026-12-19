@@ -509,14 +509,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
       "designRationale": "Baseline; technical/editorial; retains provisional serif default",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W02_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/serif/ibmplexserif",
+        "lock": "Catalog/FontVendor-W02-serif.lock.json",
+        "files": 14,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q02-serif-intake.json"
       }
     },
     {
@@ -528,14 +536,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
       "designRationale": "Accepted grouping; optical-size family",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W02_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/serif/sourceserif4",
+        "lock": "Catalog/FontVendor-W02-serif.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+        "qcEvidence": "Catalog/FontQA-Q02-serif-intake.json"
       }
     },
     {
@@ -547,14 +563,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
       "designRationale": "Accepted grouping; preferred successor of Linux Libertine, not automatic compatibility alias",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W02_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/serif/libertinusserif",
+        "lock": "Catalog/FontVendor-W02-serif.lock.json",
+        "files": 6,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q02-serif-intake.json"
       }
     },
     {
@@ -566,14 +590,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
       "designRationale": "Accepted grouping; variable optical/width/weight/grade",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W02_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/serif/robotoserif",
+        "lock": "Catalog/FontVendor-W02-serif.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q02-serif-intake.json"
       }
     },
     {
@@ -585,14 +617,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
       "designRationale": "Baseline; Renaissance old style",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W02_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/serif/ebgaramond",
+        "lock": "Catalog/FontVendor-W02-serif.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+        "qcEvidence": "Catalog/FontQA-Q02-serif-intake.json"
       }
     },
     {
@@ -604,14 +644,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
       "designRationale": "New; English Caslon idiom, web-text-oriented modern interpretation",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W02_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/serif/librecaslontext",
+        "lock": "Catalog/FontVendor-W02-serif.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q02-serif-intake.json"
       }
     },
     {
@@ -623,14 +671,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
       "designRationale": "Baseline; transitional high-quality text",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W02_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/serif/librebaskerville",
+        "lock": "Catalog/FontVendor-W02-serif.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q02-serif-intake.json"
       }
     },
     {
@@ -642,14 +698,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
       "designRationale": "Baseline; high-contrast neoclassical design",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W02_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/serif/bodonimoda",
+        "lock": "Catalog/FontVendor-W02-serif.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q02-serif-intake.json"
       }
     },
     {
@@ -661,14 +725,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
       "designRationale": "W2; dynamic, calligraphy-informed literary rhythm",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W02_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/serif/alegreya",
+        "lock": "Catalog/FontVendor-W02-serif.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+        "qcEvidence": "Catalog/FontQA-Q02-serif-intake.json"
       }
     },
     {
@@ -680,14 +752,24 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
       "designRationale": "W2 Gentium Plus successor; v7 family rename and metrics changes require requalification",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W02_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/serif/gentium",
+        "lock": "Catalog/FontVendor-W02-serif.lock.json",
+        "files": 10,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/silnrsi/font-gentium",
+        "upstreamCommit": "75fb5e07fcc24e51dc82799d739655ec2de67c54",
+        "upstreamRelease": "v7.000",
+        "archiveSha256": "313e64963ba27851356060a725d36ce01680e5c5c63f46e4b40f15741c043e21"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+        "qcEvidence": "Catalog/FontQA-Q02-serif-intake.json"
       }
     },
     {
@@ -3156,7 +3238,7 @@
     "acceptedDesignOrAsset": 146,
     "proposals": 3,
     "registeredRuntime": 5,
-    "vendoredSourceFamilies": 11,
+    "vendoredSourceFamilies": 21,
     "categoryCounts": {
       "sans": 11,
       "serif": 10,

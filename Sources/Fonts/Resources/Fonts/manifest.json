@@ -27,6 +27,30 @@
       "files": [
         "Ornaments/fonts/OrnamentsFlourish-Regular.otf"
       ]
+    },
+    {
+      "id": "source-sans-3",
+      "displayName": "Source Sans 3",
+      "version": "3.052R",
+      "license": "OFL-1.1",
+      "files": [
+        "SourceSans3/SourceSans3-Regular.otf",
+        "SourceSans3/SourceSans3-It.otf",
+        "SourceSans3/SourceSans3-Medium.otf",
+        "SourceSans3/SourceSans3-Semibold.otf",
+        "SourceSans3/SourceSans3-SemiboldIt.otf",
+        "SourceSans3/SourceSans3-Bold.otf",
+        "SourceSans3/SourceSans3-BoldIt.otf"
+      ]
+    },
+    {
+      "id": "cascadia-mono",
+      "displayName": "Cascadia Mono",
+      "version": "2407.24",
+      "license": "OFL-1.1",
+      "files": [
+        "CascadiaMono/CascadiaMono-Regular.otf"
+      ]
     }
   ]
 }

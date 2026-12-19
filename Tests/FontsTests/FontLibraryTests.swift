@@ -32,3 +32,15 @@ import Testing
         #expect(fm.fileExists(atPath: root.appendingPathComponent("licenses/\(license)").path))
     }
 }
+
+@Test func uiFamiliesArePresentWithLicences() throws {
+    let sans = try #require(try FontLibrary.family(id: "source-sans-3"))
+    #expect(sans.license == "OFL-1.1")
+    #expect(sans.files.count == 7)
+    let mono = try #require(try FontLibrary.family(id: "cascadia-mono"))
+    #expect(mono.license == "OFL-1.1")
+    #expect(mono.files == ["CascadiaMono/CascadiaMono-Regular.otf"])
+    let fm = FileManager.default
+    #expect(fm.fileExists(atPath: FontLibrary.url(of: "SourceSans3/LICENSE.md").path))
+    #expect(fm.fileExists(atPath: FontLibrary.url(of: "CascadiaMono/LICENSE").path))
+}

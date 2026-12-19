@@ -1850,14 +1850,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
       "designRationale": "New default proposal (replaces provisional Komika Text only if user approves); readable approachable comic-style mixed-case text, 3 weights and italics, OFL",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W08_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/comic/comicneue",
+        "lock": "Catalog/FontVendor-W08-comic.lock.json",
+        "files": 6,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W08_SOURCE_VERIFIED_Q08_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size dialogue, emphasis, case-form differentiation without source rewriting, similar glyphs, punctuation, combining positioning, line fit and visual clarity; validate native/portable rendering/export and final distribution. No implicit fallback, synthetic italic or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q08-comic-intake.json"
       }
     },
     {
@@ -1869,14 +1877,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
       "designRationale": "New; purpose-designed comic lettering derived from a comics artist's handwriting, round marker feel; actual dialogue and narration",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W08_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/comic/delius",
+        "lock": "Catalog/FontVendor-W08-comic.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W08_SOURCE_VERIFIED_Q08_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size dialogue, emphasis, case-form differentiation without source rewriting, similar glyphs, punctuation, combining positioning, line fit and visual clarity; validate native/portable rendering/export and final distribution. No implicit fallback, synthetic italic or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q08-comic-intake.json"
       }
     },
     {
@@ -1888,14 +1904,25 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
       "designRationale": "New; deliberately different large/small capitals for classic speech bubbles, official creator reports 319 characters, 26 Latin-script languages; package provenance/license/coverage hold until exact archive is inspected",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W08_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/comic/balloontalk",
+        "lock": "Catalog/FontVendor-W08-comic.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://www.casper.tw/free-fonts/balloon-talk/",
+        "upstreamRelease": "1.000",
+        "archiveSha256": "0c554d3cfaf4f9c6dcc2041959f7493b8a61b1da89c1bac276058fee05f61c33",
+        "upstreamArchiveURL": "https://www.casper.tw/free-fonts/files/balloon-talk/BalloonTalk-1.000.9a033092.zip"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W08_SOURCE_VERIFIED_Q08_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size dialogue, emphasis, case-form differentiation without source rewriting, similar glyphs, punctuation, combining positioning, line fit and visual clarity; validate native/portable rendering/export and final distribution. No implicit fallback, synthetic italic or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q08-comic-intake.json",
+        "additionalGate": "Explicit publisher archive and AI-assisted provenance/legal/semantic case-form review before final distribution or design admission."
       }
     },
     {
@@ -1907,14 +1934,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
       "designRationale": "New; expressive superhero comic cover and exclamation lettering, not generic poster display",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W08_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/comic/bangers",
+        "lock": "Catalog/FontVendor-W08-comic.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W08_SOURCE_VERIFIED_Q08_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size dialogue, emphasis, case-form differentiation without source rewriting, similar glyphs, punctuation, combining positioning, line fit and visual clarity; validate native/portable rendering/export and final distribution. No implicit fallback, synthetic italic or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q08-comic-intake.json"
       }
     },
     {
@@ -1926,14 +1961,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
       "designRationale": "New; lively cartoon captions and illustrated/sticker headlines; 1930s-inspired lettering, explicitly classified by its cartoon expression rather than historic origin",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W08_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/comic/bubblegumsans",
+        "lock": "Catalog/FontVendor-W08-comic.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W08_SOURCE_VERIFIED_Q08_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size dialogue, emphasis, case-form differentiation without source rewriting, similar glyphs, punctuation, combining positioning, line fit and visual clarity; validate native/portable rendering/export and final distribution. No implicit fallback, synthetic italic or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q08-comic-intake.json"
       }
     },
     {
@@ -3559,7 +3602,7 @@
     "acceptedDesignOrAsset": 146,
     "proposals": 3,
     "registeredRuntime": 5,
-    "vendoredSourceFamilies": 60,
+    "vendoredSourceFamilies": 65,
     "categoryCounts": {
       "sans": 11,
       "serif": 10,

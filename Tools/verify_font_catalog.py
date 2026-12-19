@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Dependency-free R1 multi-wave source custody and registry verification."""
 import hashlib
+import io
+import zipfile
+from urllib.parse import urlparse
 import json
 from pathlib import Path
 import re
@@ -21,6 +24,39 @@ def part(s):
     return s
 def hashformat(value,n):
     return isinstance(value,str) and re.fullmatch(r"[a-f0-9]{"+str(n)+r"}",value) is not None
+
+def verify_publisher_archive(origin, source, sources, category, fid, family, selector):
+    """Pinned HTTPS publisher release without a fictitious Git commit."""
+    keys=("type","repository","release","archiveURL","archiveSha256","archiveBytes","archivePath","archiveFilename","archiveGitBlobSha")
+    require({k:origin[k] for k in keys} in sources,f"Unlisted publisher origin {selector}")
+    require("commit" not in origin and "upstreamCommit" not in source,f"Publisher release must not claim Git commit {selector}")
+    require(source["upstreamRepository"]==origin["repository"] and source["upstreamRelease"]==origin["release"] and source["archiveSha256"]==origin["archiveSha256"] and source["upstreamArchiveURL"]==origin["archiveURL"], f"Publisher origin mismatch {selector}")
+    publisher=urlparse(origin["repository"]); archive=urlparse(origin["archiveURL"])
+    require(publisher.scheme==archive.scheme=="https" and publisher.hostname==archive.hostname and publisher.hostname and not publisher.username and not archive.username,f"Unverified publisher URL {selector}")
+    path=f"Vendor/Archives/{category}/{fid}/{part(origin['archiveFilename'])}"
+    require(origin["archivePath"]==path and contained(path).is_relative_to(ROOT/"Vendor/Archives"),f"Unsafe publisher archive path {selector}")
+    data=contained(path).read_bytes()
+    require(len(data)==origin["archiveBytes"] and hashformat(origin["archiveSha256"],64) and hashlib.sha256(data).hexdigest()==origin["archiveSha256"],f"Publisher archive digest mismatch {selector}")
+    require(hashformat(origin["archiveGitBlobSha"],40) and hashlib.sha1(f"blob {len(data)}\0".encode()+data).hexdigest()==origin["archiveGitBlobSha"],f"Publisher archive blob mismatch {selector}")
+    entries={f["archiveMember"]:f for f in family["files"]}
+    require(len(entries)==len(family["files"]),f"Duplicate publisher archive member {selector}")
+    with zipfile.ZipFile(io.BytesIO(data)) as z:
+        infos=z.infolist()
+        names=[i.filename for i in infos]
+        require(len(names)==len(set(names)) and set(names)==set(entries),f"Publisher archive member set mismatch {selector}")
+        for i in infos:
+            member=i.filename
+            require(not i.is_dir() and not member.startswith("/") and all(part(c) for c in member.split("/")),f"Unsafe archive member {member}")
+            require((i.external_attr >> 16)&0o170000 != 0o120000,f"Publisher archive symlink {member}")
+            f=entries[member]
+            require(member==f["sourcePath"] and member.split("/")[-1]==f["filename"] and f["url"]==origin["archiveURL"],f"Publisher archive member identity mismatch {member}")
+            require(i.file_size==f["bytes"],f"Publisher archive member size mismatch {member}")
+            suffix=Path(f["filename"]).suffix.lower()
+            require((suffix in (".ttf",".otf"))==(f["kind"]=="font") and (suffix==".woff2")==(f["kind"]=="webfont"),f"Publisher font kind mismatch {member}")
+            if f["kind"]=="webfont":
+                require("font" in f,f"Publisher webfont metadata missing {member}")
+            b=z.read(i)
+            require(hashlib.sha256(b).hexdigest()==f["sha256"] and hashlib.sha1(f"blob {len(b)}\0".encode()+b).hexdigest()==f["gitBlobSha"],f"Publisher archive member digest mismatch {member}")
 
 def verify_wave(lock_path, custody):
     lock = read(lock_path)
@@ -52,13 +88,16 @@ def verify_wave(lock_path, custody):
         require(any(f["kind"]=="license" for f in family["files"]), f"No original license: {fid}")
         if lock["version"]==2:
             origin=family["origin"]
-            require(hashformat(origin["commit"],40) and source["upstreamCommit"]==origin["commit"] and source["upstreamRepository"]==origin["repository"], f"Origin mismatch {selector}")
-            require(any(s["type"]==origin["type"] and s["repository"]==origin["repository"] and s["commit"]==origin["commit"] for s in lock["sources"]),f"Unlisted origin {selector}")
-            if origin["type"]=="releaseArchive":
-                require(hashformat(origin["archiveSha256"],64) and source["archiveSha256"]==origin["archiveSha256"] and source["upstreamRelease"]==origin["release"], f"Release archive mismatch {selector}")
-            elif origin["type"]=="gitArchive":
-                require(hashformat(origin["archiveSha256"],64) and source["archiveSha256"]==origin["archiveSha256"] and origin.get("archiveURL"),f"Git snapshot archive mismatch {selector}")
-            else:require(origin["type"]=="gitTree",f"Unknown source type {selector}")
+            if origin["type"]=="publisherArchive":
+                verify_publisher_archive(origin,source,lock["sources"],category,fid,family,selector)
+            else:
+                require(hashformat(origin["commit"],40) and source["upstreamCommit"]==origin["commit"] and source["upstreamRepository"]==origin["repository"], f"Origin mismatch {selector}")
+                require(any(s["type"]==origin["type"] and s["repository"]==origin["repository"] and s["commit"]==origin["commit"] for s in lock["sources"]),f"Unlisted origin {selector}")
+                if origin["type"]=="releaseArchive":
+                    require(hashformat(origin["archiveSha256"],64) and source["archiveSha256"]==origin["archiveSha256"] and source["upstreamRelease"]==origin["release"], f"Release archive mismatch {selector}")
+                elif origin["type"]=="gitArchive":
+                    require(hashformat(origin["archiveSha256"],64) and source["archiveSha256"]==origin["archiveSha256"] and origin.get("archiveURL"),f"Git snapshot archive mismatch {selector}")
+                else:require(origin["type"]=="gitTree",f"Unknown source type {selector}")
         family_fonts=0
         for f in family["files"]:
             relative=f"{lock['root']}/{fid}/{part(f['filename'])}"
@@ -98,9 +137,14 @@ def verify_wave(lock_path, custody):
         require(el["sha256"]==f["sha256"] and el["sha"]==f["gitBlobSha"] and el["bytes"]==f["bytes"] and el["ok"],f"Transfer evidence mismatch {path}")
         if lock["version"]==2:
             require(el["originType"]==f["originType"],f"Transfer origin mismatch {path}")
-            if f["originType"] in ("releaseArchive","gitArchive"):
+            if f["originType"] in ("releaseArchive","gitArchive","publisherArchive"):
                 require(el["archiveSha256"]==f["archiveSha256"],f"Transfer archive mismatch {path}")
+                if f["originType"]=="publisherArchive":
+                    require(el["archiveMember"]==f["archiveMember"],f"Transfer publisher member mismatch {path}")
             else:require(el["upstreamGitBlobSha"]==f["upstreamGitBlobSha"],f"Transfer upstream blob mismatch {path}")
+    publisher_archives={f["origin"]["archivePath"] for f in lock["families"] if f.get("origin",{}).get("type")=="publisherArchive"}
+    actual_archives={p.relative_to(ROOT).as_posix() for p in contained(f"Vendor/Archives/{category}").rglob("*") if p.is_file()}
+    require(publisher_archives==actual_archives,f"Untracked publisher archive {wave}")
     counts=(len(lock["families"]),len(expected),font_count,total_bytes,font_bytes)
     require(counts==tuple(lock["counts"][k] for k in ("families","files","fontFiles","bytes","fontBytes")),f"Counts mismatch {wave}")
     return selectors,counts
@@ -160,13 +204,19 @@ def main():
     declared_locks={x["sourceCustody"]["lock"] for x in custody.values()}
     observed_locks={p.relative_to(ROOT).as_posix() for p in (ROOT/"Catalog").glob("FontVendor-W*-*.lock.json")}
     require(declared_locks==observed_locks,"Declared/observed wave lock mismatch")
+    publisher_archives=set()
     for lock_path in sorted(declared_locks):
+        wave_archives={f["origin"]["archivePath"] for f in read(lock_path)["families"] if f.get("origin",{}).get("type")=="publisherArchive"}
+        require(not publisher_archives&wave_archives,"Duplicate publisher archive across wave locks")
+        publisher_archives|=wave_archives
         selected,counts=verify_wave(lock_path,custody)
         require(not seen&selected,f"Selector appears in multiple source waves: {seen&selected}")
         seen|=selected
         totals=[a+b for a,b in zip(totals,counts)]
         print(f"WAVE_PASS {lock_path}: {counts[0]} families, {counts[2]} fonts, {counts[1]} exact files")
     require(seen==set(custody),"Source selector mismatch")
+    stored_archives={p.relative_to(ROOT).as_posix() for p in (ROOT/"Vendor/Archives").rglob("*") if p.is_file()}
+    require(stored_archives==publisher_archives,"Untracked publisher archive")
     require(cat["counts"]["registeredRuntime"]==len(registered) and cat["counts"]["vendoredSourceFamilies"]==len(custody)==totals[0],"Registry count mismatch")
     require(cat["counts"]["proposals"]==len(proposals) and cat["counts"]["acceptedDesignOrAsset"]==len(rows)-len(proposals),"Design counts mismatch")
     verify_alternatives(rows)
@@ -174,6 +224,6 @@ def main():
 
 if __name__=="__main__":
     try: main()
-    except (ValueError,KeyError,OSError) as exc:
+    except (ValueError,KeyError,OSError,zipfile.BadZipFile) as exc:
         print(f"FONT_CATALOG_FAIL: {exc}",file=sys.stderr)
         sys.exit(1)

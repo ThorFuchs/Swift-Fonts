@@ -32,7 +32,7 @@ A test checks that every file the manifest names exists.
 ## Status
 
 Ornament vendor candidate (R0), plus the two UI families that the widget engine in
-Swift-Composition-Graphics draws with. Other families remain to be admitted.
+Swift-Composition-Graphics draws with. Other families remain to be admitted. The [R1 working registry and W01 custody](Catalog/README.md) records the 149-family target and separates source-candidate files from the existing runtime manifest.
 
 ## UI families
 

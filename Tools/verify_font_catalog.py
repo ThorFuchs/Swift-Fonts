@@ -56,6 +56,8 @@ def verify_wave(lock_path, custody):
             require(any(s["type"]==origin["type"] and s["repository"]==origin["repository"] and s["commit"]==origin["commit"] for s in lock["sources"]),f"Unlisted origin {selector}")
             if origin["type"]=="releaseArchive":
                 require(hashformat(origin["archiveSha256"],64) and source["archiveSha256"]==origin["archiveSha256"] and source["upstreamRelease"]==origin["release"], f"Release archive mismatch {selector}")
+            elif origin["type"]=="gitArchive":
+                require(hashformat(origin["archiveSha256"],64) and source["archiveSha256"]==origin["archiveSha256"] and origin.get("archiveURL"),f"Git snapshot archive mismatch {selector}")
             else:require(origin["type"]=="gitTree",f"Unknown source type {selector}")
         family_fonts=0
         for f in family["files"]:
@@ -89,12 +91,40 @@ def verify_wave(lock_path, custody):
         require(el["sha256"]==f["sha256"] and el["sha"]==f["gitBlobSha"] and el["bytes"]==f["bytes"] and el["ok"],f"Transfer evidence mismatch {path}")
         if lock["version"]==2:
             require(el["originType"]==f["originType"],f"Transfer origin mismatch {path}")
-            if f["originType"]=="releaseArchive":
+            if f["originType"] in ("releaseArchive","gitArchive"):
                 require(el["archiveSha256"]==f["archiveSha256"],f"Transfer archive mismatch {path}")
             else:require(el["upstreamGitBlobSha"]==f["upstreamGitBlobSha"],f"Transfer upstream blob mismatch {path}")
     counts=(len(lock["families"]),len(expected),font_count,total_bytes,font_bytes)
     require(counts==tuple(lock["counts"][k] for k in ("families","files","fontFiles","bytes","fontBytes")),f"Counts mismatch {wave}")
     return selectors,counts
+
+def verify_alternatives(rows):
+    references={r["qualification"]["preferredAlternative"]["lock"]:r for r in rows if "preferredAlternative" in r["qualification"]}
+    locks={p.relative_to(ROOT).as_posix() for p in (ROOT/"Catalog").glob("FontAlternative-*.lock.json")}
+    require(locks==set(references),"Alternative reference mismatch")
+    used=set()
+    for path in sorted(locks):
+        lock=read(path); row=references[path]; origin=lock["origin"]
+        require(lock["version"]==1 and lock["selector"]==row["selector"],"Alternative selector mismatch")
+        require(lock["status"]==row["qualification"]["preferredAlternative"]["status"]=="USER_PREFERRED_COMPARISON_CANDIDATE_RUNTIME_HOLD","Alternative status mismatch")
+        require(lock["name"]==row["qualification"]["preferredAlternative"]["name"],"Alternative name mismatch")
+        root=lock["root"]
+        require(root.startswith("Vendor/Alternatives/") and contained(root).is_relative_to(ROOT/"Vendor/Alternatives"),"Unsafe alternative root")
+        require(origin["type"]=="gitTree" and hashformat(origin["commit"],40),"Alternative origin mismatch")
+        require(any(f["kind"]=="license" for f in lock["files"]),"Alternative original license missing")
+        files=set(); fonts=total=0
+        for f in lock["files"]:
+            rel=root+"/"+part(f["filename"]); require(rel not in used,"Alternative duplicate")
+            used.add(rel);files.add(rel)
+            data=contained(rel).read_bytes()
+            require(f["sourcePath"]==origin["sourceDirectory"]+"/"+f["filename"] and f["originType"]=="gitTree","Alternative source path mismatch")
+            require(len(data)==f["bytes"] and hashlib.sha256(data).hexdigest()==f["sha256"],"Alternative file digest mismatch")
+            require(hashlib.sha1(f"blob {len(data)}\0".encode()+data).hexdigest()==f["gitBlobSha"]==f["upstreamGitBlobSha"],"Alternative upstream blob mismatch")
+            fonts+=f["kind"]=="font"; total+=len(data)
+        require(files=={p.relative_to(ROOT).as_posix() for p in contained(root).rglob("*") if p.is_file()},"Alternative file set mismatch")
+        require((len(files),fonts,total)==tuple(lock["counts"][k] for k in ("files","fontFiles","bytes")),"Alternative counts mismatch")
+        print(f"ALTERNATIVE_PASS {lock['name']}: {fonts} font(s), {len(files)} exact files; target count unchanged")
+    require(used=={p.relative_to(ROOT).as_posix() for p in (ROOT/"Vendor/Alternatives").rglob("*") if p.is_file()},"Untracked alternative bytes")
 
 def main():
     cat=read("Catalog/FontCatalog-R1.json")
@@ -132,6 +162,7 @@ def main():
     require(seen==set(custody),"Source selector mismatch")
     require(cat["counts"]["registeredRuntime"]==len(registered) and cat["counts"]["vendoredSourceFamilies"]==len(custody)==totals[0],"Registry count mismatch")
     require(cat["counts"]["proposals"]==len(proposals) and cat["counts"]["acceptedDesignOrAsset"]==len(rows)-len(proposals),"Design counts mismatch")
+    verify_alternatives(rows)
     print(f"FONT_CATALOG_PASS: {len(rows)} identities; {len(registered)} registered runtime; {len(custody)} source families; {totals[2]} font binaries; {totals[1]} exact files; {totals[3]} bytes")
 
 if __name__=="__main__":

@@ -931,7 +931,12 @@
         "status": "W03_SOURCE_VERIFIED_Q03_VISUAL_NATIVE_HOLD",
         "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
         "cmapScope": "COVERAGE_GAPS_REVIEW",
-        "qcEvidence": "Catalog/FontQA-Q03-slab-intake.json"
+        "qcEvidence": "Catalog/FontQA-Q03-slab-intake.json",
+        "preferredAlternative": {
+          "lock": "Catalog/FontAlternative-Q03-biorhyme.lock.json",
+          "status": "USER_PREFERRED_COMPARISON_CANDIDATE_RUNTIME_HOLD",
+          "name": "BioRhyme Variable"
+        }
       }
     },
     {
@@ -943,8 +948,13 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
       "designRationale": "Baseline; neutral modern fixed-width UI/terminal; no programming ligatures; R1 default candidate",
       "sourceCustody": {
-        "status": "RUNTIME_FILES_PRESENT",
-        "manifest": "Sources/Fonts/Resources/Fonts/manifest.json"
+        "status": "W04_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/mono/cascadiamono",
+        "lock": "Catalog/FontVendor-W04-mono.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "REGISTERED_ASSET",
@@ -956,8 +966,11 @@
         ]
       },
       "qualification": {
-        "status": "REGISTERED_RUNTIME_SEPARATE_FULL_QUALIFICATION",
-        "nextGate": "Complete cross-platform and export QA"
+        "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only.",
+        "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+        "qcEvidence": "Catalog/FontQA-Q04-mono-intake.json",
+        "runtimeSeparation": "Registered static OTF unchanged; source qualification independent."
       }
     },
     {
@@ -969,14 +982,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
       "designRationale": "Baseline; group member; technical typography with matching Plex text",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W04_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/mono/ibmplexmono",
+        "lock": "Catalog/FontVendor-W04-mono.lock.json",
+        "files": 14,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q04-mono-intake.json"
       }
     },
     {
@@ -988,14 +1009,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
       "designRationale": "Baseline; group member; coordinated with Source Sans and designed for coding/UI",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W04_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/mono/sourcecodepro",
+        "lock": "Catalog/FontVendor-W04-mono.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q04-mono-intake.json"
       }
     },
     {
@@ -1007,14 +1036,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
       "designRationale": "Group member; serif-derived mono in book/academic contexts; a single regular typeface, not a full imagined set",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W04_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/mono/libertinusmono",
+        "lock": "Catalog/FontVendor-W04-mono.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q04-mono-intake.json"
       }
     },
     {
@@ -1026,14 +1063,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
       "designRationale": "Group member; modern neutral mono for coordinated Roboto usage",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W04_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/mono/robotomono",
+        "lock": "Catalog/FontVendor-W04-mono.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q04-mono-intake.json"
       }
     },
     {
@@ -1045,14 +1090,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
       "designRationale": "New; purpose-designed code reading, deliberate character differentiation, programming features",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W04_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/mono/jetbrainsmono",
+        "lock": "Catalog/FontVendor-W04-mono.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only.",
+        "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+        "qcEvidence": "Catalog/FontQA-Q04-mono-intake.json"
       }
     },
     {
@@ -1064,14 +1117,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
       "designRationale": "Baseline; particularly rich operator-ligature and console repertoire; operator typography in code presentations, not a universal ligature switch",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W04_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/mono/firacode",
+        "lock": "Catalog/FontVendor-W04-mono.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q04-mono-intake.json"
       }
     },
     {
@@ -1089,8 +1150,11 @@
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W04_SOURCE_ARCHIVE_HOLD",
+        "nextGate": "Obtain exact upstream v34.9.2 Fixed TTF release archive, verify published checksum and selected normal-width faces; no mirror substitution.",
+        "releaseCandidate": "https://github.com/be5invis/Iosevka/releases/tag/v34.9.2",
+        "archiveCandidate": "PkgTTF-IosevkaFixed-34.9.2.zip",
+        "publishedSha256": "f49675c7309b3abf235f906698eadba20aac2e3250e9fb3bbeb6ade8683fba02"
       }
     },
     {
@@ -1102,14 +1166,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
       "designRationale": "New; low-vision-friendly character differentiation, table and programming applications, sibling of B01 Atkinson Next",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W04_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/mono/atkinsonhyperlegiblemono",
+        "lock": "Catalog/FontVendor-W04-mono.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q04-mono-intake.json"
       }
     },
     {
@@ -1121,14 +1193,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
       "designRationale": "Baseline; classical true monospaced typewriter / screenplay, four style files",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W04_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/mono/courierprime",
+        "lock": "Catalog/FontVendor-W04-mono.lock.json",
+        "files": 4,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q04-mono-intake.json"
       }
     },
     {
@@ -1140,14 +1220,23 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
       "designRationale": "W2; historical mechanical typewriter character; Roman ASCII fixed advance verified below, full proposed admission conditional on broader spacing/style/coverage tests",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W04_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/mono/compagnon",
+        "lock": "Catalog/FontVendor-W04-mono.lock.json",
+        "files": 5,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://gitlab.com/velvetyne/compagnon",
+        "upstreamCommit": "4f2344df5adb6eaf9ffd9215c5406c0729fb7aa1",
+        "archiveSha256": "abe51f3310726bc1b2a3e92a28633263bfe58d053117a1d77c3d762297b3207d"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q04-mono-intake.json"
       }
     },
     {
@@ -3286,7 +3375,7 @@
     "acceptedDesignOrAsset": 146,
     "proposals": 3,
     "registeredRuntime": 5,
-    "vendoredSourceFamilies": 27,
+    "vendoredSourceFamilies": 37,
     "categoryCounts": {
       "sans": 11,
       "serif": 10,

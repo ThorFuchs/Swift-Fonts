@@ -1,0 +1,488 @@
+{
+  "schemaVersion": 1,
+  "wave": "Q04",
+  "status": "PARTIAL_10_OF_11_SOURCE_CUSTODY_PASS_CMAP_SPACING_PROBED_DESIGN_NATIVE_HOLD",
+  "sourceLock": "Catalog/FontVendor-W04-mono.lock.json",
+  "families": [
+    {
+      "selector": "mono.default",
+      "family": "Cascadia Mono",
+      "fontFiles": 2,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 2407.024"
+      ],
+      "nativeItalicCount": 1,
+      "asciiFixedSampledFiles": [
+        "CascadiaMono-Italic[wght].ttf",
+        "CascadiaMono[wght].ttf"
+      ],
+      "asciiNonfixedSampledFiles": [],
+      "observedCellWidths": [
+        {
+          "unitsPerEm": 2048,
+          "advances": [
+            1200
+          ]
+        }
+      ],
+      "ligatureFeatureTags": [
+        "calt",
+        "rlig"
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Existing runtime static OTF 2407.24 remains byte-identical; new variable source is custody-only. Inspect no-programming-ligation behavior.",
+      "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only."
+    },
+    {
+      "selector": "mono.plex",
+      "family": "IBM Plex Mono",
+      "fontFiles": 14,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 2.3"
+      ],
+      "nativeItalicCount": 7,
+      "asciiFixedSampledFiles": [
+        "IBMPlexMono-Bold.ttf",
+        "IBMPlexMono-BoldItalic.ttf",
+        "IBMPlexMono-ExtraLight.ttf",
+        "IBMPlexMono-ExtraLightItalic.ttf",
+        "IBMPlexMono-Italic.ttf",
+        "IBMPlexMono-Light.ttf",
+        "IBMPlexMono-LightItalic.ttf",
+        "IBMPlexMono-Medium.ttf",
+        "IBMPlexMono-MediumItalic.ttf",
+        "IBMPlexMono-Regular.ttf",
+        "IBMPlexMono-SemiBold.ttf",
+        "IBMPlexMono-SemiBoldItalic.ttf",
+        "IBMPlexMono-Thin.ttf",
+        "IBMPlexMono-ThinItalic.ttf"
+      ],
+      "asciiNonfixedSampledFiles": [],
+      "observedCellWidths": [
+        {
+          "unitsPerEm": 1000,
+          "advances": [
+            600
+          ]
+        }
+      ],
+      "ligatureFeatureTags": [],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Preferred Plex superfamily member; evaluate core and matching Plex text metrics. All 14 original static cuts.",
+      "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only."
+    },
+    {
+      "selector": "mono.source",
+      "family": "Source Code Pro",
+      "fontFiles": 2,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 1.026;hotconv 1.1.0;makeotfexe 2.6.0"
+      ],
+      "nativeItalicCount": 1,
+      "asciiFixedSampledFiles": [
+        "SourceCodePro-Italic[wght].ttf",
+        "SourceCodePro[wght].ttf"
+      ],
+      "asciiNonfixedSampledFiles": [],
+      "observedCellWidths": [
+        {
+          "unitsPerEm": 1000,
+          "advances": [
+            600
+          ]
+        }
+      ],
+      "ligatureFeatureTags": [],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Coordinated Source superfamily; variable upright/italic. Evaluate default and italic shaping.",
+      "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only."
+    },
+    {
+      "selector": "mono.libertinus",
+      "family": "Libertinus Mono",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞ€",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "≤≥",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 7.051;RELEASE"
+      ],
+      "nativeItalicCount": 0,
+      "asciiFixedSampledFiles": [
+        "LibertinusMono-Regular.ttf"
+      ],
+      "asciiNonfixedSampledFiles": [],
+      "observedCellWidths": [
+        {
+          "unitsPerEm": 1000,
+          "advances": [
+            640
+          ]
+        }
+      ],
+      "ligatureFeatureTags": [],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Distinct book/academic mono; exactly one upright native cut, no synthetic italic.",
+      "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only."
+    },
+    {
+      "selector": "mono.roboto",
+      "family": "Roboto Mono",
+      "fontFiles": 2,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞ",
+        "greek": "",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": ";",
+        "combining_common": "̧̨̂̄̆̇̈̊̋̌"
+      },
+      "versions": [
+        "Version 3.001"
+      ],
+      "nativeItalicCount": 1,
+      "asciiFixedSampledFiles": [
+        "RobotoMono-Italic[wght].ttf",
+        "RobotoMono[wght].ttf"
+      ],
+      "asciiNonfixedSampledFiles": [],
+      "observedCellWidths": [
+        {
+          "unitsPerEm": 2048,
+          "advances": [
+            1202
+          ]
+        },
+        {
+          "unitsPerEm": 2048,
+          "advances": [
+            1229
+          ]
+        }
+      ],
+      "ligatureFeatureTags": [],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Nominal ASCII widths must be measured despite post.isFixedPitch=0; compare upright versus italic cell widths and weight-axis variation.",
+      "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only."
+    },
+    {
+      "selector": "mono.programming",
+      "family": "JetBrains Mono",
+      "fontFiles": 2,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 2.211"
+      ],
+      "nativeItalicCount": 1,
+      "asciiFixedSampledFiles": [
+        "JetBrainsMono-Italic[wght].ttf",
+        "JetBrainsMono[wght].ttf"
+      ],
+      "asciiNonfixedSampledFiles": [],
+      "observedCellWidths": [
+        {
+          "unitsPerEm": 1000,
+          "advances": [
+            600
+          ]
+        }
+      ],
+      "ligatureFeatureTags": [
+        "calt"
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Programming role; ligature and character-differentiation checks, keep operator features opt-in.",
+      "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only."
+    },
+    {
+      "selector": "mono.operators",
+      "family": "Fira Code",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "",
+        "combining_common": "̨̣"
+      },
+      "versions": [
+        "Version 5.002"
+      ],
+      "nativeItalicCount": 0,
+      "asciiFixedSampledFiles": [
+        "FiraCode[wght].ttf"
+      ],
+      "asciiNonfixedSampledFiles": [],
+      "observedCellWidths": [
+        {
+          "unitsPerEm": 2000,
+          "advances": [
+            1200
+          ]
+        }
+      ],
+      "ligatureFeatureTags": [
+        "calt"
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Operator-ligature specialist, one variable upright file; no synthetic italic; explicitly opt-in features and check copied scalar sequence.",
+      "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only."
+    },
+    {
+      "selector": "mono.accessible",
+      "family": "Atkinson Hyperlegible Mono",
+      "fontFiles": 2,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̣"
+      },
+      "versions": [
+        "Version 2.001"
+      ],
+      "nativeItalicCount": 1,
+      "asciiFixedSampledFiles": [
+        "AtkinsonHyperlegibleMono-Italic[wght].ttf",
+        "AtkinsonHyperlegibleMono[wght].ttf"
+      ],
+      "asciiNonfixedSampledFiles": [],
+      "observedCellWidths": [
+        {
+          "unitsPerEm": 1000,
+          "advances": [
+            632
+          ]
+        }
+      ],
+      "ligatureFeatureTags": [],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Accessible character differentiation; assess visually and with shaped code/table specimens.",
+      "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only."
+    },
+    {
+      "selector": "mono.typewriter",
+      "family": "Courier Prime",
+      "fontFiles": 4,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞ",
+        "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+      },
+      "versions": [
+        "Version 3.018"
+      ],
+      "nativeItalicCount": 2,
+      "asciiFixedSampledFiles": [
+        "CourierPrime-Bold.ttf",
+        "CourierPrime-BoldItalic.ttf",
+        "CourierPrime-Italic.ttf",
+        "CourierPrime-Regular.ttf"
+      ],
+      "asciiNonfixedSampledFiles": [],
+      "observedCellWidths": [
+        {
+          "unitsPerEm": 2048,
+          "advances": [
+            1228
+          ]
+        }
+      ],
+      "ligatureFeatureTags": [
+        "liga"
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "True typewriter/screenplay candidate; four native style files; no blanket Greek admission.",
+      "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only."
+    },
+    {
+      "selector": "mono.literary",
+      "family": "Compagnon",
+      "fontFiles": 5,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞŽ",
+        "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςμ",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;μ",
+        "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+      },
+      "versions": [
+        "Version 1.000;PS 001.000;hotconv 1.0.88;makeotf.lib2.5.64775",
+        "Version 1.000;PS 012.000;hotconv 1.0.70;makeotf.lib2.5.58329"
+      ],
+      "nativeItalicCount": 0,
+      "asciiFixedSampledFiles": [
+        "Compagnon-Bold.otf",
+        "Compagnon-Light.otf",
+        "Compagnon-Roman.otf"
+      ],
+      "asciiNonfixedSampledFiles": [
+        "Compagnon-LightItalic.otf",
+        "Compagnon-Medium.otf"
+      ],
+      "observedCellWidths": [
+        {
+          "unitsPerEm": 1000,
+          "advances": [
+            568,
+            600,
+            627
+          ]
+        },
+        {
+          "unitsPerEm": 1000,
+          "advances": [
+            599,
+            600,
+            614
+          ]
+        },
+        {
+          "unitsPerEm": 1000,
+          "advances": [
+            600
+          ]
+        }
+      ],
+      "ligatureFeatureTags": [
+        "liga"
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Roman-first historical typewriter comparison; complete source family retained, but LightItalic and Medium have nonuniform ASCII advances. Do not admit them as monospace; Bold/Light/Roman still require full QA.",
+      "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only."
+    }
+  ],
+  "pending": [
+    {
+      "status": "W04_SOURCE_ARCHIVE_HOLD",
+      "nextGate": "Obtain exact upstream v34.9.2 Fixed TTF release archive, verify published checksum and selected normal-width faces; no mirror substitution.",
+      "releaseCandidate": "https://github.com/be5invis/Iosevka/releases/tag/v34.9.2",
+      "archiveCandidate": "PkgTTF-IosevkaFixed-34.9.2.zip",
+      "publishedSha256": "f49675c7309b3abf235f906698eadba20aac2e3250e9fb3bbeb6ade8683fba02"
+    }
+  ],
+  "policy": "Source custody is not runtime admission. Fixed-width ASCII is not equivalent to shaping, coverage, or continuous axis guarantees; preserve scalar semantics, no automatic ligation or PUA fallback."
+}

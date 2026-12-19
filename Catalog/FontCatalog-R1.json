@@ -1445,14 +1445,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
       "designRationale": "Baseline; default R1 candidate; authentic everyday annotations, notebook or journal, multiple weights",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W06_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/handwritten/caveat",
+        "lock": "Catalog/FontVendor-W06-handwritten.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W06_SOURCE_VERIFIED_Q06_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size notes and calendar labels, actual glyph semantics (including case), accent positioning, line fit/overhang/clipping, contextual joins, variable instances, native/portable parity and export. No implicit fallback, synthetic italic or automatic admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q06-handwritten-intake.json"
       }
     },
     {
@@ -1464,14 +1472,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
       "designRationale": "Baseline; architectural sketches, diagram annotations, neat upright personal lettering",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W06_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/handwritten/architectsdaughter",
+        "lock": "Catalog/FontVendor-W06-handwritten.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W06_SOURCE_VERIFIED_Q06_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size notes and calendar labels, actual glyph semantics (including case), accent positioning, line fit/overhang/clipping, contextual joins, variable instances, native/portable parity and export. No implicit fallback, synthetic italic or automatic admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q06-handwritten-intake.json"
       }
     },
     {
@@ -1483,14 +1499,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
       "designRationale": "Baseline; friendly, youthful informal handwriting; 6 weights plus italics",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W06_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/handwritten/mali",
+        "lock": "Catalog/FontVendor-W06-handwritten.lock.json",
+        "files": 12,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W06_SOURCE_VERIFIED_Q06_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size notes and calendar labels, actual glyph semantics (including case), accent positioning, line fit/overhang/clipping, contextual joins, variable instances, native/portable parity and export. No implicit fallback, synthetic italic or automatic admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q06-handwritten-intake.json"
       }
     },
     {
@@ -1502,14 +1526,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
       "designRationale": "W2; authentic connected everyday handwriting, exceptional prior coverage and contextual shaping",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W06_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/handwritten/pecita",
+        "lock": "Catalog/FontVendor-W06-handwritten.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/googlefonts/pecita",
+        "upstreamCommit": "673108d52660aaa2edecf3f49257de02808efa06"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W06_SOURCE_VERIFIED_Q06_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size notes and calendar labels, actual glyph semantics (including case), accent positioning, line fit/overhang/clipping, contextual joins, variable instances, native/portable parity and export. No implicit fallback, synthetic italic or automatic admission.",
+        "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+        "qcEvidence": "Catalog/FontQA-Q06-handwritten-intake.json"
       }
     },
     {
@@ -1521,14 +1553,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
       "designRationale": "W2; slender hand-lettered small-cap forms for labels, headings, calendars, handmade artifacts; not condensed or ordinary body text",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W06_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/handwritten/amaticsc",
+        "lock": "Catalog/FontVendor-W06-handwritten.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W06_SOURCE_VERIFIED_Q06_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size notes and calendar labels, actual glyph semantics (including case), accent positioning, line fit/overhang/clipping, contextual joins, variable instances, native/portable parity and export. No implicit fallback, synthetic italic or automatic admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q06-handwritten-intake.json"
       }
     },
     {
@@ -1540,14 +1580,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
       "designRationale": "New; quick slanted ballpoint/fine felt pen, personal notes, three weights",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W06_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/handwritten/kalam",
+        "lock": "Catalog/FontVendor-W06-handwritten.lock.json",
+        "files": 3,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W06_SOURCE_VERIFIED_Q06_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size notes and calendar labels, actual glyph semantics (including case), accent positioning, line fit/overhang/clipping, contextual joins, variable instances, native/portable parity and export. No implicit fallback, synthetic italic or automatic admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q06-handwritten-intake.json"
       }
     },
     {
@@ -1559,14 +1607,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
       "designRationale": "New; expressive artist-inspired marker handwriting, variable weight/informality/bounce/spacing; classified by marker intent, not name or display metadata",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W06_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/handwritten/shantellsans",
+        "lock": "Catalog/FontVendor-W06-handwritten.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W06_SOURCE_VERIFIED_Q06_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size notes and calendar labels, actual glyph semantics (including case), accent positioning, line fit/overhang/clipping, contextual joins, variable instances, native/portable parity and export. No implicit fallback, synthetic italic or automatic admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q06-handwritten-intake.json"
       }
     },
     {
@@ -1578,14 +1634,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
       "designRationale": "New; researched German Grundschrift model, for explicit school-related use or a model of carefully formed handwriting; does not claim to be an international school standard",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W06_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/handwritten/playwritedegrund",
+        "lock": "Catalog/FontVendor-W06-handwritten.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W06_SOURCE_VERIFIED_Q06_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size notes and calendar labels, actual glyph semantics (including case), accent positioning, line fit/overhang/clipping, contextual joins, variable instances, native/portable parity and export. No implicit fallback, synthetic italic or automatic admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q06-handwritten-intake.json"
       }
     },
     {
@@ -1597,14 +1661,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
       "designRationale": "B04 supplement user decision; rounded historical Latin manuscript handwriting, not a modern school hand; OFL-1.1; Latin display-capable design intentionally classified by manuscript hand, not display purpose; see B04 supplement for exact evidence",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W06_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/handwritten/uncialantiqua",
+        "lock": "Catalog/FontVendor-W06-handwritten.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W06_SOURCE_VERIFIED_Q06_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size notes and calendar labels, actual glyph semantics (including case), accent positioning, line fit/overhang/clipping, contextual joins, variable instances, native/portable parity and export. No implicit fallback, synthetic italic or automatic admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q06-handwritten-intake.json"
       }
     },
     {
@@ -3439,7 +3511,7 @@
     "acceptedDesignOrAsset": 146,
     "proposals": 3,
     "registeredRuntime": 5,
-    "vendoredSourceFamilies": 45,
+    "vendoredSourceFamilies": 54,
     "categoryCounts": {
       "sans": 11,
       "serif": 10,

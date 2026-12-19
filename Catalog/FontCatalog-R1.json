@@ -1988,14 +1988,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
       "designRationale": "OFL-1.1 package; expressive authentic urban handstyle; direct Google Fonts source",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W09_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/graffiti/sedgwickave",
+        "lock": "Catalog/FontVendor-W09-graffiti.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W09_SOURCE_VERIFIED_Q09_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size graffiti/display legibility, case-form differentiation without text rewriting, layer alignment and paint order where applicable, outline/export budgets, semantic mapping and native/portable rendering. No implicit fallback, synthetic italic, duplicate registration or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q09-graffiti-intake.json"
       }
     },
     {
@@ -2007,14 +2015,24 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
       "designRationale": "Designer reports OFL-1.1; rounded inflated throw-up-like lettering, regular and italic; conditional on exact archive/coverage",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W09_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/graffiti/bubblezgraffiti",
+        "lock": "Catalog/FontVendor-W09-graffiti.lock.json",
+        "files": 4,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://ggbot.itch.io/bubblez-graffiti-font",
+        "upstreamRelease": "1.0",
+        "archiveSha256": "1e6a2afd66c6bed88637e82047219c5dff519f63eda325a9bc020b901aecd383",
+        "upstreamArchiveURL": "https://ggbot.itch.io/bubblez-graffiti-font/purchase"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W09_SOURCE_VERIFIED_Q09_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size graffiti/display legibility, case-form differentiation without text rewriting, layer alignment and paint order where applicable, outline/export budgets, semantic mapping and native/portable rendering. No implicit fallback, synthetic italic, duplicate registration or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q09-graffiti-intake.json"
       }
     },
     {
@@ -2026,14 +2044,24 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
       "designRationale": "Designer explicitly placed design in public domain in 2020; CC0 designation to verify in original package; pointed interlocking street lettering; optional two layer files; conditional on exact archive/coverage",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W09_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/graffiti/graffititreat",
+        "lock": "Catalog/FontVendor-W09-graffiti.lock.json",
+        "files": 3,
+        "license": "CC0-1.0",
+        "upstreamRepository": "https://www.dafont.com/graffiti-treat.font",
+        "upstreamRelease": "3.002",
+        "archiveSha256": "7248aefe001defb6ba2ac2f818a0510c452466130db48f24c5216562216e3b84",
+        "upstreamArchiveURL": "https://dl.dafont.com/dl/?f=graffiti_treat"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W09_SOURCE_VERIFIED_Q09_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size graffiti/display legibility, case-form differentiation without text rewriting, layer alignment and paint order where applicable, outline/export budgets, semantic mapping and native/portable rendering. No implicit fallback, synthetic italic, duplicate registration or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q09-graffiti-intake.json"
       }
     },
     {
@@ -2045,14 +2073,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
       "designRationale": "OFL-1.1 package; spray rendered edge/shape, character rather than generic grunge; large outline budget; from Rubik Filtered",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W09_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/graffiti/rubikspraypaint",
+        "lock": "Catalog/FontVendor-W09-graffiti.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W09_SOURCE_VERIFIED_Q09_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size graffiti/display legibility, case-form differentiation without text rewriting, layer alignment and paint order where applicable, outline/export budgets, semantic mapping and native/portable rendering. No implicit fallback, synthetic italic, duplicate registration or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q09-graffiti-intake.json"
       }
     },
     {
@@ -3602,7 +3638,7 @@
     "acceptedDesignOrAsset": 146,
     "proposals": 3,
     "registeredRuntime": 5,
-    "vendoredSourceFamilies": 65,
+    "vendoredSourceFamilies": 69,
     "categoryCounts": {
       "sans": 11,
       "serif": 10,

@@ -28,11 +28,21 @@ def hashformat(value,n):
 def verify_publisher_archive(origin, source, sources, category, fid, family, selector):
     """Pinned HTTPS publisher release without a fictitious Git commit."""
     keys=("type","repository","release","archiveURL","archiveSha256","archiveBytes","archivePath","archiveFilename","archiveGitBlobSha")
+    if "archiveAcquisition" in origin:
+        keys+=("archiveAcquisition",)
+        require(origin["archiveAcquisition"] in ("authorHostedDownloadPage","authorUploadDirectLink"),f"Unknown publisher acquisition {selector}")
     require({k:origin[k] for k in keys} in sources,f"Unlisted publisher origin {selector}")
     require("commit" not in origin and "upstreamCommit" not in source,f"Publisher release must not claim Git commit {selector}")
     require(source["upstreamRepository"]==origin["repository"] and source["upstreamRelease"]==origin["release"] and source["archiveSha256"]==origin["archiveSha256"] and source["upstreamArchiveURL"]==origin["archiveURL"], f"Publisher origin mismatch {selector}")
     publisher=urlparse(origin["repository"]); archive=urlparse(origin["archiveURL"])
-    require(publisher.scheme==archive.scheme=="https" and publisher.hostname==archive.hostname and publisher.hostname and not publisher.username and not archive.username,f"Unverified publisher URL {selector}")
+    # Author-controlled distributor pages may use a separate first-party download host;
+    # explicitly allow the observed DaFont page/download pair, never arbitrary mirrors.
+    distributor_pair=(origin.get("archiveAcquisition")=="authorUploadDirectLink" and
+                      publisher.hostname=="www.dafont.com" and archive.hostname=="dl.dafont.com" and
+                      publisher.path.endswith(".font") and archive.path=="/dl/")
+    require(publisher.scheme==archive.scheme=="https" and (publisher.hostname==archive.hostname or distributor_pair) and publisher.hostname and not publisher.username and not archive.username,f"Unverified publisher URL {selector}")
+    if origin.get("archiveAcquisition")=="authorHostedDownloadPage":
+        require(publisher.hostname==archive.hostname and archive.path==publisher.path.rstrip("/")+"/purchase",f"Unverified author-controlled download page {selector}")
     path=f"Vendor/Archives/{category}/{fid}/{part(origin['archiveFilename'])}"
     require(origin["archivePath"]==path and contained(path).is_relative_to(ROOT/"Vendor/Archives"),f"Unsafe publisher archive path {selector}")
     data=contained(path).read_bytes()
@@ -52,7 +62,7 @@ def verify_publisher_archive(origin, source, sources, category, fid, family, sel
             require(member==f["sourcePath"] and member.split("/")[-1]==f["filename"] and f["url"]==origin["archiveURL"],f"Publisher archive member identity mismatch {member}")
             require(i.file_size==f["bytes"],f"Publisher archive member size mismatch {member}")
             suffix=Path(f["filename"]).suffix.lower()
-            require((suffix in (".ttf",".otf"))==(f["kind"]=="font") and (suffix==".woff2")==(f["kind"]=="webfont"),f"Publisher font kind mismatch {member}")
+            require((suffix in (".ttf",".otf"))==(f["kind"]=="font") and (suffix in (".woff",".woff2"))==(f["kind"]=="webfont"),f"Publisher font kind mismatch {member}")
             if f["kind"]=="webfont":
                 require("font" in f,f"Publisher webfont metadata missing {member}")
             b=z.read(i)

@@ -3,7 +3,7 @@
   "catalogRevision": "R1-VENDOR-R0",
   "catalogSource": {
     "path": "Catalog/FontCatalog-R1.json",
-    "commit": "1596d6f5b09612328fab4e9645de18bae17cd426"
+    "commit": "3f38e53c285886ad4bb0f452a5facd8c5eaac4bc"
   },
   "aliases": {},
   "families": [
@@ -747,7 +747,7 @@
       "category": "blackletter",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "pirata-one",
@@ -756,7 +756,7 @@
       "category": "blackletter",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "offenbacher-schwabacher-cat",
@@ -783,7 +783,7 @@
       "category": "blackletter",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "germania-one",
@@ -792,7 +792,7 @@
       "category": "blackletter",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "grenze-gotisch",
@@ -801,7 +801,7 @@
       "category": "blackletter",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "missaali",

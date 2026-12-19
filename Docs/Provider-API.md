@@ -53,8 +53,11 @@ uniqueness, alias rules and that runtime families equal `manifest.json`.
 With `--catalog` it also fails when the projection is stale against that
 catalog. The Swift tests repeat the byte checks on Apple and Linux.
 
-The first projection was built from `Catalog/FontCatalog-R1.json` at
-`1716bcdac8901acdfb5b7cc816693329890470cb` (revision `R1-VENDOR-R0`):
-149 identities, 5 runtime families with 11 faces, 58 source-only,
-86 catalog-only. Regenerate it whenever the catalog changes a selector,
-state or runtime row.
+The integrated W09 projection was built from `Catalog/FontCatalog-R1.json` at
+`1596d6f5b09612328fab4e9645de18bae17cd426` (revision `R1-VENDOR-R0`):
+149 identities, 5 runtime families with 11 faces, 67 source-only,
+77 catalog-only. Nine W08/W09 identities transition from catalog-only to
+source-only; every runtime row is byte-identical to the W07 projection.
+Regenerate it whenever the catalog changes a selector, state or runtime row.
+CI verifies the projection against the actual working catalog and runtime bytes.
+This is a provider candidate on main, not a semver release or final face-ID freeze.

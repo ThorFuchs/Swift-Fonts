@@ -1,0 +1,594 @@
+{
+  "schemaVersion": 1,
+  "wave": "Q08",
+  "status": "SOURCE_CUSTODY_PASS_CMAP_AND_LTR_SHAPING_PROBED_DESIGN_NATIVE_HOLD",
+  "sourceLock": "Catalog/FontVendor-W08-comic.lock.json",
+  "families": [
+    {
+      "selector": "comic.default",
+      "family": "Comic Neue",
+      "fontFiles": 6,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞ",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "≤≥",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̣"
+      },
+      "versions": [
+        "Version 2.003"
+      ],
+      "nativeItalicCount": 3,
+      "puaMappedScalarsRange": [
+        0,
+        0
+      ],
+      "shapingDefaultAxisWitness": {
+        "dialogue_de": {
+          "facesWithoutGid0": 6,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "dialogue_en": {
+          "facesWithoutGid0": 6,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "comic_emphasis": {
+          "facesWithoutGid0": 6,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 6,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 6,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "capital_sharp_s": {
+          "facesWithoutGid0": 0,
+          "facesWithNominalMissing": 6,
+          "maxGid0": 1
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "facesWithNominalMissing": 6,
+          "maxGid0": 18
+        }
+      },
+      "caseSummaryByFace": [
+        {
+          "postScriptName": "ComicNeue-Bold",
+          "mappedPairs": 26,
+          "sharedNominalGlyphPairs": [],
+          "medianLowerToUpperInkHeightRatio": 0.8590500000000001
+        },
+        {
+          "postScriptName": "ComicNeue-BoldItalic",
+          "mappedPairs": 26,
+          "sharedNominalGlyphPairs": [],
+          "medianLowerToUpperInkHeightRatio": 0.8573999999999999
+        },
+        {
+          "postScriptName": "ComicNeue-Italic",
+          "mappedPairs": 26,
+          "sharedNominalGlyphPairs": [],
+          "medianLowerToUpperInkHeightRatio": 0.86505
+        },
+        {
+          "postScriptName": "ComicNeue-Light",
+          "mappedPairs": 26,
+          "sharedNominalGlyphPairs": [],
+          "medianLowerToUpperInkHeightRatio": 0.8754
+        },
+        {
+          "postScriptName": "ComicNeue-LightItalic",
+          "mappedPairs": 26,
+          "sharedNominalGlyphPairs": [],
+          "medianLowerToUpperInkHeightRatio": 0.87095
+        },
+        {
+          "postScriptName": "ComicNeue-Regular",
+          "mappedPairs": 26,
+          "sharedNominalGlyphPairs": [],
+          "medianLowerToUpperInkHeightRatio": 0.86795
+        }
+      ],
+      "featureDifferenceByFace": [
+        {
+          "postScriptName": "ComicNeue-Bold",
+          "tested": [
+            "kern",
+            "mark"
+          ],
+          "changed": [
+            "kern"
+          ]
+        },
+        {
+          "postScriptName": "ComicNeue-BoldItalic",
+          "tested": [
+            "kern",
+            "mark"
+          ],
+          "changed": [
+            "kern"
+          ]
+        },
+        {
+          "postScriptName": "ComicNeue-Italic",
+          "tested": [
+            "kern",
+            "mark"
+          ],
+          "changed": [
+            "kern"
+          ]
+        },
+        {
+          "postScriptName": "ComicNeue-Light",
+          "tested": [
+            "kern",
+            "mark"
+          ],
+          "changed": [
+            "kern"
+          ]
+        },
+        {
+          "postScriptName": "ComicNeue-LightItalic",
+          "tested": [
+            "kern",
+            "mark"
+          ],
+          "changed": [
+            "kern"
+          ]
+        },
+        {
+          "postScriptName": "ComicNeue-Regular",
+          "tested": [
+            "kern",
+            "mark"
+          ],
+          "changed": [
+            "kern"
+          ]
+        }
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Provisional mixed-case dialogue/default candidate, three real weights and matching italics. Compare readability at intended balloon size; no default binding change.",
+      "nextGate": "Review intended-size dialogue, emphasis, case-form differentiation without source rewriting, similar glyphs, punctuation, combining positioning, line fit and visual clarity; validate native/portable rendering/export and final distribution. No implicit fallback, synthetic italic or admission.",
+      "representativeVisualObservation": "All six original cuts observed; consistent mixed-case dialogue lettering, real slanted italics and weight contrast. The light cuts require target-size legibility review; uppercase sharp S renders missing glyph and Greek shows crossed boxes."
+    },
+    {
+      "selector": "comic.dialogue",
+      "family": "Delius",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞŠŽ",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+      },
+      "versions": [
+        "Version 1.001"
+      ],
+      "nativeItalicCount": 0,
+      "puaMappedScalarsRange": [
+        11,
+        11
+      ],
+      "shapingDefaultAxisWitness": {
+        "dialogue_de": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "dialogue_en": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "comic_emphasis": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 1,
+          "maxGid0": 0
+        },
+        "capital_sharp_s": {
+          "facesWithoutGid0": 0,
+          "facesWithNominalMissing": 1,
+          "maxGid0": 1
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "facesWithNominalMissing": 1,
+          "maxGid0": 18
+        }
+      },
+      "caseSummaryByFace": [
+        {
+          "postScriptName": "Delius-Regular",
+          "mappedPairs": 26,
+          "sharedNominalGlyphPairs": [],
+          "medianLowerToUpperInkHeightRatio": 0.75395
+        }
+      ],
+      "featureDifferenceByFace": [
+        {
+          "postScriptName": "Delius-Regular",
+          "tested": [
+            "kern"
+          ],
+          "changed": [
+            "kern"
+          ]
+        }
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Round handwritten dialogue and narration specialist; compare word shape and similar letters at small bubble sizes.",
+      "nextGate": "Review intended-size dialogue, emphasis, case-form differentiation without source rewriting, similar glyphs, punctuation, combining positioning, line fit and visual clarity; validate native/portable rendering/export and final distribution. No implicit fallback, synthetic italic or admission.",
+      "representativeVisualObservation": "Round casual dialogue letterforms and visibly mixed case; uppercase sharp S and Greek can be blank. Similar-form I/l/1 and diacritics require target-size review."
+    },
+    {
+      "selector": "comic.classic",
+      "family": "Balloon Talk",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "≤≥",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̣"
+      },
+      "versions": [
+        "Version 1.000"
+      ],
+      "nativeItalicCount": 0,
+      "puaMappedScalarsRange": [
+        0,
+        0
+      ],
+      "shapingDefaultAxisWitness": {
+        "dialogue_de": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "dialogue_en": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "comic_emphasis": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "capital_sharp_s": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "facesWithNominalMissing": 1,
+          "maxGid0": 18
+        }
+      },
+      "caseSummaryByFace": [
+        {
+          "postScriptName": "BalloonTalk-Regular",
+          "mappedPairs": 26,
+          "sharedNominalGlyphPairs": [],
+          "medianLowerToUpperInkHeightRatio": 0.7814
+        }
+      ],
+      "featureDifferenceByFace": [
+        {
+          "postScriptName": "BalloonTalk-Regular",
+          "tested": [
+            "kern"
+          ],
+          "changed": [
+            "kern"
+          ]
+        }
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_AND_AI_PROVENANCE_REVIEW",
+      "reviewRecommendation": "Classic comic capitals/shorter lowercase forms with semantic codepoints retained. Preserve original package, original FONTLOG disclosure of AI-assisted drafting and exact publisher evidence. Legal/provenance, distinct letterforms and role-specific approval remain explicit HOLD; not a universal body default.",
+      "nextGate": "Review intended-size dialogue, emphasis, case-form differentiation without source rewriting, similar glyphs, punctuation, combining positioning, line fit and visual clarity; validate native/portable rendering/export and final distribution. No implicit fallback, synthetic italic or admission.",
+      "publisherProvenance": {
+        "url": "https://www.casper.tw/free-fonts/balloon-talk/",
+        "archiveURL": "https://www.casper.tw/free-fonts/files/balloon-talk/BalloonTalk-1.000.9a033092.zip",
+        "release": "1.000 (2026-11-07)",
+        "archiveSHA256": "0c554d3cfaf4f9c6dcc2041959f7493b8a61b1da89c1bac276058fee05f61c33",
+        "archivePath": "Vendor/Archives/comic/balloontalk/BalloonTalk-1.000.9a033092.zip",
+        "licenseEvidence": "Original OFL.txt names Casper, copyright 2026, SIL OFL 1.1; FONTLOG.txt and README.txt included.",
+        "creationDisclosure": "Original FONTLOG/README describe AI-drafted stroke skeletons with sampled publisher human review and AI cross-review. Preserve that notice; copyright/redistribution suitability and final admission still conditional.",
+        "archiveChecksumScope": "Locally measured SHA-256, exact retained publisher ZIP; not an independently published signed checksum."
+      },
+      "webfontNominalParity": {
+        "cmapEqual": true,
+        "glyphOrderEqual": true,
+        "horizontalMetricsEqual": true,
+        "unitsPerEmEqual": true,
+        "postScriptNameEqual": true,
+        "nominalCodepoints": 319,
+        "scope": "Nominal metadata parity, not native/web rendering equivalence."
+      },
+      "representativeVisualObservation": "Distinct smaller capital-like lowercase forms with more prominent word initials; uppercase/lowercase emphasis visible and uppercase sharp S present. Greek renders filled blocks, not letters. Keep semantic input codepoints, no blanket uppercasing; verify visual case, legibility, provenance and distribution separately."
+    },
+    {
+      "selector": "comic.action",
+      "family": "Bangers",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 2.100; ttfautohint (v1.8.4.7-5d5b);gftools[0.9.31]"
+      ],
+      "nativeItalicCount": 0,
+      "puaMappedScalarsRange": [
+        0,
+        0
+      ],
+      "shapingDefaultAxisWitness": {
+        "dialogue_de": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "dialogue_en": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "comic_emphasis": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "capital_sharp_s": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "facesWithNominalMissing": 1,
+          "maxGid0": 18
+        }
+      },
+      "caseSummaryByFace": [
+        {
+          "postScriptName": "Bangers-Regular",
+          "mappedPairs": 26,
+          "sharedNominalGlyphPairs": [],
+          "medianLowerToUpperInkHeightRatio": 1.0
+        }
+      ],
+      "featureDifferenceByFace": [
+        {
+          "postScriptName": "Bangers-Regular",
+          "tested": [
+            "kern",
+            "mark",
+            "mkmk"
+          ],
+          "changed": [
+            "kern"
+          ]
+        }
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Strong action/cover lettering; capital-like glyphs and emphasis, short sound-effect and headline roles, not routine dialogue/body default.",
+      "nextGate": "Review intended-size dialogue, emphasis, case-form differentiation without source rewriting, similar glyphs, punctuation, combining positioning, line fit and visual clarity; validate native/portable rendering/export and final distribution. No implicit fallback, synthetic italic or admission.",
+      "representativeVisualObservation": "Condensed expressive action lettering; lowercase and uppercase appear as full-height capitals at the sampled size even though all nominal glyph IDs differ. Appropriate shout/cover role, not normal mixed-case dialogue; uppercase sharp S present. Greek shows missing-glyph outlines."
+    },
+    {
+      "selector": "comic.cartoon",
+      "family": "Bubblegum Sans",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞ",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+      },
+      "versions": [
+        "Version 1.001"
+      ],
+      "nativeItalicCount": 0,
+      "puaMappedScalarsRange": [
+        1,
+        1
+      ],
+      "shapingDefaultAxisWitness": {
+        "dialogue_de": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "dialogue_en": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "comic_emphasis": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 0,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "facesWithNominalMissing": 1,
+          "maxGid0": 0
+        },
+        "capital_sharp_s": {
+          "facesWithoutGid0": 0,
+          "facesWithNominalMissing": 1,
+          "maxGid0": 1
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "facesWithNominalMissing": 1,
+          "maxGid0": 18
+        }
+      },
+      "caseSummaryByFace": [
+        {
+          "postScriptName": "BubblegumSans-Regular",
+          "mappedPairs": 26,
+          "sharedNominalGlyphPairs": [],
+          "medianLowerToUpperInkHeightRatio": 0.8371999999999999
+        }
+      ],
+      "featureDifferenceByFace": [
+        {
+          "postScriptName": "BubblegumSans-Regular",
+          "tested": [
+            "kern"
+          ],
+          "changed": [
+            "kern"
+          ]
+        }
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Playful cartoon labels and short captions; check case distinctions and readability at sticker/calendar sizes.",
+      "nextGate": "Review intended-size dialogue, emphasis, case-form differentiation without source rewriting, similar glyphs, punctuation, combining positioning, line fit and visual clarity; validate native/portable rendering/export and final distribution. No implicit fallback, synthetic italic or admission.",
+      "representativeVisualObservation": "Friendly heavy cartoon lettering with ordinary case contrast; uppercase sharp S and Greek may be blank, so require explicit script/coverage and use-size policy."
+    }
+  ],
+  "measurement": {
+    "fontToolsVersion": "4.60.2",
+    "pythonUnicodeVersion": "13.0.0",
+    "harfBuzzVersion": "hb-shape (HarfBuzz) 15.2.0",
+    "cmap": "Best Unicode cmap; .notdef excluded. Raw codepoint slots, not assigned or required characters, semantic or shaping proof.",
+    "comic": "Default-coordinate LTR HarfBuzz OpenType shaping, explicit script/language, exact desktop font file only, per-character uppercase/lowercase gid and ink-height witness. No fallback or automatic case rewriting; no native/export or complete visual qualification."
+  },
+  "policy": "Preserve semantic Unicode and intentional case styling; no forced uppercase source text, synthetic italic, implicit fallback, unscoped PUA or runtime admission. Separate dialogue/cover/label roles and explicit legal provenance gate.",
+  "representativeVisualReview": {
+    "status": "TEN_ORIGINAL_DESKTOP_CUTS_OBSERVED_FULL_VISUAL_HOLD",
+    "specimen": "Catalog/Specimens/Q08-comic.png",
+    "renderer": "hb-view (HarfBuzz 15.2.0), exact files, explicit Latin/German, Latin/English and Greek script/language, no fallback",
+    "samples": [
+      "German dialogue 32 px",
+      "English emphasis and case 27 px",
+      "capital sharp S 27 px",
+      "Greek text 24 px"
+    ],
+    "scope": "All ten original desktop cuts, default coordinates, visually inspected; Greek missing glyphs may be boxes, solid blocks or blanks. No complete face/axis, small-text, native/export or final design approval."
+  },
+  "engineWitness": {
+    "case": "All 10 desktop cuts map all 26 distinct uppercase/lowercase nominal glyph pairs; visual distinction is not guaranteed by distinct glyph IDs. Balloon Talk median lowercase/capital ink-height ratio 0.7814 at default coords; Bangers 1.0, visibly full-height cap styling. Never forcibly uppercase input to realize predesigned small-cap/full-cap shapes. Separate true semantic case handling from shape appearance, preserve clusters and explicit text transforms.",
+    "sharpS": "Balloon Talk and Bangers pass the capital-sharp-S shaped sample; the other eight cuts have missing glyphs. All ten pass the sampled ordinary DE/EN/combining/case/emphasis runs; not a full language guarantee."
+  }
+}

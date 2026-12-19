@@ -1,0 +1,103 @@
+{
+  "wave": "FV-Q01",
+  "status": "RECOMMENDATIONS_PENDING_USER_CONFIRMATION",
+  "runtimeAdmission": false,
+  "vendorChanged": false,
+  "policyProposal": {
+    "coreGreekProbeRequired": true,
+    "specializedScopeExplicit": true,
+    "silentFallback": false,
+    "synthesizeItalic": false
+  },
+  "proposedDefault": "sans.source",
+  "families": [
+    {
+      "selector": "sans.source",
+      "family": "Source Sans 3",
+      "recommendation": "KEEP",
+      "scope": "broad-probe",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "selector": "sans.plex",
+      "family": "IBM Plex Sans",
+      "recommendation": "KEEP",
+      "scope": "broad-probe",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "selector": "sans.libertinus",
+      "family": "Libertinus Sans",
+      "recommendation": "KEEP",
+      "scope": "broad-probe",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "selector": "sans.roboto",
+      "family": "Roboto",
+      "recommendation": "KEEP",
+      "scope": "broad-probe",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "selector": "sans.interface",
+      "family": "Inter",
+      "recommendation": "KEEP",
+      "scope": "broad-probe",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "selector": "sans.geometric",
+      "family": "Montserrat",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin-specialist",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "selector": "sans.grotesque",
+      "family": "Space Grotesk",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin-specialist",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "selector": "sans.humanist",
+      "family": "Fira Sans",
+      "recommendation": "KEEP",
+      "scope": "broad-probe",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "selector": "sans.rounded",
+      "family": "Quicksand",
+      "recommendation": "REPLACE_PROPOSED",
+      "scope": "rounded-specialist",
+      "nativeQualification": "HOLD",
+      "proposedReplacement": "Comfortaa",
+      "replacementId": "comfortaa"
+    },
+    {
+      "selector": "sans.expanded",
+      "family": "Encode Sans Expanded",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin-specialist",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "selector": "sans.accessible",
+      "family": "Atkinson Hyperlegible Next",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin-specialist",
+      "nativeQualification": "HOLD"
+    }
+  ],
+  "comparisonOnly": [
+    "robotoflex",
+    "jost",
+    "manrope",
+    "commissioner",
+    "nunito",
+    "inclusivesans",
+    "lexend"
+  ]
+}

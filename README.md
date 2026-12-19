@@ -1,8 +1,8 @@
 # Swift-Fonts
 
 The vendored font files of the Swift diagram family, in pinned versions and
-with their licences. This package holds assets only: reading OpenType tables,
-shaping, measuring and rendering live in
+with their licences. This package holds assets and verifies byte-derived face identity metadata.
+Face selection, shaping, measuring and rendering live in
 [Swift-Typography](https://github.com/ThorFuchs/Swift-Typography), and the
 semantic font roles (`font.body`, `font.heading`, …) live in
 [Swift-DesignTokens](https://github.com/ThorFuchs/Swift-DesignTokens), which
@@ -35,7 +35,7 @@ A test checks that every file the manifest names exists.
 ## Status
 
 Ornament vendor candidate (R0), plus the two UI families that the widget engine in
-Swift-Composition-Graphics draws with. Other families remain to be admitted.
+Swift-Composition-Graphics draws with. Other families remain to be admitted. The [R1 working registry and source custody](Catalog/README.md) records the 149-family target and separates source-candidate files from the existing runtime manifest.
 
 ## UI families
 

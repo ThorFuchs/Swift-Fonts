@@ -1,0 +1,3668 @@
+{
+  "schemaVersion": 1,
+  "revision": "R1-VENDOR-R0",
+  "date": "2026-12-19",
+  "status": "RECONCILED_WORKING_TARGET_NOT_FINAL_CATALOG",
+  "sources": {
+    "designRepository": "https://github.com/ThorFuchs/Swift-Graphics-Design",
+    "designCommit": "15d27ccc569bb18cfa3be6450ecacc14c1fdacab",
+    "assetRepository": "https://github.com/ThorFuchs/Swift-Fonts",
+    "assetBaseCommit": "d7ea8b18820b9f7ec47a8f9b4ada144568e5847a",
+    "sansLockBlob": "1f897c03158c0e9e4e7af56ee072f042c344268d"
+  },
+  "policy": {
+    "taxonomy": "21 R1 primary categories + 2 non-text resource groups; no new semantic text class",
+    "core": "Western Latin + modern Greek; specialized families may have explicit restricted coverage; Cyrillic not a core gate",
+    "fontAssetAuthority": "Swift-Fonts; semantic selectors in design tokens, shaping and registration in Swift-Typography",
+    "licenses": "Exact artifact notices and redistribution terms; no ASCII glyph substitution or unscoped PUA fallback",
+    "counts": "149 working family identities, not individual weight/face files. Includes three explicitly pending design proposals and three separate ornament resource families. No quota promotion.",
+    "exclusions": [
+      "Deco Stamp rights hold / excluded",
+      "New Computer Modern Math reserve",
+      "Noto 2D emoji",
+      "monochrome / high-contrast variants",
+      "Roboto Flex comparator",
+      "Quicksand → Comfortaa replacement remains proposed; no silent swap"
+    ]
+  },
+  "categories": [
+    {
+      "id": "sans",
+      "intent": "Proportional sans serif",
+      "defaultCandidate": "Source Sans 3"
+    },
+    {
+      "id": "serif",
+      "intent": "Proportional serif",
+      "defaultCandidate": "IBM Plex Serif"
+    },
+    {
+      "id": "slab",
+      "intent": "Slab-serif typography",
+      "defaultCandidate": "Bitter"
+    },
+    {
+      "id": "mono",
+      "intent": "True fixed-advance faces for supported spacing glyphs",
+      "defaultCandidate": "Cascadia Mono"
+    },
+    {
+      "id": "condensed",
+      "intent": "Purpose-designed compact typography",
+      "defaultCandidate": "Roboto Condensed"
+    },
+    {
+      "id": "handwritten",
+      "intent": "Personal handwriting and specifically selected historical manuscript hand models",
+      "defaultCandidate": "Caveat"
+    },
+    {
+      "id": "script",
+      "intent": "Calligraphic and deliberately flowing lettering",
+      "defaultCandidate": "Great Vibes"
+    },
+    {
+      "id": "comic",
+      "intent": "Illustrative narrative lettering",
+      "defaultCandidate": "Comic Neue (proposed)"
+    },
+    {
+      "id": "graffiti",
+      "intent": "Urban and street-art lettering",
+      "defaultCandidate": null
+    },
+    {
+      "id": "blackletter",
+      "intent": "Broken-letter traditions",
+      "defaultCandidate": "UnifrakturMaguntia"
+    },
+    {
+      "id": "display",
+      "intent": "Purpose-designed poster/headline lettering",
+      "defaultCandidate": "Archivo Black"
+    },
+    {
+      "id": "stencil",
+      "intent": "Letterforms intentionally shaped in the manner of physical stencils; physical manufacturability separately qualified",
+      "defaultCandidate": "Black Ops One"
+    },
+    {
+      "id": "ornamental",
+      "intent": "Ornamented alphabetic letters/initials and drop caps",
+      "defaultCandidate": "Libertinus Serif Initials"
+    },
+    {
+      "id": "retro",
+      "intent": "Intentional mid-century popular commercial and futurist nostalgia (primarily US, 1940s–1960s)",
+      "defaultCandidate": "Fontdiner Swanky"
+    },
+    {
+      "id": "grunge",
+      "intent": "Deliberately distressed, worn or rough typography",
+      "defaultCandidate": "Rubik Distressed"
+    },
+    {
+      "id": "techno",
+      "intent": "Technology-inspired, futuristic and digital typography",
+      "defaultCandidate": "Oxanium"
+    },
+    {
+      "id": "effects",
+      "intent": "Intrinsic visual effects or unusual constructions within letterforms",
+      "defaultCandidate": "Monoton"
+    },
+    {
+      "id": "tuscan",
+      "intent": "Decorative display letterform tradition with distinctive branched/mannered terminals, active contours and optional medial/interior decoration",
+      "defaultCandidate": "Rye"
+    },
+    {
+      "id": "math",
+      "intent": "Font with qualified mathematical typesetting support",
+      "defaultCandidate": "STIX Two Math"
+    },
+    {
+      "id": "emoji",
+      "intent": "Full-color emoji",
+      "defaultCandidate": "Twemoji"
+    },
+    {
+      "id": "language",
+      "intent": "Supplementary authentic writing-system support",
+      "defaultCandidate": null
+    },
+    {
+      "id": "unicode-ornaments",
+      "intent": "Separate standard Unicode ornament resources; never normal text fallback",
+      "defaultCandidate": null,
+      "nonTextResource": true
+    },
+    {
+      "id": "pua-ornaments",
+      "intent": "Separate Private Use Only ornament resources; stable ID and explicit font selection",
+      "defaultCandidate": null,
+      "nonTextResource": true
+    }
+  ],
+  "entries": [
+    {
+      "id": "source-sans-3",
+      "selector": "sans.source",
+      "category": "sans",
+      "family": "Source Sans 3",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
+      "designRationale": "Baseline; source member; retains provisional sans default",
+      "sourceCustody": {
+        "status": "W01_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/sans/sourcesans3",
+        "lock": "Catalog/FontVendor-W01-sans.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "REGISTERED_ASSET",
+        "familyId": "source-sans-3",
+        "version": "3.052R",
+        "license": "OFL-1.1",
+        "files": [
+          "SourceSans3/SourceSans3-Regular.otf",
+          "SourceSans3/SourceSans3-It.otf",
+          "SourceSans3/SourceSans3-Medium.otf",
+          "SourceSans3/SourceSans3-Semibold.otf",
+          "SourceSans3/SourceSans3-SemiboldIt.otf",
+          "SourceSans3/SourceSans3-Bold.otf",
+          "SourceSans3/SourceSans3-BoldIt.otf"
+        ]
+      },
+      "qualification": {
+        "status": "W01_SOURCE_VERIFIED_Q01_RECOMMENDATION_NATIVE_HOLD",
+        "nextGate": "Q01 decision, native/portable rendering and staged runtime admission",
+        "recommendation": {
+          "selector": "sans.source",
+          "family": "Source Sans 3",
+          "recommendation": "KEEP",
+          "scope": "broad-probe",
+          "nativeQualification": "HOLD"
+        }
+      }
+    },
+    {
+      "id": "ibm-plex-sans",
+      "selector": "sans.plex",
+      "category": "sans",
+      "family": "IBM Plex Sans",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
+      "designRationale": "Baseline; technical family",
+      "sourceCustody": {
+        "status": "W01_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/sans/ibmplexsans",
+        "lock": "Catalog/FontVendor-W01-sans.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W01_SOURCE_VERIFIED_Q01_RECOMMENDATION_NATIVE_HOLD",
+        "nextGate": "Q01 decision, native/portable rendering and staged runtime admission",
+        "recommendation": {
+          "selector": "sans.plex",
+          "family": "IBM Plex Sans",
+          "recommendation": "KEEP",
+          "scope": "broad-probe",
+          "nativeQualification": "HOLD"
+        }
+      }
+    },
+    {
+      "id": "libertinus-sans",
+      "selector": "sans.libertinus",
+      "category": "sans",
+      "family": "Libertinus Sans",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
+      "designRationale": "Accepted grouping candidate; humanist book typography",
+      "sourceCustody": {
+        "status": "W01_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/sans/libertinussans",
+        "lock": "Catalog/FontVendor-W01-sans.lock.json",
+        "files": 3,
+        "license": "OFL-1.1",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W01_SOURCE_VERIFIED_Q01_RECOMMENDATION_NATIVE_HOLD",
+        "nextGate": "Q01 decision, native/portable rendering and staged runtime admission",
+        "recommendation": {
+          "selector": "sans.libertinus",
+          "family": "Libertinus Sans",
+          "recommendation": "KEEP",
+          "scope": "broad-probe",
+          "nativeQualification": "HOLD"
+        }
+      }
+    },
+    {
+      "id": "roboto",
+      "selector": "sans.roboto",
+      "category": "sans",
+      "family": "Roboto",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
+      "designRationale": "Accepted grouping candidate; compare Roboto Flex for one canonical family",
+      "sourceCustody": {
+        "status": "W01_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/sans/roboto",
+        "lock": "Catalog/FontVendor-W01-sans.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W01_SOURCE_VERIFIED_Q01_RECOMMENDATION_NATIVE_HOLD",
+        "nextGate": "Q01 decision, native/portable rendering and staged runtime admission",
+        "recommendation": {
+          "selector": "sans.roboto",
+          "family": "Roboto",
+          "recommendation": "KEEP",
+          "scope": "broad-probe",
+          "nativeQualification": "HOLD"
+        }
+      }
+    },
+    {
+      "id": "inter",
+      "selector": "sans.interface",
+      "category": "sans",
+      "family": "Inter",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
+      "designRationale": "Baseline; UI/small-size text",
+      "sourceCustody": {
+        "status": "W01_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/sans/inter",
+        "lock": "Catalog/FontVendor-W01-sans.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W01_SOURCE_VERIFIED_Q01_RECOMMENDATION_NATIVE_HOLD",
+        "nextGate": "Q01 decision, native/portable rendering and staged runtime admission",
+        "recommendation": {
+          "selector": "sans.interface",
+          "family": "Inter",
+          "recommendation": "KEEP",
+          "scope": "broad-probe",
+          "nativeQualification": "HOLD"
+        }
+      }
+    },
+    {
+      "id": "montserrat",
+      "selector": "sans.geometric",
+      "category": "sans",
+      "family": "Montserrat",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
+      "designRationale": "Baseline; geometric signage character",
+      "sourceCustody": {
+        "status": "W01_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/sans/montserrat",
+        "lock": "Catalog/FontVendor-W01-sans.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W01_SOURCE_VERIFIED_Q01_RECOMMENDATION_NATIVE_HOLD",
+        "nextGate": "Q01 decision, native/portable rendering and staged runtime admission",
+        "recommendation": {
+          "selector": "sans.geometric",
+          "family": "Montserrat",
+          "recommendation": "KEEP_RESTRICTED",
+          "scope": "western-latin-specialist",
+          "nativeQualification": "HOLD"
+        }
+      }
+    },
+    {
+      "id": "space-grotesk",
+      "selector": "sans.grotesque",
+      "category": "sans",
+      "family": "Space Grotesk",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
+      "designRationale": "Baseline; contemporary idiosyncratic grotesque",
+      "sourceCustody": {
+        "status": "W01_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/sans/spacegrotesk",
+        "lock": "Catalog/FontVendor-W01-sans.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W01_SOURCE_VERIFIED_Q01_RECOMMENDATION_NATIVE_HOLD",
+        "nextGate": "Q01 decision, native/portable rendering and staged runtime admission",
+        "recommendation": {
+          "selector": "sans.grotesque",
+          "family": "Space Grotesk",
+          "recommendation": "KEEP_RESTRICTED",
+          "scope": "western-latin-specialist",
+          "nativeQualification": "HOLD"
+        }
+      }
+    },
+    {
+      "id": "fira-sans",
+      "selector": "sans.humanist",
+      "category": "sans",
+      "family": "Fira Sans",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
+      "designRationale": "W2; humanist technical voice",
+      "sourceCustody": {
+        "status": "W01_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/sans/firasans",
+        "lock": "Catalog/FontVendor-W01-sans.lock.json",
+        "files": 18,
+        "license": "OFL-1.1",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W01_SOURCE_VERIFIED_Q01_RECOMMENDATION_NATIVE_HOLD",
+        "nextGate": "Q01 decision, native/portable rendering and staged runtime admission",
+        "recommendation": {
+          "selector": "sans.humanist",
+          "family": "Fira Sans",
+          "recommendation": "KEEP",
+          "scope": "broad-probe",
+          "nativeQualification": "HOLD"
+        }
+      }
+    },
+    {
+      "id": "quicksand",
+      "selector": "sans.rounded",
+      "category": "sans",
+      "family": "Quicksand",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
+      "designRationale": "Baseline; friendly rounded geometry, display origins; measure small-size suitability",
+      "sourceCustody": {
+        "status": "W01_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/sans/quicksand",
+        "lock": "Catalog/FontVendor-W01-sans.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W01_SOURCE_VERIFIED_Q01_RECOMMENDATION_NATIVE_HOLD",
+        "nextGate": "Q01 decision, native/portable rendering and staged runtime admission",
+        "recommendation": {
+          "selector": "sans.rounded",
+          "family": "Quicksand",
+          "recommendation": "REPLACE_PROPOSED",
+          "scope": "rounded-specialist",
+          "nativeQualification": "HOLD",
+          "proposedReplacement": "Comfortaa",
+          "replacementId": "comfortaa"
+        }
+      }
+    },
+    {
+      "id": "encode-sans-expanded",
+      "selector": "sans.expanded",
+      "category": "sans",
+      "family": "Encode Sans Expanded",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
+      "designRationale": "Baseline; horizontal compact-layout contrast",
+      "sourceCustody": {
+        "status": "W01_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/sans/encodesansexpanded",
+        "lock": "Catalog/FontVendor-W01-sans.lock.json",
+        "files": 9,
+        "license": "OFL-1.1",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W01_SOURCE_VERIFIED_Q01_RECOMMENDATION_NATIVE_HOLD",
+        "nextGate": "Q01 decision, native/portable rendering and staged runtime admission",
+        "recommendation": {
+          "selector": "sans.expanded",
+          "family": "Encode Sans Expanded",
+          "recommendation": "KEEP_RESTRICTED",
+          "scope": "western-latin-specialist",
+          "nativeQualification": "HOLD"
+        }
+      }
+    },
+    {
+      "id": "atkinson-hyperlegible-next",
+      "selector": "sans.accessible",
+      "category": "sans",
+      "family": "Atkinson Hyperlegible Next",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
+      "designRationale": "Baseline; dedicated letter/digit distinction",
+      "sourceCustody": {
+        "status": "W01_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/sans/atkinsonhyperlegiblenext",
+        "lock": "Catalog/FontVendor-W01-sans.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W01_SOURCE_VERIFIED_Q01_RECOMMENDATION_NATIVE_HOLD",
+        "nextGate": "Q01 decision, native/portable rendering and staged runtime admission",
+        "recommendation": {
+          "selector": "sans.accessible",
+          "family": "Atkinson Hyperlegible Next",
+          "recommendation": "KEEP_RESTRICTED",
+          "scope": "western-latin-specialist",
+          "nativeQualification": "HOLD"
+        }
+      }
+    },
+    {
+      "id": "ibm-plex-serif",
+      "selector": "serif.plex",
+      "category": "serif",
+      "family": "IBM Plex Serif",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
+      "designRationale": "Baseline; technical/editorial; retains provisional serif default",
+      "sourceCustody": {
+        "status": "W02_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/serif/ibmplexserif",
+        "lock": "Catalog/FontVendor-W02-serif.lock.json",
+        "files": 14,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q02-serif-intake.json"
+      }
+    },
+    {
+      "id": "source-serif-4",
+      "selector": "serif.source",
+      "category": "serif",
+      "family": "Source Serif 4",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
+      "designRationale": "Accepted grouping; optical-size family",
+      "sourceCustody": {
+        "status": "W02_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/serif/sourceserif4",
+        "lock": "Catalog/FontVendor-W02-serif.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+        "qcEvidence": "Catalog/FontQA-Q02-serif-intake.json"
+      }
+    },
+    {
+      "id": "libertinus-serif",
+      "selector": "serif.libertinus",
+      "category": "serif",
+      "family": "Libertinus Serif",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
+      "designRationale": "Accepted grouping; preferred successor of Linux Libertine, not automatic compatibility alias",
+      "sourceCustody": {
+        "status": "W02_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/serif/libertinusserif",
+        "lock": "Catalog/FontVendor-W02-serif.lock.json",
+        "files": 6,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q02-serif-intake.json"
+      }
+    },
+    {
+      "id": "roboto-serif",
+      "selector": "serif.roboto",
+      "category": "serif",
+      "family": "Roboto Serif",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
+      "designRationale": "Accepted grouping; variable optical/width/weight/grade",
+      "sourceCustody": {
+        "status": "W02_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/serif/robotoserif",
+        "lock": "Catalog/FontVendor-W02-serif.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q02-serif-intake.json"
+      }
+    },
+    {
+      "id": "eb-garamond",
+      "selector": "serif.classical",
+      "category": "serif",
+      "family": "EB Garamond",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
+      "designRationale": "Baseline; Renaissance old style",
+      "sourceCustody": {
+        "status": "W02_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/serif/ebgaramond",
+        "lock": "Catalog/FontVendor-W02-serif.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+        "qcEvidence": "Catalog/FontQA-Q02-serif-intake.json"
+      }
+    },
+    {
+      "id": "libre-caslon-text",
+      "selector": "serif.english-oldstyle",
+      "category": "serif",
+      "family": "Libre Caslon Text",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
+      "designRationale": "New; English Caslon idiom, web-text-oriented modern interpretation",
+      "sourceCustody": {
+        "status": "W02_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/serif/librecaslontext",
+        "lock": "Catalog/FontVendor-W02-serif.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q02-serif-intake.json"
+      }
+    },
+    {
+      "id": "libre-baskerville",
+      "selector": "serif.transitional",
+      "category": "serif",
+      "family": "Libre Baskerville",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
+      "designRationale": "Baseline; transitional high-quality text",
+      "sourceCustody": {
+        "status": "W02_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/serif/librebaskerville",
+        "lock": "Catalog/FontVendor-W02-serif.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q02-serif-intake.json"
+      }
+    },
+    {
+      "id": "bodoni-moda",
+      "selector": "serif.didone",
+      "category": "serif",
+      "family": "Bodoni Moda",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
+      "designRationale": "Baseline; high-contrast neoclassical design",
+      "sourceCustody": {
+        "status": "W02_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/serif/bodonimoda",
+        "lock": "Catalog/FontVendor-W02-serif.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q02-serif-intake.json"
+      }
+    },
+    {
+      "id": "alegreya",
+      "selector": "serif.literary",
+      "category": "serif",
+      "family": "Alegreya",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
+      "designRationale": "W2; dynamic, calligraphy-informed literary rhythm",
+      "sourceCustody": {
+        "status": "W02_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/serif/alegreya",
+        "lock": "Catalog/FontVendor-W02-serif.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+        "qcEvidence": "Catalog/FontQA-Q02-serif-intake.json"
+      }
+    },
+    {
+      "id": "gentium",
+      "selector": "serif.humanist",
+      "category": "serif",
+      "family": "Gentium",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
+      "designRationale": "W2 Gentium Plus successor; v7 family rename and metrics changes require requalification",
+      "sourceCustody": {
+        "status": "W02_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/serif/gentium",
+        "lock": "Catalog/FontVendor-W02-serif.lock.json",
+        "files": 10,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/silnrsi/font-gentium",
+        "upstreamCommit": "75fb5e07fcc24e51dc82799d739655ec2de67c54",
+        "upstreamRelease": "v7.000",
+        "archiveSha256": "313e64963ba27851356060a725d36ce01680e5c5c63f46e4b40f15741c043e21"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+        "qcEvidence": "Catalog/FontQA-Q02-serif-intake.json"
+      }
+    },
+    {
+      "id": "bitter",
+      "selector": "slab.default",
+      "category": "slab",
+      "family": "Bitter",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
+      "designRationale": "From legacy serif.slab; sturdy readable slab; R1 provisional default",
+      "sourceCustody": {
+        "status": "W03_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/slab/bitter",
+        "lock": "Catalog/FontVendor-W03-slab.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W03_SOURCE_VERIFIED_Q03_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q03-slab-intake.json"
+      }
+    },
+    {
+      "id": "roboto-slab",
+      "selector": "slab.roboto",
+      "category": "slab",
+      "family": "Roboto Slab",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
+      "designRationale": "Accepted grouping candidate",
+      "sourceCustody": {
+        "status": "W03_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/slab/robotoslab",
+        "lock": "Catalog/FontVendor-W03-slab.lock.json",
+        "files": 1,
+        "license": "Apache-2.0",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W03_SOURCE_VERIFIED_Q03_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q03-slab-intake.json"
+      }
+    },
+    {
+      "id": "arvo",
+      "selector": "slab.geometric",
+      "category": "slab",
+      "family": "Arvo",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
+      "designRationale": "New; nearly monolinear, angular/geometric slab",
+      "sourceCustody": {
+        "status": "W03_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/slab/arvo",
+        "lock": "Catalog/FontVendor-W03-slab.lock.json",
+        "files": 4,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W03_SOURCE_VERIFIED_Q03_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q03-slab-intake.json"
+      }
+    },
+    {
+      "id": "besley",
+      "selector": "slab.classical",
+      "category": "slab",
+      "family": "Besley",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
+      "designRationale": "New; Clarendon-inspired bracketed antique slab, wide weights/widths (do not simultaneously classify as condensed)",
+      "sourceCustody": {
+        "status": "W03_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/slab/besley",
+        "lock": "Catalog/FontVendor-W03-slab.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W03_SOURCE_VERIFIED_Q03_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q03-slab-intake.json"
+      }
+    },
+    {
+      "id": "josefin-slab",
+      "selector": "slab.elegant",
+      "category": "slab",
+      "family": "Josefin Slab",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
+      "designRationale": "New; light, 1930s-inspired geometric/Scandinavian expression",
+      "sourceCustody": {
+        "status": "W03_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/slab/josefinslab",
+        "lock": "Catalog/FontVendor-W03-slab.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W03_SOURCE_VERIFIED_Q03_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q03-slab-intake.json"
+      }
+    },
+    {
+      "id": "biorhyme-expanded",
+      "selector": "slab.expanded",
+      "category": "slab",
+      "family": "BioRhyme Expanded",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
+      "designRationale": "New; assertive horizontal slab; compare existing separate Expanded files with modern BioRhyme variable width design and choose one exact artifact/preset",
+      "sourceCustody": {
+        "status": "W03_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/slab/biorhymeexpanded",
+        "lock": "Catalog/FontVendor-W03-slab.lock.json",
+        "files": 5,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W03_SOURCE_VERIFIED_Q03_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, shaping, mapping, platform/export. PUA remains explicit and must not enter fallback.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q03-slab-intake.json",
+        "preferredAlternative": {
+          "lock": "Catalog/FontAlternative-Q03-biorhyme.lock.json",
+          "status": "USER_PREFERRED_COMPARISON_CANDIDATE_RUNTIME_HOLD",
+          "name": "BioRhyme Variable"
+        }
+      }
+    },
+    {
+      "id": "cascadia-mono",
+      "selector": "mono.default",
+      "category": "mono",
+      "family": "Cascadia Mono",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
+      "designRationale": "Baseline; neutral modern fixed-width UI/terminal; no programming ligatures; R1 default candidate",
+      "sourceCustody": {
+        "status": "W04_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/mono/cascadiamono",
+        "lock": "Catalog/FontVendor-W04-mono.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "REGISTERED_ASSET",
+        "familyId": "cascadia-mono",
+        "version": "2407.24",
+        "license": "OFL-1.1",
+        "files": [
+          "CascadiaMono/CascadiaMono-Regular.otf"
+        ]
+      },
+      "qualification": {
+        "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only.",
+        "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+        "qcEvidence": "Catalog/FontQA-Q04-mono-intake.json",
+        "runtimeSeparation": "Registered static OTF unchanged; source qualification independent."
+      }
+    },
+    {
+      "id": "ibm-plex-mono",
+      "selector": "mono.plex",
+      "category": "mono",
+      "family": "IBM Plex Mono",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
+      "designRationale": "Baseline; group member; technical typography with matching Plex text",
+      "sourceCustody": {
+        "status": "W04_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/mono/ibmplexmono",
+        "lock": "Catalog/FontVendor-W04-mono.lock.json",
+        "files": 14,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q04-mono-intake.json"
+      }
+    },
+    {
+      "id": "source-code-pro",
+      "selector": "mono.source",
+      "category": "mono",
+      "family": "Source Code Pro",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
+      "designRationale": "Baseline; group member; coordinated with Source Sans and designed for coding/UI",
+      "sourceCustody": {
+        "status": "W04_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/mono/sourcecodepro",
+        "lock": "Catalog/FontVendor-W04-mono.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q04-mono-intake.json"
+      }
+    },
+    {
+      "id": "libertinus-mono",
+      "selector": "mono.libertinus",
+      "category": "mono",
+      "family": "Libertinus Mono",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
+      "designRationale": "Group member; serif-derived mono in book/academic contexts; a single regular typeface, not a full imagined set",
+      "sourceCustody": {
+        "status": "W04_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/mono/libertinusmono",
+        "lock": "Catalog/FontVendor-W04-mono.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q04-mono-intake.json"
+      }
+    },
+    {
+      "id": "roboto-mono",
+      "selector": "mono.roboto",
+      "category": "mono",
+      "family": "Roboto Mono",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
+      "designRationale": "Group member; modern neutral mono for coordinated Roboto usage",
+      "sourceCustody": {
+        "status": "W04_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/mono/robotomono",
+        "lock": "Catalog/FontVendor-W04-mono.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q04-mono-intake.json"
+      }
+    },
+    {
+      "id": "jetbrains-mono",
+      "selector": "mono.programming",
+      "category": "mono",
+      "family": "JetBrains Mono",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
+      "designRationale": "New; purpose-designed code reading, deliberate character differentiation, programming features",
+      "sourceCustody": {
+        "status": "W04_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/mono/jetbrainsmono",
+        "lock": "Catalog/FontVendor-W04-mono.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only.",
+        "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+        "qcEvidence": "Catalog/FontQA-Q04-mono-intake.json"
+      }
+    },
+    {
+      "id": "fira-code",
+      "selector": "mono.operators",
+      "category": "mono",
+      "family": "Fira Code",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
+      "designRationale": "Baseline; particularly rich operator-ligature and console repertoire; operator typography in code presentations, not a universal ligature switch",
+      "sourceCustody": {
+        "status": "W04_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/mono/firacode",
+        "lock": "Catalog/FontVendor-W04-mono.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q04-mono-intake.json"
+      }
+    },
+    {
+      "id": "iosevka-fixed-normal-width",
+      "selector": "mono.compact",
+      "category": "mono",
+      "family": "Iosevka Fixed (normal width)",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
+      "designRationale": "New; narrow half-em cell, fixed/no-ligation terminal family; select exactly one coherent build, no custom variant proliferation",
+      "sourceCustody": {
+        "status": "W04_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/mono/iosevka-fixed-normal-width",
+        "lock": "Catalog/FontVendor-W04-mono.lock.json",
+        "files": 4,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/be5invis/Iosevka",
+        "upstreamCommit": "81f991a8e4bae8c973f070dc3c4e593df0b195ea",
+        "upstreamRelease": "v34.9.2",
+        "archiveSha256": "f49675c7309b3abf235f906698eadba20aac2e3250e9fb3bbeb6ade8683fba02"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only; package size and optional packaging gate.",
+        "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+        "qcEvidence": "Catalog/FontQA-Q04-mono-intake.json"
+      }
+    },
+    {
+      "id": "atkinson-hyperlegible-mono",
+      "selector": "mono.accessible",
+      "category": "mono",
+      "family": "Atkinson Hyperlegible Mono",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
+      "designRationale": "New; low-vision-friendly character differentiation, table and programming applications, sibling of B01 Atkinson Next",
+      "sourceCustody": {
+        "status": "W04_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/mono/atkinsonhyperlegiblemono",
+        "lock": "Catalog/FontVendor-W04-mono.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q04-mono-intake.json"
+      }
+    },
+    {
+      "id": "courier-prime",
+      "selector": "mono.typewriter",
+      "category": "mono",
+      "family": "Courier Prime",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
+      "designRationale": "Baseline; classical true monospaced typewriter / screenplay, four style files",
+      "sourceCustody": {
+        "status": "W04_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/mono/courierprime",
+        "lock": "Catalog/FontVendor-W04-mono.lock.json",
+        "files": 4,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q04-mono-intake.json"
+      }
+    },
+    {
+      "id": "compagnon",
+      "selector": "mono.literary",
+      "category": "mono",
+      "family": "Compagnon",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
+      "designRationale": "W2; historical mechanical typewriter character; Roman ASCII fixed advance verified below, full proposed admission conditional on broader spacing/style/coverage tests",
+      "sourceCustody": {
+        "status": "W04_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/mono/compagnon",
+        "lock": "Catalog/FontVendor-W04-mono.lock.json",
+        "files": 5,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://gitlab.com/velvetyne/compagnon",
+        "upstreamCommit": "4f2344df5adb6eaf9ffd9215c5406c0729fb7aa1",
+        "archiveSha256": "abe51f3310726bc1b2a3e92a28633263bfe58d053117a1d77c3d762297b3207d"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen, core/restricted role decision, GSUB/GPOS, spacing and ligature scalar/copy-paste, native and export. PUA explicit only.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q04-mono-intake.json"
+      }
+    },
+    {
+      "id": "roboto-condensed",
+      "selector": "condensed.roboto",
+      "category": "condensed",
+      "family": "Roboto Condensed",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
+      "designRationale": "Baseline, group member; neutral everyday diagrams/labels/eyebrows; R1 provisional default",
+      "sourceCustody": {
+        "status": "W05_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/condensed/robotocondensed",
+        "lock": "Catalog/FontVendor-W05-condensed.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W05_SOURCE_VERIFIED_Q05_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen: compare designed narrow shapes vs normal-width sibling where applicable; case distinction, label readability, word fit, explicit Greek/Latin role, shaping, mapping, platform/export. No synthetic scaling or italic.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q05-condensed-intake.json"
+      }
+    },
+    {
+      "id": "ibm-plex-sans-condensed",
+      "selector": "condensed.plex",
+      "category": "condensed",
+      "family": "IBM Plex Sans Condensed",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
+      "designRationale": "Baseline, group member; technical graphics and coordinated Plex contexts",
+      "sourceCustody": {
+        "status": "W05_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/condensed/ibmplexsanscondensed",
+        "lock": "Catalog/FontVendor-W05-condensed.lock.json",
+        "files": 14,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W05_SOURCE_VERIFIED_Q05_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen: compare designed narrow shapes vs normal-width sibling where applicable; case distinction, label readability, word fit, explicit Greek/Latin role, shaping, mapping, platform/export. No synthetic scaling or italic.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q05-condensed-intake.json"
+      }
+    },
+    {
+      "id": "fira-sans-condensed",
+      "selector": "condensed.humanist",
+      "category": "condensed",
+      "family": "Fira Sans Condensed",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
+      "designRationale": "W2; humanist narrow typography for reading/UI",
+      "sourceCustody": {
+        "status": "W05_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/condensed/firasanscondensed",
+        "lock": "Catalog/FontVendor-W05-condensed.lock.json",
+        "files": 18,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W05_SOURCE_VERIFIED_Q05_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen: compare designed narrow shapes vs normal-width sibling where applicable; case distinction, label readability, word fit, explicit Greek/Latin role, shaping, mapping, platform/export. No synthetic scaling or italic.",
+        "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+        "qcEvidence": "Catalog/FontQA-Q05-condensed-intake.json"
+      }
+    },
+    {
+      "id": "oswald",
+      "selector": "condensed.editorial",
+      "category": "condensed",
+      "family": "Oswald",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
+      "designRationale": "W2; Alternate Gothic-inspired narrow headings/section titles, supports case distinction",
+      "sourceCustody": {
+        "status": "W05_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/condensed/oswald",
+        "lock": "Catalog/FontVendor-W05-condensed.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W05_SOURCE_VERIFIED_Q05_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen: compare designed narrow shapes vs normal-width sibling where applicable; case distinction, label readability, word fit, explicit Greek/Latin role, shaping, mapping, platform/export. No synthetic scaling or italic.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q05-condensed-intake.json"
+      }
+    },
+    {
+      "id": "barlow-condensed",
+      "selector": "condensed.signage",
+      "category": "condensed",
+      "family": "Barlow Condensed",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
+      "designRationale": "New; softer slightly rounded transport/public-signage idiom; broad weight and italic system",
+      "sourceCustody": {
+        "status": "W05_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/condensed/barlowcondensed",
+        "lock": "Catalog/FontVendor-W05-condensed.lock.json",
+        "files": 18,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W05_SOURCE_VERIFIED_Q05_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen: compare designed narrow shapes vs normal-width sibling where applicable; case distinction, label readability, word fit, explicit Greek/Latin role, shaping, mapping, platform/export. No synthetic scaling or italic.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q05-condensed-intake.json"
+      }
+    },
+    {
+      "id": "d-din-condensed",
+      "selector": "condensed.industrial",
+      "category": "condensed",
+      "family": "D-DIN Condensed",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
+      "designRationale": "New; DIN-derived engineering/transport instrumentation, technical signage; conditional on authoritative exact font/license/coverage qualification",
+      "sourceCustody": {
+        "status": "W05_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/condensed/ddincondensed",
+        "lock": "Catalog/FontVendor-W05-condensed.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/amcchord/datto-d-din",
+        "upstreamCommit": "e199c8441e758d6e492cd01ef52c3c67ba4bae26"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W05_SOURCE_VERIFIED_Q05_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen: compare designed narrow shapes vs normal-width sibling where applicable; case distinction, label readability, word fit, explicit Greek/Latin role, shaping, mapping, platform/export. No synthetic scaling or italic.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q05-condensed-intake.json",
+        "additionalGate": "Provenance/licensing: pinned distribution, upstream corporate archive unavailable, Fedora source-package listing corroboration only; mixed metadata license distinct."
+      }
+    },
+    {
+      "id": "libre-caslon-condensed",
+      "selector": "condensed.serif",
+      "category": "condensed",
+      "family": "Libre Caslon Condensed",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B02.md",
+      "designRationale": "New; deliberately redrawn compact Caslon-derived serif for narrow editorial titles and text; qualification required",
+      "sourceCustody": {
+        "status": "W05_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/condensed/librecasloncondensed",
+        "lock": "Catalog/FontVendor-W05-condensed.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W05_SOURCE_VERIFIED_Q05_VISUAL_NATIVE_HOLD",
+        "nextGate": "Visual specimen: compare designed narrow shapes vs normal-width sibling where applicable; case distinction, label readability, word fit, explicit Greek/Latin role, shaping, mapping, platform/export. No synthetic scaling or italic.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q05-condensed-intake.json"
+      }
+    },
+    {
+      "id": "caveat",
+      "selector": "handwritten.default",
+      "category": "handwritten",
+      "family": "Caveat",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
+      "designRationale": "Baseline; default R1 candidate; authentic everyday annotations, notebook or journal, multiple weights",
+      "sourceCustody": {
+        "status": "W06_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/handwritten/caveat",
+        "lock": "Catalog/FontVendor-W06-handwritten.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W06_SOURCE_VERIFIED_Q06_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size notes and calendar labels, actual glyph semantics (including case), accent positioning, line fit/overhang/clipping, contextual joins, variable instances, native/portable parity and export. No implicit fallback, synthetic italic or automatic admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q06-handwritten-intake.json"
+      }
+    },
+    {
+      "id": "architects-daughter",
+      "selector": "handwritten.sketch",
+      "category": "handwritten",
+      "family": "Architects Daughter",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
+      "designRationale": "Baseline; architectural sketches, diagram annotations, neat upright personal lettering",
+      "sourceCustody": {
+        "status": "W06_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/handwritten/architectsdaughter",
+        "lock": "Catalog/FontVendor-W06-handwritten.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W06_SOURCE_VERIFIED_Q06_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size notes and calendar labels, actual glyph semantics (including case), accent positioning, line fit/overhang/clipping, contextual joins, variable instances, native/portable parity and export. No implicit fallback, synthetic italic or automatic admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q06-handwritten-intake.json"
+      }
+    },
+    {
+      "id": "mali",
+      "selector": "handwritten.playful",
+      "category": "handwritten",
+      "family": "Mali",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
+      "designRationale": "Baseline; friendly, youthful informal handwriting; 6 weights plus italics",
+      "sourceCustody": {
+        "status": "W06_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/handwritten/mali",
+        "lock": "Catalog/FontVendor-W06-handwritten.lock.json",
+        "files": 12,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W06_SOURCE_VERIFIED_Q06_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size notes and calendar labels, actual glyph semantics (including case), accent positioning, line fit/overhang/clipping, contextual joins, variable instances, native/portable parity and export. No implicit fallback, synthetic italic or automatic admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q06-handwritten-intake.json"
+      }
+    },
+    {
+      "id": "pecita",
+      "selector": "handwritten.connected",
+      "category": "handwritten",
+      "family": "Pecita",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
+      "designRationale": "W2; authentic connected everyday handwriting, exceptional prior coverage and contextual shaping",
+      "sourceCustody": {
+        "status": "W06_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/handwritten/pecita",
+        "lock": "Catalog/FontVendor-W06-handwritten.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/googlefonts/pecita",
+        "upstreamCommit": "673108d52660aaa2edecf3f49257de02808efa06"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W06_SOURCE_VERIFIED_Q06_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size notes and calendar labels, actual glyph semantics (including case), accent positioning, line fit/overhang/clipping, contextual joins, variable instances, native/portable parity and export. No implicit fallback, synthetic italic or automatic admission.",
+        "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+        "qcEvidence": "Catalog/FontQA-Q06-handwritten-intake.json"
+      }
+    },
+    {
+      "id": "amatic-sc",
+      "selector": "handwritten.tall-caps",
+      "category": "handwritten",
+      "family": "Amatic SC",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
+      "designRationale": "W2; slender hand-lettered small-cap forms for labels, headings, calendars, handmade artifacts; not condensed or ordinary body text",
+      "sourceCustody": {
+        "status": "W06_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/handwritten/amaticsc",
+        "lock": "Catalog/FontVendor-W06-handwritten.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W06_SOURCE_VERIFIED_Q06_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size notes and calendar labels, actual glyph semantics (including case), accent positioning, line fit/overhang/clipping, contextual joins, variable instances, native/portable parity and export. No implicit fallback, synthetic italic or automatic admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q06-handwritten-intake.json"
+      }
+    },
+    {
+      "id": "kalam",
+      "selector": "handwritten.pen",
+      "category": "handwritten",
+      "family": "Kalam",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
+      "designRationale": "New; quick slanted ballpoint/fine felt pen, personal notes, three weights",
+      "sourceCustody": {
+        "status": "W06_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/handwritten/kalam",
+        "lock": "Catalog/FontVendor-W06-handwritten.lock.json",
+        "files": 3,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W06_SOURCE_VERIFIED_Q06_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size notes and calendar labels, actual glyph semantics (including case), accent positioning, line fit/overhang/clipping, contextual joins, variable instances, native/portable parity and export. No implicit fallback, synthetic italic or automatic admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q06-handwritten-intake.json"
+      }
+    },
+    {
+      "id": "shantell-sans",
+      "selector": "handwritten.marker",
+      "category": "handwritten",
+      "family": "Shantell Sans",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
+      "designRationale": "New; expressive artist-inspired marker handwriting, variable weight/informality/bounce/spacing; classified by marker intent, not name or display metadata",
+      "sourceCustody": {
+        "status": "W06_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/handwritten/shantellsans",
+        "lock": "Catalog/FontVendor-W06-handwritten.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W06_SOURCE_VERIFIED_Q06_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size notes and calendar labels, actual glyph semantics (including case), accent positioning, line fit/overhang/clipping, contextual joins, variable instances, native/portable parity and export. No implicit fallback, synthetic italic or automatic admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q06-handwritten-intake.json"
+      }
+    },
+    {
+      "id": "playwrite-de-grund",
+      "selector": "handwritten.school-grundschrift",
+      "category": "handwritten",
+      "family": "Playwrite DE Grund",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
+      "designRationale": "New; researched German Grundschrift model, for explicit school-related use or a model of carefully formed handwriting; does not claim to be an international school standard",
+      "sourceCustody": {
+        "status": "W06_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/handwritten/playwritedegrund",
+        "lock": "Catalog/FontVendor-W06-handwritten.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W06_SOURCE_VERIFIED_Q06_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size notes and calendar labels, actual glyph semantics (including case), accent positioning, line fit/overhang/clipping, contextual joins, variable instances, native/portable parity and export. No implicit fallback, synthetic italic or automatic admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q06-handwritten-intake.json"
+      }
+    },
+    {
+      "id": "uncial-antiqua",
+      "selector": "handwritten.uncial",
+      "category": "handwritten",
+      "family": "Uncial Antiqua",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
+      "designRationale": "B04 supplement user decision; rounded historical Latin manuscript handwriting, not a modern school hand; OFL-1.1; Latin display-capable design intentionally classified by manuscript hand, not display purpose; see B04 supplement for exact evidence",
+      "sourceCustody": {
+        "status": "W06_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/handwritten/uncialantiqua",
+        "lock": "Catalog/FontVendor-W06-handwritten.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W06_SOURCE_VERIFIED_Q06_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size notes and calendar labels, actual glyph semantics (including case), accent positioning, line fit/overhang/clipping, contextual joins, variable instances, native/portable parity and export. No implicit fallback, synthetic italic or automatic admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q06-handwritten-intake.json"
+      }
+    },
+    {
+      "id": "great-vibes",
+      "selector": "script.calligraphic",
+      "category": "script",
+      "family": "Great Vibes",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
+      "designRationale": "Baseline; R1 default candidate, flowing formal titles, notices, elegant letters",
+      "sourceCustody": {
+        "status": "W07_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/script/greatvibes",
+        "lock": "Catalog/FontVendor-W07-script.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W07_SOURCE_VERIFIED_Q07_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size formal titles and short inscriptions: joins, swashes, glyph semantics, accent placement, advance vs ink overhang, multiline clipping, exact axis instances and native/portable export parity. Preserve semantic source, no implicit fallback/synthetic italic or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q07-script-intake.json"
+      }
+    },
+    {
+      "id": "ballet",
+      "selector": "script.spencerian",
+      "category": "script",
+      "family": "Ballet",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
+      "designRationale": "Baseline formerly script.ornamental; expressive Spencerian calligraphy and optical-size axis; unlike standalone ornamental initials",
+      "sourceCustody": {
+        "status": "W07_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/script/ballet",
+        "lock": "Catalog/FontVendor-W07-script.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W07_SOURCE_VERIFIED_Q07_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size formal titles and short inscriptions: joins, swashes, glyph semantics, accent placement, advance vs ink overhang, multiline clipping, exact axis instances and native/portable export parity. Preserve semantic source, no implicit fallback/synthetic italic or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q07-script-intake.json"
+      }
+    },
+    {
+      "id": "pacifico",
+      "selector": "script.brush",
+      "category": "script",
+      "family": "Pacifico",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
+      "designRationale": "W2; expressive weighty connected brush script inspired by American surf culture; retro provenance metadata, primary brush lettering",
+      "sourceCustody": {
+        "status": "W07_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/script/pacifico",
+        "lock": "Catalog/FontVendor-W07-script.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W07_SOURCE_VERIFIED_Q07_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size formal titles and short inscriptions: joins, swashes, glyph semantics, accent placement, advance vs ink overhang, multiline clipping, exact axis instances and native/portable export parity. Preserve semantic source, no implicit fallback/synthetic italic or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q07-script-intake.json"
+      }
+    },
+    {
+      "id": "sacramento",
+      "selector": "script.monoline",
+      "category": "script",
+      "family": "Sacramento",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
+      "designRationale": "New; refined fine, near-constant stroke contrast, partially connected display script, modern elegant stationery",
+      "sourceCustody": {
+        "status": "W07_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/script/sacramento",
+        "lock": "Catalog/FontVendor-W07-script.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W07_SOURCE_VERIFIED_Q07_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size formal titles and short inscriptions: joins, swashes, glyph semantics, accent placement, advance vs ink overhang, multiline clipping, exact axis instances and native/portable export parity. Preserve semantic source, no implicit fallback/synthetic italic or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q07-script-intake.json"
+      }
+    },
+    {
+      "id": "tangerine",
+      "selector": "script.chancery",
+      "category": "script",
+      "family": "Tangerine",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
+      "designRationale": "New; 16th/17th-century italic chancery inspiration, strong ascenders, lower x-height, short headings at larger size",
+      "sourceCustody": {
+        "status": "W07_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/script/tangerine",
+        "lock": "Catalog/FontVendor-W07-script.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W07_SOURCE_VERIFIED_Q07_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size formal titles and short inscriptions: joins, swashes, glyph semantics, accent placement, advance vs ink overhang, multiline clipping, exact axis instances and native/portable export parity. Preserve semantic source, no implicit fallback/synthetic italic or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q07-script-intake.json"
+      }
+    },
+    {
+      "id": "mrs-saint-delafield",
+      "selector": "script.signature",
+      "category": "script",
+      "family": "Mrs Saint Delafield",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
+      "designRationale": "New; delicate signature-like script from the revived Charles Bluemlein collection, use for invented/stylized typeset name lines or decorative inscriptions, not authentic signatures",
+      "sourceCustody": {
+        "status": "W07_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/script/mrssaintdelafield",
+        "lock": "Catalog/FontVendor-W07-script.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W07_SOURCE_VERIFIED_Q07_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size formal titles and short inscriptions: joins, swashes, glyph semantics, accent placement, advance vs ink overhang, multiline clipping, exact axis instances and native/portable export parity. Preserve semantic source, no implicit fallback/synthetic italic or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q07-script-intake.json"
+      }
+    },
+    {
+      "id": "comic-neue",
+      "selector": "comic.default",
+      "category": "comic",
+      "family": "Comic Neue",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
+      "designRationale": "New default proposal (replaces provisional Komika Text only if user approves); readable approachable comic-style mixed-case text, 3 weights and italics, OFL",
+      "sourceCustody": {
+        "status": "W08_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/comic/comicneue",
+        "lock": "Catalog/FontVendor-W08-comic.lock.json",
+        "files": 6,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W08_SOURCE_VERIFIED_Q08_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size dialogue, emphasis, case-form differentiation without source rewriting, similar glyphs, punctuation, combining positioning, line fit and visual clarity; validate native/portable rendering/export and final distribution. No implicit fallback, synthetic italic or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q08-comic-intake.json"
+      }
+    },
+    {
+      "id": "delius",
+      "selector": "comic.dialogue",
+      "category": "comic",
+      "family": "Delius",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
+      "designRationale": "New; purpose-designed comic lettering derived from a comics artist's handwriting, round marker feel; actual dialogue and narration",
+      "sourceCustody": {
+        "status": "W08_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/comic/delius",
+        "lock": "Catalog/FontVendor-W08-comic.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W08_SOURCE_VERIFIED_Q08_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size dialogue, emphasis, case-form differentiation without source rewriting, similar glyphs, punctuation, combining positioning, line fit and visual clarity; validate native/portable rendering/export and final distribution. No implicit fallback, synthetic italic or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q08-comic-intake.json"
+      }
+    },
+    {
+      "id": "balloon-talk",
+      "selector": "comic.classic",
+      "category": "comic",
+      "family": "Balloon Talk",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
+      "designRationale": "New; deliberately different large/small capitals for classic speech bubbles, official creator reports 319 characters, 26 Latin-script languages; package provenance/license/coverage hold until exact archive is inspected",
+      "sourceCustody": {
+        "status": "W08_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/comic/balloontalk",
+        "lock": "Catalog/FontVendor-W08-comic.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://www.casper.tw/free-fonts/balloon-talk/",
+        "upstreamRelease": "1.000",
+        "archiveSha256": "0c554d3cfaf4f9c6dcc2041959f7493b8a61b1da89c1bac276058fee05f61c33",
+        "upstreamArchiveURL": "https://www.casper.tw/free-fonts/files/balloon-talk/BalloonTalk-1.000.9a033092.zip"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W08_SOURCE_VERIFIED_Q08_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size dialogue, emphasis, case-form differentiation without source rewriting, similar glyphs, punctuation, combining positioning, line fit and visual clarity; validate native/portable rendering/export and final distribution. No implicit fallback, synthetic italic or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q08-comic-intake.json",
+        "additionalGate": "Explicit publisher archive and AI-assisted provenance/legal/semantic case-form review before final distribution or design admission."
+      }
+    },
+    {
+      "id": "bangers",
+      "selector": "comic.action",
+      "category": "comic",
+      "family": "Bangers",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
+      "designRationale": "New; expressive superhero comic cover and exclamation lettering, not generic poster display",
+      "sourceCustody": {
+        "status": "W08_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/comic/bangers",
+        "lock": "Catalog/FontVendor-W08-comic.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W08_SOURCE_VERIFIED_Q08_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size dialogue, emphasis, case-form differentiation without source rewriting, similar glyphs, punctuation, combining positioning, line fit and visual clarity; validate native/portable rendering/export and final distribution. No implicit fallback, synthetic italic or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q08-comic-intake.json"
+      }
+    },
+    {
+      "id": "bubblegum-sans",
+      "selector": "comic.cartoon",
+      "category": "comic",
+      "family": "Bubblegum Sans",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B03.md",
+      "designRationale": "New; lively cartoon captions and illustrated/sticker headlines; 1930s-inspired lettering, explicitly classified by its cartoon expression rather than historic origin",
+      "sourceCustody": {
+        "status": "W08_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/comic/bubblegumsans",
+        "lock": "Catalog/FontVendor-W08-comic.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W08_SOURCE_VERIFIED_Q08_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size dialogue, emphasis, case-form differentiation without source rewriting, similar glyphs, punctuation, combining positioning, line fit and visual clarity; validate native/portable rendering/export and final distribution. No implicit fallback, synthetic italic or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q08-comic-intake.json"
+      }
+    },
+    {
+      "id": "sedgwick-ave",
+      "selector": "graffiti.default",
+      "category": "graffiti",
+      "family": "Sedgwick Ave",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
+      "designRationale": "OFL-1.1 package; expressive authentic urban handstyle; direct Google Fonts source",
+      "sourceCustody": {
+        "status": "W09_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/graffiti/sedgwickave",
+        "lock": "Catalog/FontVendor-W09-graffiti.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W09_SOURCE_VERIFIED_Q09_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size graffiti/display legibility, case-form differentiation without text rewriting, layer alignment and paint order where applicable, outline/export budgets, semantic mapping and native/portable rendering. No implicit fallback, synthetic italic, duplicate registration or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q09-graffiti-intake.json"
+      }
+    },
+    {
+      "id": "bubblez-graffiti",
+      "selector": "graffiti.bubble",
+      "category": "graffiti",
+      "family": "Bubblez Graffiti",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
+      "designRationale": "Designer reports OFL-1.1; rounded inflated throw-up-like lettering, regular and italic; conditional on exact archive/coverage",
+      "sourceCustody": {
+        "status": "W09_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/graffiti/bubblezgraffiti",
+        "lock": "Catalog/FontVendor-W09-graffiti.lock.json",
+        "files": 4,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://ggbot.itch.io/bubblez-graffiti-font",
+        "upstreamRelease": "1.0",
+        "archiveSha256": "1e6a2afd66c6bed88637e82047219c5dff519f63eda325a9bc020b901aecd383",
+        "upstreamArchiveURL": "https://ggbot.itch.io/bubblez-graffiti-font/purchase"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W09_SOURCE_VERIFIED_Q09_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size graffiti/display legibility, case-form differentiation without text rewriting, layer alignment and paint order where applicable, outline/export budgets, semantic mapping and native/portable rendering. No implicit fallback, synthetic italic, duplicate registration or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q09-graffiti-intake.json"
+      }
+    },
+    {
+      "id": "graffiti-treat",
+      "selector": "graffiti.angular",
+      "category": "graffiti",
+      "family": "Graffiti Treat",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
+      "designRationale": "Designer explicitly placed design in public domain in 2020; CC0 designation to verify in original package; pointed interlocking street lettering; optional two layer files; conditional on exact archive/coverage",
+      "sourceCustody": {
+        "status": "W09_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/graffiti/graffititreat",
+        "lock": "Catalog/FontVendor-W09-graffiti.lock.json",
+        "files": 3,
+        "license": "CC0-1.0",
+        "upstreamRepository": "https://www.dafont.com/graffiti-treat.font",
+        "upstreamRelease": "3.002",
+        "archiveSha256": "7248aefe001defb6ba2ac2f818a0510c452466130db48f24c5216562216e3b84",
+        "upstreamArchiveURL": "https://dl.dafont.com/dl/?f=graffiti_treat"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W09_SOURCE_VERIFIED_Q09_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size graffiti/display legibility, case-form differentiation without text rewriting, layer alignment and paint order where applicable, outline/export budgets, semantic mapping and native/portable rendering. No implicit fallback, synthetic italic, duplicate registration or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q09-graffiti-intake.json"
+      }
+    },
+    {
+      "id": "rubik-spray-paint",
+      "selector": "graffiti.spray",
+      "category": "graffiti",
+      "family": "Rubik Spray Paint",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
+      "designRationale": "OFL-1.1 package; spray rendered edge/shape, character rather than generic grunge; large outline budget; from Rubik Filtered",
+      "sourceCustody": {
+        "status": "W09_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/graffiti/rubikspraypaint",
+        "lock": "Catalog/FontVendor-W09-graffiti.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "W09_SOURCE_VERIFIED_Q09_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size graffiti/display legibility, case-form differentiation without text rewriting, layer alignment and paint order where applicable, outline/export budgets, semantic mapping and native/portable rendering. No implicit fallback, synthetic italic, duplicate registration or admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q09-graffiti-intake.json"
+      }
+    },
+    {
+      "id": "unifrakturmaguntia",
+      "selector": "blackletter.fraktur",
+      "category": "blackletter",
+      "family": "UnifrakturMaguntia",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
+      "designRationale": "OFL-1.1 package; classical Fraktur, historically informed ligatures",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "pirata-one",
+      "selector": "blackletter.textura",
+      "category": "blackletter",
+      "family": "Pirata One",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
+      "designRationale": "OFL-1.1 package; compact modern Textura-inspired broken lettering",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "offenbacher-schwabacher-cat",
+      "selector": "blackletter.schwabacher",
+      "category": "blackletter",
+      "family": "Offenbacher Schwabacher CAT",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
+      "designRationale": "Peter Wiegel's historical revival; author/profile distribution lists OFL; conditional original archive, license, mapping and shaping",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "mala-tempora-currunt",
+      "selector": "blackletter.rotunda",
+      "category": "blackletter",
+      "family": "Mala Tempora Currunt",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
+      "designRationale": "Michele Casanova's revival of the rotunda tradition; secondary listing says OFL; conditional authoritative license-bearing archive, mapping and shaping",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "unifrakturcook",
+      "selector": "blackletter.heavy",
+      "category": "blackletter",
+      "family": "UnifrakturCook",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
+      "designRationale": "OFL-1.1 in the currently inspected Google Fonts package; heavy Koch-inspired blackletter, contrast to Maguntia's regular classical treatment",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "germania-one",
+      "selector": "blackletter.geometric",
+      "category": "blackletter",
+      "family": "Germania One",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
+      "designRationale": "OFL-1.1 package; modern geometric Fraktur/Bauhaus interpretation",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "grenze-gotisch",
+      "selector": "blackletter.hybrid",
+      "category": "blackletter",
+      "family": "Grenze Gotisch",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
+      "designRationale": "OFL-1.1 package; blackletter capitals and expressive lowercase, nine weights and variable font",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "missaali",
+      "selector": "blackletter.manuscript",
+      "category": "blackletter",
+      "family": "Missaali",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
+      "designRationale": "OFL per CTAN font package; historical late-medieval Textura, liturgical manuscript/book aesthetic; limited modern repertoire; exact package/binary qualification pending; supplement",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "archivo-black",
+      "selector": "display.black",
+      "category": "display",
+      "family": "Archivo Black",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
+      "designRationale": "OFL-1.1; baseline, general heavy headline / poster sans",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "anton",
+      "selector": "display.condensed-black",
+      "category": "display",
+      "family": "Anton",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
+      "designRationale": "OFL-1.1; W2, concentrated heavy headlines, distinguish from functional Condensed",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "bebas-neue",
+      "selector": "display.tall-caps",
+      "category": "display",
+      "family": "Bebas Neue",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
+      "designRationale": "OFL-1.1 (open edition, not commercial Pro); baseline sans.condensed-caps moved here, tall all-cap headline language",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "bungee",
+      "selector": "display.block",
+      "category": "display",
+      "family": "Bungee",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
+      "designRationale": "OFL-1.1; baseline architectural block signage, horizontal as well as native vertical setting",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "ultra",
+      "selector": "display.slab-vintage",
+      "category": "display",
+      "family": "Ultra",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
+      "designRationale": "Apache-2.0; baseline, rounded/bracketed vintage wood-type-influenced poster slab",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "alfa-slab-one",
+      "selector": "display.slab-black",
+      "category": "display",
+      "family": "Alfa Slab One",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
+      "designRationale": "OFL-1.1; W2, dense, heavy Egyptian slab; compare against Ultra in side-by-side specimens",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "syncopate",
+      "selector": "display.wide-caps",
+      "category": "display",
+      "family": "Syncopate",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
+      "designRationale": "Apache-2.0; baseline sans.wide-caps moved here, expansive low-profile caps for geometric titles",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "playfair-display",
+      "selector": "display.editorial",
+      "category": "display",
+      "family": "Playfair Display",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
+      "designRationale": "OFL-1.1; from serif.display; refined high-contrast large editorial titles, not the separate Playfair family",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "cinzel",
+      "selector": "display.inscriptional",
+      "category": "display",
+      "family": "Cinzel",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
+      "designRationale": "OFL-1.1; from serif.inscriptional; classical Roman inscriptional display, distinguish from ordinary serif",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "libertinus-serif-display",
+      "selector": "display.libertinus",
+      "category": "display",
+      "family": "Libertinus Serif Display",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
+      "designRationale": "OFL-1.1; accepted superfamily slot, purpose-made large-size derivative of Libertinus Serif",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "instrument-serif",
+      "selector": "display.fine",
+      "category": "display",
+      "family": "Instrument Serif",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
+      "designRationale": "OFL-1.1; newly identified fine, narrow sophisticated display serif with italic; not functional condensed text",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "abril-fatface",
+      "selector": "display.fatface",
+      "category": "display",
+      "family": "Abril Fatface",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
+      "designRationale": "OFL-1.1 standalone family, contrast and typographic mass; do not extrapolate to commercial Abril siblings",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "gfs-nicefore",
+      "selector": "display.byzantine",
+      "category": "display",
+      "family": "GFS Nicefore",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
+      "designRationale": "Greek Byzantine majuscule design, OFL-1.1 per Fedora; explicit Greek display setting, not a language default; exact original archive and shaping qualification pending; supplement",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "black-ops-one",
+      "selector": "stencil.military",
+      "category": "stencil",
+      "family": "Black Ops One",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
+      "designRationale": "OFL-1.1; previously identified W2/baseline stencil, strong, heavy, low-contrast military-inspired stencil",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "allerta-stencil",
+      "selector": "stencil.signage",
+      "category": "stencil",
+      "family": "Allerta Stencil",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
+      "designRationale": "OFL-1.1; based on a signage lettering design emphasizing distinction at distance; restricted repertoire (ASCII hole witness below), conditional on intended signage coverage",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "saira-stencil-one",
+      "selector": "stencil.industrial",
+      "category": "stencil",
+      "family": "Saira Stencil One",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
+      "designRationale": "OFL-1.1; modern precise geometric sans cuts, industrial labels, engineering/technical aesthetics",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "stardos-stencil",
+      "selector": "stencil.serif",
+      "category": "stencil",
+      "family": "Stardos Stencil",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
+      "designRationale": "OFL-1.1; elegant stencilled serif, Regular + Bold; more editorial and refined than heavy utilitarian cuts",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "big-shoulders-stencil",
+      "selector": "stencil.condensed",
+      "category": "stencil",
+      "family": "Big Shoulders Stencil",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
+      "designRationale": "OFL-1.1; tall condensed Chicago working/signage design, variable weight and optical size, not separate superfamily allowlist entry",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "libertinus-serif-initials",
+      "selector": "ornamental.libertinus",
+      "category": "ornamental",
+      "family": "Libertinus Serif Initials",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
+      "designRationale": "OFL-1.1 upstream; prior approved superfamily slot; outlined capital variants for restrained classical book initials",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "eb-garamond-initials",
+      "selector": "ornamental.renaissance",
+      "category": "ornamental",
+      "family": "EB Garamond Initials",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
+      "designRationale": "OFL-1.1 upstream source; Renaissance French Bible-inspired woodcut-like decorated initials, foreground and background layers (one family identity); obtain release/artifacts and verify compatibility of layers",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "gfs-eustace",
+      "selector": "ornamental.byzantine",
+      "category": "ornamental",
+      "family": "GFS Eustace",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
+      "designRationale": "OFL-1.1 per Fedora; selected in principle during B04; Greek Byzantine woodcut-initial tradition; exact author archive and glyph subset still pending",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "cinzel-decorative",
+      "selector": "ornamental.inscriptional",
+      "category": "ornamental",
+      "family": "Cinzel Decorative",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
+      "designRationale": "OFL-1.1 exact Google package; separate decorated initial/title face from Cinzel, not a duplicate assignment of display.inscriptional; inspect distinct outlines/case behavior",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "morris-jenson-initialen",
+      "selector": "ornamental.floral",
+      "category": "ornamental",
+      "family": "Morris Jenson Initialen",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
+      "designRationale": "Designer Typo-Graf states public domain; William Morris / Kelmscott Press initials, floral/botanical Arts-and-Crafts book art. Conditional on exact download/archive and author declaration, source-scan provenance and codepoint mapping (lowercase/other keys may select decorative variants rather than lowercase letters)",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "fontdiner-swanky",
+      "selector": "retro.googie",
+      "category": "retro",
+      "family": "Fontdiner Swanky",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
+      "designRationale": "Apache-2.0 exact Google Fonts package; quirky angular serif, atomic-age Googie diner/poster exuberance",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "atomic-age",
+      "selector": "retro.atomic",
+      "category": "retro",
+      "family": "Atomic Age",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
+      "designRationale": "OFL-1.1; derived from written 1950s American automobile badges, reimagined as distinct unjoined mechanical letters",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "cherry-cream-soda",
+      "selector": "retro.diner",
+      "category": "retro",
+      "family": "Cherry Cream Soda",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
+      "designRationale": "Apache-2.0 exact Google Fonts package; broad cheerful soda-fountain/drive-in lettering; do not conflate with the commercial Cherry Soda listing",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "ranchers",
+      "selector": "retro.signage",
+      "category": "retro",
+      "family": "Ranchers",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
+      "designRationale": "OFL-1.1; informal heavy sans, relaxed 1950s sign-painter interpretation, not a Western-family slot despite the name",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "carter-one",
+      "selector": "retro.pulp",
+      "category": "retro",
+      "family": "Carter One",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
+      "designRationale": "OFL-1.1; reimagined mid-20th-century commercial advertising and pulp-cover forms, energetic slanted emphasis",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "michroma",
+      "selector": "retro.space-age",
+      "category": "retro",
+      "family": "Michroma",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
+      "designRationale": "OFL-1.1; 1952 Microgramma / 1962 Eurostile idiom, modern homage to rounded-square space-age futurism (European origins, international reception)",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "deftone-stylus",
+      "selector": "retro.automotive",
+      "category": "retro",
+      "family": "Deftone Stylus",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
+      "designRationale": "CC0/public domain explicitly stated by designer as of April 2024; connected constructed italic script inspired by American garage signs/automotive logos of 1940s–50s; verify exact CC0 package and joins; deliberate period-led primary class not duplicate script entry",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "rubik-distressed",
+      "selector": "grunge.distressed",
+      "category": "grunge",
+      "family": "Rubik Distressed",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
+      "designRationale": "OFL-1.1; Default candidate. Deliberately fractured/worn solid sans ink, broad distressed-graphic voice. Distinct from fine granular Rubik Dirt only by degree; keep one default, not two near-duplicates.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "special-elite",
+      "selector": "grunge.typewriter",
+      "category": "grunge",
+      "family": "Special Elite",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
+      "designRationale": "Apache-2.0; Previously approved B02 transfer; slightly uneven typewriter ink/ribbon, proportional advances, not mono. Apache-2.0.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "frijole",
+      "selector": "grunge.stamp",
+      "category": "grunge",
+      "family": "Frijole",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
+      "designRationale": "OFL-1.1; Heavy slab, irregular double/imperfect printed edges suggest worn rubber-stamp/block print; visual analogy, not documented literal rubber-stamp origin. Distinct from sans distress.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "road-rage",
+      "selector": "grunge.dry-brush",
+      "category": "grunge",
+      "family": "Road Rage",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
+      "designRationale": "OFL-1.1; Tall, energetic rough brush lettering with eroded edges; upstream explicitly calls it grunge. Not a second spray/graffiti slot.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "oxanium",
+      "selector": "techno.futuristic",
+      "category": "techno",
+      "family": "Oxanium",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
+      "designRationale": "OFL-1.1; Default candidate. Angular HUD/game-interface geometry, suitable as a broad contemporary technology voice; variable wght 200–800; tested German witness complete.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "orbitron",
+      "selector": "techno.sci-fi",
+      "category": "techno",
+      "family": "Orbitron",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
+      "designRationale": "OFL-1.1; Canonical speculative-future display signage; squared, spacious forms; variable wght 400–900. Scoped use: missing ASCII caret and German opening double quote/ẞ.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "audiowide",
+      "selector": "techno.tubular",
+      "category": "techno",
+      "family": "Audiowide",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
+      "designRationale": "OFL-1.1; Rounded tubular construction for sleek modern electronic/future signage; contrasts with angular candidates.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "press-start-2p",
+      "selector": "techno.pixel",
+      "category": "techno",
+      "family": "Press Start 2P",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
+      "designRationale": "OFL-1.1; Prior W2 choice, classic 8-bit arcade pixel grid; use at appropriate pixel-grid scale rather than arbitrary anti-aliased resizing.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "tiny5",
+      "selector": "techno.micro-pixel",
+      "category": "techno",
+      "family": "Tiny5",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
+      "designRationale": "OFL-1.1; Compact 5-pixel variable pixel matrix; powerful for miniature data display and intentionally low-res graphics. Current binary supports wght, wdth, ROND, BLED, JITT. Compare tuned instances at integral grid multiples.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "vt323",
+      "selector": "techno.terminal",
+      "category": "techno",
+      "family": "VT323",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
+      "designRationale": "OFL-1.1; Narrow CRT text-terminal aesthetic derived from DEC VT320 glyph shapes; intentionally classed by terminal/pixel aesthetic, no claim of general coding/monospace suitability.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "dseg7-classic",
+      "selector": "techno.digital",
+      "category": "techno",
+      "family": "DSEG7 Classic",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
+      "designRationale": "OFL-1.1; OFL-1.1 upstream tagged v0.46; authentic seven-segment LCD/LED-like numeral display, clock/instrument/readout only. Release ZIP exact binary not yet inspected. Fourteen-segment DSEG14 Classic is a separate comparison candidate, not an automatic fallback or second count.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "rubik-glitch",
+      "selector": "techno.glitch",
+      "category": "techno",
+      "family": "Rubik Glitch",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
+      "designRationale": "OFL-1.1; Digital horizontal displacement / signal-error visual idiom. Primary technology aesthetic rather than physical ink wear. Rubik Broken Fax is a comparison reserve.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "monoton",
+      "selector": "effects.multiline",
+      "category": "effects",
+      "family": "Monoton",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
+      "designRationale": "OFL-1.1; Default candidate. Multiple clean parallel lines, contemporary reinterpretation of metalpress display lettering; not Tuscan, not generic retro.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "alumni-sans-inline-one",
+      "selector": "effects.inline",
+      "category": "effects",
+      "family": "Alumni Sans Inline One",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
+      "designRationale": "OFL-1.1; Bold condensed display with deliberately inset fine line; standalone related family. Intended for large size, not compact functional labeling.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "londrina-outline",
+      "selector": "effects.outline",
+      "category": "effects",
+      "family": "Londrina Outline",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
+      "designRationale": "OFL-1.1; Open hollow letter silhouette, organic poster skeleton. Related Londrina Solid/Shadow/Sketch are not added as extra families.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "rampart-one",
+      "selector": "effects.extruded",
+      "category": "effects",
+      "family": "Rampart One",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
+      "designRationale": "OFL-1.1; Outlined and shadowed 3D block letter geometry; strong spatial depth. Static font, not a 3D geometry model; full font ~3.72 MB, subset strategy/rights/render profiling pending.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "tilt-prism",
+      "selector": "effects.wireframe",
+      "category": "effects",
+      "family": "Tilt Prism",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
+      "designRationale": "OFL-1.1; Variable wireframe prismatic storefront sign style. XROT and YROT each −45 to +45 degrees (default 0); static variable-font instances simulate perspective, not engine meshes.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "codystar",
+      "selector": "effects.dotted",
+      "category": "effects",
+      "family": "Codystar",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
+      "designRationale": "OFL-1.1; Letter bodies formed from individual dots (Light/Regular); decorative light/signage aesthetic, not fixed-segment numeric display.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "hovden-stitch",
+      "selector": "effects.stitched",
+      "category": "effects",
+      "family": "Hovden Stitch",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
+      "designRationale": "OFL-1.1; Original cross-stitch letter shapes by Rasmus Andersson. Source UFO + exact original OTF and OFL. Uppercase-focused: 69/95 ASCII, all lowercase a–z absent; explicit caps-only usage, no silent text recasing or fake stitch output.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "faster-one",
+      "selector": "effects.motion",
+      "category": "effects",
+      "family": "Faster One",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
+      "designRationale": "OFL-1.1; Horizontal streaks express movement/speed inside outlines; font-defined, not motion blur applied to arbitrary text.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "fredericka-the-great",
+      "selector": "effects.sketch",
+      "category": "effects",
+      "family": "Fredericka the Great",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
+      "designRationale": "OFL-1.1; Pencil-hatched drawn letter bodies with traditional serif skeleton; the designed interior drawing is primary, not actual personal handwriting.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "rye",
+      "selector": "tuscan.inline",
+      "category": "tuscan",
+      "family": "Rye",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
+      "designRationale": "OFL-1.1; Default candidate. Detailed internal negative line plus active terminal/spur contours. Transfer from B05 deferred effects.inline comparison; never double count.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "sancreek",
+      "selector": "tuscan.split",
+      "category": "tuscan",
+      "family": "Sancreek",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
+      "designRationale": "OFL-1.1; Pronounced split/scalloped terminals and medial spurs, solid silhouettes without requiring inlines. Contemporary nineteenth-century poster wood type; primarily display capitals.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "ewert",
+      "selector": "tuscan.shaded",
+      "category": "tuscan",
+      "family": "Ewert",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
+      "designRationale": "OFL-1.1; Decorated leg/foot, contour/shade structure, markedly distinct relief-like construction. Based on Estonian graphic artist Olev Soans's cultural infographic maps; strong evidence this class is not restricted to Western Americana. Missing € and ẞ in tested file.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "arbutus",
+      "selector": "tuscan.spiked",
+      "category": "tuscan",
+      "family": "Arbutus",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
+      "designRationale": "OFL-1.1; Solid spiked/faceted medium-contrast slab forms, angular contour and terminals; a less elaborate and relatively compact Tuscan-inspired design. Source confirms American wood-type influence; a project-specific family placement based on anatomy, not universal taxonomic consensus.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "stix-two-math",
+      "selector": "math.default",
+      "category": "math",
+      "family": "STIX Two Math",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B07.md",
+      "designRationale": "Reaffirmed design default; exact OTF and qualification required.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "ibm-plex-math",
+      "selector": "math.plex",
+      "category": "math",
+      "family": "IBM Plex Math",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B07.md",
+      "designRationale": "Reaffirmed; coherent with Plex Serif.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "libertinus-math",
+      "selector": "math.libertinus",
+      "category": "math",
+      "family": "Libertinus Math",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B07.md",
+      "designRationale": "Reaffirmed; OTF only until format regression resolved.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "lete-sans-math",
+      "selector": "math.sans",
+      "category": "math",
+      "family": "Lete Sans Math",
+      "designStatus": "PROPOSED_REVIEW_REQUIRED",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B07.md",
+      "designRationale": "Proposed B07 distinct sans mathematics; no user confirmation recorded in the design source.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "monofett",
+      "selector": "effects.enclosed",
+      "category": "effects",
+      "family": "Monofett",
+      "designStatus": "PROPOSED_REVIEW_REQUIRED",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06-Seal-Spike.md",
+      "designRationale": "B06 seal spike proposal; tile enclosure effects.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "zilla-slab-highlight",
+      "selector": "effects.highlight",
+      "category": "effects",
+      "family": "Zilla Slab Highlight",
+      "designStatus": "PROPOSED_REVIEW_REQUIRED",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06-Seal-Spike.md",
+      "designRationale": "B06 seal spike proposal; highlight band.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "twemoji",
+      "selector": "emoji.classic",
+      "category": "emoji",
+      "family": "Twemoji",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Fonts/blob/d7ea8b18820b9f7ec47a8f9b4ada144568e5847a/README.md",
+      "designRationale": "Latest user decision: default classic; exact font build and license required.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "noto-3d-emoji",
+      "selector": "emoji.3d",
+      "category": "emoji",
+      "family": "Noto 3D Emoji",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Fonts/blob/d7ea8b18820b9f7ec47a8f9b4ada144568e5847a/README.md",
+      "designRationale": "Optional 3D; size and color format gate; not general Noto 2D.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "fluent-flat",
+      "selector": "emoji.flat",
+      "category": "emoji",
+      "family": "Fluent Flat",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Fonts/blob/d7ea8b18820b9f7ec47a8f9b4ada144568e5847a/README.md",
+      "designRationale": "Flat style only; distinguish from Microsoft dimensional color assets.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "openmoji-color",
+      "selector": "emoji.editorial",
+      "category": "emoji",
+      "family": "OpenMoji Color",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Fonts/blob/d7ea8b18820b9f7ec47a8f9b4ada144568e5847a/README.md",
+      "designRationale": "Outlined editorial; license/attribution for actual font and artwork.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "blobmoji-2",
+      "selector": "emoji.playful",
+      "category": "emoji",
+      "family": "Blobmoji 2",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Fonts/blob/d7ea8b18820b9f7ec47a8f9b4ada144568e5847a/README.md",
+      "designRationale": "Playful; exact current build and artifact rights required.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "ibm-plex-sans-arabic",
+      "selector": "language.arabic",
+      "category": "language",
+      "family": "IBM Plex Sans Arabic",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B07.md",
+      "designRationale": "Arabic supplementary scope; contextual shaping and Bidi.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "ibm-plex-sans-hebrew",
+      "selector": "language.hebrew",
+      "category": "language",
+      "family": "IBM Plex Sans Hebrew",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B07.md",
+      "designRationale": "Hebrew supplementary scope; mixed directional text and marks.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "adobe-source-han-sans",
+      "selector": "language.cjk",
+      "category": "language",
+      "family": "Adobe Source Han Sans",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B07.md",
+      "designRationale": "One opt-in supplementary family; region/language-specific glyph forms and size gate.",
+      "sourceCustody": {
+        "status": "NOT_VENDORED"
+      },
+      "runtime": {
+        "status": "HOLD_NOT_ADMITTED"
+      },
+      "qualification": {
+        "status": "NOT_STARTED",
+        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+      }
+    },
+    {
+      "id": "ornaments.classic",
+      "selector": "ornaments.classic",
+      "category": "unicode-ornaments",
+      "family": "Ornaments Classic",
+      "designStatus": "ACCEPTED_ASSET_CANDIDATE",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Fonts/blob/d7ea8b18820b9f7ec47a8f9b4ada144568e5847a/README.md",
+      "designRationale": "63 Unicode ornaments, no ASCII or PUA.",
+      "sourceCustody": {
+        "status": "RUNTIME_FILES_PRESENT",
+        "manifest": "Sources/Fonts/Resources/Fonts/manifest.json"
+      },
+      "runtime": {
+        "status": "REGISTERED_ASSET",
+        "familyId": "ornaments.classic",
+        "version": "NotoSansSymbols2-v2.008",
+        "license": "OFL-1.1",
+        "files": [
+          "Ornaments/fonts/OrnamentsClassic-Regular.ttf"
+        ]
+      },
+      "qualification": {
+        "status": "R0_LINUX_PASS_APPLE_EXPORT_HOLD",
+        "nextGate": "CoreText, Swift integration, PDF / EPUB, OTS"
+      }
+    },
+    {
+      "id": "ornaments.historical",
+      "selector": "ornaments.historical",
+      "category": "pua-ornaments",
+      "family": "Ornaments Historical",
+      "designStatus": "ACCEPTED_ASSET_CANDIDATE",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Fonts/blob/d7ea8b18820b9f7ec47a8f9b4ada144568e5847a/README.md",
+      "designRationale": "29 PUA ornaments, no ASCII; stable IDs; default raster difference.",
+      "sourceCustody": {
+        "status": "RUNTIME_FILES_PRESENT",
+        "manifest": "Sources/Fonts/Resources/Fonts/manifest.json"
+      },
+      "runtime": {
+        "status": "REGISTERED_ASSET",
+        "familyId": "ornaments.historical",
+        "version": "v2.226",
+        "license": "OFL-1.1",
+        "files": [
+          "Ornaments/fonts/OrnamentsHistorical-Regular.ttf"
+        ]
+      },
+      "qualification": {
+        "status": "R0_LINUX_PASS_APPLE_EXPORT_HOLD",
+        "nextGate": "CoreText, Swift integration, PDF / EPUB, OTS"
+      }
+    },
+    {
+      "id": "ornaments.flourish",
+      "selector": "ornaments.flourish",
+      "category": "pua-ornaments",
+      "family": "Ornaments Flourish",
+      "designStatus": "ACCEPTED_ASSET_CANDIDATE",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Fonts/blob/d7ea8b18820b9f7ec47a8f9b4ada144568e5847a/README.md",
+      "designRationale": "11 PUA ornaments, no ASCII; stable IDs.",
+      "sourceCustody": {
+        "status": "RUNTIME_FILES_PRESENT",
+        "manifest": "Sources/Fonts/Resources/Fonts/manifest.json"
+      },
+      "runtime": {
+        "status": "REGISTERED_ASSET",
+        "familyId": "ornaments.flourish",
+        "version": "0.871",
+        "license": "OFL-1.1",
+        "files": [
+          "Ornaments/fonts/OrnamentsFlourish-Regular.otf"
+        ]
+      },
+      "qualification": {
+        "status": "R0_LINUX_PASS_APPLE_EXPORT_HOLD",
+        "nextGate": "CoreText, Swift integration, PDF / EPUB, OTS"
+      }
+    }
+  ],
+  "counts": {
+    "targetFamilies": 149,
+    "acceptedDesignOrAsset": 146,
+    "proposals": 3,
+    "registeredRuntime": 5,
+    "vendoredSourceFamilies": 69,
+    "categoryCounts": {
+      "sans": 11,
+      "serif": 10,
+      "slab": 6,
+      "mono": 11,
+      "condensed": 7,
+      "handwritten": 9,
+      "script": 6,
+      "comic": 5,
+      "graffiti": 4,
+      "blackletter": 8,
+      "display": 13,
+      "stencil": 5,
+      "ornamental": 5,
+      "retro": 7,
+      "grunge": 4,
+      "techno": 8,
+      "effects": 11,
+      "tuscan": 4,
+      "math": 4,
+      "emoji": 5,
+      "language": 3,
+      "unicode-ornaments": 1,
+      "pua-ornaments": 2
+    }
+  }
+}

@@ -89,12 +89,30 @@ private func runtime(_ query: FontCatalogQuery) throws -> (FontRuntimeFamily, Fo
     #expect(entry.familyID == "ibm-plex-sans" && entry.resourceKind == .text)
 }
 
-@Test func knownCatalogOnlyFamilyIsDistinctFromSourceOnly() throws {
-    guard case .catalogOnly(let entry, .familyID) = try catalog().lookup(.familyID("comic-neue")) else {
-        Issue.record("comic-neue must be catalog-only")
-        return
+@Test func knownW08AndW09SourcesHaveNoRuntimeFaces() throws {
+    let c = try catalog()
+    for (id, selector): (FontFamilyID, FontSelector) in [
+        ("comic-neue", "comic.default"), ("sedgwick-ave", "graffiti.default"),
+        ("bubblez-graffiti", "graffiti.bubble"), ("graffiti-treat", "graffiti.angular"),
+        ("rubik-spray-paint", "graffiti.spray")
+    ] {
+        guard case .sourceOnly(let entry, .familyID) = c.lookup(.familyID(id)) else {
+            Issue.record("expected source-only for \(id)")
+            continue
+        }
+        #expect(entry.selector == selector)
+        #expect(c.lookup(.selector(selector)) == .sourceOnly(entry, match: .canonicalSelector))
     }
-    #expect(entry.selector == "comic.default")
+}
+
+@Test func knownCatalogOnlyFamilyIsDistinctFromSourceOnly() throws {
+    // Use a controlled fixture rather than permanently labeling an unvendored
+    // real family catalogOnly; future source waves legitimately change its state.
+    let c = try FontCatalog(projection: projection(
+        families: row("pending", "sans.pending", state: "catalogOnly") + "," +
+                  row("custodied", "sans.custodied")), root: root)
+    #expect(c.lookup(.familyID("pending")) == .catalogOnly(c.entries[0], match: .familyID))
+    #expect(c.lookup(.familyID("custodied")) == .sourceOnly(c.entries[1], match: .familyID))
 }
 
 @Test func unknownAndWrongNamespaceQueriesAreUnknown() throws {

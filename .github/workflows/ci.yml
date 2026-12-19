@@ -51,6 +51,17 @@ jobs:
       - name: Test
         run: swift test
 
+  catalog:
+    name: Font catalog and pinned source custody
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Verify registry and source bytes
+        run: python3 Tools/verify_font_catalog.py
+
   projection:
     name: Runtime catalog projection
     runs-on: ubuntu-latest
@@ -60,4 +71,4 @@ jobs:
         with:
           persist-credentials: false
       - name: Verify projection against bundled bytes and manifest
-        run: python3 Tools/project_runtime_catalog.py verify
+        run: python3 Tools/project_runtime_catalog.py verify --catalog Catalog/FontCatalog-R1.json

@@ -1,0 +1,2628 @@
+{
+  "version": 2,
+  "wave": "FV-W03",
+  "category": "slab",
+  "status": "VENDORED_CANDIDATES_RUNTIME_HOLD",
+  "sources": [
+    {
+      "type": "gitTree",
+      "repository": "https://github.com/google/fonts",
+      "commit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+    }
+  ],
+  "root": "Vendor/Fonts/slab",
+  "probes": {
+    "latin_basic": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789",
+    "latin_western": "ÄÖÜäöüßẞÀéèêëîïôöùûüÿæœÆŒñçåøÅØŠŽŁł€£¥",
+    "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+    "punctuation": "–—‘’“”…•−×÷≤≥",
+    "ascii_printable": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~",
+    "latin1_letters": "ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿ",
+    "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+    "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+  },
+  "rangeDefinitions": {
+    "basic_latin_printable": [
+      32,
+      126
+    ],
+    "latin_1_supplement": [
+      128,
+      255
+    ],
+    "latin_extended_a": [
+      256,
+      383
+    ],
+    "latin_extended_b": [
+      384,
+      591
+    ],
+    "combining_diacritical_marks": [
+      768,
+      879
+    ],
+    "greek_and_coptic": [
+      880,
+      1023
+    ],
+    "greek_extended": [
+      7936,
+      8191
+    ],
+    "general_punctuation": [
+      8192,
+      8303
+    ],
+    "currency_symbols": [
+      8352,
+      8399
+    ],
+    "mathematical_operators": [
+      8704,
+      8959
+    ]
+  },
+  "measurement": {
+    "fontToolsVersion": "4.61.1",
+    "pythonUnicodeVersion": "15.0.0",
+    "cmap": "Best Unicode cmap; .notdef excluded. Range denominator = raw codepoint slots, not assigned or required characters. Block counts are observed mappings, not semantic or shaping proof."
+  },
+  "counts": {
+    "families": 6,
+    "files": 42,
+    "fontFiles": 16,
+    "bytes": 1940928,
+    "fontBytes": 1861944
+  },
+  "families": [
+    {
+      "id": "bitter",
+      "selector": "slab.default",
+      "family": "Bitter",
+      "license": "OFL-1.1",
+      "sourceDirectory": "ofl/bitter",
+      "origin": {
+        "type": "gitTree",
+        "repository": "https://github.com/google/fonts",
+        "commit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+        "sourceDirectory": "ofl/bitter",
+        "scope": "All direct regular files in pinned Google Fonts family directory."
+      },
+      "status": "VENDORED_CANDIDATE",
+      "files": [
+        {
+          "kind": "font",
+          "filename": "Bitter-Italic[wght].ttf",
+          "sourcePath": "ofl/bitter/Bitter-Italic[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bitter/Bitter-Italic%5Bwght%5D.ttf",
+          "bytes": 317652,
+          "sha256": "5e6e0af503171c9d7b4be7a22c16f474d7a638cf83a80051d825bcc58d664bc3",
+          "gitBlobSha": "39180c778f100c7d378198d7d570b4cea8c1d829",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "39180c778f100c7d378198d7d570b4cea8c1d829",
+          "font": {
+            "family": "Bitter",
+            "style": "Thin Italic",
+            "postScriptName": "Bitter-ThinItalic",
+            "versionName": "Version 3.021",
+            "fontRevision": 3.02099609375,
+            "fsType": 0,
+            "weightClass": 100,
+            "italic": true,
+            "unitsPerEm": 1000,
+            "glyphCount": 1511,
+            "cmapMappedScalars": 977,
+            "axes": [
+              {
+                "tag": "wght",
+                "minimum": 100.0,
+                "default": 100.0,
+                "maximum": 900.0
+              }
+            ],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "",
+              "greek": "ΑΒΕΖΗΘΙΚΛΜΝΞΟΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+              "punctuation": "",
+              "ascii_printable": "",
+              "latin1_letters": "",
+              "greek_modern_extended": "ΑΒΕΖΗΘΙΚΛΜΝΞΟΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": ""
+            },
+            "unicodeBlockMappedScalars": {
+              "Alphabetic Presentation Forms": 2,
+              "Arrows": 7,
+              "Basic Latin": 97,
+              "Combining Diacritical Marks": 24,
+              "Currency Symbols": 19,
+              "Cyrillic": 224,
+              "Cyrillic Supplement": 16,
+              "General Punctuation": 31,
+              "Geometric Shapes": 13,
+              "Greek and Coptic": 6,
+              "IPA Extensions": 1,
+              "Latin Extended Additional": 164,
+              "Latin Extended-A": 128,
+              "Latin Extended-B": 81,
+              "Latin-1 Supplement": 95,
+              "Letterlike Symbols": 6,
+              "Mathematical Operators": 18,
+              "Miscellaneous Technical": 4,
+              "Number Forms": 6,
+              "Spacing Modifier Letters": 17,
+              "Superscripts and Subscripts": 18
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 95,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 95,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 128,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 81,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 24,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 6,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 31,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 19,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 18,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [
+                "aalt",
+                "c2sc",
+                "calt",
+                "case",
+                "ccmp",
+                "dlig",
+                "dnom",
+                "frac",
+                "liga",
+                "lnum",
+                "locl",
+                "numr",
+                "onum",
+                "ordn",
+                "pnum",
+                "rvrn",
+                "sinf",
+                "smcp",
+                "ss01",
+                "subs",
+                "sups",
+                "tnum",
+                "zero"
+              ],
+              "GPOS": [
+                "kern",
+                "mark",
+                "mkmk"
+              ]
+            },
+            "tables": [
+              "GDEF",
+              "GPOS",
+              "GSUB",
+              "HVAR",
+              "MVAR",
+              "OS/2",
+              "STAT",
+              "avar",
+              "cmap",
+              "fvar",
+              "gasp",
+              "glyf",
+              "gvar",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post",
+              "prep"
+            ]
+          }
+        },
+        {
+          "kind": "font",
+          "filename": "Bitter[wght].ttf",
+          "sourcePath": "ofl/bitter/Bitter[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bitter/Bitter%5Bwght%5D.ttf",
+          "bytes": 328636,
+          "sha256": "ef2b9a711fb02f1e5823b34da1b7450e0fc76793b7d733a8b41006e24916d4a7",
+          "gitBlobSha": "7f6d58e633e22ab99597e0c0c17bd21c11630d99",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "7f6d58e633e22ab99597e0c0c17bd21c11630d99",
+          "font": {
+            "family": "Bitter",
+            "style": "Thin",
+            "postScriptName": "Bitter-Thin",
+            "versionName": "Version 3.021",
+            "fontRevision": 3.02099609375,
+            "fsType": 0,
+            "weightClass": 100,
+            "italic": false,
+            "unitsPerEm": 1000,
+            "glyphCount": 1542,
+            "cmapMappedScalars": 977,
+            "axes": [
+              {
+                "tag": "wght",
+                "minimum": 100.0,
+                "default": 100.0,
+                "maximum": 900.0
+              }
+            ],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "",
+              "greek": "ΑΒΕΖΗΘΙΚΛΜΝΞΟΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+              "punctuation": "",
+              "ascii_printable": "",
+              "latin1_letters": "",
+              "greek_modern_extended": "ΑΒΕΖΗΘΙΚΛΜΝΞΟΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": ""
+            },
+            "unicodeBlockMappedScalars": {
+              "Alphabetic Presentation Forms": 2,
+              "Arrows": 7,
+              "Basic Latin": 97,
+              "Combining Diacritical Marks": 24,
+              "Currency Symbols": 19,
+              "Cyrillic": 224,
+              "Cyrillic Supplement": 16,
+              "General Punctuation": 31,
+              "Geometric Shapes": 13,
+              "Greek and Coptic": 6,
+              "IPA Extensions": 1,
+              "Latin Extended Additional": 164,
+              "Latin Extended-A": 128,
+              "Latin Extended-B": 81,
+              "Latin-1 Supplement": 95,
+              "Letterlike Symbols": 6,
+              "Mathematical Operators": 18,
+              "Miscellaneous Technical": 4,
+              "Number Forms": 6,
+              "Spacing Modifier Letters": 17,
+              "Superscripts and Subscripts": 18
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 95,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 95,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 128,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 81,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 24,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 6,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 31,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 19,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 18,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [
+                "aalt",
+                "c2sc",
+                "calt",
+                "case",
+                "ccmp",
+                "dlig",
+                "dnom",
+                "frac",
+                "liga",
+                "lnum",
+                "locl",
+                "numr",
+                "onum",
+                "ordn",
+                "pnum",
+                "rvrn",
+                "sinf",
+                "smcp",
+                "ss01",
+                "subs",
+                "sups",
+                "tnum",
+                "zero"
+              ],
+              "GPOS": [
+                "kern",
+                "mark",
+                "mkmk"
+              ]
+            },
+            "tables": [
+              "GDEF",
+              "GPOS",
+              "GSUB",
+              "HVAR",
+              "MVAR",
+              "OS/2",
+              "STAT",
+              "avar",
+              "cmap",
+              "fvar",
+              "gasp",
+              "glyf",
+              "gvar",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post",
+              "prep"
+            ]
+          }
+        },
+        {
+          "kind": "metadata",
+          "filename": "DESCRIPTION.en_us.html",
+          "sourcePath": "ofl/bitter/DESCRIPTION.en_us.html",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bitter/DESCRIPTION.en_us.html",
+          "bytes": 1410,
+          "sha256": "cb8bc7baee6e43ce4521ee259ef3a1226f7b99a29a952770cb1645ca323d66eb",
+          "gitBlobSha": "109a5e1a7ddfba761dff186818cf85ca2de3b351",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "109a5e1a7ddfba761dff186818cf85ca2de3b351"
+        },
+        {
+          "kind": "metadata",
+          "filename": "FONTLOG.txt",
+          "sourcePath": "ofl/bitter/FONTLOG.txt",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bitter/FONTLOG.txt",
+          "bytes": 2163,
+          "sha256": "5f8b11abd43f95970a4a941f7388fe67c5ea30dce43b9bdde6090a5eac3357a1",
+          "gitBlobSha": "d44e4ee220e5b2d2e492a151c906b62ffdaa4e39",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "d44e4ee220e5b2d2e492a151c906b62ffdaa4e39"
+        },
+        {
+          "kind": "metadata",
+          "filename": "METADATA.pb",
+          "sourcePath": "ofl/bitter/METADATA.pb",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bitter/METADATA.pb",
+          "bytes": 1248,
+          "sha256": "15a488064d44b2405c6a35befff3ba87ceb002db947793f99c6fd509b2a19c39",
+          "gitBlobSha": "47444957d102dab21ad40cf863a8b89d00e75ad3",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "47444957d102dab21ad40cf863a8b89d00e75ad3"
+        },
+        {
+          "kind": "license",
+          "filename": "OFL.txt",
+          "sourcePath": "ofl/bitter/OFL.txt",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bitter/OFL.txt",
+          "bytes": 4424,
+          "sha256": "152a1e283e23b42c4940da4c72f2f5bebaa17969cb77c76d7af05903846006f1",
+          "gitBlobSha": "dccc3f4a882cd04852985be1ecc2849eb4338410",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "dccc3f4a882cd04852985be1ecc2849eb4338410"
+        },
+        {
+          "kind": "metadata",
+          "filename": "upstream_info.md",
+          "sourcePath": "ofl/bitter/upstream_info.md",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/bitter/upstream_info.md",
+          "bytes": 3425,
+          "sha256": "2a81a26c49fa3838159bae55029ca992307be79518f7c5b4386d48a490d9016b",
+          "gitBlobSha": "40b7488066b2b89b19abd94e65817f8a8e77e1a0",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "40b7488066b2b89b19abd94e65817f8a8e77e1a0"
+        }
+      ]
+    },
+    {
+      "id": "robotoslab",
+      "selector": "slab.roboto",
+      "family": "Roboto Slab",
+      "license": "Apache-2.0",
+      "sourceDirectory": "apache/robotoslab",
+      "origin": {
+        "type": "gitTree",
+        "repository": "https://github.com/google/fonts",
+        "commit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+        "sourceDirectory": "apache/robotoslab",
+        "scope": "All direct regular files in pinned Google Fonts family directory."
+      },
+      "status": "VENDORED_CANDIDATE",
+      "files": [
+        {
+          "kind": "notice",
+          "filename": "COPYRIGHT.txt",
+          "sourcePath": "apache/robotoslab/COPYRIGHT.txt",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/apache/robotoslab/COPYRIGHT.txt",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "gitBlobSha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        },
+        {
+          "kind": "metadata",
+          "filename": "DESCRIPTION.en_us.html",
+          "sourcePath": "apache/robotoslab/DESCRIPTION.en_us.html",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/apache/robotoslab/DESCRIPTION.en_us.html",
+          "bytes": 869,
+          "sha256": "27210cc484be854ef05eebed2b8ec81bdf0a0ee929b084a4a8405da10f9e7687",
+          "gitBlobSha": "92c3d314f04a5855186b715c15015283b0165c3f",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "92c3d314f04a5855186b715c15015283b0165c3f"
+        },
+        {
+          "kind": "license",
+          "filename": "LICENSE.txt",
+          "sourcePath": "apache/robotoslab/LICENSE.txt",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/apache/robotoslab/LICENSE.txt",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "gitBlobSha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        },
+        {
+          "kind": "metadata",
+          "filename": "METADATA.pb",
+          "sourcePath": "apache/robotoslab/METADATA.pb",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/apache/robotoslab/METADATA.pb",
+          "bytes": 996,
+          "sha256": "d1b6fa86e355dc4b25a206ac9eb952495c30924f928a3b6965d45a8d7836e9cc",
+          "gitBlobSha": "e4484f18a90c0e0bece58da72f5df26fd03c0f8a",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "e4484f18a90c0e0bece58da72f5df26fd03c0f8a"
+        },
+        {
+          "kind": "font",
+          "filename": "RobotoSlab[wght].ttf",
+          "sourcePath": "apache/robotoslab/RobotoSlab[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/apache/robotoslab/RobotoSlab%5Bwght%5D.ttf",
+          "bytes": 251880,
+          "sha256": "786ae192477447d33c6672c3055fba7cbfe45184c9a79e77a14f15716ca05b16",
+          "gitBlobSha": "1c46b300eda3677f604575ede4cd80f0d139c3be",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "1c46b300eda3677f604575ede4cd80f0d139c3be",
+          "font": {
+            "family": "Roboto Slab",
+            "style": "Regular",
+            "postScriptName": "RobotoSlab-Regular",
+            "versionName": "Version 2.002",
+            "fontRevision": 2.0019989013671875,
+            "fsType": 0,
+            "weightClass": 400,
+            "italic": false,
+            "unitsPerEm": 2048,
+            "glyphCount": 1164,
+            "cmapMappedScalars": 901,
+            "axes": [
+              {
+                "tag": "wght",
+                "minimum": 100.0,
+                "default": 400.0,
+                "maximum": 900.0
+              }
+            ],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "",
+              "greek": "",
+              "punctuation": "",
+              "ascii_printable": "",
+              "latin1_letters": "",
+              "greek_modern_extended": ";",
+              "combining_common": ""
+            },
+            "unicodeBlockMappedScalars": {
+              "Alphabetic Presentation Forms": 4,
+              "Arabic Presentation Forms-B": 1,
+              "Basic Latin": 96,
+              "Combining Diacritical Marks": 24,
+              "Currency Symbols": 5,
+              "Cyrillic": 255,
+              "Cyrillic Supplement": 20,
+              "General Punctuation": 35,
+              "Geometric Shapes": 1,
+              "Greek Extended": 3,
+              "Greek and Coptic": 75,
+              "IPA Extensions": 1,
+              "Latin Extended Additional": 101,
+              "Latin Extended-A": 128,
+              "Latin Extended-B": 18,
+              "Latin-1 Supplement": 95,
+              "Letterlike Symbols": 6,
+              "Mathematical Operators": 13,
+              "Number Forms": 4,
+              "Private Use Area": 1,
+              "Spacing Modifier Letters": 11,
+              "Specials": 2,
+              "Superscripts and Subscripts": 2
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 95,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 95,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 128,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 18,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 24,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 75,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 3,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 35,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 5,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 13,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 1,
+            "features": {
+              "GSUB": [
+                "aalt",
+                "c2sc",
+                "case",
+                "ccmp",
+                "dlig",
+                "frac",
+                "liga",
+                "lnum",
+                "locl",
+                "ordn",
+                "smcp",
+                "ss01",
+                "ss02",
+                "ss03",
+                "ss04",
+                "ss05",
+                "sups"
+              ],
+              "GPOS": [
+                "kern",
+                "mark",
+                "mkmk"
+              ]
+            },
+            "tables": [
+              "GDEF",
+              "GPOS",
+              "GSUB",
+              "HVAR",
+              "OS/2",
+              "STAT",
+              "avar",
+              "cmap",
+              "fvar",
+              "gasp",
+              "glyf",
+              "gvar",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post",
+              "prep"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "arvo",
+      "selector": "slab.geometric",
+      "family": "Arvo",
+      "license": "OFL-1.1",
+      "sourceDirectory": "ofl/arvo",
+      "origin": {
+        "type": "gitTree",
+        "repository": "https://github.com/google/fonts",
+        "commit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+        "sourceDirectory": "ofl/arvo",
+        "scope": "All direct regular files in pinned Google Fonts family directory."
+      },
+      "status": "VENDORED_CANDIDATE",
+      "files": [
+        {
+          "kind": "font",
+          "filename": "Arvo-Bold.ttf",
+          "sourcePath": "ofl/arvo/Arvo-Bold.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/arvo/Arvo-Bold.ttf",
+          "bytes": 37652,
+          "sha256": "6239b2edee762db0ab99343137c9ba15ae81fc843da2e76a0a395781748cc21f",
+          "gitBlobSha": "77bf70c0d19e015f4f9018c7fd158040e5076b4f",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "77bf70c0d19e015f4f9018c7fd158040e5076b4f",
+          "font": {
+            "family": "Arvo",
+            "style": "Bold",
+            "postScriptName": "Arvo-Bold",
+            "versionName": "Version 1.006 2010 beta release; ttfautohint (v1.8.2)",
+            "fontRevision": 1.0059967041015625,
+            "fsType": 0,
+            "weightClass": 700,
+            "italic": false,
+            "unitsPerEm": 2048,
+            "glyphCount": 222,
+            "cmapMappedScalars": 220,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "ẞœŒŁł€",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "≤≥",
+              "ascii_printable": "",
+              "latin1_letters": "",
+              "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+            },
+            "unicodeBlockMappedScalars": {
+              "Basic Latin": 95,
+              "General Punctuation": 12,
+              "Latin Extended-A": 8,
+              "Latin-1 Supplement": 94,
+              "Mathematical Operators": 1,
+              "Spacing Modifier Letters": 8,
+              "Superscripts and Subscripts": 2
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 95,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 94,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 8,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 0,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 0,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 12,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 0,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 1,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [],
+              "GPOS": []
+            },
+            "tables": [
+              "OS/2",
+              "cmap",
+              "cvt ",
+              "fpgm",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "kern",
+              "loca",
+              "maxp",
+              "name",
+              "post",
+              "prep"
+            ]
+          }
+        },
+        {
+          "kind": "font",
+          "filename": "Arvo-BoldItalic.ttf",
+          "sourcePath": "ofl/arvo/Arvo-BoldItalic.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/arvo/Arvo-BoldItalic.ttf",
+          "bytes": 36872,
+          "sha256": "fc29e57f5558873e41ca9ff9a9c77521565f12c6972756d0fbcc592e1f0f4edb",
+          "gitBlobSha": "93dad47f47954b1a8b4e214a8f60e3b0206e5bb2",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "93dad47f47954b1a8b4e214a8f60e3b0206e5bb2",
+          "font": {
+            "family": "Arvo",
+            "style": "Bold Italic",
+            "postScriptName": "Arvo-BoldItalic",
+            "versionName": "Version 1.006 2010 beta release; ttfautohint (v1.8.2)",
+            "fontRevision": 1.0059967041015625,
+            "fsType": 0,
+            "weightClass": 700,
+            "italic": true,
+            "unitsPerEm": 2048,
+            "glyphCount": 224,
+            "cmapMappedScalars": 222,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "ẞœŒŁł€",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "≤≥",
+              "ascii_printable": "",
+              "latin1_letters": "",
+              "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+            },
+            "unicodeBlockMappedScalars": {
+              "Basic Latin": 96,
+              "General Punctuation": 12,
+              "Latin Extended-A": 8,
+              "Latin-1 Supplement": 94,
+              "Mathematical Operators": 2,
+              "Spacing Modifier Letters": 8,
+              "Superscripts and Subscripts": 2
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 95,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 94,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 8,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 0,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 0,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 12,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 0,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 2,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [],
+              "GPOS": []
+            },
+            "tables": [
+              "OS/2",
+              "cmap",
+              "cvt ",
+              "fpgm",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "kern",
+              "loca",
+              "maxp",
+              "name",
+              "post",
+              "prep"
+            ]
+          }
+        },
+        {
+          "kind": "font",
+          "filename": "Arvo-Italic.ttf",
+          "sourcePath": "ofl/arvo/Arvo-Italic.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/arvo/Arvo-Italic.ttf",
+          "bytes": 35156,
+          "sha256": "a2eb63a0771b8d13d8e54bf650a02aef813eeaa2e10f6298358e6b15d26c6686",
+          "gitBlobSha": "023efad63e592300614b67d373747fd0ba3b2ff2",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "023efad63e592300614b67d373747fd0ba3b2ff2",
+          "font": {
+            "family": "Arvo",
+            "style": "Italic",
+            "postScriptName": "Arvo-Italic",
+            "versionName": "Version 1.006 2010 beta release; ttfautohint (v1.8.2)",
+            "fontRevision": 1.0059967041015625,
+            "fsType": 0,
+            "weightClass": 400,
+            "italic": true,
+            "unitsPerEm": 2048,
+            "glyphCount": 220,
+            "cmapMappedScalars": 222,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "ẞœŒŠŽŁł€",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "≤≥",
+              "ascii_printable": "",
+              "latin1_letters": "",
+              "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+            },
+            "unicodeBlockMappedScalars": {
+              "Basic Latin": 95,
+              "General Punctuation": 12,
+              "Greek and Coptic": 1,
+              "Latin Extended-A": 4,
+              "Latin-1 Supplement": 95,
+              "Mathematical Operators": 3,
+              "Spacing Modifier Letters": 9,
+              "Superscripts and Subscripts": 3
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 95,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 95,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 4,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 0,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 1,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 12,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 0,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 3,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [],
+              "GPOS": []
+            },
+            "tables": [
+              "OS/2",
+              "cmap",
+              "cvt ",
+              "fpgm",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "kern",
+              "loca",
+              "maxp",
+              "name",
+              "post",
+              "prep"
+            ]
+          }
+        },
+        {
+          "kind": "font",
+          "filename": "Arvo-Regular.ttf",
+          "sourcePath": "ofl/arvo/Arvo-Regular.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/arvo/Arvo-Regular.ttf",
+          "bytes": 38780,
+          "sha256": "f41bd41471ec2db7140351bdde614da5341524503598ff7fe79f3c89c13b605e",
+          "gitBlobSha": "771c47a7568b614d91108f9255aedd70da97c77d",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "771c47a7568b614d91108f9255aedd70da97c77d",
+          "font": {
+            "family": "Arvo",
+            "style": "Regular",
+            "postScriptName": "Arvo",
+            "versionName": "Version 1.006 2010 beta release; ttfautohint (v1.8.2)",
+            "fontRevision": 1.0059967041015625,
+            "fsType": 0,
+            "weightClass": 400,
+            "italic": false,
+            "unitsPerEm": 2048,
+            "glyphCount": 224,
+            "cmapMappedScalars": 226,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "ẞœŒŁł€",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "≤≥",
+              "ascii_printable": "",
+              "latin1_letters": "",
+              "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+            },
+            "unicodeBlockMappedScalars": {
+              "Basic Latin": 95,
+              "General Punctuation": 12,
+              "Greek and Coptic": 1,
+              "Latin Extended-A": 8,
+              "Latin-1 Supplement": 95,
+              "Mathematical Operators": 3,
+              "Spacing Modifier Letters": 9,
+              "Superscripts and Subscripts": 3
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 95,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 95,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 8,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 0,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 1,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 12,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 0,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 3,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [],
+              "GPOS": []
+            },
+            "tables": [
+              "OS/2",
+              "cmap",
+              "cvt ",
+              "fpgm",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "kern",
+              "loca",
+              "maxp",
+              "name",
+              "post",
+              "prep"
+            ]
+          }
+        },
+        {
+          "kind": "metadata",
+          "filename": "DESCRIPTION.en_us.html",
+          "sourcePath": "ofl/arvo/DESCRIPTION.en_us.html",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/arvo/DESCRIPTION.en_us.html",
+          "bytes": 3835,
+          "sha256": "7cf2b7853b64017b845a5fd44fd66c73f11644ad5a82060cc486b65ea54efad8",
+          "gitBlobSha": "7f473661b3ba9a6a7a296fd433661bc110762313",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "7f473661b3ba9a6a7a296fd433661bc110762313"
+        },
+        {
+          "kind": "metadata",
+          "filename": "FONTLOG.txt",
+          "sourcePath": "ofl/arvo/FONTLOG.txt",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/arvo/FONTLOG.txt",
+          "bytes": 1010,
+          "sha256": "b270eb66928d52922a820d6b6971abf0b115b5536498d2114c1551ad728b95dc",
+          "gitBlobSha": "f09857ba864a45c061a9181ee830ef2f686bd5f4",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "f09857ba864a45c061a9181ee830ef2f686bd5f4"
+        },
+        {
+          "kind": "metadata",
+          "filename": "METADATA.pb",
+          "sourcePath": "ofl/arvo/METADATA.pb",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/arvo/METADATA.pb",
+          "bytes": 1071,
+          "sha256": "541fd3b9c038ece8d277df69ae9fbd77eea325d3eaa8db5f7d53da32703d9052",
+          "gitBlobSha": "5cb9e5c16b7d214fe1d837802cf04438f12c11ac",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "5cb9e5c16b7d214fe1d837802cf04438f12c11ac"
+        },
+        {
+          "kind": "license",
+          "filename": "OFL.txt",
+          "sourcePath": "ofl/arvo/OFL.txt",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/arvo/OFL.txt",
+          "bytes": 4393,
+          "sha256": "359671bf16c00cae69cb66d041296b2adc7a4becd73a463cb8c5e101d97c7986",
+          "gitBlobSha": "e9b361f05fd9c48cafa70903f8cdec5a76e5814e",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "e9b361f05fd9c48cafa70903f8cdec5a76e5814e"
+        },
+        {
+          "kind": "metadata",
+          "filename": "upstream_info.md",
+          "sourcePath": "ofl/arvo/upstream_info.md",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/arvo/upstream_info.md",
+          "bytes": 1021,
+          "sha256": "55d0b28fdec594598d3f801216deab48087a9edcf3ce90f57cf392f9fb942c25",
+          "gitBlobSha": "5ccff3422f56f4edc3bd66cf8afe7a84294ce115",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "5ccff3422f56f4edc3bd66cf8afe7a84294ce115"
+        }
+      ]
+    },
+    {
+      "id": "besley",
+      "selector": "slab.classical",
+      "family": "Besley",
+      "license": "OFL-1.1",
+      "sourceDirectory": "ofl/besley",
+      "origin": {
+        "type": "gitTree",
+        "repository": "https://github.com/google/fonts",
+        "commit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+        "sourceDirectory": "ofl/besley",
+        "scope": "All direct regular files in pinned Google Fonts family directory."
+      },
+      "status": "VENDORED_CANDIDATE",
+      "files": [
+        {
+          "kind": "font",
+          "filename": "Besley-Italic[wght].ttf",
+          "sourcePath": "ofl/besley/Besley-Italic[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/besley/Besley-Italic%5Bwght%5D.ttf",
+          "bytes": 112792,
+          "sha256": "de502a1ab6b06a63982dce8c9e58b3eee8aada175e78d5a4dc0a7b3721f26562",
+          "gitBlobSha": "f955c652664de7d2b7db77ecd10b3d6b08d244d8",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "f955c652664de7d2b7db77ecd10b3d6b08d244d8",
+          "font": {
+            "family": "Besley",
+            "style": "Italic",
+            "postScriptName": "Besley-Italic",
+            "versionName": "Version 2.001",
+            "fontRevision": 2.001007080078125,
+            "fsType": 0,
+            "weightClass": 400,
+            "italic": true,
+            "unitsPerEm": 2000,
+            "glyphCount": 458,
+            "cmapMappedScalars": 438,
+            "axes": [
+              {
+                "tag": "wght",
+                "minimum": 400.0,
+                "default": 400.0,
+                "maximum": 900.0
+              }
+            ],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "",
+              "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+              "punctuation": "",
+              "ascii_printable": "",
+              "latin1_letters": "",
+              "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": ""
+            },
+            "unicodeBlockMappedScalars": {
+              "Alphabetic Presentation Forms": 5,
+              "Basic Latin": 97,
+              "Combining Diacritical Marks": 17,
+              "Currency Symbols": 1,
+              "General Punctuation": 34,
+              "Geometric Shapes": 1,
+              "Greek and Coptic": 4,
+              "Halfwidth and Fullwidth Forms": 10,
+              "Latin Extended Additional": 13,
+              "Latin Extended-A": 128,
+              "Latin Extended-B": 7,
+              "Latin-1 Supplement": 96,
+              "Mathematical Operators": 14,
+              "Private Use Area": 3,
+              "Spacing Modifier Letters": 7,
+              "Superscripts and Subscripts": 1
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 95,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 96,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 128,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 7,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 17,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 4,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 34,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 1,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 14,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 3,
+            "features": {
+              "GSUB": [
+                "calt",
+                "liga",
+                "onum",
+                "ss01",
+                "tnum"
+              ],
+              "GPOS": [
+                "kern",
+                "mark"
+              ]
+            },
+            "tables": [
+              "DSIG",
+              "GDEF",
+              "GPOS",
+              "GSUB",
+              "HVAR",
+              "OS/2",
+              "STAT",
+              "avar",
+              "cmap",
+              "fvar",
+              "gasp",
+              "glyf",
+              "gvar",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post",
+              "prep"
+            ]
+          }
+        },
+        {
+          "kind": "font",
+          "filename": "Besley[wght].ttf",
+          "sourcePath": "ofl/besley/Besley[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/besley/Besley%5Bwght%5D.ttf",
+          "bytes": 108640,
+          "sha256": "71f352d8859c787631a0978161d48497a72caa69dcae6996d6712a564df86c1e",
+          "gitBlobSha": "46327ce0943d306da51d2162faf3b5a8b775c431",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "46327ce0943d306da51d2162faf3b5a8b775c431",
+          "font": {
+            "family": "Besley",
+            "style": "Regular",
+            "postScriptName": "Besley-Regular",
+            "versionName": "Version 2.001",
+            "fontRevision": 2.001007080078125,
+            "fsType": 0,
+            "weightClass": 400,
+            "italic": false,
+            "unitsPerEm": 2000,
+            "glyphCount": 457,
+            "cmapMappedScalars": 438,
+            "axes": [
+              {
+                "tag": "wght",
+                "minimum": 400.0,
+                "default": 400.0,
+                "maximum": 900.0
+              }
+            ],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "",
+              "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+              "punctuation": "",
+              "ascii_printable": "",
+              "latin1_letters": "",
+              "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": ""
+            },
+            "unicodeBlockMappedScalars": {
+              "Alphabetic Presentation Forms": 5,
+              "Basic Latin": 97,
+              "Combining Diacritical Marks": 17,
+              "Currency Symbols": 1,
+              "General Punctuation": 34,
+              "Geometric Shapes": 1,
+              "Greek and Coptic": 4,
+              "Halfwidth and Fullwidth Forms": 10,
+              "Latin Extended Additional": 13,
+              "Latin Extended-A": 128,
+              "Latin Extended-B": 7,
+              "Latin-1 Supplement": 96,
+              "Mathematical Operators": 14,
+              "Private Use Area": 3,
+              "Spacing Modifier Letters": 7,
+              "Superscripts and Subscripts": 1
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 95,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 96,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 128,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 7,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 17,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 4,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 34,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 1,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 14,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 3,
+            "features": {
+              "GSUB": [
+                "calt",
+                "liga",
+                "onum",
+                "ss01",
+                "tnum"
+              ],
+              "GPOS": [
+                "kern",
+                "mark"
+              ]
+            },
+            "tables": [
+              "DSIG",
+              "GDEF",
+              "GPOS",
+              "GSUB",
+              "HVAR",
+              "OS/2",
+              "STAT",
+              "avar",
+              "cmap",
+              "fvar",
+              "gasp",
+              "glyf",
+              "gvar",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post",
+              "prep"
+            ]
+          }
+        },
+        {
+          "kind": "metadata",
+          "filename": "DESCRIPTION.en_us.html",
+          "sourcePath": "ofl/besley/DESCRIPTION.en_us.html",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/besley/DESCRIPTION.en_us.html",
+          "bytes": 601,
+          "sha256": "3b64e68e4e8aaa894724bb5f56204705203c8a25dfc4a5ce3666a0f08068cd6a",
+          "gitBlobSha": "1d991724681bd6b53234ac5e8a7d7d844822fa08",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "1d991724681bd6b53234ac5e8a7d7d844822fa08"
+        },
+        {
+          "kind": "metadata",
+          "filename": "METADATA.pb",
+          "sourcePath": "ofl/besley/METADATA.pb",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/besley/METADATA.pb",
+          "bytes": 1269,
+          "sha256": "4246965c38a01d82c5c8b7a7f3eeda869423bedf66f69191093ab1fdb74af30f",
+          "gitBlobSha": "359f5cea4c68161b4de79b0eaf40908e8b51fc99",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "359f5cea4c68161b4de79b0eaf40908e8b51fc99"
+        },
+        {
+          "kind": "license",
+          "filename": "OFL.txt",
+          "sourcePath": "ofl/besley/OFL.txt",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/besley/OFL.txt",
+          "bytes": 4393,
+          "sha256": "e8d81ba3b06080b764626d4385f319344e102ddf2c08bb4209412ac22d695f69",
+          "gitBlobSha": "38e4190401b2d5cd307c9c6d0d432d8b92fb901b",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "38e4190401b2d5cd307c9c6d0d432d8b92fb901b"
+        },
+        {
+          "kind": "metadata",
+          "filename": "upstream_info.md",
+          "sourcePath": "ofl/besley/upstream_info.md",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/besley/upstream_info.md",
+          "bytes": 3769,
+          "sha256": "e358ac985c9ac2ae0ce3fc24e46626539c7fe16ef873e32bc03229580fbc1ba3",
+          "gitBlobSha": "ecae391bc77855dde3cf8a2b098570f59379e1b6",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "ecae391bc77855dde3cf8a2b098570f59379e1b6"
+        }
+      ]
+    },
+    {
+      "id": "josefinslab",
+      "selector": "slab.elegant",
+      "family": "Josefin Slab",
+      "license": "OFL-1.1",
+      "sourceDirectory": "ofl/josefinslab",
+      "origin": {
+        "type": "gitTree",
+        "repository": "https://github.com/google/fonts",
+        "commit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+        "sourceDirectory": "ofl/josefinslab",
+        "scope": "All direct regular files in pinned Google Fonts family directory."
+      },
+      "status": "VENDORED_CANDIDATE",
+      "files": [
+        {
+          "kind": "metadata",
+          "filename": "DESCRIPTION.en_us.html",
+          "sourcePath": "ofl/josefinslab/DESCRIPTION.en_us.html",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/josefinslab/DESCRIPTION.en_us.html",
+          "bytes": 692,
+          "sha256": "5da04ea44a137447e63a7b61c592bab9a815599c89a60aafe87cf9b61a9f44c3",
+          "gitBlobSha": "5e38f0f93a4dfc15861998650f48b63333111d5d",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "5e38f0f93a4dfc15861998650f48b63333111d5d"
+        },
+        {
+          "kind": "font",
+          "filename": "JosefinSlab-Italic[wght].ttf",
+          "sourcePath": "ofl/josefinslab/JosefinSlab-Italic[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/josefinslab/JosefinSlab-Italic%5Bwght%5D.ttf",
+          "bytes": 51020,
+          "sha256": "2629d8e5c81bf652f096179d89e525c3d02824307cdd10852053979fe72c8ee9",
+          "gitBlobSha": "70ba2368e6835b0c0dc39f3b6a0c8b849a2abbc1",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "70ba2368e6835b0c0dc39f3b6a0c8b849a2abbc1",
+          "font": {
+            "family": "Josefin Slab",
+            "style": "Thin Italic",
+            "postScriptName": "JosefinSlab-ThinItalic",
+            "versionName": "Version 2.100",
+            "fontRevision": 2.100006103515625,
+            "fsType": 0,
+            "weightClass": 100,
+            "italic": true,
+            "unitsPerEm": 1000,
+            "glyphCount": 216,
+            "cmapMappedScalars": 214,
+            "axes": [
+              {
+                "tag": "wght",
+                "minimum": 100.0,
+                "default": 100.0,
+                "maximum": 700.0
+              }
+            ],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "ẞŠŽŁł",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "≤≥",
+              "ascii_printable": "",
+              "latin1_letters": "",
+              "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+            },
+            "unicodeBlockMappedScalars": {
+              "Basic Latin": 96,
+              "Currency Symbols": 1,
+              "General Punctuation": 13,
+              "Latin Extended-A": 3,
+              "Latin-1 Supplement": 95,
+              "Mathematical Operators": 2,
+              "Spacing Modifier Letters": 3,
+              "Superscripts and Subscripts": 1
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 95,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 95,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 3,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 0,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 0,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 13,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 1,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 2,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [],
+              "GPOS": [
+                "kern"
+              ]
+            },
+            "tables": [
+              "GDEF",
+              "GPOS",
+              "HVAR",
+              "OS/2",
+              "STAT",
+              "avar",
+              "cmap",
+              "fvar",
+              "gasp",
+              "glyf",
+              "gvar",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post",
+              "prep"
+            ]
+          }
+        },
+        {
+          "kind": "font",
+          "filename": "JosefinSlab[wght].ttf",
+          "sourcePath": "ofl/josefinslab/JosefinSlab[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/josefinslab/JosefinSlab%5Bwght%5D.ttf",
+          "bytes": 48792,
+          "sha256": "52f8addf239848d129cfde96c3290b78e271ad657ef5645068d4f08046c2d1b8",
+          "gitBlobSha": "6b8b3168785e667f3c20ada7fb84fc0333367ae5",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "6b8b3168785e667f3c20ada7fb84fc0333367ae5",
+          "font": {
+            "family": "Josefin Slab",
+            "style": "Thin",
+            "postScriptName": "JosefinSlab-Thin",
+            "versionName": "Version 2.100",
+            "fontRevision": 2.100006103515625,
+            "fsType": 0,
+            "weightClass": 100,
+            "italic": false,
+            "unitsPerEm": 1000,
+            "glyphCount": 216,
+            "cmapMappedScalars": 214,
+            "axes": [
+              {
+                "tag": "wght",
+                "minimum": 100.0,
+                "default": 100.0,
+                "maximum": 700.0
+              }
+            ],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "ẞŠŽŁł",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "≤≥",
+              "ascii_printable": "",
+              "latin1_letters": "",
+              "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+            },
+            "unicodeBlockMappedScalars": {
+              "Basic Latin": 96,
+              "Currency Symbols": 1,
+              "General Punctuation": 13,
+              "Latin Extended-A": 3,
+              "Latin-1 Supplement": 95,
+              "Mathematical Operators": 2,
+              "Spacing Modifier Letters": 3,
+              "Superscripts and Subscripts": 1
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 95,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 95,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 3,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 0,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 0,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 13,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 1,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 2,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [],
+              "GPOS": [
+                "kern"
+              ]
+            },
+            "tables": [
+              "GDEF",
+              "GPOS",
+              "HVAR",
+              "OS/2",
+              "STAT",
+              "avar",
+              "cmap",
+              "fvar",
+              "gasp",
+              "glyf",
+              "gvar",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post",
+              "prep"
+            ]
+          }
+        },
+        {
+          "kind": "metadata",
+          "filename": "METADATA.pb",
+          "sourcePath": "ofl/josefinslab/METADATA.pb",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/josefinslab/METADATA.pb",
+          "bytes": 1382,
+          "sha256": "ed6406d4e6136c295addbdd6196fb904f5031d6c07e3c5b8a74df7c084c291c1",
+          "gitBlobSha": "02cb5134aa8b62a7adcd7689a3e4073dbeae70d8",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "02cb5134aa8b62a7adcd7689a3e4073dbeae70d8"
+        },
+        {
+          "kind": "license",
+          "filename": "OFL.txt",
+          "sourcePath": "ofl/josefinslab/OFL.txt",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/josefinslab/OFL.txt",
+          "bytes": 4578,
+          "sha256": "40be94683ce097454926ce71af843ceebf8a5eb01dc196f58063d65951cc5dae",
+          "gitBlobSha": "fee5b416f8cf971995552b3f80a621254946e702",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "fee5b416f8cf971995552b3f80a621254946e702"
+        },
+        {
+          "kind": "metadata",
+          "filename": "upstream_info.md",
+          "sourcePath": "ofl/josefinslab/upstream_info.md",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/josefinslab/upstream_info.md",
+          "bytes": 2973,
+          "sha256": "3d711b3ff9b1cb2decb7aa80d5f3d2b34ad27ddb6abe7008c2c58a3423e60a8b",
+          "gitBlobSha": "5cab68fef4a8ad953144e37c21b1f2f85e07edde",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "5cab68fef4a8ad953144e37c21b1f2f85e07edde"
+        }
+      ]
+    },
+    {
+      "id": "biorhymeexpanded",
+      "selector": "slab.expanded",
+      "family": "BioRhyme Expanded",
+      "license": "OFL-1.1",
+      "sourceDirectory": "ofl/biorhymeexpanded",
+      "origin": {
+        "type": "gitTree",
+        "repository": "https://github.com/google/fonts",
+        "commit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+        "sourceDirectory": "ofl/biorhymeexpanded",
+        "scope": "All direct regular files in pinned Google Fonts family directory."
+      },
+      "status": "VENDORED_CANDIDATE",
+      "files": [
+        {
+          "kind": "font",
+          "filename": "BioRhymeExpanded-Bold.ttf",
+          "sourcePath": "ofl/biorhymeexpanded/BioRhymeExpanded-Bold.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/biorhymeexpanded/BioRhymeExpanded-Bold.ttf",
+          "bytes": 101904,
+          "sha256": "b90136544a46250d2c366d8fdb3268419f0433ba6a6c96998baafe0d17319a77",
+          "gitBlobSha": "c3f894135433e21dda1108a7f47745447c140850",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "c3f894135433e21dda1108a7f47745447c140850",
+          "font": {
+            "family": "BioRhyme Expanded",
+            "style": "Bold",
+            "postScriptName": "BioRhymeExpanded-Bold",
+            "versionName": "Version 1.001",
+            "fontRevision": 1.001007080078125,
+            "fsType": 0,
+            "weightClass": 700,
+            "italic": false,
+            "unitsPerEm": 1000,
+            "glyphCount": 466,
+            "cmapMappedScalars": 379,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "",
+              "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+              "punctuation": "÷",
+              "ascii_printable": "`",
+              "latin1_letters": "",
+              "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̣"
+            },
+            "unicodeBlockMappedScalars": {
+              "Alphabetic Presentation Forms": 2,
+              "Basic Latin": 95,
+              "Combining Diacritical Marks": 19,
+              "Currency Symbols": 3,
+              "Emoticons": 7,
+              "General Punctuation": 17,
+              "Geometric Shapes": 1,
+              "Greek and Coptic": 4,
+              "IPA Extensions": 1,
+              "Latin Extended Additional": 10,
+              "Latin Extended-A": 101,
+              "Latin Extended-B": 6,
+              "Latin-1 Supplement": 91,
+              "Letterlike Symbols": 5,
+              "Mathematical Operators": 14,
+              "Spacing Modifier Letters": 3
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 94,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 91,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 101,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 6,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 19,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 4,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 17,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 3,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 14,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [
+                "aalt",
+                "ccmp",
+                "dnom",
+                "frac",
+                "liga",
+                "locl",
+                "mgrk",
+                "numr",
+                "ordn",
+                "ss01",
+                "ss02",
+                "ss03",
+                "ss04",
+                "ss05",
+                "ss06",
+                "ss07",
+                "ss08",
+                "sups",
+                "swsh",
+                "zero"
+              ],
+              "GPOS": [
+                "kern",
+                "mark"
+              ]
+            },
+            "tables": [
+              "DSIG",
+              "GDEF",
+              "GPOS",
+              "GSUB",
+              "OS/2",
+              "cmap",
+              "cvt ",
+              "fpgm",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post",
+              "prep"
+            ]
+          }
+        },
+        {
+          "kind": "font",
+          "filename": "BioRhymeExpanded-ExtraBold.ttf",
+          "sourcePath": "ofl/biorhymeexpanded/BioRhymeExpanded-ExtraBold.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/biorhymeexpanded/BioRhymeExpanded-ExtraBold.ttf",
+          "bytes": 102320,
+          "sha256": "3b916880fa74c804153051745376988e856029c86bed1f7facd532cebeee000d",
+          "gitBlobSha": "6acb86d6f864fdf689de88d5f3703b4813c9b227",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "6acb86d6f864fdf689de88d5f3703b4813c9b227",
+          "font": {
+            "family": "BioRhyme Expanded",
+            "style": "ExtraBold",
+            "postScriptName": "BioRhymeExpanded-ExtraBold",
+            "versionName": "Version 1.001",
+            "fontRevision": 1.001007080078125,
+            "fsType": 0,
+            "weightClass": 800,
+            "italic": false,
+            "unitsPerEm": 1000,
+            "glyphCount": 466,
+            "cmapMappedScalars": 379,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "",
+              "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+              "punctuation": "÷",
+              "ascii_printable": "`",
+              "latin1_letters": "",
+              "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̣"
+            },
+            "unicodeBlockMappedScalars": {
+              "Alphabetic Presentation Forms": 2,
+              "Basic Latin": 95,
+              "Combining Diacritical Marks": 19,
+              "Currency Symbols": 3,
+              "Emoticons": 7,
+              "General Punctuation": 17,
+              "Geometric Shapes": 1,
+              "Greek and Coptic": 4,
+              "IPA Extensions": 1,
+              "Latin Extended Additional": 10,
+              "Latin Extended-A": 101,
+              "Latin Extended-B": 6,
+              "Latin-1 Supplement": 91,
+              "Letterlike Symbols": 5,
+              "Mathematical Operators": 14,
+              "Spacing Modifier Letters": 3
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 94,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 91,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 101,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 6,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 19,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 4,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 17,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 3,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 14,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [
+                "aalt",
+                "ccmp",
+                "dnom",
+                "frac",
+                "liga",
+                "locl",
+                "mgrk",
+                "numr",
+                "ordn",
+                "ss01",
+                "ss02",
+                "ss03",
+                "ss04",
+                "ss05",
+                "ss06",
+                "ss07",
+                "ss08",
+                "sups",
+                "swsh",
+                "zero"
+              ],
+              "GPOS": [
+                "kern",
+                "mark"
+              ]
+            },
+            "tables": [
+              "DSIG",
+              "GDEF",
+              "GPOS",
+              "GSUB",
+              "OS/2",
+              "cmap",
+              "cvt ",
+              "fpgm",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post",
+              "prep"
+            ]
+          }
+        },
+        {
+          "kind": "font",
+          "filename": "BioRhymeExpanded-ExtraLight.ttf",
+          "sourcePath": "ofl/biorhymeexpanded/BioRhymeExpanded-ExtraLight.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/biorhymeexpanded/BioRhymeExpanded-ExtraLight.ttf",
+          "bytes": 92336,
+          "sha256": "16ba12fa8b94712383e5a4eac51d11addba2a8ce44a0c239ee13583cd7c32fc1",
+          "gitBlobSha": "63ec7485031cc84b7ef89ca659c87e2e8a685236",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "63ec7485031cc84b7ef89ca659c87e2e8a685236",
+          "font": {
+            "family": "BioRhyme Expanded",
+            "style": "ExtraLight",
+            "postScriptName": "BioRhymeExpanded-ExtraLight",
+            "versionName": "Version 1.001",
+            "fontRevision": 1.001007080078125,
+            "fsType": 0,
+            "weightClass": 275,
+            "italic": false,
+            "unitsPerEm": 1000,
+            "glyphCount": 466,
+            "cmapMappedScalars": 379,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "",
+              "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+              "punctuation": "÷",
+              "ascii_printable": "`",
+              "latin1_letters": "",
+              "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̣"
+            },
+            "unicodeBlockMappedScalars": {
+              "Alphabetic Presentation Forms": 2,
+              "Basic Latin": 95,
+              "Combining Diacritical Marks": 19,
+              "Currency Symbols": 3,
+              "Emoticons": 7,
+              "General Punctuation": 17,
+              "Geometric Shapes": 1,
+              "Greek and Coptic": 4,
+              "IPA Extensions": 1,
+              "Latin Extended Additional": 10,
+              "Latin Extended-A": 101,
+              "Latin Extended-B": 6,
+              "Latin-1 Supplement": 91,
+              "Letterlike Symbols": 5,
+              "Mathematical Operators": 14,
+              "Spacing Modifier Letters": 3
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 94,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 91,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 101,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 6,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 19,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 4,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 17,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 3,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 14,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [
+                "aalt",
+                "ccmp",
+                "dnom",
+                "frac",
+                "liga",
+                "locl",
+                "mgrk",
+                "numr",
+                "ordn",
+                "ss01",
+                "ss02",
+                "ss03",
+                "ss04",
+                "ss05",
+                "ss06",
+                "ss07",
+                "ss08",
+                "sups",
+                "swsh",
+                "zero"
+              ],
+              "GPOS": [
+                "kern",
+                "mark"
+              ]
+            },
+            "tables": [
+              "DSIG",
+              "GDEF",
+              "GPOS",
+              "GSUB",
+              "OS/2",
+              "cmap",
+              "cvt ",
+              "fpgm",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post",
+              "prep"
+            ]
+          }
+        },
+        {
+          "kind": "font",
+          "filename": "BioRhymeExpanded-Light.ttf",
+          "sourcePath": "ofl/biorhymeexpanded/BioRhymeExpanded-Light.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/biorhymeexpanded/BioRhymeExpanded-Light.ttf",
+          "bytes": 96840,
+          "sha256": "396a934bcfcd29009432f281c5be6ee2d1ed9552ca45eae509af3f9076d511cb",
+          "gitBlobSha": "c7c951d063bf97fbcd7c20d497176e9640e6f44a",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "c7c951d063bf97fbcd7c20d497176e9640e6f44a",
+          "font": {
+            "family": "BioRhyme Expanded",
+            "style": "Light",
+            "postScriptName": "BioRhymeExpanded-Light",
+            "versionName": "Version 1.001",
+            "fontRevision": 1.001007080078125,
+            "fsType": 0,
+            "weightClass": 300,
+            "italic": false,
+            "unitsPerEm": 1000,
+            "glyphCount": 466,
+            "cmapMappedScalars": 379,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "",
+              "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+              "punctuation": "÷",
+              "ascii_printable": "`",
+              "latin1_letters": "",
+              "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̣"
+            },
+            "unicodeBlockMappedScalars": {
+              "Alphabetic Presentation Forms": 2,
+              "Basic Latin": 95,
+              "Combining Diacritical Marks": 19,
+              "Currency Symbols": 3,
+              "Emoticons": 7,
+              "General Punctuation": 17,
+              "Geometric Shapes": 1,
+              "Greek and Coptic": 4,
+              "IPA Extensions": 1,
+              "Latin Extended Additional": 10,
+              "Latin Extended-A": 101,
+              "Latin Extended-B": 6,
+              "Latin-1 Supplement": 91,
+              "Letterlike Symbols": 5,
+              "Mathematical Operators": 14,
+              "Spacing Modifier Letters": 3
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 94,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 91,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 101,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 6,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 19,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 4,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 17,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 3,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 14,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [
+                "aalt",
+                "ccmp",
+                "dnom",
+                "frac",
+                "liga",
+                "locl",
+                "mgrk",
+                "numr",
+                "ordn",
+                "ss01",
+                "ss02",
+                "ss03",
+                "ss04",
+                "ss05",
+                "ss06",
+                "ss07",
+                "ss08",
+                "sups",
+                "swsh",
+                "zero"
+              ],
+              "GPOS": [
+                "kern",
+                "mark"
+              ]
+            },
+            "tables": [
+              "DSIG",
+              "GDEF",
+              "GPOS",
+              "GSUB",
+              "OS/2",
+              "cmap",
+              "cvt ",
+              "fpgm",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post",
+              "prep"
+            ]
+          }
+        },
+        {
+          "kind": "font",
+          "filename": "BioRhymeExpanded-Regular.ttf",
+          "sourcePath": "ofl/biorhymeexpanded/BioRhymeExpanded-Regular.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/biorhymeexpanded/BioRhymeExpanded-Regular.ttf",
+          "bytes": 100672,
+          "sha256": "e75a7c996c8884d3d26c0823e7cfbf3cf404d27a36ddff715f6dfd95389affa7",
+          "gitBlobSha": "8d41c82a06d359e9136278fdbc57b98704e364cb",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "8d41c82a06d359e9136278fdbc57b98704e364cb",
+          "font": {
+            "family": "BioRhyme Expanded",
+            "style": "Regular",
+            "postScriptName": "BioRhymeExpanded-Regular",
+            "versionName": "Version 1.001",
+            "fontRevision": 1.001007080078125,
+            "fsType": 0,
+            "weightClass": 400,
+            "italic": false,
+            "unitsPerEm": 1000,
+            "glyphCount": 466,
+            "cmapMappedScalars": 379,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "",
+              "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+              "punctuation": "÷",
+              "ascii_printable": "`",
+              "latin1_letters": "",
+              "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̣"
+            },
+            "unicodeBlockMappedScalars": {
+              "Alphabetic Presentation Forms": 2,
+              "Basic Latin": 95,
+              "Combining Diacritical Marks": 19,
+              "Currency Symbols": 3,
+              "Emoticons": 7,
+              "General Punctuation": 17,
+              "Geometric Shapes": 1,
+              "Greek and Coptic": 4,
+              "IPA Extensions": 1,
+              "Latin Extended Additional": 10,
+              "Latin Extended-A": 101,
+              "Latin Extended-B": 6,
+              "Latin-1 Supplement": 91,
+              "Letterlike Symbols": 5,
+              "Mathematical Operators": 14,
+              "Spacing Modifier Letters": 3
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 94,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 91,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 101,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 6,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 19,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 4,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 17,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 3,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 14,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [
+                "aalt",
+                "ccmp",
+                "dnom",
+                "frac",
+                "liga",
+                "locl",
+                "mgrk",
+                "numr",
+                "ordn",
+                "ss01",
+                "ss02",
+                "ss03",
+                "ss04",
+                "ss05",
+                "ss06",
+                "ss07",
+                "ss08",
+                "sups",
+                "swsh",
+                "zero"
+              ],
+              "GPOS": [
+                "kern",
+                "mark"
+              ]
+            },
+            "tables": [
+              "DSIG",
+              "GDEF",
+              "GPOS",
+              "GSUB",
+              "OS/2",
+              "cmap",
+              "cvt ",
+              "fpgm",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post",
+              "prep"
+            ]
+          }
+        },
+        {
+          "kind": "metadata",
+          "filename": "DESCRIPTION.en_us.html",
+          "sourcePath": "ofl/biorhymeexpanded/DESCRIPTION.en_us.html",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/biorhymeexpanded/DESCRIPTION.en_us.html",
+          "bytes": 376,
+          "sha256": "1830040a2d166b0e26de055a13aff66fe08e74fe7ede99a4073d5755501f9d58",
+          "gitBlobSha": "a30385ec54a9f2f563f35cc37cc5c840ffac9618",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "a30385ec54a9f2f563f35cc37cc5c840ffac9618"
+        },
+        {
+          "kind": "metadata",
+          "filename": "METADATA.pb",
+          "sourcePath": "ofl/biorhymeexpanded/METADATA.pb",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/biorhymeexpanded/METADATA.pb",
+          "bytes": 1819,
+          "sha256": "b474aed2038dc6b066683b7665b530ec084b09a1e387986095fed10632b6f8fa",
+          "gitBlobSha": "b5d98522094d3a9c3541ec7d1a76b536c6b4b8cb",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "b5d98522094d3a9c3541ec7d1a76b536c6b4b8cb"
+        },
+        {
+          "kind": "license",
+          "filename": "OFL.txt",
+          "sourcePath": "ofl/biorhymeexpanded/OFL.txt",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/biorhymeexpanded/OFL.txt",
+          "bytes": 4468,
+          "sha256": "0b7eae990329ac175a2e1c329060b3a4d6876e4e0cd7e5235511578352f7b191",
+          "gitBlobSha": "5d65b2b1e88c3ddbe081acdd035a99a4d4d60b70",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "5d65b2b1e88c3ddbe081acdd035a99a4d4d60b70"
+        },
+        {
+          "kind": "metadata",
+          "filename": "upstream_info.md",
+          "sourcePath": "ofl/biorhymeexpanded/upstream_info.md",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/biorhymeexpanded/upstream_info.md",
+          "bytes": 4083,
+          "sha256": "fe6b24863b96a4e7427e8a8fe9a614eef5c52761ca6316603701fa8d7359a0de",
+          "gitBlobSha": "26af978472a52b74deaf6ef8d06fee3a440f2eaf",
+          "originType": "gitTree",
+          "upstreamGitBlobSha": "26af978472a52b74deaf6ef8d06fee3a440f2eaf"
+        }
+      ]
+    }
+  ]
+}

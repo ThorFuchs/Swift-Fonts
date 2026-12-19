@@ -3,7 +3,7 @@
   "catalogRevision": "R1-VENDOR-R0",
   "catalogSource": {
     "path": "Catalog/FontCatalog-R1.json",
-    "commit": "1716bcdac8901acdfb5b7cc816693329890470cb"
+    "commit": "1596d6f5b09612328fab4e9645de18bae17cd426"
   },
   "aliases": {},
   "families": [
@@ -666,7 +666,7 @@
       "category": "comic",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "delius",
@@ -675,7 +675,7 @@
       "category": "comic",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "balloon-talk",
@@ -684,7 +684,7 @@
       "category": "comic",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "bangers",
@@ -693,7 +693,7 @@
       "category": "comic",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "bubblegum-sans",
@@ -702,7 +702,7 @@
       "category": "comic",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "sedgwick-ave",
@@ -711,7 +711,7 @@
       "category": "graffiti",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "bubblez-graffiti",
@@ -720,7 +720,7 @@
       "category": "graffiti",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "graffiti-treat",
@@ -729,7 +729,7 @@
       "category": "graffiti",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "rubik-spray-paint",
@@ -738,7 +738,7 @@
       "category": "graffiti",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "unifrakturmaguntia",

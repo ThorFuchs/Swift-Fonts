@@ -1,4 +1,32 @@
 {
   "schemaVersion": 1,
-  "families": []
+  "families": [
+    {
+      "id": "ornaments.classic",
+      "displayName": "Ornaments Classic",
+      "version": "NotoSansSymbols2-v2.008",
+      "license": "OFL-1.1",
+      "files": [
+        "Ornaments/fonts/OrnamentsClassic-Regular.ttf"
+      ]
+    },
+    {
+      "id": "ornaments.historical",
+      "displayName": "Ornaments Historical",
+      "version": "v2.226",
+      "license": "OFL-1.1",
+      "files": [
+        "Ornaments/fonts/OrnamentsHistorical-Regular.ttf"
+      ]
+    },
+    {
+      "id": "ornaments.flourish",
+      "displayName": "Ornaments Flourish",
+      "version": "0.871",
+      "license": "OFL-1.1",
+      "files": [
+        "Ornaments/fonts/OrnamentsFlourish-Regular.otf"
+      ]
+    }
+  ]
 }

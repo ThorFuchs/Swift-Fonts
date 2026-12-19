@@ -1,0 +1,1 @@
+PASS: fresh build produced byte-identical fonts, catalog and 103 SVG files

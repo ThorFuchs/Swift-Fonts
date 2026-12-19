@@ -1,0 +1,2535 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": "0.1.0",
+  "unicodeTarget": "17.0",
+  "families": [
+    {
+      "id": "ornaments.classic",
+      "displayName": "Ornaments Classic",
+      "postScriptName": "OrnamentsClassic-Regular",
+      "font": "fonts/OrnamentsClassic-Regular.ttf",
+      "fontSHA256": "fc11655cb19404b7cdbf8aa02742d3f031604ebc50ccd6a158842efac83f986d",
+      "sourceFont": "sources/NotoSansSymbols2-Regular.ttf",
+      "sourceSHA256": "3ce38effdb615dd929c8b0f52768dfa2cd21f206e3824bc7df61e4074b41ae52",
+      "sourceRelease": "NotoSansSymbols2-v2.008",
+      "sourceVersion": "Version 2.008; ttfautohint (v1.8.4.7-5d5b)",
+      "sourceURL": "https://github.com/notofonts/symbols/releases/tag/NotoSansSymbols2-v2.008",
+      "sourceCopyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/symbols)",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/Noto-OFL.txt",
+      "encoding": "unicode",
+      "unitsPerEm": 1000,
+      "count": 63
+    },
+    {
+      "id": "ornaments.historical",
+      "displayName": "Ornaments Historical",
+      "postScriptName": "OrnamentsHistorical-Regular",
+      "font": "fonts/OrnamentsHistorical-Regular.ttf",
+      "fontSHA256": "706df427227ec54766b0f854994a69649b3d5207d81e3b8daa8fe51faca031a5",
+      "sourceFont": "sources/Junicode-Regular.ttf",
+      "sourceSHA256": "1cf12039709603afe6aa2ae9d0910c11ed9b2b1bd975b38f04290a42d1821552",
+      "sourceRelease": "v2.226",
+      "sourceVersion": "Version 2.226",
+      "sourceURL": "https://github.com/psb1558/Junicode-font/releases/tag/v2.226",
+      "sourceCopyright": "Copyright (c) 1998-2026 by Peter S. Baker",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/Junicode-OFL.txt",
+      "encoding": "privateUse",
+      "unitsPerEm": 1000,
+      "count": 29
+    },
+    {
+      "id": "ornaments.flourish",
+      "displayName": "Ornaments Flourish",
+      "postScriptName": "OrnamentsFlourish-Regular",
+      "font": "fonts/OrnamentsFlourish-Regular.otf",
+      "fontSHA256": "078aa04ef97b301c09edd5ebc4f115587c872b0305133544af0fcbe8f9e81029",
+      "sourceFont": "sources/FoglihtenNo07.otf",
+      "sourceSHA256": "51a7ae0119fc874e425df341f5535ab2a81576176041780a9792e9e28f400302",
+      "sourceRelease": "0.871",
+      "sourceVersion": "Version 0.871 ",
+      "sourceURL": "https://www.dafont.com/foglihtenno07.font",
+      "sourceCopyright": "Created by gluk ( gluksza@wp.pl | www.glukfonts.pl ) with FontForge.\nThis Font is licensed unter SIL OpenFontLicense.",
+      "license": "OFL-1.1",
+      "licenseFile": "licenses/Foglihten-OFL.txt",
+      "encoding": "privateUse",
+      "unitsPerEm": 1000,
+      "count": 11
+    }
+  ],
+  "ornaments": [
+    {
+      "id": "ornament.classic.2619",
+      "familyID": "ornaments.classic",
+      "scalar": "U+2619",
+      "codepoint": 9753,
+      "category": "fleuron",
+      "label": "Reversed rotated floral heart bullet",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "uni2619",
+      "vector": "vectors/ornament.classic.2619.svg",
+      "vectorSHA256": "9fcdb0ffcac01972e05b0a41fa4edf84d0d57963737aa0722303339f92ff7fa3",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 926,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -67,
+          875,
+          615
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.273b",
+      "familyID": "ornaments.classic",
+      "scalar": "U+273B",
+      "codepoint": 10043,
+      "category": "star",
+      "label": "Teardrop-spoked asterisk",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "uni273B",
+      "vector": "vectors/ornament.classic.273b.svg",
+      "vectorSHA256": "2e745f810b695af54710c0c17a2b0efa82b661275fed541dfe093a8105630110",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 750,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -44,
+          699,
+          676
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.273c",
+      "familyID": "ornaments.classic",
+      "scalar": "U+273C",
+      "codepoint": 10044,
+      "category": "star",
+      "label": "Open centre teardrop-spoked asterisk",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "uni273C",
+      "vector": "vectors/ornament.classic.273c.svg",
+      "vectorSHA256": "4d3259915207673c68407523f93477714bbeb98731184cb934e4e4b8016cd27c",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 750,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -44,
+          699,
+          676
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.273d",
+      "familyID": "ornaments.classic",
+      "scalar": "U+273D",
+      "codepoint": 10045,
+      "category": "star",
+      "label": "Heavy teardrop-spoked asterisk",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "uni273D",
+      "vector": "vectors/ornament.classic.273d.svg",
+      "vectorSHA256": "097c46074774a3c8648e4bf2f71f696dd64a8ec9d17f69b673a5bd3f06eea974",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 742,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -46,
+          691,
+          678
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.273e",
+      "familyID": "ornaments.classic",
+      "scalar": "U+273E",
+      "codepoint": 10046,
+      "category": "floral",
+      "label": "Six petalled black and white florette",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "uni273E",
+      "vector": "vectors/ornament.classic.273e.svg",
+      "vectorSHA256": "c0b49a5c754568554df8ef164c4a7b14488b35e431a08d7fecf06d99d516b731",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 794,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -64,
+          743,
+          698
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.273f",
+      "familyID": "ornaments.classic",
+      "scalar": "U+273F",
+      "codepoint": 10047,
+      "category": "floral",
+      "label": "Black florette",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "uni273F",
+      "vector": "vectors/ornament.classic.273f.svg",
+      "vectorSHA256": "470b736b033ceb2e0d715a5c0948c30873f2e7a145e4bb5030f9701cc721e8cc",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 838,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -20,
+          787,
+          696
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.2740",
+      "familyID": "ornaments.classic",
+      "scalar": "U+2740",
+      "codepoint": 10048,
+      "category": "floral",
+      "label": "White florette",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "uni2740",
+      "vector": "vectors/ornament.classic.2740.svg",
+      "vectorSHA256": "ef1cc8c6fc812ba488f1218af46b92af953ebbbaaa95263339a12ea1b035c4a8",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 906,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -48,
+          855,
+          730
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.2741",
+      "familyID": "ornaments.classic",
+      "scalar": "U+2741",
+      "codepoint": 10049,
+      "category": "floral",
+      "label": "Eight petalled outlined black florette",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "uni2741",
+      "vector": "vectors/ornament.classic.2741.svg",
+      "vectorSHA256": "d1eb4f661c88e1ba396427a6788a01daa0739e29628a4551724e17c5d55f44d2",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 886,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -78,
+          835,
+          706
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.2742",
+      "familyID": "ornaments.classic",
+      "scalar": "U+2742",
+      "codepoint": 10050,
+      "category": "star",
+      "label": "Circled open centre eight pointed star",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "uni2742",
+      "vector": "vectors/ornament.classic.2742.svg",
+      "vectorSHA256": "200754d6f01166bb0c7f5131115e737e36a9d11362eb3e9a2b04cf61d944c1cd",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 827,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          0,
+          776,
+          724
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.2743",
+      "familyID": "ornaments.classic",
+      "scalar": "U+2743",
+      "codepoint": 10051,
+      "category": "star",
+      "label": "Heavy teardrop-spoked pinwheel asterisk",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "uni2743",
+      "vector": "vectors/ornament.classic.2743.svg",
+      "vectorSHA256": "caee2a613e5f41d7891c97f62d621084aaa8164fb668aa222b1e06460d95e6b3",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 734,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -48,
+          683,
+          676
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.2744",
+      "familyID": "ornaments.classic",
+      "scalar": "U+2744",
+      "codepoint": 10052,
+      "category": "snowflake",
+      "label": "Snowflake",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "uni2744",
+      "vector": "vectors/ornament.classic.2744.svg",
+      "vectorSHA256": "457a15e7a1e5738526bd45211136cb70476ae57cb85a4a63fb82c6c9f563c58b",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 758,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -58,
+          707,
+          688
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.2745",
+      "familyID": "ornaments.classic",
+      "scalar": "U+2745",
+      "codepoint": 10053,
+      "category": "snowflake",
+      "label": "Tight trifoliate snowflake",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "uni2745",
+      "vector": "vectors/ornament.classic.2745.svg",
+      "vectorSHA256": "1d79e5b916527b56e325946b9d1445d54825d6c45baea92edc58717d4af37f66",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 738,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -45,
+          687,
+          679
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.2746",
+      "familyID": "ornaments.classic",
+      "scalar": "U+2746",
+      "codepoint": 10054,
+      "category": "snowflake",
+      "label": "Heavy chevron snowflake",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "uni2746",
+      "vector": "vectors/ornament.classic.2746.svg",
+      "vectorSHA256": "a2b12264f69d0edac4c39cf2af0644f8da2eab2860ee467071508fd7ef2c994a",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 724,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -38,
+          673,
+          668
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.2766",
+      "familyID": "ornaments.classic",
+      "scalar": "U+2766",
+      "codepoint": 10086,
+      "category": "fleuron",
+      "label": "Floral heart",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "uni2766",
+      "vector": "vectors/ornament.classic.2766.svg",
+      "vectorSHA256": "23dc8e9758916fdb05928ef271a84a313840744b45b08e864b87fbb39f7492a6",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 784,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -138,
+          733,
+          686
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.2767",
+      "familyID": "ornaments.classic",
+      "scalar": "U+2767",
+      "codepoint": 10087,
+      "category": "fleuron",
+      "label": "Rotated floral heart bullet",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "uni2767",
+      "vector": "vectors/ornament.classic.2767.svg",
+      "vectorSHA256": "7fc9d540afabc44f3bec329ca4244b5ec649ac496fe24fc6cb46498b12ee5963",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 926,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -67,
+          875,
+          615
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f650",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F650",
+      "codepoint": 128592,
+      "category": "fleuron",
+      "label": "North west pointing leaf",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "u1F650",
+      "vector": "vectors/ornament.classic.1f650.svg",
+      "vectorSHA256": "1438b14c483eb18532c03a0011242c2b28139c80be9014f9436631a21e193e23",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 882,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -91,
+          831,
+          747
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f651",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F651",
+      "codepoint": 128593,
+      "category": "fleuron",
+      "label": "South west pointing leaf",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "u1F651",
+      "vector": "vectors/ornament.classic.1f651.svg",
+      "vectorSHA256": "9188ac757b2abda1bc86d04ab3a423f4931ae6610798906438e1c52383745157",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 940,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -21,
+          889,
+          758
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f652",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F652",
+      "codepoint": 128594,
+      "category": "fleuron",
+      "label": "North east pointing leaf",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "u1F652",
+      "vector": "vectors/ornament.classic.1f652.svg",
+      "vectorSHA256": "5ee8733b0adb4d67172865d17f189a07d33df8e68307feb430411bacbc6b1650",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 940,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -43,
+          889,
+          736
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f653",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F653",
+      "codepoint": 128595,
+      "category": "fleuron",
+      "label": "South east pointing leaf",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "u1F653",
+      "vector": "vectors/ornament.classic.1f653.svg",
+      "vectorSHA256": "bb80c5f8268e278158fd865d83cd4c3b85ce886cfd0128b1d8c660f40f7dc1ef",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 881,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -66,
+          830,
+          772
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f654",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F654",
+      "codepoint": 128596,
+      "category": "fleuron",
+      "label": "Turned north west pointing leaf",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "u1F654",
+      "vector": "vectors/ornament.classic.1f654.svg",
+      "vectorSHA256": "82f60e94d26557bb4fd9455ffcbe9b63d0852bd28d566dc5384661c8492128a9",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 941,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -95,
+          890,
+          685
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f655",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F655",
+      "codepoint": 128597,
+      "category": "fleuron",
+      "label": "Turned south west pointing leaf",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "u1F655",
+      "vector": "vectors/ornament.classic.1f655.svg",
+      "vectorSHA256": "9211df82229fda80c7410b8782f1ab6c964193e5d39153d1d8ba5e4f7c4f91bf",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 882,
+        "leftSideBearing": 50,
+        "boundsYUp": [
+          50,
+          -133,
+          831,
+          706
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f656",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F656",
+      "codepoint": 128598,
+      "category": "fleuron",
+      "label": "Turned north east pointing leaf",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "u1F656",
+      "vector": "vectors/ornament.classic.1f656.svg",
+      "vectorSHA256": "fafd291b29b07ab19c1058a632eebe09d489f2cd3a4aa163ef74c26ed17274fc",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 882,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -109,
+          831,
+          729
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f657",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F657",
+      "codepoint": 128599,
+      "category": "fleuron",
+      "label": "Turned south east pointing leaf",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "u1F657",
+      "vector": "vectors/ornament.classic.1f657.svg",
+      "vectorSHA256": "703c3217e5006f5df8e13ab7e814271d1755518fa0f89cbd463cd10ac8736f89",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 940,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -86,
+          889,
+          693
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f658",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F658",
+      "codepoint": 128600,
+      "category": "fleuron",
+      "label": "North west pointing vine leaf",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "u1F658",
+      "vector": "vectors/ornament.classic.1f658.svg",
+      "vectorSHA256": "98d137b3fa9b25f3e06eba87bfe27b5e09df62c087c018a9a34a17196894cd8f",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 981,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          43,
+          930,
+          648
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f659",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F659",
+      "codepoint": 128601,
+      "category": "fleuron",
+      "label": "South west pointing vine leaf",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "u1F659",
+      "vector": "vectors/ornament.classic.1f659.svg",
+      "vectorSHA256": "f73e3266c192b011f9bb49f57e8485c7654917b08183950f57684d0945f7fc71",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 981,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          43,
+          930,
+          648
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f65a",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F65A",
+      "codepoint": 128602,
+      "category": "fleuron",
+      "label": "North east pointing vine leaf",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "u1F65A",
+      "vector": "vectors/ornament.classic.1f65a.svg",
+      "vectorSHA256": "b07192b958c7a644a1c6a60c65eac9e65e45e4f49ae7e3e2cd689167e871f15f",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 981,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          43,
+          930,
+          648
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f65b",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F65B",
+      "codepoint": 128603,
+      "category": "fleuron",
+      "label": "South east pointing vine leaf",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "u1F65B",
+      "vector": "vectors/ornament.classic.1f65b.svg",
+      "vectorSHA256": "66dc1352ab1974d414a43d25badca4215bdd1eaed56bb393ee93b163f2539d1a",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 981,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          43,
+          930,
+          648
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f65c",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F65C",
+      "codepoint": 128604,
+      "category": "fleuron",
+      "label": "Heavy north west pointing vine leaf",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "u1F65C",
+      "vector": "vectors/ornament.classic.1f65c.svg",
+      "vectorSHA256": "44180e634cc1357cb1ac7f6a4421ffdaa10320709cad3f852763c2d8883d0353",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1107,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -30,
+          1056,
+          720
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f65d",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F65D",
+      "codepoint": 128605,
+      "category": "fleuron",
+      "label": "Heavy south west pointing vine leaf",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "u1F65D",
+      "vector": "vectors/ornament.classic.1f65d.svg",
+      "vectorSHA256": "017c7719f76e6beb1fa9d2900f4b8af09c8eec22661fef852c6d3301e24dcf0e",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1107,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -30,
+          1056,
+          720
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f65e",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F65E",
+      "codepoint": 128606,
+      "category": "fleuron",
+      "label": "Heavy north east pointing vine leaf",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "u1F65E",
+      "vector": "vectors/ornament.classic.1f65e.svg",
+      "vectorSHA256": "773306dfeec613e38870acf5b67addc0ec65754afde4b11f234093877e2f64c7",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1107,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -30,
+          1056,
+          720
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f65f",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F65F",
+      "codepoint": 128607,
+      "category": "fleuron",
+      "label": "Heavy south east pointing vine leaf",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "u1F65F",
+      "vector": "vectors/ornament.classic.1f65f.svg",
+      "vectorSHA256": "2fec6861ab1a882644099fa809e052036212aa4cff8965bea43ec25d6686ba05",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1107,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -30,
+          1056,
+          720
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f660",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F660",
+      "codepoint": 128608,
+      "category": "fleuron",
+      "label": "North west pointing bud",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "u1F660",
+      "vector": "vectors/ornament.classic.1f660.svg",
+      "vectorSHA256": "eb8f0e67dd3e7a37e3689f1bc616b235c6d68297b53316c45220eb45f505f620",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 975,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          53,
+          924,
+          651
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f661",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F661",
+      "codepoint": 128609,
+      "category": "fleuron",
+      "label": "South west pointing bud",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "u1F661",
+      "vector": "vectors/ornament.classic.1f661.svg",
+      "vectorSHA256": "b9c366d89d35b6901ae1910f602dcfb0d5485c2d003b8a7d6470c4146fb8697f",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 975,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          53,
+          924,
+          651
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f662",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F662",
+      "codepoint": 128610,
+      "category": "fleuron",
+      "label": "North east pointing bud",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "u1F662",
+      "vector": "vectors/ornament.classic.1f662.svg",
+      "vectorSHA256": "9925da962e1b484917939b4e6de9b856d8e3682a7c5a89dbd63d07bd3e475d30",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 975,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          53,
+          924,
+          651
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f663",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F663",
+      "codepoint": 128611,
+      "category": "fleuron",
+      "label": "South east pointing bud",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "u1F663",
+      "vector": "vectors/ornament.classic.1f663.svg",
+      "vectorSHA256": "472d35d7432dd3c210243ec26947b98b84ce9e822855a21eef51b7d50a5f76aa",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 975,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          53,
+          924,
+          651
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f664",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F664",
+      "codepoint": 128612,
+      "category": "fleuron",
+      "label": "Heavy north west pointing bud",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "u1F664",
+      "vector": "vectors/ornament.classic.1f664.svg",
+      "vectorSHA256": "ec3aabc066525ebd9547c391c1e21177c74470cf7e41cebd4a55422a0cb0b50a",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1054,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          33,
+          1003,
+          668
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f665",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F665",
+      "codepoint": 128613,
+      "category": "fleuron",
+      "label": "Heavy south west pointing bud",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "u1F665",
+      "vector": "vectors/ornament.classic.1f665.svg",
+      "vectorSHA256": "d691fc3e1762ad935c22febe736229ddc96444bf43eeea9881ebea0ad2b60a13",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1054,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          33,
+          1003,
+          668
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f666",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F666",
+      "codepoint": 128614,
+      "category": "fleuron",
+      "label": "Heavy north east pointing bud",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "u1F666",
+      "vector": "vectors/ornament.classic.1f666.svg",
+      "vectorSHA256": "658160da15a228921d94541ae1d0a6b6c0530b112d1a2b60fefa0debe42891eb",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1054,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          33,
+          1003,
+          668
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f667",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F667",
+      "codepoint": 128615,
+      "category": "fleuron",
+      "label": "Heavy south east pointing bud",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "u1F667",
+      "vector": "vectors/ornament.classic.1f667.svg",
+      "vectorSHA256": "4680aa4e788caee98859b1bbb86d5c841bd0eed8bce0356a17b5dc4514f8eeda",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1054,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          33,
+          1003,
+          668
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f668",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F668",
+      "codepoint": 128616,
+      "category": "quilt",
+      "label": "Hollow quilt square ornament",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "u1F668",
+      "vector": "vectors/ornament.classic.1f668.svg",
+      "vectorSHA256": "973836c1abd6d31023fbbf071c71923736001586bb417553f0a0328aa1ab73cf",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1020,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -102,
+          969,
+          815
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f669",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F669",
+      "codepoint": 128617,
+      "category": "quilt",
+      "label": "Hollow quilt square ornament in black square",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "u1F669",
+      "vector": "vectors/ornament.classic.1f669.svg",
+      "vectorSHA256": "41fc3a4654f86a7ba00707fb6081ba14ff46238e8382cabe5d3a2f8f1b22b541",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1020,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -102,
+          969,
+          815
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f66a",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F66A",
+      "codepoint": 128618,
+      "category": "quilt",
+      "label": "Solid quilt square ornament",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "u1F66A",
+      "vector": "vectors/ornament.classic.1f66a.svg",
+      "vectorSHA256": "8febe311ea35f0c232efee90729d779f80f4405f8a4b52ab893056efcb3e5c2c",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1020,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -102,
+          969,
+          816
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f66b",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F66B",
+      "codepoint": 128619,
+      "category": "quilt",
+      "label": "Solid quilt square ornament in black square",
+      "standardUnicode": true,
+      "defaultPicker": true,
+      "sourceGlyph": "u1F66B",
+      "vector": "vectors/ornament.classic.1f66b.svg",
+      "vectorSHA256": "761bc58c3b26ebaed5c09fb4ebb67882d4edbd0de3cc5edf37013d2cb4a9b169",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1020,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -101,
+          969,
+          814
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f66c",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F66C",
+      "codepoint": 128620,
+      "category": "rocket",
+      "label": "Leftwards rocket",
+      "standardUnicode": true,
+      "defaultPicker": false,
+      "sourceGlyph": "u1F66C",
+      "vector": "vectors/ornament.classic.1f66c.svg",
+      "vectorSHA256": "5c162eaefe3986a95d84cda7dd11be3f9db7f3239a439bf4e70222a182cbf8ca",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1065,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          29,
+          1014,
+          694
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f66d",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F66D",
+      "codepoint": 128621,
+      "category": "rocket",
+      "label": "Upwards rocket",
+      "standardUnicode": true,
+      "defaultPicker": false,
+      "sourceGlyph": "u1F66D",
+      "vector": "vectors/ornament.classic.1f66d.svg",
+      "vectorSHA256": "8eb156eac67083b180825f9ec7efed1db7182d87b4bef201f93b4133a6c69c9a",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 767,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -21,
+          716,
+          942
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f66e",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F66E",
+      "codepoint": 128622,
+      "category": "rocket",
+      "label": "Rightwards rocket",
+      "standardUnicode": true,
+      "defaultPicker": false,
+      "sourceGlyph": "u1F66E",
+      "vector": "vectors/ornament.classic.1f66e.svg",
+      "vectorSHA256": "a146c0646f285eefac92c2c5ebe14f58debefe99831ab88a4d786b8e2c90e237",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1065,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          29,
+          1014,
+          694
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f66f",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F66F",
+      "codepoint": 128623,
+      "category": "rocket",
+      "label": "Downwards rocket",
+      "standardUnicode": true,
+      "defaultPicker": false,
+      "sourceGlyph": "u1F66F",
+      "vector": "vectors/ornament.classic.1f66f.svg",
+      "vectorSHA256": "3a1768272f34e09ecc20c1f4d97145639f0e543a07c7e9d35a45d6eb9a6f23f1",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 767,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -82,
+          716,
+          881
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f670",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F670",
+      "codepoint": 128624,
+      "category": "ampersand",
+      "label": "Script ligature et ornament",
+      "standardUnicode": true,
+      "defaultPicker": false,
+      "sourceGlyph": "u1F670",
+      "vector": "vectors/ornament.classic.1f670.svg",
+      "vectorSHA256": "e60d34521a1d91574c174cacb82a077bfa75ac600d4957200ca6301a6284e410",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1270,
+        "leftSideBearing": 168,
+        "boundsYUp": [
+          168,
+          -126,
+          1160,
+          655
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f671",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F671",
+      "codepoint": 128625,
+      "category": "ampersand",
+      "label": "Heavy script ligature et ornament",
+      "standardUnicode": true,
+      "defaultPicker": false,
+      "sourceGlyph": "u1F671",
+      "vector": "vectors/ornament.classic.1f671.svg",
+      "vectorSHA256": "300a0199972ff104a7127c6e7d13680101bff149e659452be456a7e335431c0a",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1270,
+        "leftSideBearing": 152,
+        "boundsYUp": [
+          152,
+          -127,
+          1176,
+          670
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f672",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F672",
+      "codepoint": 128626,
+      "category": "ampersand",
+      "label": "Ligature open et ornament",
+      "standardUnicode": true,
+      "defaultPicker": false,
+      "sourceGlyph": "u1F672",
+      "vector": "vectors/ornament.classic.1f672.svg",
+      "vectorSHA256": "f6d76a5a599dbb8f99f2e4b1a9d6e402829af07f15647281da4ab9988805eb38",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 704,
+        "leftSideBearing": 45,
+        "boundsYUp": [
+          45,
+          -10,
+          680,
+          724
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f673",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F673",
+      "codepoint": 128627,
+      "category": "ampersand",
+      "label": "Heavy ligature open et ornament",
+      "standardUnicode": true,
+      "defaultPicker": false,
+      "sourceGlyph": "u1F673",
+      "vector": "vectors/ornament.classic.1f673.svg",
+      "vectorSHA256": "994b70f1641eb9cec73653bfb01d0e4a094a33fe3a9b9858968ceb239e7399be",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 766,
+        "leftSideBearing": 34,
+        "boundsYUp": [
+          34,
+          -10,
+          747,
+          724
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f674",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F674",
+      "codepoint": 128628,
+      "category": "ampersand",
+      "label": "Heavy ampersand ornament",
+      "standardUnicode": true,
+      "defaultPicker": false,
+      "sourceGlyph": "u1F674",
+      "vector": "vectors/ornament.classic.1f674.svg",
+      "vectorSHA256": "a4aa4973bae660d5311f328e71d3629bac054fe09bc4f78c07cac00f345614ba",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 844,
+        "leftSideBearing": 47,
+        "boundsYUp": [
+          47,
+          -10,
+          828,
+          724
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f675",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F675",
+      "codepoint": 128629,
+      "category": "ampersand",
+      "label": "Swash ampersand ornament",
+      "standardUnicode": true,
+      "defaultPicker": false,
+      "sourceGlyph": "u1F675",
+      "vector": "vectors/ornament.classic.1f675.svg",
+      "vectorSHA256": "931916fbc84c8aa0b9d4c1f09c8f94e3384238beaf75065440a0daad9e43716c",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1270,
+        "leftSideBearing": 104,
+        "boundsYUp": [
+          104,
+          -64,
+          1161,
+          723
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f676",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F676",
+      "codepoint": 128630,
+      "category": "punctuation",
+      "label": "Sans-serif heavy double turned comma quotation mark ornament",
+      "standardUnicode": true,
+      "defaultPicker": false,
+      "sourceGlyph": "u1F676",
+      "vector": "vectors/ornament.classic.1f676.svg",
+      "vectorSHA256": "6806d094839d6bd88152568a0d7c94d3df19d71c9ff3bc07d4a4fd7b78d232fa",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 663,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          327,
+          612,
+          774
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f677",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F677",
+      "codepoint": 128631,
+      "category": "punctuation",
+      "label": "Sans-serif heavy double comma quotation mark ornament",
+      "standardUnicode": true,
+      "defaultPicker": false,
+      "sourceGlyph": "u1F677",
+      "vector": "vectors/ornament.classic.1f677.svg",
+      "vectorSHA256": "0efa731f2931faa4d8de8473b2d7a64f2f1a1dc4d25412e2a68ebb090968db34",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 663,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          327,
+          612,
+          774
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f678",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F678",
+      "codepoint": 128632,
+      "category": "punctuation",
+      "label": "Sans-serif heavy low double comma quotation mark ornament",
+      "standardUnicode": true,
+      "defaultPicker": false,
+      "sourceGlyph": "u1F678",
+      "vector": "vectors/ornament.classic.1f678.svg",
+      "vectorSHA256": "b62618f26ac189cb93ab2835644406518df3d64cdb4b347c07892235b2c3c2e0",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 663,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -173,
+          612,
+          274
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f679",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F679",
+      "codepoint": 128633,
+      "category": "punctuation",
+      "label": "Heavy interrobang ornament",
+      "standardUnicode": true,
+      "defaultPicker": false,
+      "sourceGlyph": "u1F679",
+      "vector": "vectors/ornament.classic.1f679.svg",
+      "vectorSHA256": "686a97ef7200a9a025fc93635c2997f4fba039aec112a18f34c96fd748a3b2dd",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 698,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -9,
+          647,
+          724
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f67a",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F67A",
+      "codepoint": 128634,
+      "category": "punctuation",
+      "label": "Sans-serif interrobang ornament",
+      "standardUnicode": true,
+      "defaultPicker": false,
+      "sourceGlyph": "u1F67A",
+      "vector": "vectors/ornament.classic.1f67a.svg",
+      "vectorSHA256": "eef5b0a4c5d37b9d129a12fe0e08d3c2cdd031831a6d696b5a73434554aed556",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 495,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -11,
+          444,
+          724
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f67b",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F67B",
+      "codepoint": 128635,
+      "category": "punctuation",
+      "label": "Heavy sans-serif interrobang ornament",
+      "standardUnicode": true,
+      "defaultPicker": false,
+      "sourceGlyph": "u1F67B",
+      "vector": "vectors/ornament.classic.1f67b.svg",
+      "vectorSHA256": "24d52ec0393d18b24eea48dd55b81e0287c31768226eab4e1e8b5de67084e92f",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 589,
+        "leftSideBearing": 51,
+        "boundsYUp": [
+          51,
+          -12,
+          538,
+          724
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f67c",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F67C",
+      "codepoint": 128636,
+      "category": "punctuation",
+      "label": "Very heavy solidus",
+      "standardUnicode": true,
+      "defaultPicker": false,
+      "sourceGlyph": "u1F67C",
+      "vector": "vectors/ornament.classic.1f67c.svg",
+      "vectorSHA256": "cb79baa928b3f52d060ec8ce4f83cfa3537f66922f7afb10007d7798eba2b153",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1270,
+        "leftSideBearing": 0,
+        "boundsYUp": [
+          0,
+          -293,
+          1270,
+          1069
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f67d",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F67D",
+      "codepoint": 128637,
+      "category": "punctuation",
+      "label": "Very heavy reverse solidus",
+      "standardUnicode": true,
+      "defaultPicker": false,
+      "sourceGlyph": "u1F67D",
+      "vector": "vectors/ornament.classic.1f67d.svg",
+      "vectorSHA256": "32edc05104044bf89c95d561f1fb754f926ea19d055d5c5c8ba45d3f6ed69841",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1270,
+        "leftSideBearing": 0,
+        "boundsYUp": [
+          0,
+          -293,
+          1270,
+          1069
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f67e",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F67E",
+      "codepoint": 128638,
+      "category": "checker",
+      "label": "Checker board",
+      "standardUnicode": true,
+      "defaultPicker": false,
+      "sourceGlyph": "u1F67E",
+      "vector": "vectors/ornament.classic.1f67e.svg",
+      "vectorSHA256": "e48eb9007ce4604ef2d0a076db6b82717809d53192a89dc7618e6d3c496a4ee0",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1362,
+        "leftSideBearing": 0,
+        "boundsYUp": [
+          0,
+          -293,
+          1362,
+          1069
+        ]
+      }
+    },
+    {
+      "id": "ornament.classic.1f67f",
+      "familyID": "ornaments.classic",
+      "scalar": "U+1F67F",
+      "codepoint": 128639,
+      "category": "checker",
+      "label": "Reverse checker board",
+      "standardUnicode": true,
+      "defaultPicker": false,
+      "sourceGlyph": "u1F67F",
+      "vector": "vectors/ornament.classic.1f67f.svg",
+      "vectorSHA256": "85d55fd68cfbc46c6d869d1d7673eb02b00aa221556c5f84a7d9cab209c1388f",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1362,
+        "leftSideBearing": 0,
+        "boundsYUp": [
+          0,
+          -293,
+          1362,
+          1069
+        ]
+      }
+    },
+    {
+      "id": "ornament.historical.e270",
+      "familyID": "ornaments.historical",
+      "scalar": "U+E270",
+      "codepoint": 57968,
+      "category": "floral",
+      "label": "Palmette-like floral ornament",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "uniE270",
+      "vector": "vectors/ornament.historical.e270.svg",
+      "vectorSHA256": "009fd99c271c0a30bb0dc0a33254bbe95b41329abcc3c6c928e6854484beac20",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 878,
+        "leftSideBearing": 49,
+        "boundsYUp": [
+          49,
+          -22,
+          830,
+          788
+        ]
+      }
+    },
+    {
+      "id": "ornament.historical.e27d",
+      "familyID": "ornaments.historical",
+      "scalar": "U+E27D",
+      "codepoint": 57981,
+      "category": "flourish",
+      "label": "Small spiral flourish",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "uniE27D",
+      "vector": "vectors/ornament.historical.e27d.svg",
+      "vectorSHA256": "3c8d8feec79fbee776a918a81286fcd07fb72e65f2d37ac793f7194b40eec21b",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 447,
+        "leftSideBearing": 0,
+        "boundsYUp": [
+          0,
+          -1,
+          447,
+          434
+        ]
+      }
+    },
+    {
+      "id": "ornament.historical.e670",
+      "familyID": "ornaments.historical",
+      "scalar": "U+E670",
+      "codepoint": 58992,
+      "category": "floral",
+      "label": "Symmetrical printer's ornament",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "uniE670",
+      "vector": "vectors/ornament.historical.e670.svg",
+      "vectorSHA256": "cf34d042c7cff1144f79ef4783116249532f5187e7d8014154cfee0dd31c1bb1",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 979,
+        "leftSideBearing": 49,
+        "boundsYUp": [
+          49,
+          -187,
+          931,
+          755
+        ]
+      }
+    },
+    {
+      "id": "ornament.historical.e67d",
+      "familyID": "ornaments.historical",
+      "scalar": "U+E67D",
+      "codepoint": 59005,
+      "category": "fleuron",
+      "label": "Upright leafy sprig",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "uniE67D",
+      "vector": "vectors/ornament.historical.e67d.svg",
+      "vectorSHA256": "e2631a111fad1b767caec81d28b56d859209d4bf0559a3ab650df9ee24a47752",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 906,
+        "leftSideBearing": 49,
+        "boundsYUp": [
+          49,
+          -126,
+          857,
+          735
+        ]
+      }
+    },
+    {
+      "id": "ornament.historical.e68a",
+      "familyID": "ornaments.historical",
+      "scalar": "U+E68A",
+      "codepoint": 59018,
+      "category": "fleuron",
+      "label": "Small upright floral sprig",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "uniE68A",
+      "vector": "vectors/ornament.historical.e68a.svg",
+      "vectorSHA256": "34d32a1b16a4a7cf25d7f43f7a6140954bf3b0bac9a1785770641cf1e88d1bd1",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 839,
+        "leftSideBearing": 49,
+        "boundsYUp": [
+          49,
+          -121,
+          790,
+          742
+        ]
+      }
+    },
+    {
+      "id": "ornament.historical.e736",
+      "familyID": "ornaments.historical",
+      "scalar": "U+E736",
+      "codepoint": 59190,
+      "category": "floral",
+      "label": "Four-way floral cross",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "uniE736",
+      "vector": "vectors/ornament.historical.e736.svg",
+      "vectorSHA256": "a09483af0c264979e57269f4984bd10258b0b2c78166de9a77545ceada524ee6",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1019,
+        "leftSideBearing": 50,
+        "boundsYUp": [
+          50,
+          -150,
+          971,
+          771
+        ]
+      }
+    },
+    {
+      "id": "ornament.historical.e8b0",
+      "familyID": "ornaments.historical",
+      "scalar": "U+E8B0",
+      "codepoint": 59568,
+      "category": "flourish",
+      "label": "Curved leaf flourish 1",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "uniE8B0",
+      "vector": "vectors/ornament.historical.e8b0.svg",
+      "vectorSHA256": "e9a19ecf8cfcd74b23269351cd7417501c50834a96b39e905263d2719703f1ac",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 966,
+        "leftSideBearing": 5,
+        "boundsYUp": [
+          5,
+          -119,
+          961,
+          490
+        ]
+      }
+    },
+    {
+      "id": "ornament.historical.e8b1",
+      "familyID": "ornaments.historical",
+      "scalar": "U+E8B1",
+      "codepoint": 59569,
+      "category": "flourish",
+      "label": "Curved leaf flourish 2",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "uniE8B1",
+      "vector": "vectors/ornament.historical.e8b1.svg",
+      "vectorSHA256": "69f1d4201bacc36507989e7f996730aa88aee9871b3b6128087bd91abd895798",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 966,
+        "leftSideBearing": 5,
+        "boundsYUp": [
+          5,
+          -119,
+          961,
+          490
+        ]
+      }
+    },
+    {
+      "id": "ornament.historical.ef90",
+      "familyID": "ornaments.historical",
+      "scalar": "U+EF90",
+      "codepoint": 61328,
+      "category": "floral",
+      "label": "Four-petal ornament 1",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "uniEF90",
+      "vector": "vectors/ornament.historical.ef90.svg",
+      "vectorSHA256": "b8d3883abd247d2db68a65f8213181492440af2fcc4295c7877773320e119cbb",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1000,
+        "leftSideBearing": 33,
+        "boundsYUp": [
+          33,
+          -171,
+          967,
+          763
+        ]
+      }
+    },
+    {
+      "id": "ornament.historical.ef91",
+      "familyID": "ornaments.historical",
+      "scalar": "U+EF91",
+      "codepoint": 61329,
+      "category": "floral",
+      "label": "Four-petal ornament 2",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "uniEF91",
+      "vector": "vectors/ornament.historical.ef91.svg",
+      "vectorSHA256": "fd1453f56b739a83dd4c95340feacd2131efbcc986a038e56189b7bd8b21507a",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1000,
+        "leftSideBearing": 33,
+        "boundsYUp": [
+          33,
+          -171,
+          967,
+          763
+        ]
+      }
+    },
+    {
+      "id": "ornament.historical.ef92",
+      "familyID": "ornaments.historical",
+      "scalar": "U+EF92",
+      "codepoint": 61330,
+      "category": "floral",
+      "label": "Four-petal ornament 3",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "uniEF92",
+      "vector": "vectors/ornament.historical.ef92.svg",
+      "vectorSHA256": "75f79e20e40219be49ea327856b87f07b23dc3710a76514e9ad511f3dd857893",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1000,
+        "leftSideBearing": 33,
+        "boundsYUp": [
+          33,
+          -171,
+          967,
+          763
+        ]
+      }
+    },
+    {
+      "id": "ornament.historical.ef93",
+      "familyID": "ornaments.historical",
+      "scalar": "U+EF93",
+      "codepoint": 61331,
+      "category": "floral",
+      "label": "Four-petal ornament 4",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "uniEF93",
+      "vector": "vectors/ornament.historical.ef93.svg",
+      "vectorSHA256": "bd3046de21e8aeed7bb1aaf5d8e7384482fdbd11ce1c723d5110e2485e64d17e",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1000,
+        "leftSideBearing": 33,
+        "boundsYUp": [
+          33,
+          -171,
+          967,
+          763
+        ]
+      }
+    },
+    {
+      "id": "ornament.historical.ef94",
+      "familyID": "ornaments.historical",
+      "scalar": "U+EF94",
+      "codepoint": 61332,
+      "category": "tile",
+      "label": "Scrollwork tile 1",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "uniEF94",
+      "vector": "vectors/ornament.historical.ef94.svg",
+      "vectorSHA256": "d67f62b05fb6870adac5a8574dd819640da3c98bd03045d5a96ff2f91156b973",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1000,
+        "leftSideBearing": 25,
+        "boundsYUp": [
+          26,
+          -203,
+          978,
+          792
+        ]
+      }
+    },
+    {
+      "id": "ornament.historical.ef95",
+      "familyID": "ornaments.historical",
+      "scalar": "U+EF95",
+      "codepoint": 61333,
+      "category": "tile",
+      "label": "Scrollwork tile 2",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "uniEF95",
+      "vector": "vectors/ornament.historical.ef95.svg",
+      "vectorSHA256": "7b593e587c2704104a6100a30976b38e1e76f8d701bc124ca4dfe18ebfeec7a2",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1000,
+        "leftSideBearing": 26,
+        "boundsYUp": [
+          26,
+          -203,
+          978,
+          792
+        ]
+      }
+    },
+    {
+      "id": "ornament.historical.ef96",
+      "familyID": "ornaments.historical",
+      "scalar": "U+EF96",
+      "codepoint": 61334,
+      "category": "tile",
+      "label": "Scrollwork tile 3",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "uniEF96",
+      "vector": "vectors/ornament.historical.ef96.svg",
+      "vectorSHA256": "afd96616e8fa7f63f8dda65f13cbf79091745599210497bd76c002173e3ff867",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1000,
+        "leftSideBearing": 25,
+        "boundsYUp": [
+          26,
+          -203,
+          978,
+          792
+        ]
+      }
+    },
+    {
+      "id": "ornament.historical.ef97",
+      "familyID": "ornaments.historical",
+      "scalar": "U+EF97",
+      "codepoint": 61335,
+      "category": "tile",
+      "label": "Scrollwork tile 4",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "uniEF97",
+      "vector": "vectors/ornament.historical.ef97.svg",
+      "vectorSHA256": "a6b20c4feb6171dcc07bb6bd54163cf70f4d7146ab1607efa913096c5754a504",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1000,
+        "leftSideBearing": 26,
+        "boundsYUp": [
+          26,
+          -203,
+          978,
+          792
+        ]
+      }
+    },
+    {
+      "id": "ornament.historical.ef98",
+      "familyID": "ornaments.historical",
+      "scalar": "U+EF98",
+      "codepoint": 61336,
+      "category": "tile",
+      "label": "Repeating floral tile 1",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "uniEF98",
+      "vector": "vectors/ornament.historical.ef98.svg",
+      "vectorSHA256": "61628cee45a45496ec028eeae5c8fb3d647468f108efc8a6990503fb3c61128a",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1000,
+        "leftSideBearing": 12,
+        "boundsYUp": [
+          12,
+          -179,
+          984,
+          782
+        ]
+      }
+    },
+    {
+      "id": "ornament.historical.ef99",
+      "familyID": "ornaments.historical",
+      "scalar": "U+EF99",
+      "codepoint": 61337,
+      "category": "tile",
+      "label": "Repeating floral tile 2",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "uniEF99",
+      "vector": "vectors/ornament.historical.ef99.svg",
+      "vectorSHA256": "e577fcf102a5c21b3262f49060496b116fcaa51dbcbaa0d2c46c102aa88348a5",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1000,
+        "leftSideBearing": 12,
+        "boundsYUp": [
+          12,
+          -179,
+          985,
+          782
+        ]
+      }
+    },
+    {
+      "id": "ornament.historical.ef9a",
+      "familyID": "ornaments.historical",
+      "scalar": "U+EF9A",
+      "codepoint": 61338,
+      "category": "tile",
+      "label": "Dense floral tile",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "uniEF9A",
+      "vector": "vectors/ornament.historical.ef9a.svg",
+      "vectorSHA256": "63813172d90f11503d648b923b6f852973ed018301335927e22630c289a692aa",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1000,
+        "leftSideBearing": 17,
+        "boundsYUp": [
+          17.0,
+          -203,
+          993,
+          796
+        ]
+      }
+    },
+    {
+      "id": "ornament.historical.ef9b",
+      "familyID": "ornaments.historical",
+      "scalar": "U+EF9B",
+      "codepoint": 61339,
+      "category": "tile",
+      "label": "Foliate ornament 1",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "uniEF9B",
+      "vector": "vectors/ornament.historical.ef9b.svg",
+      "vectorSHA256": "97d5ed9b6a5f16bf73f8299d545622eafd7b87c3800bf3a6c96a8f69677d0c6a",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1000,
+        "leftSideBearing": 27,
+        "boundsYUp": [
+          27,
+          -173,
+          983,
+          769
+        ]
+      }
+    },
+    {
+      "id": "ornament.historical.ef9c",
+      "familyID": "ornaments.historical",
+      "scalar": "U+EF9C",
+      "codepoint": 61340,
+      "category": "tile",
+      "label": "Foliate ornament 2",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "uniEF9C",
+      "vector": "vectors/ornament.historical.ef9c.svg",
+      "vectorSHA256": "bb36214df88c5d9a6e65c42492aa46eec46c8fd20f7f9afab9137c182f64c24b",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1000,
+        "leftSideBearing": 27,
+        "boundsYUp": [
+          27,
+          -173,
+          983,
+          769
+        ]
+      }
+    },
+    {
+      "id": "ornament.historical.ef9f",
+      "familyID": "ornaments.historical",
+      "scalar": "U+EF9F",
+      "codepoint": 61343,
+      "category": "divider",
+      "label": "Oval ornament",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "uniEF9F",
+      "vector": "vectors/ornament.historical.ef9f.svg",
+      "vectorSHA256": "d60140a0e389dc25b36605fd067add88660e6192f4d0d7e64f267b1166f2d5c9",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 931,
+        "leftSideBearing": 0,
+        "boundsYUp": [
+          0,
+          -5,
+          931,
+          424
+        ]
+      }
+    },
+    {
+      "id": "ornament.historical.f011",
+      "familyID": "ornaments.historical",
+      "scalar": "U+F011",
+      "codepoint": 61457,
+      "category": "floral",
+      "label": "Symmetrical vase-like ornament",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "uniF011",
+      "vector": "vectors/ornament.historical.f011.svg",
+      "vectorSHA256": "9dd1ef49ee5e1dfbde5e7aa915c3ead047e066af442ce7b9c535b926011d7b12",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 928,
+        "leftSideBearing": 49,
+        "boundsYUp": [
+          49,
+          -71,
+          879,
+          775
+        ]
+      }
+    },
+    {
+      "id": "ornament.historical.f014",
+      "familyID": "ornaments.historical",
+      "scalar": "U+F014",
+      "codepoint": 61460,
+      "category": "tile",
+      "label": "Dense ornamental panel",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "uniF014",
+      "vector": "vectors/ornament.historical.f014.svg",
+      "vectorSHA256": "4ee339d7cbfeee36d8e30614277de2bf8be6469db13ff442002db7e2833b6137",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1000,
+        "leftSideBearing": 11,
+        "boundsYUp": [
+          11,
+          -190,
+          992,
+          782
+        ]
+      }
+    },
+    {
+      "id": "ornament.historical.f018",
+      "familyID": "ornaments.historical",
+      "scalar": "U+F018",
+      "codepoint": 61464,
+      "category": "tile",
+      "label": "Large scrollwork ornament 1",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "uniF018",
+      "vector": "vectors/ornament.historical.f018.svg",
+      "vectorSHA256": "e5dd247dc4b23502ca67241d03bee9d6244021d15c73e4b80d685331015f6d99",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1000,
+        "leftSideBearing": 27,
+        "boundsYUp": [
+          27,
+          -173,
+          983,
+          769
+        ]
+      }
+    },
+    {
+      "id": "ornament.historical.f019",
+      "familyID": "ornaments.historical",
+      "scalar": "U+F019",
+      "codepoint": 61465,
+      "category": "tile",
+      "label": "Large scrollwork ornament 2",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "uniF019",
+      "vector": "vectors/ornament.historical.f019.svg",
+      "vectorSHA256": "ae184fd5c5ee9c50be792dee7625361b04bd724b98075b538107874c32c88d42",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1000,
+        "leftSideBearing": 27,
+        "boundsYUp": [
+          27,
+          -173,
+          983,
+          769
+        ]
+      }
+    },
+    {
+      "id": "ornament.historical.f01b",
+      "familyID": "ornaments.historical",
+      "scalar": "U+F01B",
+      "codepoint": 61467,
+      "category": "divider",
+      "label": "Horizontal symmetrical scrollwork",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "uniF01B",
+      "vector": "vectors/ornament.historical.f01b.svg",
+      "vectorSHA256": "e057f3c134ae8d3fefbee2cdddf9175601e2f68f4423d691e7c1bb245506c33a",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1000,
+        "leftSideBearing": 8,
+        "boundsYUp": [
+          8,
+          -9,
+          998,
+          322
+        ]
+      }
+    },
+    {
+      "id": "ornament.historical.f01d",
+      "familyID": "ornaments.historical",
+      "scalar": "U+F01D",
+      "codepoint": 61469,
+      "category": "flourish",
+      "label": "Large scroll flourish 1",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "uniF01D",
+      "vector": "vectors/ornament.historical.f01d.svg",
+      "vectorSHA256": "ab1b1f041e33a4d8c573382eb072cec2ca624f7e87805e7dd26dbabde22219e1",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1000,
+        "leftSideBearing": 8,
+        "boundsYUp": [
+          10.653846153846153,
+          32,
+          1000,
+          694
+        ]
+      }
+    },
+    {
+      "id": "ornament.historical.f01e",
+      "familyID": "ornaments.historical",
+      "scalar": "U+F01E",
+      "codepoint": 61470,
+      "category": "flourish",
+      "label": "Large scroll flourish 2",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "uniF01E",
+      "vector": "vectors/ornament.historical.f01e.svg",
+      "vectorSHA256": "7963a7df2481b6c84171ca2b634bd661366abaa4e1ede36aa12361fb36bffabb",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1000,
+        "leftSideBearing": 0,
+        "boundsYUp": [
+          0,
+          32,
+          989.3461538461538,
+          694
+        ]
+      }
+    },
+    {
+      "id": "ornament.flourish.e0f5",
+      "familyID": "ornaments.flourish",
+      "scalar": "U+E0F5",
+      "codepoint": 57589,
+      "category": "flourish",
+      "label": "Fine curling stroke 1",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "less.orn",
+      "vector": "vectors/ornament.flourish.e0f5.svg",
+      "vectorSHA256": "e5c65679262b4b1b7701e650061729629689bf3a3b45d77f56eb77b95995886c",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 782,
+        "leftSideBearing": 45,
+        "boundsYUp": [
+          45,
+          415,
+          812,
+          802
+        ]
+      }
+    },
+    {
+      "id": "ornament.flourish.e0f6",
+      "familyID": "ornaments.flourish",
+      "scalar": "U+E0F6",
+      "codepoint": 57590,
+      "category": "flourish",
+      "label": "Fine sweeping stroke 2",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "greater.orn",
+      "vector": "vectors/ornament.flourish.e0f6.svg",
+      "vectorSHA256": "9ab452eb6ebd8f487741dc82f05b17176141af741b6c12e8f22fe62bb4c9089d",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 858,
+        "leftSideBearing": 28,
+        "boundsYUp": [
+          27.999969482421875,
+          667,
+          888,
+          835
+        ]
+      }
+    },
+    {
+      "id": "ornament.flourish.e0f7",
+      "familyID": "ornaments.flourish",
+      "scalar": "U+E0F7",
+      "codepoint": 57591,
+      "category": "divider",
+      "label": "Intersecting symmetrical flourish",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "bar.orn",
+      "vector": "vectors/ornament.flourish.e0f7.svg",
+      "vectorSHA256": "723b99d096dee3fa15ea97e20e135a1ae655664ee83b4e59d6e88fa4bccf9222",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 4400,
+        "leftSideBearing": 45,
+        "boundsYUp": [
+          45.0,
+          -277.0,
+          4355.0001220703125,
+          780.97998046875
+        ]
+      }
+    },
+    {
+      "id": "ornament.flourish.e0f8",
+      "familyID": "ornaments.flourish",
+      "scalar": "U+E0F8",
+      "codepoint": 57592,
+      "category": "flourish",
+      "label": "Paired horizontal flourish",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "slash.orn",
+      "vector": "vectors/ornament.flourish.e0f8.svg",
+      "vectorSHA256": "caf8007032220b16b0e39c25f5043a78981292b127751eef3806273bc7c10d43",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1417,
+        "leftSideBearing": 35,
+        "boundsYUp": [
+          35.0,
+          78.0,
+          1382.0,
+          519.0
+        ]
+      }
+    },
+    {
+      "id": "ornament.flourish.e0f9",
+      "familyID": "ornaments.flourish",
+      "scalar": "U+E0F9",
+      "codepoint": 57593,
+      "category": "divider",
+      "label": "Dotted horizontal flourish",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "backslash.orn",
+      "vector": "vectors/ornament.flourish.e0f9.svg",
+      "vectorSHA256": "af0c141b607131b1fef153cf2763d30b8b5e8b51aa73219721ea702e900ddd80",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1750,
+        "leftSideBearing": 35,
+        "boundsYUp": [
+          35.0,
+          46.0,
+          1715.0,
+          541.0
+        ]
+      }
+    },
+    {
+      "id": "ornament.flourish.e0fa",
+      "familyID": "ornaments.flourish",
+      "scalar": "U+E0FA",
+      "codepoint": 57594,
+      "category": "flourish",
+      "label": "Curling stroke 2",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "parenleft.orn",
+      "vector": "vectors/ornament.flourish.e0fa.svg",
+      "vectorSHA256": "4e36a8c80f9e01ce7e5d64fb4d6026da5ea4fb5d755dba0c26f6bf9f6bdc8065",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1120,
+        "leftSideBearing": 35,
+        "boundsYUp": [
+          35.0,
+          67.0,
+          1085.0,
+          504.0
+        ]
+      }
+    },
+    {
+      "id": "ornament.flourish.e0fb",
+      "familyID": "ornaments.flourish",
+      "scalar": "U+E0FB",
+      "codepoint": 57595,
+      "category": "flourish",
+      "label": "Curling stroke 3",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "parenright.orn",
+      "vector": "vectors/ornament.flourish.e0fb.svg",
+      "vectorSHA256": "086e499949fe86657ed3f5e12b854b984c6a0aa34406ab3afe32c6fadee0f180",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1120,
+        "leftSideBearing": 35,
+        "boundsYUp": [
+          35,
+          67.0,
+          1085.0,
+          504.0
+        ]
+      }
+    },
+    {
+      "id": "ornament.flourish.e0fc",
+      "familyID": "ornaments.flourish",
+      "scalar": "U+E0FC",
+      "codepoint": 57596,
+      "category": "flourish",
+      "label": "Curling stroke 4",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "bracketleft.orn",
+      "vector": "vectors/ornament.flourish.e0fc.svg",
+      "vectorSHA256": "d7cf68e438782c8a0582a29e3086fbcdbef6998c80c425adcf9ebb35c9b243e7",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1100,
+        "leftSideBearing": 35,
+        "boundsYUp": [
+          35.0,
+          90,
+          1065.0,
+          499
+        ]
+      }
+    },
+    {
+      "id": "ornament.flourish.e0fd",
+      "familyID": "ornaments.flourish",
+      "scalar": "U+E0FD",
+      "codepoint": 57597,
+      "category": "flourish",
+      "label": "Curling stroke 5",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "bracketright.orn",
+      "vector": "vectors/ornament.flourish.e0fd.svg",
+      "vectorSHA256": "5710f1e4cc63f55569f6f1e01c94bce6424302a533b23ac4e654c9f69c57bfdb",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1100,
+        "leftSideBearing": 35,
+        "boundsYUp": [
+          35.0,
+          90,
+          1065.0,
+          499
+        ]
+      }
+    },
+    {
+      "id": "ornament.flourish.e0fe",
+      "familyID": "ornaments.flourish",
+      "scalar": "U+E0FE",
+      "codepoint": 57598,
+      "category": "flourish",
+      "label": "Curling stroke 6",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "braceleft.orn",
+      "vector": "vectors/ornament.flourish.e0fe.svg",
+      "vectorSHA256": "a330a4461d4f9baf228c8fb8f09a6d7f48251b7229943b90debc22247ca548eb",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1100,
+        "leftSideBearing": 35,
+        "boundsYUp": [
+          35.0,
+          90,
+          1065.0,
+          499.0
+        ]
+      }
+    },
+    {
+      "id": "ornament.flourish.e0ff",
+      "familyID": "ornaments.flourish",
+      "scalar": "U+E0FF",
+      "codepoint": 57599,
+      "category": "flourish",
+      "label": "Curling stroke 7",
+      "standardUnicode": false,
+      "defaultPicker": true,
+      "sourceGlyph": "braceright.orn",
+      "vector": "vectors/ornament.flourish.e0ff.svg",
+      "vectorSHA256": "cfb205c82a763d96e0718587305f16557eae636cba4c15514ed1610f795f4cdf",
+      "metrics": {
+        "unitsPerEm": 1000,
+        "advanceWidth": 1100,
+        "leftSideBearing": 35,
+        "boundsYUp": [
+          35.0,
+          90.0,
+          1065.0,
+          499
+        ]
+      }
+    }
+  ]
+}

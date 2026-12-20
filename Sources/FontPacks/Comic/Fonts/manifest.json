@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "pack": "comic",
+  "families": [
+    {
+      "id": "comic-neue",
+      "displayName": "Comic Neue",
+      "version": "2.003",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/comic/comicneue",
+      "files": [
+        "comic-neue/ComicNeue-Bold.ttf",
+        "comic-neue/ComicNeue-BoldItalic.ttf",
+        "comic-neue/ComicNeue-Italic.ttf",
+        "comic-neue/ComicNeue-Light.ttf",
+        "comic-neue/ComicNeue-LightItalic.ttf",
+        "comic-neue/ComicNeue-Regular.ttf"
+      ],
+      "notices": [
+        "comic-neue/OFL.txt"
+      ]
+    },
+    {
+      "id": "delius",
+      "displayName": "Delius",
+      "version": "1.001",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/comic/delius",
+      "files": [
+        "delius/Delius-Regular.ttf"
+      ],
+      "notices": [
+        "delius/OFL.txt"
+      ]
+    },
+    {
+      "id": "balloon-talk",
+      "displayName": "Balloon Talk",
+      "version": "1.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/comic/balloontalk",
+      "files": [
+        "balloon-talk/BalloonTalk-Regular.ttf"
+      ],
+      "notices": [
+        "balloon-talk/FONTLOG.txt",
+        "balloon-talk/OFL.txt",
+        "balloon-talk/README.txt"
+      ]
+    },
+    {
+      "id": "bangers",
+      "displayName": "Bangers",
+      "version": "2.100",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/comic/bangers",
+      "files": [
+        "bangers/Bangers-Regular.ttf"
+      ],
+      "notices": [
+        "bangers/OFL.txt"
+      ]
+    },
+    {
+      "id": "bubblegum-sans",
+      "displayName": "Bubblegum Sans",
+      "version": "1.001",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/comic/bubblegumsans",
+      "files": [
+        "bubblegum-sans/BubblegumSans-Regular.ttf"
+      ],
+      "notices": [
+        "bubblegum-sans/FONTLOG.txt",
+        "bubblegum-sans/OFL.txt"
+      ]
+    }
+  ],
+  "holds": []
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "pack": "slab",
+  "families": [
+    {
+      "id": "bitter",
+      "displayName": "Bitter",
+      "version": "3.021",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/slab/bitter",
+      "files": [
+        "bitter/Bitter-Italic[wght].ttf",
+        "bitter/Bitter[wght].ttf"
+      ],
+      "notices": [
+        "bitter/FONTLOG.txt",
+        "bitter/OFL.txt"
+      ]
+    },
+    {
+      "id": "roboto-slab",
+      "displayName": "Roboto Slab",
+      "version": "2.002",
+      "license": "Apache-2.0",
+      "source": "Vendor/Fonts/slab/robotoslab",
+      "files": [
+        "roboto-slab/RobotoSlab[wght].ttf"
+      ],
+      "notices": [
+        "roboto-slab/COPYRIGHT.txt",
+        "roboto-slab/LICENSE.txt"
+      ]
+    },
+    {
+      "id": "arvo",
+      "displayName": "Arvo",
+      "version": "1.006",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/slab/arvo",
+      "files": [
+        "arvo/Arvo-Bold.ttf",
+        "arvo/Arvo-BoldItalic.ttf",
+        "arvo/Arvo-Italic.ttf",
+        "arvo/Arvo-Regular.ttf"
+      ],
+      "notices": [
+        "arvo/FONTLOG.txt",
+        "arvo/OFL.txt"
+      ]
+    },
+    {
+      "id": "besley",
+      "displayName": "Besley",
+      "version": "2.001",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/slab/besley",
+      "files": [
+        "besley/Besley-Italic[wght].ttf",
+        "besley/Besley[wght].ttf"
+      ],
+      "notices": [
+        "besley/OFL.txt"
+      ]
+    },
+    {
+      "id": "josefin-slab",
+      "displayName": "Josefin Slab",
+      "version": "2.100",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/slab/josefinslab",
+      "files": [
+        "josefin-slab/JosefinSlab-Italic[wght].ttf",
+        "josefin-slab/JosefinSlab[wght].ttf"
+      ],
+      "notices": [
+        "josefin-slab/OFL.txt"
+      ]
+    },
+    {
+      "id": "biorhyme-expanded",
+      "displayName": "BioRhyme Expanded",
+      "version": "1.001",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/slab/biorhymeexpanded",
+      "files": [
+        "biorhyme-expanded/BioRhymeExpanded-Bold.ttf",
+        "biorhyme-expanded/BioRhymeExpanded-ExtraBold.ttf",
+        "biorhyme-expanded/BioRhymeExpanded-ExtraLight.ttf",
+        "biorhyme-expanded/BioRhymeExpanded-Light.ttf",
+        "biorhyme-expanded/BioRhymeExpanded-Regular.ttf"
+      ],
+      "notices": [
+        "biorhyme-expanded/OFL.txt"
+      ]
+    }
+  ],
+  "holds": []
+}

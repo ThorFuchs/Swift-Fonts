@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "pack": "graffiti",
+  "families": [
+    {
+      "id": "sedgwick-ave",
+      "displayName": "Sedgwick Ave",
+      "version": "1.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/graffiti/sedgwickave",
+      "files": [
+        "sedgwick-ave/SedgwickAve-Regular.ttf"
+      ],
+      "notices": [
+        "sedgwick-ave/OFL.txt"
+      ]
+    },
+    {
+      "id": "bubblez-graffiti",
+      "displayName": "Bubblez Graffiti",
+      "version": "1.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/graffiti/bubblezgraffiti",
+      "files": [
+        "bubblez-graffiti/BubblezGraffiti-Italic.ttf",
+        "bubblez-graffiti/BubblezGraffiti-Regular.ttf"
+      ],
+      "notices": [
+        "bubblez-graffiti/License.txt"
+      ]
+    },
+    {
+      "id": "rubik-spray-paint",
+      "displayName": "Rubik Spray Paint",
+      "version": "2.200",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/graffiti/rubikspraypaint",
+      "files": [
+        "rubik-spray-paint/RubikSprayPaint-Regular.ttf"
+      ],
+      "notices": [
+        "rubik-spray-paint/OFL.txt"
+      ]
+    }
+  ],
+  "holds": [
+    {
+      "id": "graffiti-treat",
+      "reason": "faceIdentityCollision",
+      "detail": [
+        "graffiti-treat/regular"
+      ]
+    }
+  ]
+}

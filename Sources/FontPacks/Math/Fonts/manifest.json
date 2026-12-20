@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "pack": "math",
+  "families": [
+    {
+      "id": "stix-two-math",
+      "displayName": "STIX Two Math",
+      "version": "2.130",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/math/stixtwomath",
+      "files": [
+        "stix-two-math/STIXTwoMath-Regular.otf"
+      ],
+      "notices": [
+        "stix-two-math/AUTHORS.txt",
+        "stix-two-math/CONTRIBUTORS.txt",
+        "stix-two-math/FONTLOG.txt",
+        "stix-two-math/OFL.txt",
+        "stix-two-math/README.md",
+        "stix-two-math/TRADEMARKS.txt"
+      ]
+    },
+    {
+      "id": "ibm-plex-math",
+      "displayName": "IBM Plex Math",
+      "version": "1.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/math/ibmplexmath",
+      "files": [
+        "ibm-plex-math/IBMPlexMath-Regular.otf"
+      ],
+      "notices": [
+        "ibm-plex-math/PACKAGE-LICENSE.txt",
+        "ibm-plex-math/README.md",
+        "ibm-plex-math/license.txt"
+      ]
+    },
+    {
+      "id": "libertinus-math",
+      "displayName": "Libertinus Math",
+      "version": "7.051",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/math/libertinusmath",
+      "files": [
+        "libertinus-math/LibertinusMath-Regular.otf"
+      ],
+      "notices": [
+        "libertinus-math/AUTHORS.txt",
+        "libertinus-math/CONTRIBUTORS.txt",
+        "libertinus-math/FONTLOG.txt",
+        "libertinus-math/OFL.txt",
+        "libertinus-math/README.md"
+      ]
+    }
+  ],
+  "holds": [
+    {
+      "id": "lete-sans-math",
+      "reason": "designProposal"
+    }
+  ]
+}

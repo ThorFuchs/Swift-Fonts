@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "pack": "serif",
+  "families": [
+    {
+      "id": "ibm-plex-serif",
+      "displayName": "IBM Plex Serif",
+      "version": "2.006",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/serif/ibmplexserif",
+      "files": [
+        "ibm-plex-serif/IBMPlexSerif-Bold.ttf",
+        "ibm-plex-serif/IBMPlexSerif-BoldItalic.ttf",
+        "ibm-plex-serif/IBMPlexSerif-ExtraLight.ttf",
+        "ibm-plex-serif/IBMPlexSerif-ExtraLightItalic.ttf",
+        "ibm-plex-serif/IBMPlexSerif-Italic.ttf",
+        "ibm-plex-serif/IBMPlexSerif-Light.ttf",
+        "ibm-plex-serif/IBMPlexSerif-LightItalic.ttf",
+        "ibm-plex-serif/IBMPlexSerif-Medium.ttf",
+        "ibm-plex-serif/IBMPlexSerif-MediumItalic.ttf",
+        "ibm-plex-serif/IBMPlexSerif-Regular.ttf",
+        "ibm-plex-serif/IBMPlexSerif-SemiBold.ttf",
+        "ibm-plex-serif/IBMPlexSerif-SemiBoldItalic.ttf",
+        "ibm-plex-serif/IBMPlexSerif-Thin.ttf",
+        "ibm-plex-serif/IBMPlexSerif-ThinItalic.ttf"
+      ],
+      "notices": [
+        "ibm-plex-serif/OFL.txt"
+      ]
+    },
+    {
+      "id": "source-serif-4",
+      "displayName": "Source Serif 4",
+      "version": "4.004",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/serif/sourceserif4",
+      "files": [
+        "source-serif-4/SourceSerif4-Italic[opsz,wght].ttf",
+        "source-serif-4/SourceSerif4[opsz,wght].ttf"
+      ],
+      "notices": [
+        "source-serif-4/OFL.txt"
+      ]
+    },
+    {
+      "id": "libertinus-serif",
+      "displayName": "Libertinus Serif",
+      "version": "7.051",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/serif/libertinusserif",
+      "files": [
+        "libertinus-serif/LibertinusSerif-Bold.ttf",
+        "libertinus-serif/LibertinusSerif-BoldItalic.ttf",
+        "libertinus-serif/LibertinusSerif-Italic.ttf",
+        "libertinus-serif/LibertinusSerif-Regular.ttf",
+        "libertinus-serif/LibertinusSerif-SemiBold.ttf",
+        "libertinus-serif/LibertinusSerif-SemiBoldItalic.ttf"
+      ],
+      "notices": [
+        "libertinus-serif/OFL.txt"
+      ]
+    },
+    {
+      "id": "roboto-serif",
+      "displayName": "Roboto Serif",
+      "version": "1.008",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/serif/robotoserif",
+      "files": [
+        "roboto-serif/RobotoSerif-Italic[GRAD,opsz,wdth,wght].ttf",
+        "roboto-serif/RobotoSerif[GRAD,opsz,wdth,wght].ttf"
+      ],
+      "notices": [
+        "roboto-serif/OFL.txt"
+      ]
+    },
+    {
+      "id": "eb-garamond",
+      "displayName": "EB Garamond",
+      "version": "1.003",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/serif/ebgaramond",
+      "files": [
+        "eb-garamond/EBGaramond-Italic[wght].ttf",
+        "eb-garamond/EBGaramond[wght].ttf"
+      ],
+      "notices": [
+        "eb-garamond/OFL.txt"
+      ]
+    },
+    {
+      "id": "libre-caslon-text",
+      "displayName": "Libre Caslon Text",
+      "version": "2.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/serif/librecaslontext",
+      "files": [
+        "libre-caslon-text/LibreCaslonText-Italic[wght].ttf",
+        "libre-caslon-text/LibreCaslonText[wght].ttf"
+      ],
+      "notices": [
+        "libre-caslon-text/OFL.txt"
+      ]
+    },
+    {
+      "id": "libre-baskerville",
+      "displayName": "Libre Baskerville",
+      "version": "2.005",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/serif/librebaskerville",
+      "files": [
+        "libre-baskerville/LibreBaskerville-Italic[wght].ttf",
+        "libre-baskerville/LibreBaskerville[wght].ttf"
+      ],
+      "notices": [
+        "libre-baskerville/FONTLOG.txt",
+        "libre-baskerville/OFL.txt"
+      ]
+    },
+    {
+      "id": "bodoni-moda",
+      "displayName": "Bodoni Moda",
+      "version": "2.005",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/serif/bodonimoda",
+      "files": [
+        "bodoni-moda/BodoniModa-Italic[opsz,wght].ttf",
+        "bodoni-moda/BodoniModa[opsz,wght].ttf"
+      ],
+      "notices": [
+        "bodoni-moda/OFL.txt"
+      ]
+    },
+    {
+      "id": "alegreya",
+      "displayName": "Alegreya",
+      "version": "2.009",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/serif/alegreya",
+      "files": [
+        "alegreya/Alegreya-Italic[wght].ttf",
+        "alegreya/Alegreya[wght].ttf"
+      ],
+      "notices": [
+        "alegreya/FONTLOG.txt",
+        "alegreya/OFL.txt"
+      ]
+    },
+    {
+      "id": "gentium",
+      "displayName": "Gentium",
+      "version": "7.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/serif/gentium",
+      "files": [
+        "gentium/Gentium-Bold.ttf",
+        "gentium/Gentium-BoldItalic.ttf",
+        "gentium/Gentium-ExtraBold.ttf",
+        "gentium/Gentium-ExtraBoldItalic.ttf",
+        "gentium/Gentium-Italic.ttf",
+        "gentium/Gentium-Medium.ttf",
+        "gentium/Gentium-MediumItalic.ttf",
+        "gentium/Gentium-Regular.ttf",
+        "gentium/Gentium-SemiBold.ttf",
+        "gentium/Gentium-SemiBoldItalic.ttf"
+      ],
+      "notices": [
+        "gentium/FONTLOG.txt",
+        "gentium/OFL-FAQ.txt",
+        "gentium/OFL.txt",
+        "gentium/README.txt"
+      ]
+    }
+  ],
+  "holds": []
+}

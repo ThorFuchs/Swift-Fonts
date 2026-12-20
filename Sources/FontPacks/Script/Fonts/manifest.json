@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "pack": "script",
+  "families": [
+    {
+      "id": "great-vibes",
+      "displayName": "Great Vibes",
+      "version": "1.103",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/script/greatvibes",
+      "files": [
+        "great-vibes/GreatVibes-Regular.ttf"
+      ],
+      "notices": [
+        "great-vibes/FONTLOG.txt",
+        "great-vibes/OFL.txt"
+      ]
+    },
+    {
+      "id": "ballet",
+      "displayName": "Ballet",
+      "version": "1.100",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/script/ballet",
+      "files": [
+        "ballet/Ballet[opsz].ttf"
+      ],
+      "notices": [
+        "ballet/OFL.txt"
+      ]
+    },
+    {
+      "id": "pacifico",
+      "displayName": "Pacifico",
+      "version": "3.001",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/script/pacifico",
+      "files": [
+        "pacifico/Pacifico-Regular.ttf"
+      ],
+      "notices": [
+        "pacifico/OFL.txt"
+      ]
+    },
+    {
+      "id": "sacramento",
+      "displayName": "Sacramento",
+      "version": "1.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/script/sacramento",
+      "files": [
+        "sacramento/Sacramento-Regular.ttf"
+      ],
+      "notices": [
+        "sacramento/FONTLOG.txt",
+        "sacramento/OFL.txt"
+      ]
+    },
+    {
+      "id": "tangerine",
+      "displayName": "Tangerine",
+      "version": "1.301",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/script/tangerine",
+      "files": [
+        "tangerine/Tangerine-Bold.ttf",
+        "tangerine/Tangerine-Regular.ttf"
+      ],
+      "notices": [
+        "tangerine/OFL.txt"
+      ]
+    },
+    {
+      "id": "mrs-saint-delafield",
+      "displayName": "Mrs Saint Delafield",
+      "version": "1.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/script/mrssaintdelafield",
+      "files": [
+        "mrs-saint-delafield/MrsSaintDelafield-Regular.ttf"
+      ],
+      "notices": [
+        "mrs-saint-delafield/OFL.txt"
+      ]
+    }
+  ],
+  "holds": []
+}

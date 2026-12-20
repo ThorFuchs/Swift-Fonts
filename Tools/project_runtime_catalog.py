@@ -73,8 +73,29 @@ def postscript_name(name):
     return mac
 
 
-def describe_face(family_id, path, face_index=0):
-    data = (FONTS / path).read_bytes()
+def pack_fonts(pack):
+    """The `Fonts` folder of an opt-in runtime pack (see Tools/build_runtime_packs.py)."""
+    return ROOT / "Sources/FontPacks" / "".join(p.capitalize() for p in pack.split("-")) / "Fonts"
+
+
+def pack_manifests():
+    """Families of every pack manifest present, keyed by family id: (pack, family)."""
+    out = {}
+    for manifest in sorted((ROOT / "Sources/FontPacks").glob("*/Fonts/manifest.json")):
+        m = json.loads(manifest.read_text())
+        for fam in m["families"]:
+            if fam["id"] in out:
+                raise ProjectionError(f"{fam['id']}: family in two packs")
+            out[fam["id"]] = (m["pack"], fam)
+    return out
+
+
+def describe_face(family_id, path, face_index=0, pack=None):
+    root = pack_fonts(pack) if pack else FONTS
+    return describe_face_bytes(family_id, (root / path).read_bytes(), path, face_index)
+
+
+def describe_face_bytes(family_id, data, path, face_index=0):
     t = sfnt_tables(data, face_index)
     for required in ("head", "maxp", "name", "OS/2"):
         if required not in t:
@@ -110,6 +131,11 @@ def describe_face(family_id, path, face_index=0):
     }
 
 
+def face_count(root, path):
+    head = (root / path).read_bytes()[:12]
+    return struct.unpack(">I", head[8:12])[0] if head[:4] == b"ttcf" else 1
+
+
 def source_state(entry):
     status = entry["sourceCustody"]["status"]
     return "catalogOnly" if status == "NOT_VENDORED" else "sourceOnly"
@@ -118,6 +144,7 @@ def source_state(entry):
 def build(catalog_path, catalog_commit):
     catalog = json.loads(pathlib.Path(catalog_path).read_text())
     manifest = {f["id"]: f for f in json.loads(MANIFEST.read_text())["families"]}
+    packs = pack_manifests()
     families = []
     for e in catalog["entries"]:
         row = {
@@ -142,6 +169,21 @@ def build(catalog_path, catalog_commit):
                 "scope": recommendation.get("scope"),
                 "faces": [describe_face(e["id"], f) for f in m["files"]],
             }
+        elif runtime.get("status") == "PACK_PRESENT":
+            pack, m = packs.get(e["id"], (None, None))
+            if m is None or pack != runtime.get("pack") or runtime.get("files") != m["files"]:
+                raise ProjectionError(f"{e['id']}: catalog pack row disagrees with the pack manifest")
+            recommendation = (e.get("qualification") or {}).get("recommendation") or {}
+            row["state"] = "runtime"
+            row["runtime"] = {
+                "admission": "candidate",
+                "pack": pack,
+                "version": m["version"],
+                "license": m["license"],
+                "scope": recommendation.get("scope"),
+                "faces": [describe_face(e["id"], f, i, pack) for f in m["files"]
+                          for i in range(face_count(FONTS if pack is None else pack_fonts(pack), f))],
+            }
         else:
             row["state"] = source_state(e)
         families.append(row)
@@ -160,6 +202,7 @@ def verify(p, catalog_path=None):
     if p.get("schemaVersion") != SCHEMA_VERSION:
         raise ProjectionError("unsupported schemaVersion")
     manifest = {f["id"]: f for f in json.loads(MANIFEST.read_text())["families"]}
+    packs = pack_manifests()
     ids, selectors = set(), set()
     for f in p["families"]:
         fid, sel = f["familyID"], f["selector"]
@@ -170,14 +213,18 @@ def verify(p, catalog_path=None):
         ids.add(fid)
         selectors.add(sel)
         if f["state"] == "runtime":
-            if fid not in manifest:
+            pack = f["runtime"].get("pack")
+            if pack is None and fid not in manifest:
                 raise ProjectionError(f"{fid}: runtime family missing from manifest")
+            if pack is not None and (fid not in packs or packs[fid][0] != pack):
+                raise ProjectionError(f"{fid}: runtime family missing from pack {pack}")
+            files = manifest[fid]["files"] if pack is None else packs[fid][1]["files"]
             faces = f["runtime"]["faces"]
-            if sorted(x["path"] for x in faces) != sorted(manifest[fid]["files"]):
+            if sorted(set(x["path"] for x in faces)) != sorted(files):
                 raise ProjectionError(f"{fid}: faces disagree with manifest files")
             seen = set()
             for face in faces:
-                if face != describe_face(fid, face["path"], face["faceIndex"]):
+                if face != describe_face(fid, face["path"], face["faceIndex"], pack):
                     raise ProjectionError(f"{face['faceID']}: descriptor does not match bytes")
                 if face["faceID"] in seen:
                     raise ProjectionError(f"duplicate faceID {face['faceID']}")
@@ -191,7 +238,7 @@ def verify(p, catalog_path=None):
         if alias in selectors or target not in selectors or not ID_RE.match(alias):
             raise ProjectionError(f"invalid alias {alias} -> {target}")
     runtime_ids = {f["familyID"] for f in p["families"] if f["state"] == "runtime"}
-    if runtime_ids != set(manifest):
+    if runtime_ids != set(manifest) | set(packs):
         raise ProjectionError("runtime families differ from manifest")
     if catalog_path:
         rebuilt = build(catalog_path, p["catalogSource"]["commit"])

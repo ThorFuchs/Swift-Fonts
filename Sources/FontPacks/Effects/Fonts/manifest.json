@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "pack": "effects",
+  "families": [
+    {
+      "id": "monoton",
+      "displayName": "Monoton",
+      "version": "1.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/effects/monoton",
+      "files": [
+        "monoton/Monoton-Regular.ttf"
+      ],
+      "notices": [
+        "monoton/OFL.txt"
+      ]
+    },
+    {
+      "id": "alumni-sans-inline-one",
+      "displayName": "Alumni Sans Inline One",
+      "version": "1.100",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/effects/alumnisansinlineone",
+      "files": [
+        "alumni-sans-inline-one/AlumniSansInlineOne-Italic.ttf",
+        "alumni-sans-inline-one/AlumniSansInlineOne-Regular.ttf"
+      ],
+      "notices": [
+        "alumni-sans-inline-one/OFL.txt"
+      ]
+    },
+    {
+      "id": "londrina-outline",
+      "displayName": "Londrina Outline",
+      "version": "1.002",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/effects/londrinaoutline",
+      "files": [
+        "londrina-outline/LondrinaOutline-Regular.ttf"
+      ],
+      "notices": [
+        "londrina-outline/FONTLOG.txt",
+        "londrina-outline/OFL.txt"
+      ]
+    },
+    {
+      "id": "rampart-one",
+      "displayName": "Rampart One",
+      "version": "1.100",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/effects/rampartone",
+      "files": [
+        "rampart-one/RampartOne-Regular.ttf"
+      ],
+      "notices": [
+        "rampart-one/OFL.txt"
+      ]
+    },
+    {
+      "id": "tilt-prism",
+      "displayName": "Tilt Prism",
+      "version": "1.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/effects/tiltprism",
+      "files": [
+        "tilt-prism/TiltPrism[XROT,YROT].ttf"
+      ],
+      "notices": [
+        "tilt-prism/OFL.txt"
+      ]
+    },
+    {
+      "id": "codystar",
+      "displayName": "Codystar",
+      "version": "1.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/effects/codystar",
+      "files": [
+        "codystar/Codystar-Light.ttf",
+        "codystar/Codystar-Regular.ttf"
+      ],
+      "notices": [
+        "codystar/FONTLOG.txt",
+        "codystar/OFL.txt"
+      ]
+    },
+    {
+      "id": "hovden-stitch",
+      "displayName": "Hovden Stitch",
+      "version": "1.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/effects/hovdenstitch",
+      "files": [
+        "hovden-stitch/HovdenStitch-Regular.otf"
+      ],
+      "notices": [
+        "hovden-stitch/LICENSE.txt",
+        "hovden-stitch/README.md"
+      ]
+    },
+    {
+      "id": "faster-one",
+      "displayName": "Faster One",
+      "version": "1.003",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/effects/fasterone",
+      "files": [
+        "faster-one/FasterOne-Regular.ttf"
+      ],
+      "notices": [
+        "faster-one/FONTLOG.txt",
+        "faster-one/OFL.txt"
+      ]
+    },
+    {
+      "id": "fredericka-the-great",
+      "displayName": "Fredericka the Great",
+      "version": "1.001",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/effects/frederickathegreat",
+      "files": [
+        "fredericka-the-great/FrederickatheGreat-Regular.ttf"
+      ],
+      "notices": [
+        "fredericka-the-great/FONTLOG.txt",
+        "fredericka-the-great/OFL.txt"
+      ]
+    }
+  ],
+  "holds": [
+    {
+      "id": "monofett",
+      "reason": "designProposal"
+    },
+    {
+      "id": "zilla-slab-highlight",
+      "reason": "designProposal"
+    }
+  ]
+}

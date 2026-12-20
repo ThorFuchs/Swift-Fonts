@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "pack": "stencil",
+  "families": [
+    {
+      "id": "black-ops-one",
+      "displayName": "Black Ops One",
+      "version": "1.004",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/stencil/blackopsone",
+      "files": [
+        "black-ops-one/BlackOpsOne-Regular.ttf"
+      ],
+      "notices": [
+        "black-ops-one/FONTLOG.txt",
+        "black-ops-one/OFL.txt"
+      ]
+    },
+    {
+      "id": "allerta-stencil",
+      "displayName": "Allerta Stencil",
+      "version": "1.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/stencil/allertastencil",
+      "files": [
+        "allerta-stencil/AllertaStencil-Regular.ttf"
+      ],
+      "notices": [
+        "allerta-stencil/OFL.txt"
+      ]
+    },
+    {
+      "id": "saira-stencil-one",
+      "displayName": "Saira Stencil One",
+      "version": "1.004",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/stencil/sairastencilone",
+      "files": [
+        "saira-stencil-one/SairaStencilOne-Regular.ttf"
+      ],
+      "notices": [
+        "saira-stencil-one/OFL.txt"
+      ]
+    },
+    {
+      "id": "stardos-stencil",
+      "displayName": "Stardos Stencil",
+      "version": "1.001",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/stencil/stardosstencil",
+      "files": [
+        "stardos-stencil/StardosStencil-Bold.ttf",
+        "stardos-stencil/StardosStencil-Regular.ttf"
+      ],
+      "notices": [
+        "stardos-stencil/OFL.txt"
+      ]
+    },
+    {
+      "id": "big-shoulders-stencil",
+      "displayName": "Big Shoulders Stencil",
+      "version": "2.001",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/stencil/bigshouldersstencil",
+      "files": [
+        "big-shoulders-stencil/BigShouldersStencil[opsz,wght].ttf"
+      ],
+      "notices": [
+        "big-shoulders-stencil/OFL.txt"
+      ]
+    }
+  ],
+  "holds": []
+}

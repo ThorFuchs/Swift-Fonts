@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "pack": "ornamental",
+  "families": [
+    {
+      "id": "libertinus-serif-initials",
+      "displayName": "Libertinus Serif Initials",
+      "version": "7.051",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/ornamental/libertinus-serif-initials",
+      "files": [
+        "libertinus-serif-initials/LibertinusSerifInitials-Regular.otf"
+      ],
+      "notices": [
+        "libertinus-serif-initials/AUTHORS.txt",
+        "libertinus-serif-initials/CONTRIBUTORS.txt",
+        "libertinus-serif-initials/FONTLOG.txt",
+        "libertinus-serif-initials/OFL.txt",
+        "libertinus-serif-initials/README.md"
+      ]
+    },
+    {
+      "id": "gfs-eustace",
+      "displayName": "GFS Eustace",
+      "version": "1.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/ornamental/gfs-eustace",
+      "files": [
+        "gfs-eustace/GFSEustace.otf"
+      ],
+      "notices": [
+        "gfs-eustace/OFL-FAQ.txt",
+        "gfs-eustace/OFL.txt"
+      ]
+    },
+    {
+      "id": "cinzel-decorative",
+      "displayName": "Cinzel Decorative",
+      "version": "1.002",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/ornamental/cinzeldecorative",
+      "files": [
+        "cinzel-decorative/CinzelDecorative-Black.ttf",
+        "cinzel-decorative/CinzelDecorative-Bold.ttf",
+        "cinzel-decorative/CinzelDecorative-Regular.ttf"
+      ],
+      "notices": [
+        "cinzel-decorative/FONTLOG.txt",
+        "cinzel-decorative/OFL.txt"
+      ]
+    },
+    {
+      "id": "morris-jenson-initialen",
+      "displayName": "Morris Jenson Initialen",
+      "version": "1.000",
+      "license": "Public Domain (author declaration)",
+      "source": "Vendor/Fonts/ornamental/morris-jenson-initialen",
+      "files": [
+        "morris-jenson-initialen/Morris Jenson Initialen.ttf"
+      ],
+      "notices": [
+        "morris-jenson-initialen/LICENSE-AUTHOR-DECLARATION.txt"
+      ]
+    }
+  ],
+  "holds": [
+    {
+      "id": "eb-garamond-initials",
+      "reason": "faceIdentityCollision",
+      "detail": [
+        "eb-garamond-initials/regular"
+      ]
+    }
+  ]
+}

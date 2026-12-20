@@ -70,5 +70,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+      - name: Verify runtime packs are byte-identical to custody
+        run: python3 Tools/build_runtime_packs.py verify
       - name: Verify projection against bundled bytes and manifest
         run: python3 Tools/project_runtime_catalog.py verify --catalog Catalog/FontCatalog-R1.json

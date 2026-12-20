@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "pack": "blackletter",
+  "families": [
+    {
+      "id": "unifrakturmaguntia",
+      "displayName": "UnifrakturMaguntia",
+      "version": "2010.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/blackletter/unifrakturmaguntia",
+      "files": [
+        "unifrakturmaguntia/UnifrakturMaguntia-Book.ttf"
+      ],
+      "notices": [
+        "unifrakturmaguntia/OFL.txt"
+      ]
+    },
+    {
+      "id": "pirata-one",
+      "displayName": "Pirata One",
+      "version": "1.001",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/blackletter/pirataone",
+      "files": [
+        "pirata-one/PirataOne-Regular.ttf"
+      ],
+      "notices": [
+        "pirata-one/FONTLOG.txt",
+        "pirata-one/OFL.txt"
+      ]
+    },
+    {
+      "id": "offenbacher-schwabacher-cat",
+      "displayName": "Offenbacher Schwabacher CAT",
+      "version": "1.000",
+      "license": "OFL (embedded author grant; version unspecified)",
+      "source": "Vendor/Fonts/blackletter/offenbacher-schwabacher-cat",
+      "files": [
+        "offenbacher-schwabacher-cat/OfenbacherSchwabCAT.ttf"
+      ],
+      "notices": [
+        "offenbacher-schwabacher-cat/LICENSE-EMBEDDED-OFL-REFERENCE.txt"
+      ]
+    },
+    {
+      "id": "mala-tempora-currunt",
+      "displayName": "Mala Tempora Currunt",
+      "version": "1.121",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/blackletter/malatemporacurrunt",
+      "files": [
+        "mala-tempora-currunt/MalaTemporaCurrunt.ttf"
+      ],
+      "notices": [
+        "mala-tempora-currunt/OFL.txt",
+        "mala-tempora-currunt/README.md"
+      ]
+    },
+    {
+      "id": "unifrakturcook",
+      "displayName": "UnifrakturCook",
+      "version": "2011.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/blackletter/unifrakturcook",
+      "files": [
+        "unifrakturcook/UnifrakturCook-Bold.ttf"
+      ],
+      "notices": [
+        "unifrakturcook/FONTLOG.txt",
+        "unifrakturcook/OFL.txt"
+      ]
+    },
+    {
+      "id": "germania-one",
+      "displayName": "Germania One",
+      "version": "1.001",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/blackletter/germaniaone",
+      "files": [
+        "germania-one/GermaniaOne-Regular.ttf"
+      ],
+      "notices": [
+        "germania-one/FONTLOG.txt",
+        "germania-one/OFL.txt"
+      ]
+    },
+    {
+      "id": "grenze-gotisch",
+      "displayName": "Grenze Gotisch",
+      "version": "1.002",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/blackletter/grenzegotisch",
+      "files": [
+        "grenze-gotisch/GrenzeGotisch[wght].ttf"
+      ],
+      "notices": [
+        "grenze-gotisch/OFL.txt"
+      ]
+    },
+    {
+      "id": "missaali",
+      "displayName": "Missaali",
+      "version": "2.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/blackletter/missaali",
+      "files": [
+        "missaali/Missaali-Regular.otf"
+      ],
+      "notices": [
+        "missaali/OFL.txt",
+        "missaali/README"
+      ]
+    }
+  ],
+  "holds": []
+}

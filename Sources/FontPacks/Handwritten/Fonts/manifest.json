@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "pack": "handwritten",
+  "families": [
+    {
+      "id": "caveat",
+      "displayName": "Caveat",
+      "version": "2.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/handwritten/caveat",
+      "files": [
+        "caveat/Caveat[wght].ttf"
+      ],
+      "notices": [
+        "caveat/OFL.txt"
+      ]
+    },
+    {
+      "id": "architects-daughter",
+      "displayName": "Architects Daughter",
+      "version": "1.003",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/handwritten/architectsdaughter",
+      "files": [
+        "architects-daughter/ArchitectsDaughter-Regular.ttf"
+      ],
+      "notices": [
+        "architects-daughter/OFL.txt"
+      ]
+    },
+    {
+      "id": "mali",
+      "displayName": "Mali",
+      "version": "1.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/handwritten/mali",
+      "files": [
+        "mali/Mali-Bold.ttf",
+        "mali/Mali-BoldItalic.ttf",
+        "mali/Mali-ExtraLight.ttf",
+        "mali/Mali-ExtraLightItalic.ttf",
+        "mali/Mali-Italic.ttf",
+        "mali/Mali-Light.ttf",
+        "mali/Mali-LightItalic.ttf",
+        "mali/Mali-Medium.ttf",
+        "mali/Mali-MediumItalic.ttf",
+        "mali/Mali-Regular.ttf",
+        "mali/Mali-SemiBold.ttf",
+        "mali/Mali-SemiBoldItalic.ttf"
+      ],
+      "notices": [
+        "mali/OFL.txt"
+      ]
+    },
+    {
+      "id": "pecita",
+      "displayName": "Pecita",
+      "version": "5.400",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/handwritten/pecita",
+      "files": [
+        "pecita/Pecita.otf"
+      ],
+      "notices": [
+        "pecita/AUTHORS.txt",
+        "pecita/CONTRIBUTORS.txt",
+        "pecita/OFL.txt",
+        "pecita/README.md"
+      ]
+    },
+    {
+      "id": "amatic-sc",
+      "displayName": "Amatic SC",
+      "version": "2.505",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/handwritten/amaticsc",
+      "files": [
+        "amatic-sc/AmaticSC-Bold.ttf",
+        "amatic-sc/AmaticSC-Regular.ttf"
+      ],
+      "notices": [
+        "amatic-sc/OFL.txt"
+      ]
+    },
+    {
+      "id": "kalam",
+      "displayName": "Kalam",
+      "version": "2.001",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/handwritten/kalam",
+      "files": [
+        "kalam/Kalam-Bold.ttf",
+        "kalam/Kalam-Light.ttf",
+        "kalam/Kalam-Regular.ttf"
+      ],
+      "notices": [
+        "kalam/OFL.txt"
+      ]
+    },
+    {
+      "id": "shantell-sans",
+      "displayName": "Shantell Sans",
+      "version": "1.011",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/handwritten/shantellsans",
+      "files": [
+        "shantell-sans/ShantellSans-Italic[BNCE,INFM,SPAC,wght].ttf",
+        "shantell-sans/ShantellSans[BNCE,INFM,SPAC,wght].ttf"
+      ],
+      "notices": [
+        "shantell-sans/OFL.txt"
+      ]
+    },
+    {
+      "id": "playwrite-de-grund",
+      "displayName": "Playwrite DE Grund",
+      "version": "1.003",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/handwritten/playwritedegrund",
+      "files": [
+        "playwrite-de-grund/PlaywriteDEGrund[wght].ttf"
+      ],
+      "notices": [
+        "playwrite-de-grund/OFL.txt"
+      ]
+    },
+    {
+      "id": "uncial-antiqua",
+      "displayName": "Uncial Antiqua",
+      "version": "1.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/handwritten/uncialantiqua",
+      "files": [
+        "uncial-antiqua/UncialAntiqua-Regular.ttf"
+      ],
+      "notices": [
+        "uncial-antiqua/FONTLOG.txt",
+        "uncial-antiqua/OFL.txt"
+      ]
+    }
+  ],
+  "holds": []
+}

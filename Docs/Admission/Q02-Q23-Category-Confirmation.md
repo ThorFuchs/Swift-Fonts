@@ -1,39 +1,39 @@
-# Category confirmation Q02–Q23 (proposal)
+# Category confirmation Q02–Q23
 
-**Status: RECOMMENDATIONS PENDING OWNER CONFIRMATION.** Same shape as Q01 (`Catalog/FontQA-Q01-decisions.json`, confirmed 2026-12-20). Confirming this proposal closes gate G1 per family. It does not admit, release or change a default by itself.
+**Status: CONFIRMED by the owner on 2026-12-20.** Same shape as Q01 (`Catalog/FontQA-Q01-decisions.json`, also confirmed 2026-12-20). The confirmation closes gate G1 for every family below except the three excluded design proposals. It does not admit, release or change a default by itself.
 
 Machine-readable: `Catalog/FontQA-Q02-Q23-decisions.json`. Scope measured from the cmap intersection of every shipped face (Swift-Fonts runtime packs, projection 181423c7): broad-probe = Basic Latin + Latin-1 letters + core Latin Extended-A + modern Greek; european-latin = without Greek; western-latin = Latin-1 letters without the Extended-A probe; basic-latin = A-Z, a-z, 0-9 only; restricted-caps = uppercase only. Math, emoji, language and ornament families keep their own profiles.
 
-Policy for every category: no silent fallback, no synthesized italic or bold, and the engine enforces the stated scope (a scalar outside it is a typed failure).
+Policy for every category: no silent fallback, no synthesized italic or bold, and the engine enforces the stated scope (a scalar outside it is a typed failure). Families marked *named faces* have several faces with the same weight and style; each face is selected by its PostScript-derived name.
 
-| Wave | Category | Families | KEEP (broad) | KEEP restricted | Held | Proposed default |
+| Wave | Category | Families | KEEP (broad) | KEEP restricted | Excluded | Default |
 | --- | --- | ---: | ---: | ---: | --- | --- |
 | Q02 | serif | 10 | 5 | 5 | – | IBM Plex Serif |
 | Q03 | slab | 6 | 1 | 5 | – | Bitter |
-| Q04 | mono | 11 | 5 | 5 | Compagnon (face collision) | Cascadia Mono |
+| Q04 | mono | 11 | 5 | 6 | – | Cascadia Mono |
 | Q05 | condensed | 7 | 2 | 5 | – | Roboto Condensed |
 | Q06 | handwritten | 9 | 1 | 8 | – | Caveat |
 | Q07 | script | 6 | 0 | 6 | – | Great Vibes |
 | Q08 | comic | 5 | 0 | 5 | – | Comic Neue (proposed) |
-| Q09 | graffiti | 4 | 0 | 3 | Graffiti Treat (face collision) | – |
+| Q09 | graffiti | 4 | 0 | 4 | – | – |
 | Q10 | blackletter | 8 | 0 | 8 | – | UnifrakturMaguntia |
 | Q11 | display | 13 | 1 | 12 | – | Archivo Black |
 | Q12 | stencil | 5 | 0 | 5 | – | Black Ops One |
-| Q13 | ornamental | 5 | 0 | 4 | EB Garamond Initials (face collision) | Libertinus Serif Initials |
+| Q13 | ornamental | 5 | 0 | 5 | – | Libertinus Serif Initials |
 | Q14 | retro | 7 | 0 | 7 | – | Fontdiner Swanky |
 | Q15 | grunge | 4 | 0 | 4 | – | Rubik Distressed |
 | Q16 | techno | 8 | 2 | 6 | – | Oxanium |
-| Q17 | effects | 11 | 0 | 9 | Monofett (proposal), Zilla Slab Highlight (proposal) | Monoton |
+| Q17 | effects | 11 | 0 | 9 | Monofett, Zilla Slab Highlight | Monoton |
 | Q18 | tuscan | 4 | 0 | 4 | – | Rye |
-| Q19 | math | 4 | 0 | 3 | Lete Sans Math (proposal) | STIX Two Math |
+| Q19 | math | 4 | 0 | 3 | Lete Sans Math | STIX Two Math |
 | Q20 | emoji | 5 | 0 | 5 | – | Twemoji |
-| Q21 | language | 3 | 0 | 2 | Adobe Source Han Sans (face collision) | – |
+| Q21 | language | 3 | 0 | 3 | – | – |
 | Q22 | unicode-ornaments | 1 | 0 | 1 | – | – |
 | Q23 | pua-ornaments | 2 | 0 | 2 | – | – |
 
 ## Scope per family
 
-| Selector | Family | Recommendation | Scope |
+| Selector | Family | Decision | Scope |
 | --- | --- | --- | --- |
 | `serif.plex` | IBM Plex Serif | KEEP_RESTRICTED | european-latin |
 | `serif.source` | Source Serif 4 | KEEP | broad-probe |
@@ -61,7 +61,7 @@ Policy for every category: no silent fallback, no synthesized italic or bold, an
 | `mono.compact` | Iosevka Fixed (normal width) | KEEP | broad-probe |
 | `mono.accessible` | Atkinson Hyperlegible Mono | KEEP_RESTRICTED | european-latin |
 | `mono.typewriter` | Courier Prime | KEEP_RESTRICTED | european-latin |
-| `mono.literary` | Compagnon | HOLD | faceIdentityCollision |
+| `mono.literary` | Compagnon | KEEP_RESTRICTED | western-latin (named faces) |
 | `condensed.roboto` | Roboto Condensed | KEEP | broad-probe |
 | `condensed.plex` | IBM Plex Sans Condensed | KEEP_RESTRICTED | european-latin |
 | `condensed.humanist` | Fira Sans Condensed | KEEP | broad-probe |
@@ -91,7 +91,7 @@ Policy for every category: no silent fallback, no synthesized italic or bold, an
 | `comic.cartoon` | Bubblegum Sans | KEEP_RESTRICTED | western-latin |
 | `graffiti.default` | Sedgwick Ave | KEEP_RESTRICTED | european-latin |
 | `graffiti.bubble` | Bubblez Graffiti | KEEP_RESTRICTED | basic-latin |
-| `graffiti.angular` | Graffiti Treat | HOLD | faceIdentityCollision |
+| `graffiti.angular` | Graffiti Treat | KEEP_RESTRICTED | western-latin (named faces) |
 | `graffiti.spray` | Rubik Spray Paint | KEEP_RESTRICTED | european-latin |
 | `blackletter.fraktur` | UnifrakturMaguntia | KEEP_RESTRICTED | western-latin |
 | `blackletter.textura` | Pirata One | KEEP_RESTRICTED | european-latin |
@@ -120,7 +120,7 @@ Policy for every category: no silent fallback, no synthesized italic or bold, an
 | `stencil.serif` | Stardos Stencil | KEEP_RESTRICTED | western-latin |
 | `stencil.condensed` | Big Shoulders Stencil | KEEP_RESTRICTED | european-latin |
 | `ornamental.libertinus` | Libertinus Serif Initials | KEEP_RESTRICTED | restricted-caps |
-| `ornamental.renaissance` | EB Garamond Initials | HOLD | faceIdentityCollision |
+| `ornamental.renaissance` | EB Garamond Initials | KEEP_RESTRICTED | restricted-caps (named faces) |
 | `ornamental.byzantine` | GFS Eustace | KEEP_RESTRICTED | restricted-caps |
 | `ornamental.inscriptional` | Cinzel Decorative | KEEP_RESTRICTED | european-latin |
 | `ornamental.floral` | Morris Jenson Initialen | KEEP_RESTRICTED | basic-latin |
@@ -159,9 +159,9 @@ Policy for every category: no silent fallback, no synthesized italic or bold, an
 | `math.default` | STIX Two Math | KEEP_RESTRICTED | math-profile |
 | `math.plex` | IBM Plex Math | KEEP_RESTRICTED | math-profile |
 | `math.libertinus` | Libertinus Math | KEEP_RESTRICTED | math-profile |
-| `math.sans` | Lete Sans Math | DESIGN_DECISION_REQUIRED | designProposal |
-| `effects.enclosed` | Monofett | DESIGN_DECISION_REQUIRED | designProposal |
-| `effects.highlight` | Zilla Slab Highlight | DESIGN_DECISION_REQUIRED | designProposal |
+| `math.sans` | Lete Sans Math | EXCLUDED_DESIGN_PROPOSAL | – |
+| `effects.enclosed` | Monofett | EXCLUDED_DESIGN_PROPOSAL | – |
+| `effects.highlight` | Zilla Slab Highlight | EXCLUDED_DESIGN_PROPOSAL | – |
 | `emoji.classic` | Twemoji | KEEP_RESTRICTED | emoji-profile |
 | `emoji.3d` | Noto 3D Emoji | KEEP_RESTRICTED | emoji-profile |
 | `emoji.flat` | Fluent Flat | KEEP_RESTRICTED | emoji-profile |
@@ -169,14 +169,7 @@ Policy for every category: no silent fallback, no synthesized italic or bold, an
 | `emoji.playful` | Blobmoji 2 | KEEP_RESTRICTED | emoji-profile |
 | `language.arabic` | IBM Plex Sans Arabic | KEEP_RESTRICTED | language-profile |
 | `language.hebrew` | IBM Plex Sans Hebrew | KEEP_RESTRICTED | language-profile |
-| `language.cjk` | Adobe Source Han Sans | HOLD | faceIdentityCollision |
+| `language.cjk` | Adobe Source Han Sans | KEEP_RESTRICTED | language-profile (named faces) |
 | `ornaments.classic` | Ornaments Classic | KEEP_RESTRICTED | ornament-resource |
 | `ornaments.historical` | Ornaments Historical | KEEP_RESTRICTED | ornament-resource |
 | `ornaments.flourish` | Ornaments Flourish | KEEP_RESTRICTED | ornament-resource |
-
-## Decisions requested
-
-1. Confirm KEEP / KEEP_RESTRICTED with the measured scope for every family above.
-2. Confirm the proposed default per category (from the catalogue `defaultCandidate`); graffiti, language and the ornament groups have none.
-3. Decide the three design proposals (Monofett, Zilla Slab Highlight, Lete Sans Math): accept, or keep out of the runtime.
-4. The four face-collision families stay held until the engine selects named faces; no decision needed now.

@@ -1,8 +1,13 @@
 {
   "wave": "FV-Q02-Q23",
-  "status": "RECOMMENDATIONS_PENDING_USER_CONFIRMATION",
+  "status": "USER_CONFIRMED",
   "runtimeAdmission": false,
   "vendorChanged": false,
+  "confirmation": {
+    "date": "2026-12-20",
+    "by": "owner",
+    "scope": "All recommendations as proposed: KEEP / KEEP_RESTRICTED with the measured scope, proposed category defaults; the three design proposals (Monofett, Zilla Slab Highlight, Lete Sans Math) stay out of the runtime."
+  },
   "method": "Scope measured from the cmap intersection of every shipped face (Swift-Fonts runtime packs, projection 181423c7): broad-probe = Basic Latin + Latin-1 letters + core Latin Extended-A + modern Greek; european-latin = without Greek; western-latin = Latin-1 letters without the Extended-A probe; basic-latin = A-Z, a-z, 0-9 only; restricted-caps = uppercase only. Math, emoji, language and ornament families keep their own profiles.",
   "policy": {
     "silentFallback": false,
@@ -274,10 +279,10 @@
       "category": "mono",
       "selector": "mono.literary",
       "family": "Compagnon",
-      "recommendation": "HOLD",
-      "scope": null,
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin",
       "nativeQualification": "HOLD",
-      "hold": "faceIdentityCollision",
+      "namedFaces": true,
       "designCondition": "ACCEPTED_DESIGN_CONDITIONAL"
     },
     {
@@ -549,10 +554,10 @@
       "category": "graffiti",
       "selector": "graffiti.angular",
       "family": "Graffiti Treat",
-      "recommendation": "HOLD",
-      "scope": null,
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin",
       "nativeQualification": "HOLD",
-      "hold": "faceIdentityCollision",
+      "namedFaces": true,
       "designCondition": "ACCEPTED_DESIGN_CONDITIONAL"
     },
     {
@@ -817,10 +822,10 @@
       "category": "ornamental",
       "selector": "ornamental.renaissance",
       "family": "EB Garamond Initials",
-      "recommendation": "HOLD",
-      "scope": null,
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "restricted-caps",
       "nativeQualification": "HOLD",
-      "hold": "faceIdentityCollision"
+      "namedFaces": true
     },
     {
       "wave": "Q13",
@@ -1173,30 +1178,27 @@
       "category": "math",
       "selector": "math.sans",
       "family": "Lete Sans Math",
-      "recommendation": "DESIGN_DECISION_REQUIRED",
+      "recommendation": "EXCLUDED_DESIGN_PROPOSAL",
       "scope": null,
-      "nativeQualification": "HOLD",
-      "hold": "designProposal"
+      "nativeQualification": "HOLD"
     },
     {
       "wave": "Q17",
       "category": "effects",
       "selector": "effects.enclosed",
       "family": "Monofett",
-      "recommendation": "DESIGN_DECISION_REQUIRED",
+      "recommendation": "EXCLUDED_DESIGN_PROPOSAL",
       "scope": null,
-      "nativeQualification": "HOLD",
-      "hold": "designProposal"
+      "nativeQualification": "HOLD"
     },
     {
       "wave": "Q17",
       "category": "effects",
       "selector": "effects.highlight",
       "family": "Zilla Slab Highlight",
-      "recommendation": "DESIGN_DECISION_REQUIRED",
+      "recommendation": "EXCLUDED_DESIGN_PROPOSAL",
       "scope": null,
-      "nativeQualification": "HOLD",
-      "hold": "designProposal"
+      "nativeQualification": "HOLD"
     },
     {
       "wave": "Q20",
@@ -1273,10 +1275,10 @@
       "category": "language",
       "selector": "language.cjk",
       "family": "Adobe Source Han Sans",
-      "recommendation": "HOLD",
-      "scope": null,
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "language-profile",
       "nativeQualification": "HOLD",
-      "hold": "faceIdentityCollision",
+      "namedFaces": true,
       "designCondition": "ACCEPTED_DESIGN_CONDITIONAL"
     },
     {
@@ -1308,9 +1310,8 @@
     }
   ],
   "counts": {
-    "KEEP_RESTRICTED": 114,
+    "KEEP_RESTRICTED": 118,
     "KEEP": 17,
-    "HOLD": 4,
-    "DESIGN_DECISION_REQUIRED": 3
+    "EXCLUDED_DESIGN_PROPOSAL": 3
   }
 }

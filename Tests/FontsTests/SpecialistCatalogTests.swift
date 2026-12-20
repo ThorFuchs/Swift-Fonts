@@ -8,6 +8,7 @@ import Testing
         ("missaali", "blackletter.manuscript"),
         ("gfs-nicefore", "display.byzantine"),
         ("libertinus-serif-initials", "ornamental.libertinus"),
+        ("eb-garamond-initials", "ornamental.renaissance"),
         ("gfs-eustace", "ornamental.byzantine"),
         ("morris-jenson-initialen", "ornamental.floral")
     ] {
@@ -18,13 +19,13 @@ import Testing
         #expect(family.entry.selector == selector && family.admission == .candidate)
         #expect(family.pack == family.entry.category)
     }
-    // Six Initials layer files share weight and style: held.
-    guard case .sourceOnly(let initials, .familyID) = c.lookup(.familyID("eb-garamond-initials")) else {
-        Issue.record("eb-garamond-initials must stay source-only")
-        return
+    // The Initials layers share weight and style: named faces, one sfnt per layer.
+    guard case .runtime(let initials, _) = c.lookup(.familyID("eb-garamond-initials")) else {
+        Issue.record("eb-garamond-initials must be packed"); return
     }
-    #expect(initials.selector == "ornamental.renaissance")
+    #expect(initials.faces.map(\.faceID.rawValue) == ["eb-garamond-initials/ebgaramondinitials",
+            "eb-garamond-initials/ebgaramondinitialsf1", "eb-garamond-initials/ebgaramondinitialsf2"])
     #expect(c.entries.count == 149)
-    #expect(c.allRuntimeFamilies.count == 142 && c.allRuntimeFamilies.filter { $0.pack == nil }.count == 5)
+    #expect(c.allRuntimeFamilies.count == 146 && c.allRuntimeFamilies.filter { $0.pack == nil }.count == 5)
     #expect(c.allRuntimeFamilies.filter { $0.pack == nil }.flatMap(\.faces).count == 11)
 }

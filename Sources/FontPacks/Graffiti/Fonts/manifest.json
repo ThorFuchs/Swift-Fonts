@@ -30,6 +30,22 @@
       ]
     },
     {
+      "id": "graffiti-treat",
+      "displayName": "Graffiti Treat",
+      "version": "3.002",
+      "license": "CC0-1.0",
+      "source": "Vendor/Fonts/graffiti/graffititreat",
+      "files": [
+        "graffiti-treat/Graffiti Treat.otf",
+        "graffiti-treat/Graffiti Treat Back.otf",
+        "graffiti-treat/Graffiti Treat Front.otf"
+      ],
+      "notices": [
+        "graffiti-treat/license.pdf",
+        "graffiti-treat/license.txt"
+      ]
+    },
+    {
       "id": "rubik-spray-paint",
       "displayName": "Rubik Spray Paint",
       "version": "2.200",
@@ -43,13 +59,5 @@
       ]
     }
   ],
-  "holds": [
-    {
-      "id": "graffiti-treat",
-      "reason": "faceIdentityCollision",
-      "detail": [
-        "graffiti-treat/regular"
-      ]
-    }
-  ]
+  "holds": []
 }

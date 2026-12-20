@@ -142,15 +142,25 @@
       "notices": [
         "courier-prime/OFL.txt"
       ]
-    }
-  ],
-  "holds": [
+    },
     {
       "id": "compagnon",
-      "reason": "faceIdentityCollision",
-      "detail": [
-        "compagnon/regular"
+      "displayName": "Compagnon",
+      "version": "1.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/mono/compagnon",
+      "files": [
+        "compagnon/Compagnon-Bold.otf",
+        "compagnon/Compagnon-Light.otf",
+        "compagnon/Compagnon-LightItalic.otf",
+        "compagnon/Compagnon-Medium.otf",
+        "compagnon/Compagnon-Roman.otf"
+      ],
+      "notices": [
+        "compagnon/LICENSE.txt",
+        "compagnon/README.md"
       ]
     }
-  ]
+  ],
+  "holds": []
 }

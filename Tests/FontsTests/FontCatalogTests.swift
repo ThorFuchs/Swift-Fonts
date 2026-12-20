@@ -51,8 +51,8 @@ private func runtime(_ query: FontCatalogQuery) throws -> (FontRuntimeFamily, Fo
 @Test func everyRuntimeFaceVerifiesAgainstItsBytes() throws {
     let catalog = try catalog()
     let families = catalog.runtimeFamilies
-    // 11 core faces plus every face of the 137 packed families; the tests link all packs.
-    #expect(families.count == 142 && families.flatMap(\.faces).count == 347)
+    // 11 core faces plus every face of the 141 packed families; the tests link all packs.
+    #expect(families.count == 146 && families.flatMap(\.faces).count == 378)
     for family in families {
         for face in family.faces {
             let data = try catalog.verify(face)
@@ -109,18 +109,27 @@ private func runtime(_ query: FontCatalogQuery) throws -> (FontRuntimeFamily, Fo
         // A WOFF/WOFF2 duplicate of an sfnt stem is never shipped.
         #expect(family.faces.allSatisfy { !$0.path.hasSuffix(".woff") && !$0.path.hasSuffix(".woff2") })
     }
-    // Front/Back layers share weight and style: held until named faces are selectable.
-    guard case .sourceOnly(let treat, .familyID) = c.lookup(.familyID("graffiti-treat")) else {
-        Issue.record("graffiti-treat must stay source-only")
+    // Front/Back layers share weight and style, so every face is named by its PostScript name.
+    guard case .runtime(let treat, .familyID) = c.lookup(.familyID("graffiti-treat")) else {
+        Issue.record("graffiti-treat must be packed with named faces")
         return
     }
-    #expect(treat.selector == "graffiti.angular")
+    #expect(treat.faces.map(\.faceID.rawValue) ==
+            ["graffiti-treat/graffititreat-regular", "graffiti-treat/graffititreatback-regular",
+             "graffiti-treat/graffititreatfront-regular"])
+    #expect(Set(treat.faces.map(\.weight)) == [400] && Set(treat.faces.map(\.style)) == [.upright])
+    // A collection contributes every face; the regional cuts are named.
+    guard case .runtime(let han, _) = c.lookup(.familyID("adobe-source-han-sans")) else {
+        Issue.record("Source Han Sans must be packed"); return
+    }
+    #expect(han.faces.count == 20 && Set(han.faces.map(\.faceIndex)) == Set(0...9))
+    #expect(han.face("adobe-source-han-sans/sourcehansanssc-bold")?.faceIndex == 2)
 }
 
 @Test func anUnlinkedPackAnswersPackNotLinkedAndNeverAURL() throws {
     let data = try Data(contentsOf: FontLibrary.directory.appendingPathComponent("catalog-projection.json"))
     let coreOnly = try FontCatalog(projection: data, root: FontLibrary.directory)
-    #expect(coreOnly.linkedPacks.isEmpty && coreOnly.runtimeFamilies.count == 5 && coreOnly.allRuntimeFamilies.count == 142)
+    #expect(coreOnly.linkedPacks.isEmpty && coreOnly.runtimeFamilies.count == 5 && coreOnly.allRuntimeFamilies.count == 146)
     guard case .packNotLinked(let plex, .canonicalSelector) = coreOnly.lookup(.selector("sans.plex")) else {
         Issue.record("sans.plex must report its unlinked pack")
         return

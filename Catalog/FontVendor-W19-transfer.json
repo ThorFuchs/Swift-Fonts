@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 2,
+  "status": "VERIFIED_SOURCE_BYTES",
+  "sources": [
+    {
+      "type": "gitTree",
+      "repository": "https://github.com/IBM/plex",
+      "commit": "ba3013d72a8419a22c758cc51c44e04ac7ea565b"
+    },
+    {
+      "type": "gitTree",
+      "repository": "https://github.com/abccsss/LeteSansMath",
+      "commit": "5672e4573903c5658fb74d96b4282bfb4ed2404f"
+    },
+    {
+      "type": "gitTree",
+      "repository": "https://github.com/stipub/stixfonts",
+      "commit": "744a22a4dd626cd14d75728aef34fc8ad7c85db0"
+    },
+    {
+      "type": "texLiveInstalledPackage",
+      "repository": "https://ctan.org/pkg/libertinus-fonts",
+      "receiptPath": "Catalog/Provenance/W19-libertinus-mactex-receipt.json",
+      "receiptSha256": "7b63c86274d9a7d52a775b5b77060206ddc72bea12957894c7370cfd38ac7fd2",
+      "distribution": "MacTeX 2025 / TeX Live 2025",
+      "package": "libertinus-fonts",
+      "catalogueVersion": "7.051",
+      "revision": 72484,
+      "packageRecord": "Catalog/Provenance/W19-libertinus-fonts.tlpobj",
+      "packageRecordSha256": "20e970017ea7871d1a6674fd20721b1ec250d2c7f770a5693b92a83346d526c8",
+      "publisherRepository": "https://github.com/alerque/libertinus",
+      "publisherTag": "v7.051",
+      "publisherCommit": "9c31f8b436b8ea33dccffbca3972a88d5ff75b0f"
+    }
+  ],
+  "counts": {
+    "families": 4,
+    "files": 21,
+    "fontFiles": 5,
+    "bytes": 2921901,
+    "fontBytes": 2810144
+  },
+  "files": [
+    {
+      "path": "Vendor/Fonts/math/ibmplexmath/IBMPlexMath-Regular.otf",
+      "sha": "2eb97841ce355f924d03f313b096dd577d1c63ee",
+      "sha256": "55b36d7d83fe8d319c02bb0dc63749e12a96c910c3aab4e7aaa18b7c176e4d2a",
+      "bytes": 747712,
+      "family": "ibmplexmath",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "2eb97841ce355f924d03f313b096dd577d1c63ee"
+    },
+    {
+      "path": "Vendor/Fonts/math/ibmplexmath/PACKAGE-LICENSE.txt",
+      "sha": "c35c4c618fab33da8695177b3a6cefe0810b7b28",
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+      "bytes": 4456,
+      "family": "ibmplexmath",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "c35c4c618fab33da8695177b3a6cefe0810b7b28"
+    },
+    {
+      "path": "Vendor/Fonts/math/ibmplexmath/README.md",
+      "sha": "8c289c5352b0f7ad94be98767fdb19748fc53c4c",
+      "sha256": "d116da5bfb29bcaed1944411a8bafed936466f07a56aac0f99f0b17e74b77018",
+      "bytes": 4250,
+      "family": "ibmplexmath",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "8c289c5352b0f7ad94be98767fdb19748fc53c4c"
+    },
+    {
+      "path": "Vendor/Fonts/math/ibmplexmath/license.txt",
+      "sha": "f72f76504cd73cf2c00b140b2743c138320597b6",
+      "sha256": "91c25c350d3cac39da2736d74f7ba37ef648f5237a4e330a240615bc8d8c4360",
+      "bytes": 4360,
+      "family": "ibmplexmath",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "f72f76504cd73cf2c00b140b2743c138320597b6"
+    },
+    {
+      "path": "Vendor/Fonts/math/ibmplexmath/package.json",
+      "sha": "d026d4ac5abc23a33af73acc0e67ea36d40a8239",
+      "sha256": "661bf350df54c88d68b38a7df454720a1091c902e59600dfd707a4c32b3b836a",
+      "bytes": 704,
+      "family": "ibmplexmath",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "d026d4ac5abc23a33af73acc0e67ea36d40a8239"
+    },
+    {
+      "path": "Vendor/Fonts/math/letesansmath/LICENSE.txt",
+      "sha": "cfb86fcd2cf7decdc4e4e9258d31bd81350b041b",
+      "sha256": "9fe21cbbea717de5a24d757c1564e1f2fde6d8d8cbd975a4f327886b68ed5895",
+      "bytes": 4579,
+      "family": "letesansmath",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "cfb86fcd2cf7decdc4e4e9258d31bd81350b041b"
+    },
+    {
+      "path": "Vendor/Fonts/math/letesansmath/LeteSansMath-Bold.otf",
+      "sha": "8d7d0be68b30d930fdf9712902c9260fe8099f0b",
+      "sha256": "d3508042b151731abb533ee33befbe2025e103aa23bdd70c37e0a7e7818f6851",
+      "bytes": 150456,
+      "family": "letesansmath",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "8d7d0be68b30d930fdf9712902c9260fe8099f0b"
+    },
+    {
+      "path": "Vendor/Fonts/math/letesansmath/LeteSansMath.otf",
+      "sha": "662ea4e5c3d9e849b139b4e3b2772f5cfac6b133",
+      "sha256": "8e6f7468e12c19668943e71353f8ae0769682547146f11f3471da6f5f9db68b6",
+      "bytes": 484476,
+      "family": "letesansmath",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "662ea4e5c3d9e849b139b4e3b2772f5cfac6b133"
+    },
+    {
+      "path": "Vendor/Fonts/math/libertinusmath/AUTHORS.txt",
+      "sha": "5d31e1fe9d9167fb145420a8dbc3d141ad77130d",
+      "sha256": "2bb5ea792d2a2d9a5bdb3f215651f7c7ff287aea6edf044b4189772c0001558f",
+      "bytes": 1123,
+      "family": "libertinusmath",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "texLiveInstalledPackage",
+      "sourcePath": "texmf-dist/doc/fonts/libertinus-fonts/AUTHORS.txt",
+      "posixCksum": 1675510032
+    },
+    {
+      "path": "Vendor/Fonts/math/libertinusmath/CONTRIBUTORS.txt",
+      "sha": "1398cbd14ab4fb2750cb610e373d489e040a32ec",
+      "sha256": "72237a98f42d8b9608411b2bfd7ca63340170f0f636c8078c897b7d260bc6919",
+      "bytes": 1230,
+      "family": "libertinusmath",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "texLiveInstalledPackage",
+      "sourcePath": "texmf-dist/doc/fonts/libertinus-fonts/CONTRIBUTORS.txt",
+      "posixCksum": 411656980
+    },
+    {
+      "path": "Vendor/Fonts/math/libertinusmath/FONTLOG.txt",
+      "sha": "c931826fad83011a4e7036380bc0e47274deba59",
+      "sha256": "6a2e5afdbd0756540783ffdbf30cbd2b150ab3a4315ff2aab0e667e75f39b31d",
+      "bytes": 17937,
+      "family": "libertinusmath",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "texLiveInstalledPackage",
+      "sourcePath": "texmf-dist/doc/fonts/libertinus-fonts/FONTLOG.txt",
+      "posixCksum": 4055593550
+    },
+    {
+      "path": "Vendor/Fonts/math/libertinusmath/LibertinusMath-Regular.otf",
+      "sha": "d3ba6f974acfbc581ed241a0f51617d32f4be87a",
+      "sha256": "e81bd44acbb7119c8f00128b36fecc5d980e10d2450a226ba52402ccf4da9d32",
+      "bytes": 588848,
+      "family": "libertinusmath",
+      "kind": "font",
+      "ok": true,
+      "originType": "texLiveInstalledPackage",
+      "sourcePath": "texmf-dist/fonts/opentype/public/libertinus-fonts/LibertinusMath-Regular.otf",
+      "posixCksum": 3547936705
+    },
+    {
+      "path": "Vendor/Fonts/math/libertinusmath/OFL.txt",
+      "sha": "e85f1f4c4170ac4844ba066c87a714fa58224430",
+      "sha256": "9aeecc8107c489ec1ec0068b0313e531a760edf3493705b32ab8ab8215a8794e",
+      "bytes": 4426,
+      "family": "libertinusmath",
+      "kind": "license",
+      "ok": true,
+      "originType": "texLiveInstalledPackage",
+      "sourcePath": "texmf-dist/doc/fonts/libertinus-fonts/OFL.txt",
+      "posixCksum": 2645328672
+    },
+    {
+      "path": "Vendor/Fonts/math/libertinusmath/README.md",
+      "sha": "5b5e648b233e3c9f839265e13f79fe4e0ae09d1f",
+      "sha256": "d5c80604724e154aeaeef68ad31e4943aefd316e04340bc21ee142e3dc2bd222",
+      "bytes": 6650,
+      "family": "libertinusmath",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "texLiveInstalledPackage",
+      "sourcePath": "texmf-dist/doc/fonts/libertinus-fonts/README.md",
+      "posixCksum": 2688356932
+    },
+    {
+      "path": "Vendor/Fonts/math/stixtwomath/AUTHORS.txt",
+      "sha": "9c2d35cfc3cf6b8fb37b8f9e25acd5c99c172086",
+      "sha256": "90b935aecac16c23d142cb96cbd06b4e9d505fffddb17ec9fe38c41c05608ad7",
+      "bytes": 647,
+      "family": "stixtwomath",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "9c2d35cfc3cf6b8fb37b8f9e25acd5c99c172086"
+    },
+    {
+      "path": "Vendor/Fonts/math/stixtwomath/CONTRIBUTORS.txt",
+      "sha": "b83477d10d56d581fdadf6f6b2ade35f6c85c757",
+      "sha256": "4d458695d7166bc7100bfa3d7936390504304eff7e4defa3d98452d77a6677cb",
+      "bytes": 484,
+      "family": "stixtwomath",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "b83477d10d56d581fdadf6f6b2ade35f6c85c757"
+    },
+    {
+      "path": "Vendor/Fonts/math/stixtwomath/FONTLOG.txt",
+      "sha": "7d92ff06ac8d721ea10c68ffa1729b73a0748ab7",
+      "sha256": "72370ec269d5a7941ab4d45b3057599db771d119e3546ee516ddee8c3bff4204",
+      "bytes": 42578,
+      "family": "stixtwomath",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "7d92ff06ac8d721ea10c68ffa1729b73a0748ab7"
+    },
+    {
+      "path": "Vendor/Fonts/math/stixtwomath/OFL.txt",
+      "sha": "11b7b8e8892a6ec8fbe709cc10fa7a12d53a4501",
+      "sha256": "0c8825913b60d858aacdb33c4ca6660a7d64b0d6464702efbb19313f5765861a",
+      "bytes": 4519,
+      "family": "stixtwomath",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "11b7b8e8892a6ec8fbe709cc10fa7a12d53a4501"
+    },
+    {
+      "path": "Vendor/Fonts/math/stixtwomath/README.md",
+      "sha": "ee61086f39ff42aa9c2b528d5d821b3a8970e66e",
+      "sha256": "97f947cf9613cf9feb6ceb72b9f548aec3ff5f48704d2c0e66ddd7d3c6e76438",
+      "bytes": 13722,
+      "family": "stixtwomath",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "ee61086f39ff42aa9c2b528d5d821b3a8970e66e"
+    },
+    {
+      "path": "Vendor/Fonts/math/stixtwomath/STIXTwoMath-Regular.otf",
+      "sha": "29aa3b941578bd5afe71682724370e62f5879e55",
+      "sha256": "3a5f3f26f40d5698b3c62dd085d48d6663696a3f80825aab8b553d5097518e8c",
+      "bytes": 838652,
+      "family": "stixtwomath",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "29aa3b941578bd5afe71682724370e62f5879e55"
+    },
+    {
+      "path": "Vendor/Fonts/math/stixtwomath/TRADEMARKS.txt",
+      "sha": "43eb6f063d95ab19de2d97518ca8872acf88d769",
+      "sha256": "ca9b6efa4ba532c4bbd16a012220c511df75cedaf4f2b28bfc270ba5b0dba0a4",
+      "bytes": 92,
+      "family": "stixtwomath",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "43eb6f063d95ab19de2d97518ca8872acf88d769"
+    }
+  ]
+}

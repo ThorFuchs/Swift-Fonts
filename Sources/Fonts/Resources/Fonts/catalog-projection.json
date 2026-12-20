@@ -3,7 +3,7 @@
   "catalogRevision": "R1-VENDOR-R0",
   "catalogSource": {
     "path": "Catalog/FontCatalog-R1.json",
-    "commit": "35649b502b03eaeb5b86908dbb092aa29316e9d9"
+    "commit": "e94d042aea0e8b9ac4c168468d6cb01cbc649183"
   },
   "aliases": {},
   "families": [
@@ -1125,7 +1125,7 @@
       "category": "techno",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "orbitron",
@@ -1134,7 +1134,7 @@
       "category": "techno",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "audiowide",
@@ -1143,7 +1143,7 @@
       "category": "techno",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "press-start-2p",
@@ -1152,7 +1152,7 @@
       "category": "techno",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "tiny5",
@@ -1161,7 +1161,7 @@
       "category": "techno",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "vt323",
@@ -1170,7 +1170,7 @@
       "category": "techno",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "dseg7-classic",
@@ -1188,7 +1188,7 @@
       "category": "techno",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "monoton",

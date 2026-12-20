@@ -102,6 +102,52 @@ def verify_publisher_archive(origin, source, sources, category, fid, family, sel
             b=z.read(i)
             require(hashlib.sha256(b).hexdigest()==f["sha256"] and hashlib.sha1(f"blob {len(b)}\0".encode()+b).hexdigest()==f["gitBlobSha"],f"Publisher archive member digest mismatch {member}")
 
+def posix_cksum(data):
+    """POSIX cksum (MacTeX BOM checksum), not the ZIP/zlib CRC-32."""
+    table=[]
+    for i in range(256):
+        c=i<<24
+        for _ in range(8):
+            c=((c<<1)^0x04C11DB7 if c&0x80000000 else c<<1)&0xffffffff
+        table.append(c)
+    c=0
+    for byte in data:
+        c=((c<<8)&0xffffffff)^table[(c>>24)^byte]
+    n=len(data)
+    while n:
+        c=((c<<8)&0xffffffff)^table[(c>>24)^(n&255)]
+        n>>=8
+    return c^0xffffffff
+
+def verify_texlive_installed_package(origin, source, sources, family, selector):
+    """Narrow receipt-based distro intake, without inventing publisher archive identity."""
+    require(selector=="math.libertinus" and origin["repository"]=="https://ctan.org/pkg/libertinus-fonts",f"Unexpected receipt scope {selector}")
+    require(origin in sources and "commit" not in origin and "archiveSha256" not in origin and "upstreamCommit" not in source,f"Receipt origin claims Git/archive equivalence {selector}")
+    keys=("repository","distribution","package","catalogueVersion","revision","receiptPath","receiptSha256","packageRecord","packageRecordSha256","publisherRepository","publisherTag","publisherCommit")
+    require(source["upstreamRepository"]==origin["repository"] and all(source[k]==origin[k] for k in keys[1:]),f"Receipt source reference mismatch {selector}")
+    require(origin["distribution"]=="MacTeX 2025 / TeX Live 2025" and origin["package"]=="libertinus-fonts" and origin["catalogueVersion"]=="7.051" and origin["revision"]==72484,f"Unrecognized installed distribution {selector}")
+    require(origin["receiptPath"]=="Catalog/Provenance/W19-libertinus-mactex-receipt.json" and origin["packageRecord"]=="Catalog/Provenance/W19-libertinus-fonts.tlpobj",f"Unexpected receipt location {selector}")
+    receipt_bytes=contained(origin["receiptPath"]).read_bytes()
+    require(hashlib.sha256(receipt_bytes).hexdigest()==origin["receiptSha256"],f"Receipt digest mismatch {selector}")
+    receipt=json.loads(receipt_bytes)
+    require(receipt["schemaVersion"]==1 and receipt["packageID"]=="org.tug.mactex.texlive2025" and receipt["archiveVerification"]=="NOT_RETRIEVED_NOT_CLAIMED",f"Receipt scope mismatch {selector}")
+    require(receipt["catalogueURL"]==origin["repository"] and all(receipt[k]==origin[k] for k in keys[1:] if k not in ("receiptPath","receiptSha256")),f"Receipt metadata mismatch {selector}")
+    record=contained(origin["packageRecord"]).read_bytes()
+    require(hashlib.sha256(record).hexdigest()==origin["packageRecordSha256"],f"Package record digest mismatch {selector}")
+    lines=record.decode("utf-8").splitlines()
+    require("name libertinus-fonts" in lines and "revision 72484" in lines and "catalogue-version 7.051" in lines,f"Package record identity mismatch {selector}")
+    members={m["sourcePath"]:m for m in receipt["members"]}
+    require(len(members)==len(receipt["members"])==6 and set(members)=={f["sourcePath"] for f in family["files"]},f"Receipt member scope mismatch {selector}")
+    require(origin["publisherRepository"]=="https://github.com/alerque/libertinus" and origin["publisherTag"]=="v7.051" and hashformat(origin["publisherCommit"],40),f"Publisher notice origin mismatch {selector}")
+    for f in family["files"]:
+        m=members[f["sourcePath"]]
+        require(any(l.split(" ",2)[1:2]==[f["sourcePath"]] for l in lines if l.startswith(" ")),f"Package record member mismatch {f['sourcePath']}")
+        require(m["filename"]==f["filename"] and all(m[k]==f[k] for k in ("bytes","sha256","gitBlobSha","posixCksum")),f"Receipt member evidence mismatch {f['filename']}")
+        if f["kind"]=="font":
+            require(f["filename"]=="LibertinusMath-Regular.otf" and f["sourcePath"]=="texmf-dist/fonts/opentype/public/libertinus-fonts/LibertinusMath-Regular.otf" and "authorGitBlobSha" not in f and "upstreamGitBlobSha" not in f,f"Receipt desktop identity mismatch {selector}")
+        else:
+            require(f["sourcePath"]=="texmf-dist/doc/fonts/libertinus-fonts/"+f["filename"] and f["authorSourcePath"]==m["authorSourcePath"]==f["filename"] and f["gitBlobSha"]==f["authorGitBlobSha"]==m["authorGitBlobSha"],f"Author notice mismatch {f['filename']}")
+
 def verify_wave(lock_path, custody):
     lock = read(lock_path)
     wave = lock["wave"]
@@ -134,6 +180,8 @@ def verify_wave(lock_path, custody):
             origin=family["origin"]
             if origin["type"]=="publisherArchive":
                 verify_publisher_archive(origin,source,lock["sources"],category,fid,family,selector)
+            elif origin["type"]=="texLiveInstalledPackage":
+                verify_texlive_installed_package(origin,source,lock["sources"],family,selector)
             else:
                 require(hashformat(origin["commit"],40) and source["upstreamCommit"]==origin["commit"] and source["upstreamRepository"]==origin["repository"], f"Origin mismatch {selector}")
                 require(any(s["type"]==origin["type"] and s["repository"]==origin["repository"] and s["commit"]==origin["commit"] for s in lock["sources"]),f"Unlisted origin {selector}")
@@ -163,6 +211,8 @@ def verify_wave(lock_path, custody):
                     require(f["originType"]==origin["type"],f"File origin mismatch {relative}")
                 if f["originType"]=="gitTree":
                     require(f["gitBlobSha"]==f["upstreamGitBlobSha"],f"Upstream blob mismatch {relative}")
+                elif f["originType"]=="texLiveInstalledPackage":
+                    require(posix_cksum(data)==f["posixCksum"],f"Installer receipt checksum mismatch {relative}")
                 else:
                     require(f["archiveSha256"]==origin["archiveSha256"] and f["archiveMember"]==f["sourcePath"],f"Archive member mismatch {relative}")
             total_bytes+=len(data)
@@ -185,6 +235,8 @@ def verify_wave(lock_path, custody):
                 require(el["archiveSha256"]==f["archiveSha256"],f"Transfer archive mismatch {path}")
                 if f["originType"]=="publisherArchive":
                     require(el["archiveMember"]==f["archiveMember"],f"Transfer publisher member mismatch {path}")
+            elif f["originType"]=="texLiveInstalledPackage":
+                require(el["posixCksum"]==f["posixCksum"] and el["sourcePath"]==f["sourcePath"],f"Transfer receipt mismatch {path}")
             else:require(el["upstreamGitBlobSha"]==f["upstreamGitBlobSha"],f"Transfer upstream blob mismatch {path}")
     publisher_archives={f["origin"]["archivePath"] for f in lock["families"] if f.get("origin",{}).get("type")=="publisherArchive"}
     actual_archives={p.relative_to(ROOT).as_posix() for p in contained(f"Vendor/Archives/{category}").rglob("*") if p.is_file()}

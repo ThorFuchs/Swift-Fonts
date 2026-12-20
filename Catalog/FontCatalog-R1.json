@@ -3754,14 +3754,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B07.md",
       "designRationale": "Reaffirmed design default; exact OTF and qualification required.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W19_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/math/stixtwomath",
+        "lock": "Catalog/FontVendor-W19-math.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/stipub/stixfonts",
+        "upstreamCommit": "744a22a4dd626cd14d75728aef34fc8ad7c85db0"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W19_SOURCE_VERIFIED_Q19_MATH_NATIVE_HOLD",
+        "nextGate": "Exact MATH layout in Swift Math Engine and native/export: assembly connector overlap/advance diagnostics, bounded extender iteration, math-kern, accents, radical degree, stacks/scripts, operators; no synthetic styles, automatic fallback, or runtime admission.",
+        "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+        "qcEvidence": "Catalog/FontQA-Q19-math-intake.json"
       }
     },
     {
@@ -3773,14 +3781,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B07.md",
       "designRationale": "Reaffirmed; coherent with Plex Serif.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W19_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/math/ibmplexmath",
+        "lock": "Catalog/FontVendor-W19-math.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/IBM/plex",
+        "upstreamCommit": "ba3013d72a8419a22c758cc51c44e04ac7ea565b"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W19_SOURCE_VERIFIED_Q19_MATH_NATIVE_HOLD",
+        "nextGate": "Exact MATH layout in Swift Math Engine and native/export: assembly connector overlap/advance diagnostics, bounded extender iteration, math-kern, accents, radical degree, stacks/scripts, operators; no synthetic styles, automatic fallback, or runtime admission.",
+        "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+        "qcEvidence": "Catalog/FontQA-Q19-math-intake.json"
       }
     },
     {
@@ -3792,14 +3808,32 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B07.md",
       "designRationale": "Reaffirmed; OTF only until format regression resolved.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W19_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/math/libertinusmath",
+        "lock": "Catalog/FontVendor-W19-math.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://ctan.org/pkg/libertinus-fonts",
+        "distribution": "MacTeX 2025 / TeX Live 2025",
+        "package": "libertinus-fonts",
+        "catalogueVersion": "7.051",
+        "revision": 72484,
+        "receiptPath": "Catalog/Provenance/W19-libertinus-mactex-receipt.json",
+        "receiptSha256": "7b63c86274d9a7d52a775b5b77060206ddc72bea12957894c7370cfd38ac7fd2",
+        "packageRecord": "Catalog/Provenance/W19-libertinus-fonts.tlpobj",
+        "packageRecordSha256": "20e970017ea7871d1a6674fd20721b1ec250d2c7f770a5693b92a83346d526c8",
+        "publisherRepository": "https://github.com/alerque/libertinus",
+        "publisherTag": "v7.051",
+        "publisherCommit": "9c31f8b436b8ea33dccffbca3972a88d5ff75b0f"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W19_SOURCE_VERIFIED_Q19_MATH_NATIVE_HOLD",
+        "nextGate": "Exact MATH layout in Swift Math Engine and native/export: assembly connector overlap/advance diagnostics, bounded extender iteration, math-kern, accents, radical degree, stacks/scripts, operators; no synthetic styles, automatic fallback, or runtime admission. OTF only; author archive equivalence not claimed; format regression follow-up.",
+        "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+        "qcEvidence": "Catalog/FontQA-Q19-math-intake.json"
       }
     },
     {
@@ -3811,14 +3845,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B07.md",
       "designRationale": "Proposed B07 distinct sans mathematics; no user confirmation recorded in the design source.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W19_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/math/letesansmath",
+        "lock": "Catalog/FontVendor-W19-math.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/abccsss/LeteSansMath",
+        "upstreamCommit": "5672e4573903c5658fb74d96b4282bfb4ed2404f"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W19_SOURCE_VERIFIED_Q19_MATH_NATIVE_HOLD",
+        "nextGate": "Exact MATH layout in Swift Math Engine and native/export: assembly connector overlap/advance diagnostics, bounded extender iteration, math-kern, accents, radical degree, stacks/scripts, operators; no synthetic styles, automatic fallback, or runtime admission. User design approval remains open; Bold limited companion only.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q19-math-intake.json"
       }
     },
     {
@@ -4111,7 +4153,7 @@
     "acceptedDesignOrAsset": 146,
     "proposals": 3,
     "registeredRuntime": 5,
-    "vendoredSourceFamilies": 127,
+    "vendoredSourceFamilies": 131,
     "categoryCounts": {
       "sans": 11,
       "serif": 10,

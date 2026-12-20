@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "tool": "This is LuaHBTeX, Version 1.21.0 (TeX Live 2025)",
+  "formulae": [
+    "\\left(\\frac{1+\\sqrt[3]{x^2+1}}{1-\\frac{y}{z}}\\right)^2\\qquad\\sum_{n=1}^{\\infty}\\frac{1}{n^2}=\\frac{\\pi^2}{6}",
+    "\\int_{0}^{1}\\frac{\\symup{d}x}{1+x^2}=\\frac{\\pi}{4}\\qquad\\symbb{R}\\supset\\symbb{Q}\\supset\\symbb{Z}",
+    "\\left\\langle\\begin{matrix} a & b\\\\ c & d\\\\ e & f\\end{matrix}\\right\\rangle\\qquad\\widehat{ABCDEF}\\quad\\overbrace{a+b+c+d}^{n}",
+    "f_{i_j}^{\\,2}+\\symcal{L}(\\alpha,\\beta)\\quad\\xrightarrow[n\\to\\infty]{f\\circ g}\\quad\\nabla\\cdot\\symbf{v}=0"
+  ],
+  "faces": [
+    {
+      "family": "STIX Two Math",
+      "filename": "STIXTwoMath-Regular.otf",
+      "sha256": "3a5f3f26f40d5698b3c62dd085d48d6663696a3f80825aab8b553d5097518e8c",
+      "expectedPostScriptName": "STIXTwoMath-Regular",
+      "pdfFonts": [
+        "STIXTwoMath-Regular"
+      ],
+      "missingCharacterMessages": 0,
+      "overfullBoxes": 0,
+      "pages": 1,
+      "scope": "Independent LuaLaTeX/unicode-math sample; no alternate font observed in PDF; not Swift layout, exhaustive glyph or export proof."
+    },
+    {
+      "family": "IBM Plex Math",
+      "filename": "IBMPlexMath-Regular.otf",
+      "sha256": "55b36d7d83fe8d319c02bb0dc63749e12a96c910c3aab4e7aaa18b7c176e4d2a",
+      "expectedPostScriptName": "IBMPlexMath-Regular",
+      "pdfFonts": [
+        "IBMPlexMath-Regular"
+      ],
+      "missingCharacterMessages": 0,
+      "overfullBoxes": 0,
+      "pages": 1,
+      "scope": "Independent LuaLaTeX/unicode-math sample; no alternate font observed in PDF; not Swift layout, exhaustive glyph or export proof."
+    },
+    {
+      "family": "Libertinus Math",
+      "filename": "LibertinusMath-Regular.otf",
+      "sha256": "e81bd44acbb7119c8f00128b36fecc5d980e10d2450a226ba52402ccf4da9d32",
+      "expectedPostScriptName": "LibertinusMath-Regular",
+      "pdfFonts": [
+        "LibertinusMath-Regular"
+      ],
+      "missingCharacterMessages": 0,
+      "overfullBoxes": 0,
+      "pages": 1,
+      "scope": "Independent LuaLaTeX/unicode-math sample; no alternate font observed in PDF; not Swift layout, exhaustive glyph or export proof."
+    },
+    {
+      "family": "Lete Sans Math",
+      "filename": "LeteSansMath.otf",
+      "sha256": "8e6f7468e12c19668943e71353f8ae0769682547146f11f3471da6f5f9db68b6",
+      "expectedPostScriptName": "LeteSansMath",
+      "pdfFonts": [
+        "LeteSansMath"
+      ],
+      "missingCharacterMessages": 0,
+      "overfullBoxes": 0,
+      "pages": 1,
+      "scope": "Independent LuaLaTeX/unicode-math sample; no alternate font observed in PDF; not Swift layout, exhaustive glyph or export proof."
+    }
+  ],
+  "status": "FOUR_REGULAR_FORMULA_WITNESSES_PASS",
+  "qualification": "HOLD_SWIFT_NATIVE_AND_EXPORT"
+}

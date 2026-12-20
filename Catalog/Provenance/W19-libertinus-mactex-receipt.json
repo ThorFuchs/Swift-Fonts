@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "origin": "MacTeX installer BOM selected file records; POSIX cksum matched on installed files; not publisher archive verification.",
+  "packageID": "org.tug.mactex.texlive2025",
+  "distribution": "MacTeX 2025 / TeX Live 2025",
+  "package": "libertinus-fonts",
+  "catalogueVersion": "7.051",
+  "revision": 72484,
+  "catalogueURL": "https://ctan.org/pkg/libertinus-fonts",
+  "publisherRepository": "https://github.com/alerque/libertinus",
+  "publisherTag": "v7.051",
+  "publisherCommit": "9c31f8b436b8ea33dccffbca3972a88d5ff75b0f",
+  "packageRecord": "Catalog/Provenance/W19-libertinus-fonts.tlpobj",
+  "packageRecordSha256": "20e970017ea7871d1a6674fd20721b1ec250d2c7f770a5693b92a83346d526c8",
+  "archiveVerification": "NOT_RETRIEVED_NOT_CLAIMED",
+  "members": [
+    {
+      "sourcePath": "texmf-dist/fonts/opentype/public/libertinus-fonts/LibertinusMath-Regular.otf",
+      "filename": "LibertinusMath-Regular.otf",
+      "bytes": 588848,
+      "posixCksum": 3547936705,
+      "sha256": "e81bd44acbb7119c8f00128b36fecc5d980e10d2450a226ba52402ccf4da9d32",
+      "gitBlobSha": "d3ba6f974acfbc581ed241a0f51617d32f4be87a"
+    },
+    {
+      "sourcePath": "texmf-dist/doc/fonts/libertinus-fonts/AUTHORS.txt",
+      "filename": "AUTHORS.txt",
+      "bytes": 1123,
+      "posixCksum": 1675510032,
+      "sha256": "2bb5ea792d2a2d9a5bdb3f215651f7c7ff287aea6edf044b4189772c0001558f",
+      "gitBlobSha": "5d31e1fe9d9167fb145420a8dbc3d141ad77130d",
+      "authorGitBlobSha": "5d31e1fe9d9167fb145420a8dbc3d141ad77130d",
+      "authorSourcePath": "AUTHORS.txt"
+    },
+    {
+      "sourcePath": "texmf-dist/doc/fonts/libertinus-fonts/CONTRIBUTORS.txt",
+      "filename": "CONTRIBUTORS.txt",
+      "bytes": 1230,
+      "posixCksum": 411656980,
+      "sha256": "72237a98f42d8b9608411b2bfd7ca63340170f0f636c8078c897b7d260bc6919",
+      "gitBlobSha": "1398cbd14ab4fb2750cb610e373d489e040a32ec",
+      "authorGitBlobSha": "1398cbd14ab4fb2750cb610e373d489e040a32ec",
+      "authorSourcePath": "CONTRIBUTORS.txt"
+    },
+    {
+      "sourcePath": "texmf-dist/doc/fonts/libertinus-fonts/FONTLOG.txt",
+      "filename": "FONTLOG.txt",
+      "bytes": 17937,
+      "posixCksum": 4055593550,
+      "sha256": "6a2e5afdbd0756540783ffdbf30cbd2b150ab3a4315ff2aab0e667e75f39b31d",
+      "gitBlobSha": "c931826fad83011a4e7036380bc0e47274deba59",
+      "authorGitBlobSha": "c931826fad83011a4e7036380bc0e47274deba59",
+      "authorSourcePath": "FONTLOG.txt"
+    },
+    {
+      "sourcePath": "texmf-dist/doc/fonts/libertinus-fonts/OFL.txt",
+      "filename": "OFL.txt",
+      "bytes": 4426,
+      "posixCksum": 2645328672,
+      "sha256": "9aeecc8107c489ec1ec0068b0313e531a760edf3493705b32ab8ab8215a8794e",
+      "gitBlobSha": "e85f1f4c4170ac4844ba066c87a714fa58224430",
+      "authorGitBlobSha": "e85f1f4c4170ac4844ba066c87a714fa58224430",
+      "authorSourcePath": "OFL.txt"
+    },
+    {
+      "sourcePath": "texmf-dist/doc/fonts/libertinus-fonts/README.md",
+      "filename": "README.md",
+      "bytes": 6650,
+      "posixCksum": 2688356932,
+      "sha256": "d5c80604724e154aeaeef68ad31e4943aefd316e04340bc21ee142e3dc2bd222",
+      "gitBlobSha": "5b5e648b233e3c9f839265e13f79fe4e0ae09d1f",
+      "authorGitBlobSha": "5b5e648b233e3c9f839265e13f79fe4e0ae09d1f",
+      "authorSourcePath": "README.md"
+    }
+  ]
+}

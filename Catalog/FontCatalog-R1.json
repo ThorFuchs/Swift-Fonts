@@ -1581,7 +1581,18 @@
         "archiveSha256": "abe51f3310726bc1b2a3e92a28633263bfe58d053117a1d77c3d762297b3207d"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "compagnon",
+        "pack": "mono",
+        "version": "1.000",
+        "license": "OFL-1.1",
+        "files": [
+          "compagnon/Compagnon-Bold.otf",
+          "compagnon/Compagnon-Light.otf",
+          "compagnon/Compagnon-LightItalic.otf",
+          "compagnon/Compagnon-Medium.otf",
+          "compagnon/Compagnon-Roman.otf"
+        ]
       },
       "qualification": {
         "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
@@ -2674,7 +2685,16 @@
         "upstreamArchiveURL": "https://dl.dafont.com/dl/?f=graffiti_treat"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "graffiti-treat",
+        "pack": "graffiti",
+        "version": "3.002",
+        "license": "CC0-1.0",
+        "files": [
+          "graffiti-treat/Graffiti Treat.otf",
+          "graffiti-treat/Graffiti Treat Back.otf",
+          "graffiti-treat/Graffiti Treat Front.otf"
+        ]
       },
       "qualification": {
         "status": "W09_SOURCE_VERIFIED_Q09_VISUAL_NATIVE_HOLD",
@@ -3649,7 +3669,16 @@
         "originType": "authorExpandedDownload"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "eb-garamond-initials",
+        "pack": "ornamental",
+        "version": "11.000",
+        "license": "OFL-1.1",
+        "files": [
+          "eb-garamond-initials/EBGaramond-Initials.ttf",
+          "eb-garamond-initials/EBGaramond-InitialsF1.ttf",
+          "eb-garamond-initials/EBGaramond-InitialsF2.ttf"
+        ]
       },
       "qualification": {
         "status": "Q24_SPECIALIST_SOURCE_VERIFIED_NATIVE_EXPORT_HOLD",
@@ -5313,7 +5342,15 @@
         "upstreamCommit": "6c709ca72d3d7c46ab42ebecc1a26e7d69595a37"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "adobe-source-han-sans",
+        "pack": "language",
+        "version": "2.005",
+        "license": "OFL-1.1",
+        "files": [
+          "adobe-source-han-sans/SourceHanSans-Bold.ttc",
+          "adobe-source-han-sans/SourceHanSans-Regular.ttc"
+        ]
       },
       "qualification": {
         "status": "W21_SOURCE_VERIFIED_Q21_LANGUAGE_NATIVE_HOLD",

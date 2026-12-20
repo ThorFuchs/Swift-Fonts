@@ -15,8 +15,9 @@ records a typed hold and the family stays `sourceOnly`:
   * per file stem, one sfnt is chosen (`.ttf`, then `.otf`, then `.ttc`); WOFF/WOFF2
     copies of an sfnt stem are web duplicates and are not shipped. A stem that exists
     only as WOFF/WOFF2 is a hold (`webFontOnly`): a decoded copy would be a new binary;
-  * every chosen face yields a unique face id (`weight` + `style`); otherwise the
-    family is a hold (`faceIdentityCollision`) until the engine selects named faces.
+  * every chosen face yields a unique face id: `weight` + `style`, or, when two faces
+    of the family share those, the PostScript name of every face (selection by name).
+    A family whose PostScript names also collide is a hold (`faceIdentityCollision`).
 
     python3 Tools/build_runtime_packs.py build
     python3 Tools/build_runtime_packs.py verify
@@ -124,18 +125,14 @@ def plan(catalog):
         if not fonts:
             hold.append({"id": e["id"], "reason": "noFontFile"})
             continue
-        faces, ids = [], set()
-        collision = []
+        faces = []
         for f in fonts:
             data = f.read_bytes()
             for index in range(face_count(data)):
-                face = projection.describe_face_bytes(e["id"], data, f.relative_to(source).as_posix(), index)
-                if face["faceID"] in ids:
-                    collision.append(face["faceID"])
-                ids.add(face["faceID"])
-                faces.append(face)
-        if collision:
-            hold.append({"id": e["id"], "reason": "faceIdentityCollision", "detail": sorted(set(collision))})
+                faces.append(projection.describe_face_bytes(e["id"], data, f.relative_to(source).as_posix(), index))
+        names = [projection.ps_slug(x["postScriptName"]) for x in faces]
+        if len({x["faceID"] for x in faces}) != len(faces) and len(set(names)) != len(names):
+            hold.append({"id": e["id"], "reason": "faceIdentityCollision", "detail": sorted(names)})
             continue
         notices = [p for p in files if shipped_notice(p)]
         packs[cat]["families"].append({

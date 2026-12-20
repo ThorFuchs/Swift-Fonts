@@ -20,6 +20,21 @@
       ]
     },
     {
+      "id": "eb-garamond-initials",
+      "displayName": "EB Garamond Initials",
+      "version": "11.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/ornamental/eb-garamond-initials",
+      "files": [
+        "eb-garamond-initials/EBGaramond-Initials.ttf",
+        "eb-garamond-initials/EBGaramond-InitialsF1.ttf",
+        "eb-garamond-initials/EBGaramond-InitialsF2.ttf"
+      ],
+      "notices": [
+        "eb-garamond-initials/COPYING"
+      ]
+    },
+    {
       "id": "gfs-eustace",
       "displayName": "GFS Eustace",
       "version": "1.000",
@@ -63,13 +78,5 @@
       ]
     }
   ],
-  "holds": [
-    {
-      "id": "eb-garamond-initials",
-      "reason": "faceIdentityCollision",
-      "detail": [
-        "eb-garamond-initials/regular"
-      ]
-    }
-  ]
+  "holds": []
 }

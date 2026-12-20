@@ -131,6 +131,25 @@ def describe_face_bytes(family_id, data, path, face_index=0):
     }
 
 
+def ps_slug(name):
+    return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", name.lower())).strip("-")
+
+
+def describe_faces(family_id, files, pack=None):
+    """Every face of a family's files (each face of a collection), in file order.
+
+    Face ids are `<family>/<weight>[-<style>]`. When two faces of one family would share
+    that id (layer fonts, optical or regional cuts with equal weight and style), every
+    face of the family is named by its PostScript name instead, so selection is by name.
+    """
+    root = pack_fonts(pack) if pack else FONTS
+    faces = [describe_face(family_id, f, i, pack) for f in files for i in range(face_count(root, f))]
+    if len({x["faceID"] for x in faces}) != len(faces):
+        for x in faces:
+            x["faceID"] = f"{family_id}/{ps_slug(x['postScriptName'])}"
+    return faces
+
+
 def face_count(root, path):
     head = (root / path).read_bytes()[:12]
     return struct.unpack(">I", head[8:12])[0] if head[:4] == b"ttcf" else 1
@@ -167,7 +186,7 @@ def build(catalog_path, catalog_commit):
                 "version": m["version"],
                 "license": m["license"],
                 "scope": recommendation.get("scope"),
-                "faces": [describe_face(e["id"], f) for f in m["files"]],
+                "faces": describe_faces(e["id"], m["files"]),
             }
         elif runtime.get("status") == "PACK_PRESENT":
             pack, m = packs.get(e["id"], (None, None))
@@ -181,8 +200,7 @@ def build(catalog_path, catalog_commit):
                 "version": m["version"],
                 "license": m["license"],
                 "scope": recommendation.get("scope"),
-                "faces": [describe_face(e["id"], f, i, pack) for f in m["files"]
-                          for i in range(face_count(FONTS if pack is None else pack_fonts(pack), f))],
+                "faces": describe_faces(e["id"], m["files"], pack),
             }
         else:
             row["state"] = source_state(e)
@@ -222,13 +240,10 @@ def verify(p, catalog_path=None):
             faces = f["runtime"]["faces"]
             if sorted(set(x["path"] for x in faces)) != sorted(files):
                 raise ProjectionError(f"{fid}: faces disagree with manifest files")
-            seen = set()
-            for face in faces:
-                if face != describe_face(fid, face["path"], face["faceIndex"], pack):
-                    raise ProjectionError(f"{face['faceID']}: descriptor does not match bytes")
-                if face["faceID"] in seen:
-                    raise ProjectionError(f"duplicate faceID {face['faceID']}")
-                seen.add(face["faceID"])
+            if faces != describe_faces(fid, files, pack):
+                raise ProjectionError(f"{fid}: descriptors do not match bytes")
+            if len({x["faceID"] for x in faces}) != len(faces):
+                raise ProjectionError(f"{fid}: duplicate faceID")
         elif f["state"] in ("sourceOnly", "catalogOnly"):
             if "runtime" in f:
                 raise ProjectionError(f"{fid}: non-runtime row carries runtime data")

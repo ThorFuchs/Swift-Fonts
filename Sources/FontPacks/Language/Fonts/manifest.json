@@ -45,16 +45,22 @@
         "ibm-plex-sans-hebrew/README.md",
         "ibm-plex-sans-hebrew/license.txt"
       ]
-    }
-  ],
-  "holds": [
+    },
     {
       "id": "adobe-source-han-sans",
-      "reason": "faceIdentityCollision",
-      "detail": [
-        "adobe-source-han-sans/bold",
-        "adobe-source-han-sans/regular"
+      "displayName": "Adobe Source Han Sans",
+      "version": "2.005",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/language/adobe-source-han-sans",
+      "files": [
+        "adobe-source-han-sans/SourceHanSans-Bold.ttc",
+        "adobe-source-han-sans/SourceHanSans-Regular.ttc"
+      ],
+      "notices": [
+        "adobe-source-han-sans/LICENSE.txt",
+        "adobe-source-han-sans/README.md"
       ]
     }
-  ]
+  ],
+  "holds": []
 }

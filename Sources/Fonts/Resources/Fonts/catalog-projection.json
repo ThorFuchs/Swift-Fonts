@@ -3,7 +3,7 @@
   "catalogRevision": "R1-VENDOR-R0",
   "catalogSource": {
     "path": "Catalog/FontCatalog-R1.json",
-    "commit": "f86cb1d72c50ec07afeefc8bcd18e99eac291957"
+    "commit": "b129f74a8e6085cc4c61d678653e1c6ddad8aee3"
   },
   "aliases": {},
   "families": [
@@ -2772,7 +2772,76 @@
       "category": "mono",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
-      "state": "sourceOnly"
+      "state": "runtime",
+      "runtime": {
+        "admission": "candidate",
+        "pack": "mono",
+        "version": "1.000",
+        "license": "OFL-1.1",
+        "scope": null,
+        "faces": [
+          {
+            "faceID": "compagnon/compagnon-bold",
+            "path": "compagnon/Compagnon-Bold.otf",
+            "sha256": "b63098d938935aab22a62372fe900af599385299e8f34af32dacc41eb8ef61c2",
+            "faceIndex": 0,
+            "postScriptName": "Compagnon-Bold",
+            "weight": 700,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 269,
+            "variationAxes": []
+          },
+          {
+            "faceID": "compagnon/compagnon-light",
+            "path": "compagnon/Compagnon-Light.otf",
+            "sha256": "79fa8d1586b03ba26d039f067a35bf3a1cce4ec66c9238b37a4c9c88908a585b",
+            "faceIndex": 0,
+            "postScriptName": "Compagnon-Light",
+            "weight": 400,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 365,
+            "variationAxes": []
+          },
+          {
+            "faceID": "compagnon/compagnon-lightitalic",
+            "path": "compagnon/Compagnon-LightItalic.otf",
+            "sha256": "7e02fa86b0e99e3ae5896476f2ca70a9de475576e267d11cb6ecc3bc7bacc416",
+            "faceIndex": 0,
+            "postScriptName": "Compagnon-LightItalic",
+            "weight": 400,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 295,
+            "variationAxes": []
+          },
+          {
+            "faceID": "compagnon/compagnon-medium",
+            "path": "compagnon/Compagnon-Medium.otf",
+            "sha256": "ff80bed93a5575cdded523a47e5c315848debb9d4be492710a7b53e6025353c1",
+            "faceIndex": 0,
+            "postScriptName": "Compagnon-Medium",
+            "weight": 600,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 267,
+            "variationAxes": []
+          },
+          {
+            "faceID": "compagnon/compagnon-roman",
+            "path": "compagnon/Compagnon-Roman.otf",
+            "sha256": "0750c9f473e03177e5ad966fd2d0de84e21ea9b6086dbd432d43e63566f7131e",
+            "faceIndex": 0,
+            "postScriptName": "Compagnon-Roman",
+            "weight": 400,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 369,
+            "variationAxes": []
+          }
+        ]
+      }
     },
     {
       "familyID": "roboto-condensed",
@@ -4621,7 +4690,52 @@
       "category": "graffiti",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
-      "state": "sourceOnly"
+      "state": "runtime",
+      "runtime": {
+        "admission": "candidate",
+        "pack": "graffiti",
+        "version": "3.002",
+        "license": "CC0-1.0",
+        "scope": null,
+        "faces": [
+          {
+            "faceID": "graffiti-treat/graffititreat-regular",
+            "path": "graffiti-treat/Graffiti Treat.otf",
+            "sha256": "cb71c3e51d846116d5b37700ef8977e198a683cd3453ad1748f1677b18487a76",
+            "faceIndex": 0,
+            "postScriptName": "GraffitiTreat-Regular",
+            "weight": 400,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 179,
+            "variationAxes": []
+          },
+          {
+            "faceID": "graffiti-treat/graffititreatback-regular",
+            "path": "graffiti-treat/Graffiti Treat Back.otf",
+            "sha256": "f7ff61a8ee7a0a0458e3674a041a00ecdd38bdf7a82408c1076fdd9745996a7d",
+            "faceIndex": 0,
+            "postScriptName": "GraffitiTreatBack-Regular",
+            "weight": 400,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 179,
+            "variationAxes": []
+          },
+          {
+            "faceID": "graffiti-treat/graffititreatfront-regular",
+            "path": "graffiti-treat/Graffiti Treat Front.otf",
+            "sha256": "0a2dfad9731c1109a6a288eab4d13c6e1cb5f81a4cbb1f09742a195ef6361fd0",
+            "faceIndex": 0,
+            "postScriptName": "GraffitiTreatFront-Regular",
+            "weight": 400,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 179,
+            "variationAxes": []
+          }
+        ]
+      }
     },
     {
       "familyID": "rubik-spray-paint",
@@ -5559,7 +5673,52 @@
       "category": "ornamental",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "sourceOnly"
+      "state": "runtime",
+      "runtime": {
+        "admission": "candidate",
+        "pack": "ornamental",
+        "version": "11.000",
+        "license": "OFL-1.1",
+        "scope": null,
+        "faces": [
+          {
+            "faceID": "eb-garamond-initials/ebgaramondinitials",
+            "path": "eb-garamond-initials/EBGaramond-Initials.ttf",
+            "sha256": "4d70491f14ad2fdd0e01fb7ad1550ab6fcd02d36305e01c0dee2993459bd04ed",
+            "faceIndex": 0,
+            "postScriptName": "EBGaramondInitials",
+            "weight": 400,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 116,
+            "variationAxes": []
+          },
+          {
+            "faceID": "eb-garamond-initials/ebgaramondinitialsf1",
+            "path": "eb-garamond-initials/EBGaramond-InitialsF1.ttf",
+            "sha256": "44ec1d25539b2cb6b1e94374aed7bd0447f6c918f3f8068e47314db8a5eeccf6",
+            "faceIndex": 0,
+            "postScriptName": "EBGaramondInitialsF1",
+            "weight": 400,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 56,
+            "variationAxes": []
+          },
+          {
+            "faceID": "eb-garamond-initials/ebgaramondinitialsf2",
+            "path": "eb-garamond-initials/EBGaramond-InitialsF2.ttf",
+            "sha256": "9bbbb2cefaece7a1fe6d56eeaf4ef22815d1e74688218a70cc88f5a74e9a4a4e",
+            "faceIndex": 0,
+            "postScriptName": "EBGaramondInitialsF2",
+            "weight": 400,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 56,
+            "variationAxes": []
+          }
+        ]
+      }
     },
     {
       "familyID": "gfs-eustace",
@@ -7322,7 +7481,256 @@
       "category": "language",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
-      "state": "sourceOnly"
+      "state": "runtime",
+      "runtime": {
+        "admission": "candidate",
+        "pack": "language",
+        "version": "2.005",
+        "license": "OFL-1.1",
+        "scope": null,
+        "faces": [
+          {
+            "faceID": "adobe-source-han-sans/sourcehansans-bold",
+            "path": "adobe-source-han-sans/SourceHanSans-Bold.ttc",
+            "sha256": "a5ac8e8f4508e8a1e453946595c804249d37d4ce9919f03b8beee1ca9f951092",
+            "faceIndex": 0,
+            "postScriptName": "SourceHanSans-Bold",
+            "weight": 700,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 65535,
+            "variationAxes": []
+          },
+          {
+            "faceID": "adobe-source-han-sans/sourcehansansk-bold",
+            "path": "adobe-source-han-sans/SourceHanSans-Bold.ttc",
+            "sha256": "a5ac8e8f4508e8a1e453946595c804249d37d4ce9919f03b8beee1ca9f951092",
+            "faceIndex": 1,
+            "postScriptName": "SourceHanSansK-Bold",
+            "weight": 700,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 65535,
+            "variationAxes": []
+          },
+          {
+            "faceID": "adobe-source-han-sans/sourcehansanssc-bold",
+            "path": "adobe-source-han-sans/SourceHanSans-Bold.ttc",
+            "sha256": "a5ac8e8f4508e8a1e453946595c804249d37d4ce9919f03b8beee1ca9f951092",
+            "faceIndex": 2,
+            "postScriptName": "SourceHanSansSC-Bold",
+            "weight": 700,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 65535,
+            "variationAxes": []
+          },
+          {
+            "faceID": "adobe-source-han-sans/sourcehansanstc-bold",
+            "path": "adobe-source-han-sans/SourceHanSans-Bold.ttc",
+            "sha256": "a5ac8e8f4508e8a1e453946595c804249d37d4ce9919f03b8beee1ca9f951092",
+            "faceIndex": 3,
+            "postScriptName": "SourceHanSansTC-Bold",
+            "weight": 700,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 65535,
+            "variationAxes": []
+          },
+          {
+            "faceID": "adobe-source-han-sans/sourcehansanshc-bold",
+            "path": "adobe-source-han-sans/SourceHanSans-Bold.ttc",
+            "sha256": "a5ac8e8f4508e8a1e453946595c804249d37d4ce9919f03b8beee1ca9f951092",
+            "faceIndex": 4,
+            "postScriptName": "SourceHanSansHC-Bold",
+            "weight": 700,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 65535,
+            "variationAxes": []
+          },
+          {
+            "faceID": "adobe-source-han-sans/sourcehansanshw-bold",
+            "path": "adobe-source-han-sans/SourceHanSans-Bold.ttc",
+            "sha256": "a5ac8e8f4508e8a1e453946595c804249d37d4ce9919f03b8beee1ca9f951092",
+            "faceIndex": 5,
+            "postScriptName": "SourceHanSansHW-Bold",
+            "weight": 700,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 65535,
+            "variationAxes": []
+          },
+          {
+            "faceID": "adobe-source-han-sans/sourcehansanshwk-bold",
+            "path": "adobe-source-han-sans/SourceHanSans-Bold.ttc",
+            "sha256": "a5ac8e8f4508e8a1e453946595c804249d37d4ce9919f03b8beee1ca9f951092",
+            "faceIndex": 6,
+            "postScriptName": "SourceHanSansHWK-Bold",
+            "weight": 700,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 65535,
+            "variationAxes": []
+          },
+          {
+            "faceID": "adobe-source-han-sans/sourcehansanshwsc-bold",
+            "path": "adobe-source-han-sans/SourceHanSans-Bold.ttc",
+            "sha256": "a5ac8e8f4508e8a1e453946595c804249d37d4ce9919f03b8beee1ca9f951092",
+            "faceIndex": 7,
+            "postScriptName": "SourceHanSansHWSC-Bold",
+            "weight": 700,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 65535,
+            "variationAxes": []
+          },
+          {
+            "faceID": "adobe-source-han-sans/sourcehansanshwtc-bold",
+            "path": "adobe-source-han-sans/SourceHanSans-Bold.ttc",
+            "sha256": "a5ac8e8f4508e8a1e453946595c804249d37d4ce9919f03b8beee1ca9f951092",
+            "faceIndex": 8,
+            "postScriptName": "SourceHanSansHWTC-Bold",
+            "weight": 700,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 65535,
+            "variationAxes": []
+          },
+          {
+            "faceID": "adobe-source-han-sans/sourcehansanshwhc-bold",
+            "path": "adobe-source-han-sans/SourceHanSans-Bold.ttc",
+            "sha256": "a5ac8e8f4508e8a1e453946595c804249d37d4ce9919f03b8beee1ca9f951092",
+            "faceIndex": 9,
+            "postScriptName": "SourceHanSansHWHC-Bold",
+            "weight": 700,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 65535,
+            "variationAxes": []
+          },
+          {
+            "faceID": "adobe-source-han-sans/sourcehansans-regular",
+            "path": "adobe-source-han-sans/SourceHanSans-Regular.ttc",
+            "sha256": "a6c02f75f3b56f36938bcc662eff728d6808d852db4d65835a47b489f042c5f7",
+            "faceIndex": 0,
+            "postScriptName": "SourceHanSans-Regular",
+            "weight": 400,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 65535,
+            "variationAxes": []
+          },
+          {
+            "faceID": "adobe-source-han-sans/sourcehansansk-regular",
+            "path": "adobe-source-han-sans/SourceHanSans-Regular.ttc",
+            "sha256": "a6c02f75f3b56f36938bcc662eff728d6808d852db4d65835a47b489f042c5f7",
+            "faceIndex": 1,
+            "postScriptName": "SourceHanSansK-Regular",
+            "weight": 400,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 65535,
+            "variationAxes": []
+          },
+          {
+            "faceID": "adobe-source-han-sans/sourcehansanssc-regular",
+            "path": "adobe-source-han-sans/SourceHanSans-Regular.ttc",
+            "sha256": "a6c02f75f3b56f36938bcc662eff728d6808d852db4d65835a47b489f042c5f7",
+            "faceIndex": 2,
+            "postScriptName": "SourceHanSansSC-Regular",
+            "weight": 400,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 65535,
+            "variationAxes": []
+          },
+          {
+            "faceID": "adobe-source-han-sans/sourcehansanstc-regular",
+            "path": "adobe-source-han-sans/SourceHanSans-Regular.ttc",
+            "sha256": "a6c02f75f3b56f36938bcc662eff728d6808d852db4d65835a47b489f042c5f7",
+            "faceIndex": 3,
+            "postScriptName": "SourceHanSansTC-Regular",
+            "weight": 400,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 65535,
+            "variationAxes": []
+          },
+          {
+            "faceID": "adobe-source-han-sans/sourcehansanshc-regular",
+            "path": "adobe-source-han-sans/SourceHanSans-Regular.ttc",
+            "sha256": "a6c02f75f3b56f36938bcc662eff728d6808d852db4d65835a47b489f042c5f7",
+            "faceIndex": 4,
+            "postScriptName": "SourceHanSansHC-Regular",
+            "weight": 400,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 65535,
+            "variationAxes": []
+          },
+          {
+            "faceID": "adobe-source-han-sans/sourcehansanshw-regular",
+            "path": "adobe-source-han-sans/SourceHanSans-Regular.ttc",
+            "sha256": "a6c02f75f3b56f36938bcc662eff728d6808d852db4d65835a47b489f042c5f7",
+            "faceIndex": 5,
+            "postScriptName": "SourceHanSansHW-Regular",
+            "weight": 400,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 65535,
+            "variationAxes": []
+          },
+          {
+            "faceID": "adobe-source-han-sans/sourcehansanshwk-regular",
+            "path": "adobe-source-han-sans/SourceHanSans-Regular.ttc",
+            "sha256": "a6c02f75f3b56f36938bcc662eff728d6808d852db4d65835a47b489f042c5f7",
+            "faceIndex": 6,
+            "postScriptName": "SourceHanSansHWK-Regular",
+            "weight": 400,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 65535,
+            "variationAxes": []
+          },
+          {
+            "faceID": "adobe-source-han-sans/sourcehansanshwsc-regular",
+            "path": "adobe-source-han-sans/SourceHanSans-Regular.ttc",
+            "sha256": "a6c02f75f3b56f36938bcc662eff728d6808d852db4d65835a47b489f042c5f7",
+            "faceIndex": 7,
+            "postScriptName": "SourceHanSansHWSC-Regular",
+            "weight": 400,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 65535,
+            "variationAxes": []
+          },
+          {
+            "faceID": "adobe-source-han-sans/sourcehansanshwtc-regular",
+            "path": "adobe-source-han-sans/SourceHanSans-Regular.ttc",
+            "sha256": "a6c02f75f3b56f36938bcc662eff728d6808d852db4d65835a47b489f042c5f7",
+            "faceIndex": 8,
+            "postScriptName": "SourceHanSansHWTC-Regular",
+            "weight": 400,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 65535,
+            "variationAxes": []
+          },
+          {
+            "faceID": "adobe-source-han-sans/sourcehansanshwhc-regular",
+            "path": "adobe-source-han-sans/SourceHanSans-Regular.ttc",
+            "sha256": "a6c02f75f3b56f36938bcc662eff728d6808d852db4d65835a47b489f042c5f7",
+            "faceIndex": 9,
+            "postScriptName": "SourceHanSansHWHC-Regular",
+            "weight": 400,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 65535,
+            "variationAxes": []
+          }
+        ]
+      }
     },
     {
       "familyID": "ornaments.classic",

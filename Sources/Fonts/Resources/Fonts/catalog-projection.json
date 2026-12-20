@@ -3,7 +3,7 @@
   "catalogRevision": "R1-VENDOR-R0",
   "catalogSource": {
     "path": "Catalog/FontCatalog-R1.json",
-    "commit": "49a17f4f2601bcc36b8e88850b3eb9649c833251"
+    "commit": "1370aedf30605cf28c02c78dbdf4f8e633b481e5"
   },
   "aliases": {},
   "families": [
@@ -1395,7 +1395,7 @@
       "category": "emoji",
       "resourceKind": "emoji",
       "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "blobmoji-2",
@@ -1404,7 +1404,7 @@
       "category": "emoji",
       "resourceKind": "emoji",
       "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "ibm-plex-sans-arabic",

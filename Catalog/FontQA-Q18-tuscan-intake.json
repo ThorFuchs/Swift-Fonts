@@ -1,0 +1,5354 @@
+{
+  "schemaVersion": 1,
+  "wave": "Q18",
+  "status": "SOURCE_CUSTODY_PASS_CMAP_TUSCAN_SHAPING_SPACING_RASTER_VISUAL_INSPECTED_DESIGN_NATIVE_HOLD",
+  "sourceLock": "Catalog/FontVendor-W18-tuscan.lock.json",
+  "families": [
+    {
+      "selector": "tuscan.inline",
+      "family": "Rye",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞŠŽ",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "≤≥",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+      },
+      "versions": [
+        "Version 1.001"
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "nativeItalicCount": 0,
+      "sampledShaping": {
+        "caps": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "mixed": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "german": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "maxGid0": 16
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "currency": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        }
+      },
+      "tuscanByFace": [
+        {
+          "filename": "Rye-Regular.ttf",
+          "postScriptName": "Rye-Regular",
+          "puaMappedScalars": 0,
+          "axes": [],
+          "case": {
+            "mappedPairs": 26,
+            "identicalNominalPairs": 0,
+            "identicalShapedPairs": 0,
+            "medianLowerUpperInkHeightRatio": 0.83332,
+            "pairs": [
+              {
+                "upper": "A",
+                "lower": "a",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.77389,
+                "runEqual": false
+              },
+              {
+                "upper": "B",
+                "lower": "b",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.02201,
+                "runEqual": false
+              },
+              {
+                "upper": "C",
+                "lower": "c",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.75786,
+                "runEqual": false
+              },
+              {
+                "upper": "D",
+                "lower": "d",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.02201,
+                "runEqual": false
+              },
+              {
+                "upper": "E",
+                "lower": "e",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.74403,
+                "runEqual": false
+              },
+              {
+                "upper": "F",
+                "lower": "f",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.10119,
+                "runEqual": false
+              },
+              {
+                "upper": "G",
+                "lower": "g",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.24465,
+                "runEqual": false
+              },
+              {
+                "upper": "H",
+                "lower": "h",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.03185,
+                "runEqual": false
+              },
+              {
+                "upper": "I",
+                "lower": "i",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.09108,
+                "runEqual": false
+              },
+              {
+                "upper": "J",
+                "lower": "j",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.3943,
+                "runEqual": false
+              },
+              {
+                "upper": "K",
+                "lower": "k",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.03185,
+                "runEqual": false
+              },
+              {
+                "upper": "L",
+                "lower": "l",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0144,
+                "runEqual": false
+              },
+              {
+                "upper": "M",
+                "lower": "m",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.76433,
+                "runEqual": false
+              },
+              {
+                "upper": "N",
+                "lower": "n",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.75235,
+                "runEqual": false
+              },
+              {
+                "upper": "O",
+                "lower": "o",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.76415,
+                "runEqual": false
+              },
+              {
+                "upper": "P",
+                "lower": "p",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.06962,
+                "runEqual": false
+              },
+              {
+                "upper": "Q",
+                "lower": "q",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.89276,
+                "runEqual": false
+              },
+              {
+                "upper": "R",
+                "lower": "r",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.75062,
+                "runEqual": false
+              },
+              {
+                "upper": "S",
+                "lower": "s",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.77362,
+                "runEqual": false
+              },
+              {
+                "upper": "T",
+                "lower": "t",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.97765,
+                "runEqual": false
+              },
+              {
+                "upper": "U",
+                "lower": "u",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.76266,
+                "runEqual": false
+              },
+              {
+                "upper": "V",
+                "lower": "v",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.73419,
+                "runEqual": false
+              },
+              {
+                "upper": "W",
+                "lower": "w",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.73419,
+                "runEqual": false
+              },
+              {
+                "upper": "X",
+                "lower": "x",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.75159,
+                "runEqual": false
+              },
+              {
+                "upper": "Y",
+                "lower": "y",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.03822,
+                "runEqual": false
+              },
+              {
+                "upper": "Z",
+                "lower": "z",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.75123,
+                "runEqual": false
+              }
+            ]
+          },
+          "witness": {
+            "probes": {
+              "caps": {
+                "gid0Count": 0,
+                "glyphCount": 14,
+                "advance": 18674,
+                "glyphRunSHA256": "17b34ee3ffce99b63cbf766b2c713f2531bc6ecd645c1b76d498886d837d53f5",
+                "inkBoundsFontUnits": [
+                  -66,
+                  -79,
+                  18681,
+                  1634
+                ],
+                "inkGlyphCount": 12,
+                "leftOverhang": 66,
+                "rightOverhang": 7,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "mixed": {
+                "gid0Count": 0,
+                "glyphCount": 25,
+                "advance": 29640,
+                "glyphRunSHA256": "96892b4082270c3bbf79ffe8230137deb2b5de205390c51c1e4367f7d13cf7e3",
+                "inkBoundsFontUnits": [
+                  -66,
+                  -510,
+                  29599,
+                  1600
+                ],
+                "inkGlyphCount": 22,
+                "leftOverhang": 66,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "german": {
+                "gid0Count": 0,
+                "glyphCount": 35,
+                "advance": 40754,
+                "glyphRunSHA256": "c6e866be70899b7630d94a730845b2fa1b6f071bd419b551aeddd8bc434ab1d4",
+                "inkBoundsFontUnits": [
+                  66,
+                  -510,
+                  40674,
+                  1700
+                ],
+                "inkGlyphCount": 29,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "greek": {
+                "gid0Count": 16,
+                "glyphCount": 28,
+                "advance": 28513,
+                "glyphRunSHA256": "5b8618b987647fb171d9a4567aa2ba9d4a168045529d79c7a5fe21aff62c32a1",
+                "inkBoundsFontUnits": [
+                  5943,
+                  -540,
+                  28433,
+                  1700
+                ],
+                "inkGlyphCount": 8,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": [
+                  "U+0391",
+                  "U+0398",
+                  "U+0397",
+                  "U+039D",
+                  "U+039A",
+                  "U+03B1",
+                  "U+03BB",
+                  "U+03B7",
+                  "U+03AD",
+                  "U+03C1",
+                  "U+03BA",
+                  "U+03CC",
+                  "U+03C3",
+                  "U+03B5"
+                ]
+              },
+              "case_digits": {
+                "gid0Count": 0,
+                "glyphCount": 29,
+                "advance": 29801,
+                "glyphRunSHA256": "5164f435bbbf3abe2e7f2b6b97d845d5192111cb9e6ce215478acef3f6e09648",
+                "inkBoundsFontUnits": [
+                  -70,
+                  -59,
+                  29782,
+                  1693
+                ],
+                "inkGlyphCount": 21,
+                "leftOverhang": 70,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "currency": {
+                "gid0Count": 0,
+                "glyphCount": 29,
+                "advance": 31641,
+                "glyphRunSHA256": "bc5f4faf778d59aaae492b64235c52d6b54391a4b6cc412cd48f9bed4ef82954",
+                "inkBoundsFontUnits": [
+                  65,
+                  -367,
+                  31601,
+                  1897
+                ],
+                "inkGlyphCount": 22,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "combining": {
+                "gid0Count": 0,
+                "glyphCount": 9,
+                "advance": 8733,
+                "glyphRunSHA256": "99afd010885127960f56c2469c82dc2740b80ab14d52e22981a5326c5c300a54",
+                "inkBoundsFontUnits": [
+                  -70,
+                  -25,
+                  8693,
+                  1940
+                ],
+                "inkGlyphCount": 5,
+                "leftOverhang": 70,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": [
+                  "U+0308",
+                  "U+0301",
+                  "U+0303"
+                ]
+              }
+            },
+            "uppercaseMapped": 26,
+            "lowercaseMapped": 26,
+            "anatomyByGlyph": {
+              "A": {
+                "glyph": "A",
+                "advance": 1458,
+                "inkBounds": [
+                  -70.0,
+                  -20.0,
+                  1528.0,
+                  1550.0
+                ],
+                "flattenedContourCount": 4
+              },
+              "H": {
+                "glyph": "H",
+                "advance": 1721,
+                "inkBounds": [
+                  78,
+                  -20.0,
+                  1643,
+                  1550.0
+                ],
+                "flattenedContourCount": 3
+              },
+              "M": {
+                "glyph": "M",
+                "advance": 2094,
+                "inkBounds": [
+                  66.0,
+                  -20.0,
+                  2023.0,
+                  1550.0
+                ],
+                "flattenedContourCount": 5
+              },
+              "R": {
+                "glyph": "R",
+                "advance": 1553,
+                "inkBounds": [
+                  75,
+                  -20.0,
+                  1573.0,
+                  1560.0
+                ],
+                "flattenedContourCount": 5
+              },
+              "S": {
+                "glyph": "S",
+                "advance": 1255,
+                "inkBounds": [
+                  110.0,
+                  -41,
+                  1185.0,
+                  1589.0
+                ],
+                "flattenedContourCount": 2
+              },
+              "a": {
+                "glyph": "a",
+                "advance": 1281,
+                "inkBounds": [
+                  19,
+                  -25,
+                  1246.0,
+                  1190
+                ],
+                "flattenedContourCount": 4
+              },
+              "h": {
+                "glyph": "h",
+                "advance": 1391,
+                "inkBounds": [
+                  56.0,
+                  -20.0,
+                  1367.0,
+                  1600
+                ],
+                "flattenedContourCount": 3
+              },
+              "m": {
+                "glyph": "m",
+                "advance": 2048,
+                "inkBounds": [
+                  58.0,
+                  -20.0,
+                  2038.0,
+                  1180
+                ],
+                "flattenedContourCount": 4
+              },
+              "r": {
+                "glyph": "r",
+                "advance": 1101,
+                "inkBounds": [
+                  45.0,
+                  -20.0,
+                  1133,
+                  1181
+                ],
+                "flattenedContourCount": 2
+              },
+              "s": {
+                "glyph": "s",
+                "advance": 1060,
+                "inkBounds": [
+                  82.0,
+                  -41,
+                  1019.0,
+                  1220.0
+                ],
+                "flattenedContourCount": 2
+              },
+              "0": {
+                "glyph": "zero",
+                "advance": 1463,
+                "inkBounds": [
+                  40,
+                  -20,
+                  1423,
+                  1550.0
+                ],
+                "flattenedContourCount": 4
+              },
+              "2": {
+                "glyph": "two",
+                "advance": 1299,
+                "inkBounds": [
+                  139,
+                  -38.0,
+                  1249,
+                  1577
+                ],
+                "flattenedContourCount": 3
+              },
+              "6": {
+                "glyph": "six",
+                "advance": 1461,
+                "inkBounds": [
+                  57,
+                  -25,
+                  1468,
+                  1601.0
+                ],
+                "flattenedContourCount": 4
+              },
+              "8": {
+                "glyph": "eight",
+                "advance": 1407,
+                "inkBounds": [
+                  20,
+                  -25,
+                  1387,
+                  1550.0
+                ],
+                "flattenedContourCount": 7
+              },
+              "9": {
+                "glyph": "nine",
+                "advance": 1461,
+                "inkBounds": [
+                  40,
+                  -76.0,
+                  1421,
+                  1550.0
+                ],
+                "flattenedContourCount": 4
+              }
+            },
+            "pairSpacing": [
+              {
+                "pair": "AV",
+                "kernOnAdvance": 2875,
+                "kernOffAdvance": 2875,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": -135,
+                "kernOffHorizontalInkBoxGap": -135,
+                "gid0Count": 0
+              },
+              {
+                "pair": "VA",
+                "kernOnAdvance": 2875,
+                "kernOffAdvance": 2875,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": -145,
+                "kernOffHorizontalInkBoxGap": -145,
+                "gid0Count": 0
+              },
+              {
+                "pair": "HA",
+                "kernOnAdvance": 3179,
+                "kernOffAdvance": 3179,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": 8,
+                "kernOffHorizontalInkBoxGap": 8,
+                "gid0Count": 0
+              },
+              {
+                "pair": "TT",
+                "kernOnAdvance": 3020,
+                "kernOffAdvance": 3020,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": 70,
+                "kernOffHorizontalInkBoxGap": 70,
+                "gid0Count": 0
+              },
+              {
+                "pair": "WA",
+                "kernOnAdvance": 3619,
+                "kernOffAdvance": 3619,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": -144,
+                "kernOffHorizontalInkBoxGap": -144,
+                "gid0Count": 0
+              },
+              {
+                "pair": "ST",
+                "kernOnAdvance": 2765,
+                "kernOffAdvance": 2765,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": 105,
+                "kernOffHorizontalInkBoxGap": 105,
+                "gid0Count": 0
+              },
+              {
+                "pair": "OO",
+                "kernOnAdvance": 3150,
+                "kernOffAdvance": 3150,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": 92,
+                "kernOffHorizontalInkBoxGap": 92,
+                "gid0Count": 0
+              },
+              {
+                "pair": "RA",
+                "kernOnAdvance": 3011,
+                "kernOffAdvance": 3011,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": -90,
+                "kernOffHorizontalInkBoxGap": -90,
+                "gid0Count": 0
+              },
+              {
+                "pair": "Ta",
+                "kernOnAdvance": 2791,
+                "kernOffAdvance": 2791,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": 54,
+                "kernOffHorizontalInkBoxGap": 54,
+                "gid0Count": 0
+              },
+              {
+                "pair": "To",
+                "kernOnAdvance": 2885,
+                "kernOffAdvance": 2885,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": 82,
+                "kernOffHorizontalInkBoxGap": 82,
+                "gid0Count": 0
+              }
+            ],
+            "scope": "Default exact-source LTR OT; contours and bounds for sampled capitals/lowercase/numerals; kern toggles and signed horizontal ink-box gap, not actual ink intersection. Visual morphology is a specialist design comparison, not an automated taxonomy or reconstruction of historical printing."
+          },
+          "rasterTopology": [
+            {
+              "sizePx": 14,
+              "glyphs": {
+                "A": {
+                  "inkPixels": 43,
+                  "inkComponents": 3,
+                  "enclosedBackgroundComponents": 2,
+                  "enclosedBackgroundPixels": 7,
+                  "maskSize": [
+                    12,
+                    10
+                  ],
+                  "alphaCoverage": 0.34363
+                },
+                "B": {
+                  "inkPixels": 52,
+                  "inkComponents": 2,
+                  "enclosedBackgroundComponents": 3,
+                  "enclosedBackgroundPixels": 22,
+                  "maskSize": [
+                    11,
+                    10
+                  ],
+                  "alphaCoverage": 0.47508
+                },
+                "E": {
+                  "inkPixels": 48,
+                  "inkComponents": 2,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 1,
+                  "maskSize": [
+                    10,
+                    10
+                  ],
+                  "alphaCoverage": 0.4862
+                },
+                "O": {
+                  "inkPixels": 51,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 24,
+                  "maskSize": [
+                    11,
+                    10
+                  ],
+                  "alphaCoverage": 0.42039
+                },
+                "S": {
+                  "inkPixels": 44,
+                  "inkComponents": 2,
+                  "enclosedBackgroundComponents": 3,
+                  "enclosedBackgroundPixels": 6,
+                  "maskSize": [
+                    9,
+                    10
+                  ],
+                  "alphaCoverage": 0.42959
+                },
+                "a": {
+                  "inkPixels": 36,
+                  "inkComponents": 2,
+                  "enclosedBackgroundComponents": 0,
+                  "enclosedBackgroundPixels": 0,
+                  "maskSize": [
+                    9,
+                    8
+                  ],
+                  "alphaCoverage": 0.47544
+                },
+                "e": {
+                  "inkPixels": 31,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 5,
+                  "maskSize": [
+                    9,
+                    8
+                  ],
+                  "alphaCoverage": 0.40011
+                },
+                "o": {
+                  "inkPixels": 37,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 12,
+                  "maskSize": [
+                    10,
+                    8
+                  ],
+                  "alphaCoverage": 0.3951
+                },
+                "0": {
+                  "inkPixels": 52,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 16,
+                  "maskSize": [
+                    10,
+                    10
+                  ],
+                  "alphaCoverage": 0.44714
+                },
+                "6": {
+                  "inkPixels": 52,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 12,
+                  "maskSize": [
+                    11,
+                    11
+                  ],
+                  "alphaCoverage": 0.38444
+                },
+                "8": {
+                  "inkPixels": 54,
+                  "inkComponents": 2,
+                  "enclosedBackgroundComponents": 3,
+                  "enclosedBackgroundPixels": 15,
+                  "maskSize": [
+                    10,
+                    10
+                  ],
+                  "alphaCoverage": 0.47024
+                },
+                "9": {
+                  "inkPixels": 50,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 8,
+                  "maskSize": [
+                    10,
+                    10
+                  ],
+                  "alphaCoverage": 0.43557
+                }
+              },
+              "mappedGlyphCount": 12,
+              "glyphsWithZeroThresholdInk": [],
+              "glyphsWithMultipleInkComponents": [
+                "A",
+                "B",
+                "E",
+                "S",
+                "a",
+                "8"
+              ],
+              "maxInkComponents": 3,
+              "sumInkComponents": 19,
+              "sumEnclosedBackgroundComponents": 18,
+              "medianAlphaCoverage": 0.43258
+            },
+            {
+              "sizePx": 24,
+              "glyphs": {
+                "A": {
+                  "inkPixels": 140,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 4,
+                  "enclosedBackgroundPixels": 29,
+                  "maskSize": [
+                    19,
+                    18
+                  ],
+                  "alphaCoverage": 0.3774
+                },
+                "B": {
+                  "inkPixels": 162,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 5,
+                  "enclosedBackgroundPixels": 68,
+                  "maskSize": [
+                    18,
+                    18
+                  ],
+                  "alphaCoverage": 0.49604
+                },
+                "E": {
+                  "inkPixels": 145,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 10,
+                  "maskSize": [
+                    17,
+                    18
+                  ],
+                  "alphaCoverage": 0.46864
+                },
+                "O": {
+                  "inkPixels": 143,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 3,
+                  "enclosedBackgroundPixels": 84,
+                  "maskSize": [
+                    18,
+                    18
+                  ],
+                  "alphaCoverage": 0.43807
+                },
+                "S": {
+                  "inkPixels": 119,
+                  "inkComponents": 2,
+                  "enclosedBackgroundComponents": 7,
+                  "enclosedBackgroundPixels": 8,
+                  "maskSize": [
+                    15,
+                    18
+                  ],
+                  "alphaCoverage": 0.43288
+                },
+                "a": {
+                  "inkPixels": 102,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 5,
+                  "enclosedBackgroundPixels": 22,
+                  "maskSize": [
+                    15,
+                    14
+                  ],
+                  "alphaCoverage": 0.49257
+                },
+                "e": {
+                  "inkPixels": 89,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 3,
+                  "enclosedBackgroundPixels": 23,
+                  "maskSize": [
+                    14,
+                    14
+                  ],
+                  "alphaCoverage": 0.44656
+                },
+                "o": {
+                  "inkPixels": 97,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 3,
+                  "enclosedBackgroundPixels": 49,
+                  "maskSize": [
+                    16,
+                    14
+                  ],
+                  "alphaCoverage": 0.42967
+                },
+                "0": {
+                  "inkPixels": 148,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 3,
+                  "enclosedBackgroundPixels": 62,
+                  "maskSize": [
+                    17,
+                    18
+                  ],
+                  "alphaCoverage": 0.45404
+                },
+                "6": {
+                  "inkPixels": 146,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 6,
+                  "enclosedBackgroundPixels": 66,
+                  "maskSize": [
+                    18,
+                    18
+                  ],
+                  "alphaCoverage": 0.44056
+                },
+                "8": {
+                  "inkPixels": 150,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 9,
+                  "enclosedBackgroundPixels": 57,
+                  "maskSize": [
+                    17,
+                    18
+                  ],
+                  "alphaCoverage": 0.46919
+                },
+                "9": {
+                  "inkPixels": 151,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 5,
+                  "enclosedBackgroundPixels": 36,
+                  "maskSize": [
+                    17,
+                    19
+                  ],
+                  "alphaCoverage": 0.43158
+                }
+              },
+              "mappedGlyphCount": 12,
+              "glyphsWithZeroThresholdInk": [],
+              "glyphsWithMultipleInkComponents": [
+                "S"
+              ],
+              "maxInkComponents": 2,
+              "sumInkComponents": 13,
+              "sumEnclosedBackgroundComponents": 54,
+              "medianAlphaCoverage": 0.44356
+            },
+            {
+              "sizePx": 48,
+              "glyphs": {
+                "A": {
+                  "inkPixels": 534,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 3,
+                  "enclosedBackgroundPixels": 139,
+                  "maskSize": [
+                    38,
+                    38
+                  ],
+                  "alphaCoverage": 0.37016
+                },
+                "B": {
+                  "inkPixels": 670,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 5,
+                  "enclosedBackgroundPixels": 295,
+                  "maskSize": [
+                    36,
+                    38
+                  ],
+                  "alphaCoverage": 0.49221
+                },
+                "E": {
+                  "inkPixels": 589,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 43,
+                  "maskSize": [
+                    34,
+                    39
+                  ],
+                  "alphaCoverage": 0.44617
+                },
+                "O": {
+                  "inkPixels": 580,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 4,
+                  "enclosedBackgroundPixels": 372,
+                  "maskSize": [
+                    37,
+                    38
+                  ],
+                  "alphaCoverage": 0.42476
+                },
+                "S": {
+                  "inkPixels": 489,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 45,
+                  "maskSize": [
+                    29,
+                    39
+                  ],
+                  "alphaCoverage": 0.43451
+                },
+                "a": {
+                  "inkPixels": 429,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 4,
+                  "enclosedBackgroundPixels": 96,
+                  "maskSize": [
+                    30,
+                    29
+                  ],
+                  "alphaCoverage": 0.49372
+                },
+                "e": {
+                  "inkPixels": 369,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 3,
+                  "enclosedBackgroundPixels": 91,
+                  "maskSize": [
+                    29,
+                    29
+                  ],
+                  "alphaCoverage": 0.43011
+                },
+                "o": {
+                  "inkPixels": 391,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 5,
+                  "enclosedBackgroundPixels": 211,
+                  "maskSize": [
+                    32,
+                    29
+                  ],
+                  "alphaCoverage": 0.42754
+                },
+                "0": {
+                  "inkPixels": 578,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 5,
+                  "enclosedBackgroundPixels": 309,
+                  "maskSize": [
+                    34,
+                    38
+                  ],
+                  "alphaCoverage": 0.45213
+                },
+                "6": {
+                  "inkPixels": 590,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 5,
+                  "enclosedBackgroundPixels": 196,
+                  "maskSize": [
+                    35,
+                    39
+                  ],
+                  "alphaCoverage": 0.43811
+                },
+                "8": {
+                  "inkPixels": 616,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 9,
+                  "enclosedBackgroundPixels": 258,
+                  "maskSize": [
+                    33,
+                    38
+                  ],
+                  "alphaCoverage": 0.48424
+                },
+                "9": {
+                  "inkPixels": 573,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 3,
+                  "enclosedBackgroundPixels": 207,
+                  "maskSize": [
+                    34,
+                    39
+                  ],
+                  "alphaCoverage": 0.43791
+                }
+              },
+              "mappedGlyphCount": 12,
+              "glyphsWithZeroThresholdInk": [],
+              "glyphsWithMultipleInkComponents": [],
+              "maxInkComponents": 1,
+              "sumInkComponents": 12,
+              "sumEnclosedBackgroundComponents": 48,
+              "medianAlphaCoverage": 0.43801
+            },
+            {
+              "sizePx": 96,
+              "glyphs": {
+                "A": {
+                  "inkPixels": 2061,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 2,
+                  "enclosedBackgroundPixels": 513,
+                  "maskSize": [
+                    76,
+                    74
+                  ],
+                  "alphaCoverage": 0.36434
+                },
+                "B": {
+                  "inkPixels": 2652,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 5,
+                  "enclosedBackgroundPixels": 1123,
+                  "maskSize": [
+                    72,
+                    75
+                  ],
+                  "alphaCoverage": 0.48526
+                },
+                "E": {
+                  "inkPixels": 2330,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 131,
+                  "maskSize": [
+                    68,
+                    77
+                  ],
+                  "alphaCoverage": 0.43852
+                },
+                "O": {
+                  "inkPixels": 2365,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 3,
+                  "enclosedBackgroundPixels": 1376,
+                  "maskSize": [
+                    74,
+                    75
+                  ],
+                  "alphaCoverage": 0.42318
+                },
+                "S": {
+                  "inkPixels": 1927,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 186,
+                  "maskSize": [
+                    59,
+                    76
+                  ],
+                  "alphaCoverage": 0.42815
+                },
+                "a": {
+                  "inkPixels": 1693,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 3,
+                  "enclosedBackgroundPixels": 364,
+                  "maskSize": [
+                    60,
+                    57
+                  ],
+                  "alphaCoverage": 0.49239
+                },
+                "e": {
+                  "inkPixels": 1430,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 3,
+                  "enclosedBackgroundPixels": 379,
+                  "maskSize": [
+                    57,
+                    57
+                  ],
+                  "alphaCoverage": 0.43923
+                },
+                "o": {
+                  "inkPixels": 1569,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 3,
+                  "enclosedBackgroundPixels": 775,
+                  "maskSize": [
+                    64,
+                    57
+                  ],
+                  "alphaCoverage": 0.42642
+                },
+                "0": {
+                  "inkPixels": 2279,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 3,
+                  "enclosedBackgroundPixels": 1154,
+                  "maskSize": [
+                    69,
+                    74
+                  ],
+                  "alphaCoverage": 0.44518
+                },
+                "6": {
+                  "inkPixels": 2341,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 3,
+                  "enclosedBackgroundPixels": 748,
+                  "maskSize": [
+                    69,
+                    76
+                  ],
+                  "alphaCoverage": 0.44339
+                },
+                "8": {
+                  "inkPixels": 2363,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 9,
+                  "enclosedBackgroundPixels": 1005,
+                  "maskSize": [
+                    66,
+                    74
+                  ],
+                  "alphaCoverage": 0.48223
+                },
+                "9": {
+                  "inkPixels": 2237,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 3,
+                  "enclosedBackgroundPixels": 779,
+                  "maskSize": [
+                    68,
+                    76
+                  ],
+                  "alphaCoverage": 0.4365
+                }
+              },
+              "mappedGlyphCount": 12,
+              "glyphsWithZeroThresholdInk": [],
+              "glyphsWithMultipleInkComponents": [],
+              "maxInkComponents": 1,
+              "sumInkComponents": 12,
+              "sumEnclosedBackgroundComponents": 39,
+              "medianAlphaCoverage": 0.43888
+            }
+          ],
+          "caseAndDigitPairs": [
+            {
+              "pair": "O/0",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "I/1",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "l/1",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "I/l",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "B/8",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "S/5",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "Z/2",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "A/a",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            }
+          ]
+        }
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Default Tuscan candidate: internal negative line plus active split/spur-like contour terminals; wood-type poster reference, not generic effects.inline.",
+      "nextGate": "Intended-size display anatomy, optical case/digit distinction, Unicode and punctuation coverage, terminal/inline/counter visibility, spacing and native/portable export parity; no implicit recasing, fallback, synthetic effects, font editing or runtime admission.",
+      "visualReview": {
+        "status": "SPECIMEN_INSPECTED_NOT_NATIVE_ADMISSION",
+        "observations": "Rye: internal line, decorated terminal contours and medial spurs clearly visible in large glyphs; fine contrast closes or softens at compact sizes. Lowercase forms genuinely mapped.",
+        "specimen": "Catalog/Specimens/Q18-tuscan.png",
+        "anatomySpecimen": "Catalog/Specimens/Q18-tuscan-anatomy.png",
+        "limit": "HB exact-source raster snapshot; 14 px zoom nearest neighbor only. No universal rendering/legibility, native/export or final role proof."
+      }
+    },
+    {
+      "selector": "tuscan.split",
+      "family": "Sancreek",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̣"
+      },
+      "versions": [
+        "Version 1.100; ttfautohint (v1.8.4.7-5d5b)"
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "nativeItalicCount": 0,
+      "sampledShaping": {
+        "caps": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "mixed": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "german": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "maxGid0": 18
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "currency": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        }
+      },
+      "tuscanByFace": [
+        {
+          "filename": "Sancreek-Regular.ttf",
+          "postScriptName": "Sancreek-Regular",
+          "puaMappedScalars": 0,
+          "axes": [],
+          "case": {
+            "mappedPairs": 26,
+            "identicalNominalPairs": 0,
+            "identicalShapedPairs": 0,
+            "medianLowerUpperInkHeightRatio": 0.85459,
+            "pairs": [
+              {
+                "upper": "A",
+                "lower": "a",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.85187,
+                "runEqual": false
+              },
+              {
+                "upper": "B",
+                "lower": "b",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.08437,
+                "runEqual": false
+              },
+              {
+                "upper": "C",
+                "lower": "c",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.82251,
+                "runEqual": false
+              },
+              {
+                "upper": "D",
+                "lower": "d",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.08437,
+                "runEqual": false
+              },
+              {
+                "upper": "E",
+                "lower": "e",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.85732,
+                "runEqual": false
+              },
+              {
+                "upper": "F",
+                "lower": "f",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.09723,
+                "runEqual": false
+              },
+              {
+                "upper": "G",
+                "lower": "g",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0256,
+                "runEqual": false
+              },
+              {
+                "upper": "H",
+                "lower": "h",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.07878,
+                "runEqual": false
+              },
+              {
+                "upper": "I",
+                "lower": "i",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.11973,
+                "runEqual": false
+              },
+              {
+                "upper": "J",
+                "lower": "j",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.15489,
+                "runEqual": false
+              },
+              {
+                "upper": "K",
+                "lower": "k",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.04403,
+                "runEqual": false
+              },
+              {
+                "upper": "L",
+                "lower": "l",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.07426,
+                "runEqual": false
+              },
+              {
+                "upper": "M",
+                "lower": "m",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.84487,
+                "runEqual": false
+              },
+              {
+                "upper": "N",
+                "lower": "n",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.84553,
+                "runEqual": false
+              },
+              {
+                "upper": "O",
+                "lower": "o",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.82132,
+                "runEqual": false
+              },
+              {
+                "upper": "P",
+                "lower": "p",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.07797,
+                "runEqual": false
+              },
+              {
+                "upper": "Q",
+                "lower": "q",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.85059,
+                "runEqual": false
+              },
+              {
+                "upper": "R",
+                "lower": "r",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.83497,
+                "runEqual": false
+              },
+              {
+                "upper": "S",
+                "lower": "s",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.82251,
+                "runEqual": false
+              },
+              {
+                "upper": "T",
+                "lower": "t",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.08663,
+                "runEqual": false
+              },
+              {
+                "upper": "U",
+                "lower": "u",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.83554,
+                "runEqual": false
+              },
+              {
+                "upper": "V",
+                "lower": "v",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.84311,
+                "runEqual": false
+              },
+              {
+                "upper": "W",
+                "lower": "w",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.84653,
+                "runEqual": false
+              },
+              {
+                "upper": "X",
+                "lower": "x",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.8463,
+                "runEqual": false
+              },
+              {
+                "upper": "Y",
+                "lower": "y",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.07707,
+                "runEqual": false
+              },
+              {
+                "upper": "Z",
+                "lower": "z",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.82067,
+                "runEqual": false
+              }
+            ]
+          },
+          "witness": {
+            "probes": {
+              "caps": {
+                "gid0Count": 0,
+                "glyphCount": 14,
+                "advance": 14858,
+                "glyphRunSHA256": "d27dcaadff8fca03c071dbb3e3f5ba5cdfa56fd8ecdcde5568be4727a81b83a3",
+                "inkBoundsFontUnits": [
+                  6,
+                  -93,
+                  14810,
+                  1586
+                ],
+                "inkGlyphCount": 12,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "mixed": {
+                "gid0Count": 0,
+                "glyphCount": 25,
+                "advance": 25424,
+                "glyphRunSHA256": "40925eeb13047b79a9f70f981801233fcc4e43c893ffcc7546e03d335b4e6c5e",
+                "inkBoundsFontUnits": [
+                  6,
+                  -437,
+                  25368,
+                  1686
+                ],
+                "inkGlyphCount": 22,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "german": {
+                "gid0Count": 0,
+                "glyphCount": 35,
+                "advance": 34743,
+                "glyphRunSHA256": "c44be8ce9c3ebe13eb79bc51bdc0c004587ec450a8295e4b7e97390d31686e67",
+                "inkBoundsFontUnits": [
+                  49,
+                  -283,
+                  34683,
+                  1688
+                ],
+                "inkGlyphCount": 29,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "greek": {
+                "gid0Count": 18,
+                "glyphCount": 28,
+                "advance": 20466,
+                "glyphRunSHA256": "fc4e6a1a2b50594d568d3c804f06a17fcff91698847f047b2828ba9cf86b4fd9",
+                "inkBoundsFontUnits": [
+                  68,
+                  -124,
+                  20406,
+                  1590
+                ],
+                "inkGlyphCount": 24,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": [
+                  "U+0391",
+                  "U+0398",
+                  "U+0397",
+                  "U+039D",
+                  "U+039A",
+                  "U+03B1",
+                  "U+03BB",
+                  "U+03B7",
+                  "U+03BC",
+                  "U+03AD",
+                  "U+03C1",
+                  "U+03BA",
+                  "U+03CC",
+                  "U+03C3",
+                  "U+03B5"
+                ]
+              },
+              "case_digits": {
+                "gid0Count": 0,
+                "glyphCount": 29,
+                "advance": 24756,
+                "glyphRunSHA256": "f917cc12d9dee9cfd3564dd851c3154c081a748732058060c8615a73271c1e87",
+                "inkBoundsFontUnits": [
+                  -17,
+                  -93,
+                  24690,
+                  1754
+                ],
+                "inkGlyphCount": 21,
+                "leftOverhang": 17,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "currency": {
+                "gid0Count": 0,
+                "glyphCount": 29,
+                "advance": 27062,
+                "glyphRunSHA256": "450c7c6aa2b0e8f9b6c323db84c66537e6116fc167347af234108268c3e40bac",
+                "inkBoundsFontUnits": [
+                  59,
+                  -217,
+                  27013,
+                  1639
+                ],
+                "inkGlyphCount": 22,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "combining": {
+                "gid0Count": 0,
+                "glyphCount": 9,
+                "advance": 7734,
+                "glyphRunSHA256": "d47ff61088c2ecc93dd1bc80ed4f018137b395f42fb6f893e7c6d52959ae8b0c",
+                "inkBoundsFontUnits": [
+                  -17,
+                  -74,
+                  7680,
+                  1937
+                ],
+                "inkGlyphCount": 5,
+                "leftOverhang": 17,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              }
+            },
+            "uppercaseMapped": 26,
+            "lowercaseMapped": 26,
+            "anatomyByGlyph": {
+              "A": {
+                "glyph": "A",
+                "advance": 1261,
+                "inkBounds": [
+                  -17,
+                  -50,
+                  1280,
+                  1563.4444444444443
+                ],
+                "flattenedContourCount": 2
+              },
+              "H": {
+                "glyph": "H",
+                "advance": 1322,
+                "inkBounds": [
+                  59,
+                  -50,
+                  1257,
+                  1562
+                ],
+                "flattenedContourCount": 1
+              },
+              "M": {
+                "glyph": "M",
+                "advance": 1497,
+                "inkBounds": [
+                  49,
+                  -50.42857142857143,
+                  1442,
+                  1562.7368421052631
+                ],
+                "flattenedContourCount": 1
+              },
+              "R": {
+                "glyph": "R",
+                "advance": 1211,
+                "inkBounds": [
+                  59,
+                  -64,
+                  1224,
+                  1563.25
+                ],
+                "flattenedContourCount": 2
+              },
+              "S": {
+                "glyph": "S",
+                "advance": 1043,
+                "inkBounds": [
+                  26,
+                  -93,
+                  1017,
+                  1586
+                ],
+                "flattenedContourCount": 1
+              },
+              "a": {
+                "glyph": "a",
+                "advance": 1133,
+                "inkBounds": [
+                  58,
+                  -70.86567164179104,
+                  1082,
+                  1312
+                ],
+                "flattenedContourCount": 2
+              },
+              "h": {
+                "glyph": "h",
+                "advance": 1249,
+                "inkBounds": [
+                  50,
+                  -51,
+                  1196,
+                  1679.081081081081
+                ],
+                "flattenedContourCount": 1
+              },
+              "m": {
+                "glyph": "m",
+                "advance": 1806,
+                "inkBounds": [
+                  47,
+                  -51.8421052631579,
+                  1752,
+                  1312
+                ],
+                "flattenedContourCount": 1
+              },
+              "r": {
+                "glyph": "r",
+                "advance": 916,
+                "inkBounds": [
+                  47,
+                  -51,
+                  940,
+                  1310
+                ],
+                "flattenedContourCount": 1
+              },
+              "s": {
+                "glyph": "s",
+                "advance": 986,
+                "inkBounds": [
+                  53,
+                  -70,
+                  930,
+                  1311
+                ],
+                "flattenedContourCount": 1
+              },
+              "0": {
+                "glyph": "zero",
+                "advance": 1263,
+                "inkBounds": [
+                  50,
+                  -69,
+                  1214,
+                  1587
+                ],
+                "flattenedContourCount": 2
+              },
+              "2": {
+                "glyph": "two",
+                "advance": 1164,
+                "inkBounds": [
+                  56.0,
+                  -76,
+                  1114,
+                  1586
+                ],
+                "flattenedContourCount": 1
+              },
+              "6": {
+                "glyph": "six",
+                "advance": 1170,
+                "inkBounds": [
+                  50,
+                  -80,
+                  1122,
+                  1552
+                ],
+                "flattenedContourCount": 2
+              },
+              "8": {
+                "glyph": "eight",
+                "advance": 1096,
+                "inkBounds": [
+                  63,
+                  -85,
+                  1038,
+                  1585
+                ],
+                "flattenedContourCount": 3
+              },
+              "9": {
+                "glyph": "nine",
+                "advance": 1168,
+                "inkBounds": [
+                  47,
+                  -80,
+                  1119,
+                  1552
+                ],
+                "flattenedContourCount": 2
+              }
+            },
+            "pairSpacing": [
+              {
+                "pair": "AV",
+                "kernOnAdvance": 2412,
+                "kernOffAdvance": 2532,
+                "advanceDelta": -120,
+                "kernOnHorizontalInkBoxGap": -146,
+                "kernOffHorizontalInkBoxGap": -26,
+                "gid0Count": 0
+              },
+              {
+                "pair": "VA",
+                "kernOnAdvance": 2412,
+                "kernOffAdvance": 2532,
+                "advanceDelta": -120,
+                "kernOnHorizontalInkBoxGap": -156,
+                "kernOffHorizontalInkBoxGap": -36,
+                "gid0Count": 0
+              },
+              {
+                "pair": "HA",
+                "kernOnAdvance": 2583,
+                "kernOffAdvance": 2583,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": 48,
+                "kernOffHorizontalInkBoxGap": 48,
+                "gid0Count": 0
+              },
+              {
+                "pair": "TT",
+                "kernOnAdvance": 1896,
+                "kernOffAdvance": 1896,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": -1,
+                "kernOffHorizontalInkBoxGap": -1,
+                "gid0Count": 0
+              },
+              {
+                "pair": "WA",
+                "kernOnAdvance": 3049,
+                "kernOffAdvance": 3149,
+                "advanceDelta": -100,
+                "kernOnHorizontalInkBoxGap": -110,
+                "kernOffHorizontalInkBoxGap": -10,
+                "gid0Count": 0
+              },
+              {
+                "pair": "ST",
+                "kernOnAdvance": 1991,
+                "kernOffAdvance": 1991,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": 29,
+                "kernOffHorizontalInkBoxGap": 29,
+                "gid0Count": 0
+              },
+              {
+                "pair": "OO",
+                "kernOnAdvance": 2482,
+                "kernOffAdvance": 2482,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": 73,
+                "kernOffHorizontalInkBoxGap": 73,
+                "gid0Count": 0
+              },
+              {
+                "pair": "RA",
+                "kernOnAdvance": 2472,
+                "kernOffAdvance": 2472,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": -30,
+                "kernOffHorizontalInkBoxGap": -30,
+                "gid0Count": 0
+              },
+              {
+                "pair": "Ta",
+                "kernOnAdvance": 2001,
+                "kernOffAdvance": 2081,
+                "advanceDelta": -80,
+                "kernOnHorizontalInkBoxGap": -26,
+                "kernOffHorizontalInkBoxGap": 54,
+                "gid0Count": 0
+              },
+              {
+                "pair": "To",
+                "kernOnAdvance": 2043,
+                "kernOffAdvance": 2103,
+                "advanceDelta": -60,
+                "kernOnHorizontalInkBoxGap": -26,
+                "kernOffHorizontalInkBoxGap": 34,
+                "gid0Count": 0
+              }
+            ],
+            "scope": "Default exact-source LTR OT; contours and bounds for sampled capitals/lowercase/numerals; kern toggles and signed horizontal ink-box gap, not actual ink intersection. Visual morphology is a specialist design comparison, not an automated taxonomy or reconstruction of historical printing."
+          },
+          "rasterTopology": [
+            {
+              "sizePx": 14,
+              "glyphs": {
+                "A": {
+                  "inkPixels": 47,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 1,
+                  "maskSize": [
+                    10,
+                    13
+                  ],
+                  "alphaCoverage": 0.34878
+                },
+                "B": {
+                  "inkPixels": 50,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 2,
+                  "enclosedBackgroundPixels": 14,
+                  "maskSize": [
+                    8,
+                    11
+                  ],
+                  "alphaCoverage": 0.59207
+                },
+                "E": {
+                  "inkPixels": 47,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 0,
+                  "enclosedBackgroundPixels": 0,
+                  "maskSize": [
+                    8,
+                    11
+                  ],
+                  "alphaCoverage": 0.49947
+                },
+                "O": {
+                  "inkPixels": 57,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 14,
+                  "maskSize": [
+                    9,
+                    12
+                  ],
+                  "alphaCoverage": 0.53486
+                },
+                "S": {
+                  "inkPixels": 50,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 5,
+                  "maskSize": [
+                    7,
+                    12
+                  ],
+                  "alphaCoverage": 0.60299
+                },
+                "a": {
+                  "inkPixels": 38,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 2,
+                  "enclosedBackgroundPixels": 7,
+                  "maskSize": [
+                    8,
+                    9
+                  ],
+                  "alphaCoverage": 0.51367
+                },
+                "e": {
+                  "inkPixels": 33,
+                  "inkComponents": 2,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 3,
+                  "maskSize": [
+                    7,
+                    9
+                  ],
+                  "alphaCoverage": 0.52487
+                },
+                "o": {
+                  "inkPixels": 40,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 10,
+                  "maskSize": [
+                    8,
+                    9
+                  ],
+                  "alphaCoverage": 0.52854
+                },
+                "0": {
+                  "inkPixels": 48,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 15,
+                  "maskSize": [
+                    9,
+                    11
+                  ],
+                  "alphaCoverage": 0.46944
+                },
+                "6": {
+                  "inkPixels": 43,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 2,
+                  "enclosedBackgroundPixels": 16,
+                  "maskSize": [
+                    8,
+                    11
+                  ],
+                  "alphaCoverage": 0.48133
+                },
+                "8": {
+                  "inkPixels": 46,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 2,
+                  "enclosedBackgroundPixels": 15,
+                  "maskSize": [
+                    8,
+                    12
+                  ],
+                  "alphaCoverage": 0.48611
+                },
+                "9": {
+                  "inkPixels": 42,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 10,
+                  "maskSize": [
+                    8,
+                    11
+                  ],
+                  "alphaCoverage": 0.50481
+                }
+              },
+              "mappedGlyphCount": 12,
+              "glyphsWithZeroThresholdInk": [],
+              "glyphsWithMultipleInkComponents": [
+                "e"
+              ],
+              "maxInkComponents": 2,
+              "sumInkComponents": 13,
+              "sumEnclosedBackgroundComponents": 15,
+              "medianAlphaCoverage": 0.50924
+            },
+            {
+              "sizePx": 24,
+              "glyphs": {
+                "A": {
+                  "inkPixels": 144,
+                  "inkComponents": 2,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 4,
+                  "maskSize": [
+                    16,
+                    21
+                  ],
+                  "alphaCoverage": 0.41888
+                },
+                "B": {
+                  "inkPixels": 164,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 2,
+                  "enclosedBackgroundPixels": 38,
+                  "maskSize": [
+                    14,
+                    20
+                  ],
+                  "alphaCoverage": 0.57912
+                },
+                "E": {
+                  "inkPixels": 139,
+                  "inkComponents": 2,
+                  "enclosedBackgroundComponents": 0,
+                  "enclosedBackgroundPixels": 0,
+                  "maskSize": [
+                    13,
+                    20
+                  ],
+                  "alphaCoverage": 0.53003
+                },
+                "O": {
+                  "inkPixels": 164,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 40,
+                  "maskSize": [
+                    15,
+                    20
+                  ],
+                  "alphaCoverage": 0.5474
+                },
+                "S": {
+                  "inkPixels": 143,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 0,
+                  "enclosedBackgroundPixels": 0,
+                  "maskSize": [
+                    12,
+                    20
+                  ],
+                  "alphaCoverage": 0.61605
+                },
+                "a": {
+                  "inkPixels": 120,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 15,
+                  "maskSize": [
+                    13,
+                    17
+                  ],
+                  "alphaCoverage": 0.54158
+                },
+                "e": {
+                  "inkPixels": 102,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 12,
+                  "maskSize": [
+                    12,
+                    17
+                  ],
+                  "alphaCoverage": 0.51473
+                },
+                "o": {
+                  "inkPixels": 123,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 31,
+                  "maskSize": [
+                    14,
+                    17
+                  ],
+                  "alphaCoverage": 0.51836
+                },
+                "0": {
+                  "inkPixels": 150,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 48,
+                  "maskSize": [
+                    15,
+                    20
+                  ],
+                  "alphaCoverage": 0.48217
+                },
+                "6": {
+                  "inkPixels": 134,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 2,
+                  "enclosedBackgroundPixels": 52,
+                  "maskSize": [
+                    14,
+                    20
+                  ],
+                  "alphaCoverage": 0.4837
+                },
+                "8": {
+                  "inkPixels": 130,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 2,
+                  "enclosedBackgroundPixels": 45,
+                  "maskSize": [
+                    13,
+                    20
+                  ],
+                  "alphaCoverage": 0.50336
+                },
+                "9": {
+                  "inkPixels": 137,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 29,
+                  "maskSize": [
+                    14,
+                    20
+                  ],
+                  "alphaCoverage": 0.49106
+                }
+              },
+              "mappedGlyphCount": 12,
+              "glyphsWithZeroThresholdInk": [],
+              "glyphsWithMultipleInkComponents": [
+                "A",
+                "E"
+              ],
+              "maxInkComponents": 2,
+              "sumInkComponents": 14,
+              "sumEnclosedBackgroundComponents": 13,
+              "medianAlphaCoverage": 0.51655
+            },
+            {
+              "sizePx": 48,
+              "glyphs": {
+                "A": {
+                  "inkPixels": 546,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 16,
+                  "maskSize": [
+                    31,
+                    40
+                  ],
+                  "alphaCoverage": 0.43994
+                },
+                "B": {
+                  "inkPixels": 627,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 2,
+                  "enclosedBackgroundPixels": 165,
+                  "maskSize": [
+                    27,
+                    39
+                  ],
+                  "alphaCoverage": 0.59888
+                },
+                "E": {
+                  "inkPixels": 545,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 0,
+                  "enclosedBackgroundPixels": 0,
+                  "maskSize": [
+                    25,
+                    39
+                  ],
+                  "alphaCoverage": 0.55302
+                },
+                "O": {
+                  "inkPixels": 650,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 154,
+                  "maskSize": [
+                    29,
+                    40
+                  ],
+                  "alphaCoverage": 0.55759
+                },
+                "S": {
+                  "inkPixels": 589,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 0,
+                  "enclosedBackgroundPixels": 0,
+                  "maskSize": [
+                    24,
+                    40
+                  ],
+                  "alphaCoverage": 0.61405
+                },
+                "a": {
+                  "inkPixels": 467,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 53,
+                  "maskSize": [
+                    27,
+                    33
+                  ],
+                  "alphaCoverage": 0.5218
+                },
+                "e": {
+                  "inkPixels": 412,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 50,
+                  "maskSize": [
+                    25,
+                    33
+                  ],
+                  "alphaCoverage": 0.49745
+                },
+                "o": {
+                  "inkPixels": 479,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 123,
+                  "maskSize": [
+                    27,
+                    33
+                  ],
+                  "alphaCoverage": 0.53611
+                },
+                "0": {
+                  "inkPixels": 548,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 229,
+                  "maskSize": [
+                    30,
+                    40
+                  ],
+                  "alphaCoverage": 0.46221
+                },
+                "6": {
+                  "inkPixels": 517,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 124,
+                  "maskSize": [
+                    27,
+                    39
+                  ],
+                  "alphaCoverage": 0.48814
+                },
+                "8": {
+                  "inkPixels": 521,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 2,
+                  "enclosedBackgroundPixels": 171,
+                  "maskSize": [
+                    26,
+                    40
+                  ],
+                  "alphaCoverage": 0.50042
+                },
+                "9": {
+                  "inkPixels": 517,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 119,
+                  "maskSize": [
+                    27,
+                    39
+                  ],
+                  "alphaCoverage": 0.48758
+                }
+              },
+              "mappedGlyphCount": 12,
+              "glyphsWithZeroThresholdInk": [],
+              "glyphsWithMultipleInkComponents": [],
+              "maxInkComponents": 1,
+              "sumInkComponents": 12,
+              "sumEnclosedBackgroundComponents": 12,
+              "medianAlphaCoverage": 0.51111
+            },
+            {
+              "sizePx": 96,
+              "glyphs": {
+                "A": {
+                  "inkPixels": 2158,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 66,
+                  "maskSize": [
+                    61,
+                    78
+                  ],
+                  "alphaCoverage": 0.4532
+                },
+                "B": {
+                  "inkPixels": 2507,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 2,
+                  "enclosedBackgroundPixels": 616,
+                  "maskSize": [
+                    54,
+                    77
+                  ],
+                  "alphaCoverage": 0.60023
+                },
+                "E": {
+                  "inkPixels": 2144,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 0,
+                  "enclosedBackgroundPixels": 0,
+                  "maskSize": [
+                    51,
+                    77
+                  ],
+                  "alphaCoverage": 0.54325
+                },
+                "O": {
+                  "inkPixels": 2577,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 644,
+                  "maskSize": [
+                    58,
+                    79
+                  ],
+                  "alphaCoverage": 0.56493
+                },
+                "S": {
+                  "inkPixels": 2357,
+                  "inkComponents": 2,
+                  "enclosedBackgroundComponents": 0,
+                  "enclosedBackgroundPixels": 0,
+                  "maskSize": [
+                    49,
+                    79
+                  ],
+                  "alphaCoverage": 0.60834
+                },
+                "a": {
+                  "inkPixels": 1840,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 211,
+                  "maskSize": [
+                    53,
+                    65
+                  ],
+                  "alphaCoverage": 0.53329
+                },
+                "e": {
+                  "inkPixels": 1631,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 181,
+                  "maskSize": [
+                    49,
+                    65
+                  ],
+                  "alphaCoverage": 0.51121
+                },
+                "o": {
+                  "inkPixels": 1902,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 479,
+                  "maskSize": [
+                    54,
+                    65
+                  ],
+                  "alphaCoverage": 0.53816
+                },
+                "0": {
+                  "inkPixels": 2210,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 867,
+                  "maskSize": [
+                    59,
+                    78
+                  ],
+                  "alphaCoverage": 0.47972
+                },
+                "6": {
+                  "inkPixels": 2053,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 478,
+                  "maskSize": [
+                    55,
+                    77
+                  ],
+                  "alphaCoverage": 0.48436
+                },
+                "8": {
+                  "inkPixels": 2070,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 2,
+                  "enclosedBackgroundPixels": 706,
+                  "maskSize": [
+                    51,
+                    79
+                  ],
+                  "alphaCoverage": 0.51594
+                },
+                "9": {
+                  "inkPixels": 2052,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 477,
+                  "maskSize": [
+                    55,
+                    77
+                  ],
+                  "alphaCoverage": 0.48416
+                }
+              },
+              "mappedGlyphCount": 12,
+              "glyphsWithZeroThresholdInk": [],
+              "glyphsWithMultipleInkComponents": [
+                "S"
+              ],
+              "maxInkComponents": 2,
+              "sumInkComponents": 13,
+              "sumEnclosedBackgroundComponents": 12,
+              "medianAlphaCoverage": 0.52462
+            }
+          ],
+          "caseAndDigitPairs": [
+            {
+              "pair": "O/0",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "I/1",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "l/1",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "I/l",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "B/8",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "S/5",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "Z/2",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "A/a",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            }
+          ]
+        }
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Pronounced split/scalloped terminals and medial spurs; primarily caps display by author intent, preserve actual lowercase.",
+      "nextGate": "Intended-size display anatomy, optical case/digit distinction, Unicode and punctuation coverage, terminal/inline/counter visibility, spacing and native/portable export parity; no implicit recasing, fallback, synthetic effects, font editing or runtime admission.",
+      "visualReview": {
+        "status": "SPECIMEN_INSPECTED_NOT_NATIVE_ADMISSION",
+        "observations": "Sancreek: distinct solid split/scalloped terminals; strong compact letterforms, author primarily recommends caps display, lowercase remains mapped. Five tested pairs change advance with kern on/off.",
+        "specimen": "Catalog/Specimens/Q18-tuscan.png",
+        "anatomySpecimen": "Catalog/Specimens/Q18-tuscan-anatomy.png",
+        "limit": "HB exact-source raster snapshot; 14 px zoom nearest neighbor only. No universal rendering/legibility, native/export or final role proof."
+      }
+    },
+    {
+      "selector": "tuscan.shaded",
+      "family": "Ewert",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞœŒŠŽŁł€",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "≤≥",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+      },
+      "versions": [
+        "Version 1.001"
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "nativeItalicCount": 0,
+      "sampledShaping": {
+        "caps": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "mixed": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "german": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "maxGid0": 16
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "currency": {
+          "facesWithoutGid0": 0,
+          "maxGid0": 1
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        }
+      },
+      "tuscanByFace": [
+        {
+          "filename": "Ewert-Regular.ttf",
+          "postScriptName": "Ewert-Regular",
+          "puaMappedScalars": 0,
+          "axes": [],
+          "case": {
+            "mappedPairs": 26,
+            "identicalNominalPairs": 0,
+            "identicalShapedPairs": 0,
+            "medianLowerUpperInkHeightRatio": 1.0,
+            "pairs": [
+              {
+                "upper": "A",
+                "lower": "a",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "B",
+                "lower": "b",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "C",
+                "lower": "c",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "D",
+                "lower": "d",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "E",
+                "lower": "e",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "F",
+                "lower": "f",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "G",
+                "lower": "g",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "H",
+                "lower": "h",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "I",
+                "lower": "i",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "J",
+                "lower": "j",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "K",
+                "lower": "k",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "L",
+                "lower": "l",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "M",
+                "lower": "m",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "N",
+                "lower": "n",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "O",
+                "lower": "o",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "P",
+                "lower": "p",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "Q",
+                "lower": "q",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "R",
+                "lower": "r",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "S",
+                "lower": "s",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "T",
+                "lower": "t",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "U",
+                "lower": "u",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "V",
+                "lower": "v",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "W",
+                "lower": "w",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "X",
+                "lower": "x",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "Y",
+                "lower": "y",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "Z",
+                "lower": "z",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              }
+            ]
+          },
+          "witness": {
+            "probes": {
+              "caps": {
+                "gid0Count": 0,
+                "glyphCount": 14,
+                "advance": 9229,
+                "glyphRunSHA256": "142b4dafda732e3ccde56012534441d8d2ac21273a6695763deb19c939d07e03",
+                "inkBoundsFontUnits": [
+                  15,
+                  -72,
+                  9222,
+                  712
+                ],
+                "inkGlyphCount": 12,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "mixed": {
+                "gid0Count": 0,
+                "glyphCount": 25,
+                "advance": 16904,
+                "glyphRunSHA256": "633e1ab379961208c83134c1158dd1a40271b388c47c5544774d2bc15092c9cb",
+                "inkBoundsFontUnits": [
+                  15,
+                  -72,
+                  16879,
+                  712
+                ],
+                "inkGlyphCount": 22,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "german": {
+                "gid0Count": 0,
+                "glyphCount": 35,
+                "advance": 23082,
+                "glyphRunSHA256": "1dcf14bbe49ba15d7bfb52399d09c4ddaf57539a228b5a7578eb3df9798743c7",
+                "inkBoundsFontUnits": [
+                  15,
+                  -160,
+                  23086,
+                  943
+                ],
+                "inkGlyphCount": 29,
+                "leftOverhang": 0,
+                "rightOverhang": 4,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "greek": {
+                "gid0Count": 16,
+                "glyphCount": 28,
+                "advance": 12743,
+                "glyphRunSHA256": "e32baf7f9a37843900d6bf37164dc8b9e23d1ed48c0ec3fa63037fd55cad0dd3",
+                "inkBoundsFontUnits": [
+                  2442,
+                  -160,
+                  12747,
+                  712
+                ],
+                "inkGlyphCount": 8,
+                "leftOverhang": 0,
+                "rightOverhang": 4,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": [
+                  "U+0391",
+                  "U+0398",
+                  "U+0397",
+                  "U+039D",
+                  "U+039A",
+                  "U+03B1",
+                  "U+03BB",
+                  "U+03B7",
+                  "U+03AD",
+                  "U+03C1",
+                  "U+03BA",
+                  "U+03CC",
+                  "U+03C3",
+                  "U+03B5"
+                ]
+              },
+              "case_digits": {
+                "gid0Count": 0,
+                "glyphCount": 29,
+                "advance": 17034,
+                "glyphRunSHA256": "761138ff0aee3578d770b66ffab7503f83bba840e3da359b025b05d1239a5026",
+                "inkBoundsFontUnits": [
+                  6,
+                  -72,
+                  17022,
+                  712
+                ],
+                "inkGlyphCount": 21,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "currency": {
+                "gid0Count": 1,
+                "glyphCount": 29,
+                "advance": 16650,
+                "glyphRunSHA256": "72a74488f33f4a9184ee5935ce79d8e6603bcfecca4e85c81970c1a472fe2e7b",
+                "inkBoundsFontUnits": [
+                  15,
+                  -160,
+                  16634,
+                  800
+                ],
+                "inkGlyphCount": 21,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": [
+                  "U+20AC"
+                ]
+              },
+              "combining": {
+                "gid0Count": 0,
+                "glyphCount": 9,
+                "advance": 5461,
+                "glyphRunSHA256": "54dda796f53009441c5a779772cac5d3b025f2fccf20b9e2eb076ac48b7118e6",
+                "inkBoundsFontUnits": [
+                  6,
+                  -72,
+                  5445,
+                  944
+                ],
+                "inkGlyphCount": 5,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": [
+                  "U+0308",
+                  "U+0301",
+                  "U+0303"
+                ]
+              }
+            },
+            "uppercaseMapped": 26,
+            "lowercaseMapped": 26,
+            "anatomyByGlyph": {
+              "A": {
+                "glyph": "A",
+                "advance": 806,
+                "inkBounds": [
+                  6,
+                  -60.0,
+                  802,
+                  700
+                ],
+                "flattenedContourCount": 5
+              },
+              "H": {
+                "glyph": "H",
+                "advance": 855,
+                "inkBounds": [
+                  26,
+                  -60.0,
+                  828,
+                  700
+                ],
+                "flattenedContourCount": 4
+              },
+              "M": {
+                "glyph": "M",
+                "advance": 914,
+                "inkBounds": [
+                  15,
+                  -60.0,
+                  900,
+                  700
+                ],
+                "flattenedContourCount": 4
+              },
+              "R": {
+                "glyph": "R",
+                "advance": 741,
+                "inkBounds": [
+                  29,
+                  -60.0,
+                  734,
+                  700
+                ],
+                "flattenedContourCount": 5
+              },
+              "S": {
+                "glyph": "S",
+                "advance": 656,
+                "inkBounds": [
+                  28,
+                  -72,
+                  631,
+                  712
+                ],
+                "flattenedContourCount": 3
+              },
+              "a": {
+                "glyph": "a",
+                "advance": 806,
+                "inkBounds": [
+                  6,
+                  -60.0,
+                  802,
+                  700
+                ],
+                "flattenedContourCount": 5
+              },
+              "h": {
+                "glyph": "h",
+                "advance": 855,
+                "inkBounds": [
+                  26,
+                  -60.0,
+                  828,
+                  700
+                ],
+                "flattenedContourCount": 4
+              },
+              "m": {
+                "glyph": "m",
+                "advance": 914,
+                "inkBounds": [
+                  15,
+                  -60.0,
+                  900,
+                  700
+                ],
+                "flattenedContourCount": 4
+              },
+              "r": {
+                "glyph": "r",
+                "advance": 741,
+                "inkBounds": [
+                  30,
+                  -60.0,
+                  735,
+                  700
+                ],
+                "flattenedContourCount": 5
+              },
+              "s": {
+                "glyph": "s",
+                "advance": 656,
+                "inkBounds": [
+                  28,
+                  -72,
+                  631,
+                  712
+                ],
+                "flattenedContourCount": 3
+              },
+              "0": {
+                "glyph": "zero",
+                "advance": 752,
+                "inkBounds": [
+                  10,
+                  -72,
+                  736,
+                  712
+                ],
+                "flattenedContourCount": 4
+              },
+              "2": {
+                "glyph": "two",
+                "advance": 687,
+                "inkBounds": [
+                  23,
+                  -60,
+                  671,
+                  712.0
+                ],
+                "flattenedContourCount": 3
+              },
+              "6": {
+                "glyph": "six",
+                "advance": 718,
+                "inkBounds": [
+                  15,
+                  -72.0,
+                  711,
+                  712
+                ],
+                "flattenedContourCount": 5
+              },
+              "8": {
+                "glyph": "eight",
+                "advance": 739,
+                "inkBounds": [
+                  12,
+                  -72,
+                  724,
+                  712.0
+                ],
+                "flattenedContourCount": 6
+              },
+              "9": {
+                "glyph": "nine",
+                "advance": 677,
+                "inkBounds": [
+                  34,
+                  -72.0,
+                  665,
+                  712
+                ],
+                "flattenedContourCount": 6
+              }
+            },
+            "pairSpacing": [
+              {
+                "pair": "AV",
+                "kernOnAdvance": 1538,
+                "kernOffAdvance": 1538,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": 20,
+                "kernOffHorizontalInkBoxGap": 20,
+                "gid0Count": 0
+              },
+              {
+                "pair": "VA",
+                "kernOnAdvance": 1538,
+                "kernOffAdvance": 1538,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": 20,
+                "kernOffHorizontalInkBoxGap": 20,
+                "gid0Count": 0
+              },
+              {
+                "pair": "HA",
+                "kernOnAdvance": 1661,
+                "kernOffAdvance": 1661,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": 33,
+                "kernOffHorizontalInkBoxGap": 33,
+                "gid0Count": 0
+              },
+              {
+                "pair": "TT",
+                "kernOnAdvance": 1292,
+                "kernOffAdvance": 1292,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": 20,
+                "kernOffHorizontalInkBoxGap": 20,
+                "gid0Count": 0
+              },
+              {
+                "pair": "WA",
+                "kernOnAdvance": 1796,
+                "kernOffAdvance": 1796,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": 12,
+                "kernOffHorizontalInkBoxGap": 12,
+                "gid0Count": 0
+              },
+              {
+                "pair": "ST",
+                "kernOnAdvance": 1302,
+                "kernOffAdvance": 1302,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": 37,
+                "kernOffHorizontalInkBoxGap": 37,
+                "gid0Count": 0
+              },
+              {
+                "pair": "OO",
+                "kernOnAdvance": 1506,
+                "kernOffAdvance": 1506,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": 27,
+                "kernOffHorizontalInkBoxGap": 27,
+                "gid0Count": 0
+              },
+              {
+                "pair": "RA",
+                "kernOnAdvance": 1547,
+                "kernOffAdvance": 1547,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": 13,
+                "kernOffHorizontalInkBoxGap": 13,
+                "gid0Count": 0
+              },
+              {
+                "pair": "Ta",
+                "kernOnAdvance": 1452,
+                "kernOffAdvance": 1452,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": 14,
+                "kernOffHorizontalInkBoxGap": 14,
+                "gid0Count": 0
+              },
+              {
+                "pair": "To",
+                "kernOnAdvance": 1391,
+                "kernOffAdvance": 1391,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": 19,
+                "kernOffHorizontalInkBoxGap": 19,
+                "gid0Count": 0
+              }
+            ],
+            "scope": "Default exact-source LTR OT; contours and bounds for sampled capitals/lowercase/numerals; kern toggles and signed horizontal ink-box gap, not actual ink intersection. Visual morphology is a specialist design comparison, not an automated taxonomy or reconstruction of historical printing."
+          },
+          "rasterTopology": [
+            {
+              "sizePx": 14,
+              "glyphs": {
+                "A": {
+                  "inkPixels": 42,
+                  "inkComponents": 5,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 1,
+                  "maskSize": [
+                    12,
+                    11
+                  ],
+                  "alphaCoverage": 0.34584
+                },
+                "B": {
+                  "inkPixels": 34,
+                  "inkComponents": 7,
+                  "enclosedBackgroundComponents": 0,
+                  "enclosedBackgroundPixels": 0,
+                  "maskSize": [
+                    11,
+                    11
+                  ],
+                  "alphaCoverage": 0.36668
+                },
+                "E": {
+                  "inkPixels": 34,
+                  "inkComponents": 7,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 1,
+                  "maskSize": [
+                    9,
+                    11
+                  ],
+                  "alphaCoverage": 0.42705
+                },
+                "O": {
+                  "inkPixels": 36,
+                  "inkComponents": 6,
+                  "enclosedBackgroundComponents": 0,
+                  "enclosedBackgroundPixels": 0,
+                  "maskSize": [
+                    11,
+                    12
+                  ],
+                  "alphaCoverage": 0.31652
+                },
+                "S": {
+                  "inkPixels": 30,
+                  "inkComponents": 9,
+                  "enclosedBackgroundComponents": 0,
+                  "enclosedBackgroundPixels": 0,
+                  "maskSize": [
+                    9,
+                    12
+                  ],
+                  "alphaCoverage": 0.3508
+                },
+                "a": {
+                  "inkPixels": 42,
+                  "inkComponents": 5,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 1,
+                  "maskSize": [
+                    12,
+                    11
+                  ],
+                  "alphaCoverage": 0.34584
+                },
+                "e": {
+                  "inkPixels": 35,
+                  "inkComponents": 7,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 1,
+                  "maskSize": [
+                    9,
+                    11
+                  ],
+                  "alphaCoverage": 0.42761
+                },
+                "o": {
+                  "inkPixels": 36,
+                  "inkComponents": 6,
+                  "enclosedBackgroundComponents": 0,
+                  "enclosedBackgroundPixels": 0,
+                  "maskSize": [
+                    11,
+                    12
+                  ],
+                  "alphaCoverage": 0.31652
+                },
+                "0": {
+                  "inkPixels": 35,
+                  "inkComponents": 6,
+                  "enclosedBackgroundComponents": 0,
+                  "enclosedBackgroundPixels": 0,
+                  "maskSize": [
+                    11,
+                    12
+                  ],
+                  "alphaCoverage": 0.31699
+                },
+                "6": {
+                  "inkPixels": 34,
+                  "inkComponents": 6,
+                  "enclosedBackgroundComponents": 0,
+                  "enclosedBackgroundPixels": 0,
+                  "maskSize": [
+                    10,
+                    12
+                  ],
+                  "alphaCoverage": 0.35072
+                },
+                "8": {
+                  "inkPixels": 32,
+                  "inkComponents": 8,
+                  "enclosedBackgroundComponents": 0,
+                  "enclosedBackgroundPixels": 0,
+                  "maskSize": [
+                    11,
+                    12
+                  ],
+                  "alphaCoverage": 0.30624
+                },
+                "9": {
+                  "inkPixels": 33,
+                  "inkComponents": 5,
+                  "enclosedBackgroundComponents": 0,
+                  "enclosedBackgroundPixels": 0,
+                  "maskSize": [
+                    10,
+                    12
+                  ],
+                  "alphaCoverage": 0.33307
+                }
+              },
+              "mappedGlyphCount": 12,
+              "glyphsWithZeroThresholdInk": [],
+              "glyphsWithMultipleInkComponents": [
+                "A",
+                "B",
+                "E",
+                "O",
+                "S",
+                "a",
+                "e",
+                "o",
+                "0",
+                "6",
+                "8",
+                "9"
+              ],
+              "maxInkComponents": 9,
+              "sumInkComponents": 77,
+              "sumEnclosedBackgroundComponents": 4,
+              "medianAlphaCoverage": 0.34584
+            },
+            {
+              "sizePx": 24,
+              "glyphs": {
+                "A": {
+                  "inkPixels": 142,
+                  "inkComponents": 6,
+                  "enclosedBackgroundComponents": 5,
+                  "enclosedBackgroundPixels": 45,
+                  "maskSize": [
+                    20,
+                    19
+                  ],
+                  "alphaCoverage": 0.35298
+                },
+                "B": {
+                  "inkPixels": 136,
+                  "inkComponents": 11,
+                  "enclosedBackgroundComponents": 5,
+                  "enclosedBackgroundPixels": 78,
+                  "maskSize": [
+                    19,
+                    19
+                  ],
+                  "alphaCoverage": 0.36246
+                },
+                "E": {
+                  "inkPixels": 124,
+                  "inkComponents": 6,
+                  "enclosedBackgroundComponents": 3,
+                  "enclosedBackgroundPixels": 6,
+                  "maskSize": [
+                    16,
+                    19
+                  ],
+                  "alphaCoverage": 0.40917
+                },
+                "O": {
+                  "inkPixels": 127,
+                  "inkComponents": 11,
+                  "enclosedBackgroundComponents": 7,
+                  "enclosedBackgroundPixels": 59,
+                  "maskSize": [
+                    18,
+                    20
+                  ],
+                  "alphaCoverage": 0.34254
+                },
+                "S": {
+                  "inkPixels": 114,
+                  "inkComponents": 15,
+                  "enclosedBackgroundComponents": 2,
+                  "enclosedBackgroundPixels": 16,
+                  "maskSize": [
+                    16,
+                    20
+                  ],
+                  "alphaCoverage": 0.35094
+                },
+                "a": {
+                  "inkPixels": 142,
+                  "inkComponents": 6,
+                  "enclosedBackgroundComponents": 5,
+                  "enclosedBackgroundPixels": 45,
+                  "maskSize": [
+                    20,
+                    19
+                  ],
+                  "alphaCoverage": 0.35298
+                },
+                "e": {
+                  "inkPixels": 126,
+                  "inkComponents": 6,
+                  "enclosedBackgroundComponents": 4,
+                  "enclosedBackgroundPixels": 8,
+                  "maskSize": [
+                    16,
+                    19
+                  ],
+                  "alphaCoverage": 0.40929
+                },
+                "o": {
+                  "inkPixels": 127,
+                  "inkComponents": 11,
+                  "enclosedBackgroundComponents": 7,
+                  "enclosedBackgroundPixels": 59,
+                  "maskSize": [
+                    18,
+                    20
+                  ],
+                  "alphaCoverage": 0.34254
+                },
+                "0": {
+                  "inkPixels": 127,
+                  "inkComponents": 11,
+                  "enclosedBackgroundComponents": 7,
+                  "enclosedBackgroundPixels": 58,
+                  "maskSize": [
+                    18,
+                    20
+                  ],
+                  "alphaCoverage": 0.34309
+                },
+                "6": {
+                  "inkPixels": 128,
+                  "inkComponents": 14,
+                  "enclosedBackgroundComponents": 8,
+                  "enclosedBackgroundPixels": 48,
+                  "maskSize": [
+                    18,
+                    20
+                  ],
+                  "alphaCoverage": 0.34302
+                },
+                "8": {
+                  "inkPixels": 122,
+                  "inkComponents": 14,
+                  "enclosedBackgroundComponents": 4,
+                  "enclosedBackgroundPixels": 48,
+                  "maskSize": [
+                    18,
+                    20
+                  ],
+                  "alphaCoverage": 0.3304
+                },
+                "9": {
+                  "inkPixels": 115,
+                  "inkComponents": 11,
+                  "enclosedBackgroundComponents": 3,
+                  "enclosedBackgroundPixels": 3,
+                  "maskSize": [
+                    16,
+                    20
+                  ],
+                  "alphaCoverage": 0.36537
+                }
+              },
+              "mappedGlyphCount": 12,
+              "glyphsWithZeroThresholdInk": [],
+              "glyphsWithMultipleInkComponents": [
+                "A",
+                "B",
+                "E",
+                "O",
+                "S",
+                "a",
+                "e",
+                "o",
+                "0",
+                "6",
+                "8",
+                "9"
+              ],
+              "maxInkComponents": 15,
+              "sumInkComponents": 122,
+              "sumEnclosedBackgroundComponents": 60,
+              "medianAlphaCoverage": 0.35196
+            },
+            {
+              "sizePx": 48,
+              "glyphs": {
+                "A": {
+                  "inkPixels": 550,
+                  "inkComponents": 2,
+                  "enclosedBackgroundComponents": 5,
+                  "enclosedBackgroundPixels": 473,
+                  "maskSize": [
+                    39,
+                    37
+                  ],
+                  "alphaCoverage": 0.37346
+                },
+                "B": {
+                  "inkPixels": 520,
+                  "inkComponents": 2,
+                  "enclosedBackgroundComponents": 5,
+                  "enclosedBackgroundPixels": 504,
+                  "maskSize": [
+                    37,
+                    37
+                  ],
+                  "alphaCoverage": 0.38332
+                },
+                "E": {
+                  "inkPixels": 510,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 3,
+                  "enclosedBackgroundPixels": 349,
+                  "maskSize": [
+                    31,
+                    37
+                  ],
+                  "alphaCoverage": 0.43442
+                },
+                "O": {
+                  "inkPixels": 485,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 5,
+                  "enclosedBackgroundPixels": 518,
+                  "maskSize": [
+                    36,
+                    39
+                  ],
+                  "alphaCoverage": 0.35184
+                },
+                "S": {
+                  "inkPixels": 449,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 2,
+                  "enclosedBackgroundPixels": 361,
+                  "maskSize": [
+                    31,
+                    39
+                  ],
+                  "alphaCoverage": 0.37077
+                },
+                "a": {
+                  "inkPixels": 550,
+                  "inkComponents": 2,
+                  "enclosedBackgroundComponents": 5,
+                  "enclosedBackgroundPixels": 473,
+                  "maskSize": [
+                    39,
+                    37
+                  ],
+                  "alphaCoverage": 0.37346
+                },
+                "e": {
+                  "inkPixels": 506,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 3,
+                  "enclosedBackgroundPixels": 351,
+                  "maskSize": [
+                    31,
+                    37
+                  ],
+                  "alphaCoverage": 0.43445
+                },
+                "o": {
+                  "inkPixels": 485,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 5,
+                  "enclosedBackgroundPixels": 518,
+                  "maskSize": [
+                    36,
+                    39
+                  ],
+                  "alphaCoverage": 0.35184
+                },
+                "0": {
+                  "inkPixels": 490,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 5,
+                  "enclosedBackgroundPixels": 519,
+                  "maskSize": [
+                    36,
+                    39
+                  ],
+                  "alphaCoverage": 0.35191
+                },
+                "6": {
+                  "inkPixels": 488,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 5,
+                  "enclosedBackgroundPixels": 444,
+                  "maskSize": [
+                    35,
+                    39
+                  ],
+                  "alphaCoverage": 0.36318
+                },
+                "8": {
+                  "inkPixels": 472,
+                  "inkComponents": 2,
+                  "enclosedBackgroundComponents": 5,
+                  "enclosedBackgroundPixels": 465,
+                  "maskSize": [
+                    35,
+                    39
+                  ],
+                  "alphaCoverage": 0.34996
+                },
+                "9": {
+                  "inkPixels": 469,
+                  "inkComponents": 2,
+                  "enclosedBackgroundComponents": 5,
+                  "enclosedBackgroundPixels": 428,
+                  "maskSize": [
+                    33,
+                    39
+                  ],
+                  "alphaCoverage": 0.36454
+                }
+              },
+              "mappedGlyphCount": 12,
+              "glyphsWithZeroThresholdInk": [],
+              "glyphsWithMultipleInkComponents": [
+                "A",
+                "B",
+                "a",
+                "8",
+                "9"
+              ],
+              "maxInkComponents": 2,
+              "sumInkComponents": 17,
+              "sumEnclosedBackgroundComponents": 53,
+              "medianAlphaCoverage": 0.36765
+            },
+            {
+              "sizePx": 96,
+              "glyphs": {
+                "A": {
+                  "inkPixels": 2138,
+                  "inkComponents": 2,
+                  "enclosedBackgroundComponents": 4,
+                  "enclosedBackgroundPixels": 1909,
+                  "maskSize": [
+                    77,
+                    74
+                  ],
+                  "alphaCoverage": 0.37845
+                },
+                "B": {
+                  "inkPixels": 2089,
+                  "inkComponents": 2,
+                  "enclosedBackgroundComponents": 5,
+                  "enclosedBackgroundPixels": 1995,
+                  "maskSize": [
+                    73,
+                    74
+                  ],
+                  "alphaCoverage": 0.38922
+                },
+                "E": {
+                  "inkPixels": 1914,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 2,
+                  "enclosedBackgroundPixels": 1450,
+                  "maskSize": [
+                    63,
+                    74
+                  ],
+                  "alphaCoverage": 0.42781
+                },
+                "O": {
+                  "inkPixels": 2017,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 3,
+                  "enclosedBackgroundPixels": 2025,
+                  "maskSize": [
+                    72,
+                    76
+                  ],
+                  "alphaCoverage": 0.36181
+                },
+                "S": {
+                  "inkPixels": 1799,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 3,
+                  "enclosedBackgroundPixels": 1450,
+                  "maskSize": [
+                    63,
+                    76
+                  ],
+                  "alphaCoverage": 0.37519
+                },
+                "a": {
+                  "inkPixels": 2138,
+                  "inkComponents": 2,
+                  "enclosedBackgroundComponents": 4,
+                  "enclosedBackgroundPixels": 1909,
+                  "maskSize": [
+                    77,
+                    74
+                  ],
+                  "alphaCoverage": 0.37845
+                },
+                "e": {
+                  "inkPixels": 1958,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 2,
+                  "enclosedBackgroundPixels": 1424,
+                  "maskSize": [
+                    63,
+                    74
+                  ],
+                  "alphaCoverage": 0.42786
+                },
+                "o": {
+                  "inkPixels": 2017,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 3,
+                  "enclosedBackgroundPixels": 2025,
+                  "maskSize": [
+                    72,
+                    76
+                  ],
+                  "alphaCoverage": 0.36181
+                },
+                "0": {
+                  "inkPixels": 2004,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 3,
+                  "enclosedBackgroundPixels": 2036,
+                  "maskSize": [
+                    72,
+                    76
+                  ],
+                  "alphaCoverage": 0.36183
+                },
+                "6": {
+                  "inkPixels": 1964,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 4,
+                  "enclosedBackgroundPixels": 1778,
+                  "maskSize": [
+                    69,
+                    76
+                  ],
+                  "alphaCoverage": 0.37823
+                },
+                "8": {
+                  "inkPixels": 1924,
+                  "inkComponents": 2,
+                  "enclosedBackgroundComponents": 4,
+                  "enclosedBackgroundPixels": 1857,
+                  "maskSize": [
+                    71,
+                    76
+                  ],
+                  "alphaCoverage": 0.35436
+                },
+                "9": {
+                  "inkPixels": 1894,
+                  "inkComponents": 2,
+                  "enclosedBackgroundComponents": 5,
+                  "enclosedBackgroundPixels": 1698,
+                  "maskSize": [
+                    65,
+                    76
+                  ],
+                  "alphaCoverage": 0.37969
+                }
+              },
+              "mappedGlyphCount": 12,
+              "glyphsWithZeroThresholdInk": [],
+              "glyphsWithMultipleInkComponents": [
+                "A",
+                "B",
+                "a",
+                "8",
+                "9"
+              ],
+              "maxInkComponents": 2,
+              "sumInkComponents": 17,
+              "sumEnclosedBackgroundComponents": 42,
+              "medianAlphaCoverage": 0.37834
+            }
+          ],
+          "caseAndDigitPairs": [
+            {
+              "pair": "O/0",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "I/1",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "l/1",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "I/l",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "B/8",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "S/5",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "Z/2",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "A/a",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            }
+          ]
+        }
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Ornamental legs/feet and contour-shade treatment; author cites Olev Soans cultural infographic maps, distinct from American West-only framing.",
+      "nextGate": "Intended-size display anatomy, optical case/digit distinction, Unicode and punctuation coverage, terminal/inline/counter visibility, spacing and native/portable export parity; no implicit recasing, fallback, synthetic effects, font editing or runtime admission.",
+      "visualReview": {
+        "status": "SPECIMEN_INSPECTED_NOT_NATIVE_ADMISSION",
+        "observations": "Ewert: characteristic ornamental foot, outline and shaded relief; case-height ratio 1.0 and lower-case shaped forms look capital-like, not evidence of identical glyphs. Delicate ornaments soften at small sizes. Euro missing (blank glyph position in exact-source render); no replacement.",
+        "specimen": "Catalog/Specimens/Q18-tuscan.png",
+        "anatomySpecimen": "Catalog/Specimens/Q18-tuscan-anatomy.png",
+        "limit": "HB exact-source raster snapshot; 14 px zoom nearest neighbor only. No universal rendering/legibility, native/export or final role proof."
+      }
+    },
+    {
+      "selector": "tuscan.spiked",
+      "family": "Arbutus",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞ",
+        "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+      },
+      "versions": [
+        "Version 1.003"
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "nativeItalicCount": 0,
+      "sampledShaping": {
+        "caps": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "mixed": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "german": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "maxGid0": 16
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "currency": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        }
+      },
+      "tuscanByFace": [
+        {
+          "filename": "Arbutus-Regular.ttf",
+          "postScriptName": "Arbutus-Regular",
+          "puaMappedScalars": 0,
+          "axes": [],
+          "case": {
+            "mappedPairs": 26,
+            "identicalNominalPairs": 0,
+            "identicalShapedPairs": 0,
+            "medianLowerUpperInkHeightRatio": 0.81523,
+            "pairs": [
+              {
+                "upper": "A",
+                "lower": "a",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.75694,
+                "runEqual": false
+              },
+              {
+                "upper": "B",
+                "lower": "b",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.13542,
+                "runEqual": false
+              },
+              {
+                "upper": "C",
+                "lower": "c",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.75,
+                "runEqual": false
+              },
+              {
+                "upper": "D",
+                "lower": "d",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.13542,
+                "runEqual": false
+              },
+              {
+                "upper": "E",
+                "lower": "e",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.75694,
+                "runEqual": false
+              },
+              {
+                "upper": "F",
+                "lower": "f",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.15972,
+                "runEqual": false
+              },
+              {
+                "upper": "G",
+                "lower": "g",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.34122,
+                "runEqual": false
+              },
+              {
+                "upper": "H",
+                "lower": "h",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.12847,
+                "runEqual": false
+              },
+              {
+                "upper": "I",
+                "lower": "i",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.11111,
+                "runEqual": false
+              },
+              {
+                "upper": "J",
+                "lower": "j",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.48276,
+                "runEqual": false
+              },
+              {
+                "upper": "K",
+                "lower": "k",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.12847,
+                "runEqual": false
+              },
+              {
+                "upper": "L",
+                "lower": "l",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.12847,
+                "runEqual": false
+              },
+              {
+                "upper": "M",
+                "lower": "m",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.75,
+                "runEqual": false
+              },
+              {
+                "upper": "N",
+                "lower": "n",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.75,
+                "runEqual": false
+              },
+              {
+                "upper": "O",
+                "lower": "o",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.73649,
+                "runEqual": false
+              },
+              {
+                "upper": "P",
+                "lower": "p",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.13194,
+                "runEqual": false
+              },
+              {
+                "upper": "Q",
+                "lower": "q",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.87353,
+                "runEqual": false
+              },
+              {
+                "upper": "R",
+                "lower": "r",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.75,
+                "runEqual": false
+              },
+              {
+                "upper": "S",
+                "lower": "s",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.74189,
+                "runEqual": false
+              },
+              {
+                "upper": "T",
+                "lower": "t",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.94792,
+                "runEqual": false
+              },
+              {
+                "upper": "U",
+                "lower": "u",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.73973,
+                "runEqual": false
+              },
+              {
+                "upper": "V",
+                "lower": "v",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.74306,
+                "runEqual": false
+              },
+              {
+                "upper": "W",
+                "lower": "w",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.74306,
+                "runEqual": false
+              },
+              {
+                "upper": "X",
+                "lower": "x",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.74028,
+                "runEqual": false
+              },
+              {
+                "upper": "Y",
+                "lower": "y",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.125,
+                "runEqual": false
+              },
+              {
+                "upper": "Z",
+                "lower": "z",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.75694,
+                "runEqual": false
+              }
+            ]
+          },
+          "witness": {
+            "probes": {
+              "caps": {
+                "gid0Count": 0,
+                "glyphCount": 14,
+                "advance": 21431,
+                "glyphRunSHA256": "980de454d19f1219896d90d5406fd74f68f5ce07d6ed7e879621f10776d4b34d",
+                "inkBoundsFontUnits": [
+                  -3,
+                  -20,
+                  21358,
+                  1460
+                ],
+                "inkGlyphCount": 12,
+                "leftOverhang": 3,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "mixed": {
+                "gid0Count": 0,
+                "glyphCount": 25,
+                "advance": 35086,
+                "glyphRunSHA256": "95ed45c7bb562d2b52e19a867d29d34bf692f4cd1154bc41d7eea1b03ce97a5e",
+                "inkBoundsFontUnits": [
+                  -3,
+                  -550,
+                  35057,
+                  1625
+                ],
+                "inkGlyphCount": 22,
+                "leftOverhang": 3,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "german": {
+                "gid0Count": 0,
+                "glyphCount": 35,
+                "advance": 47474,
+                "glyphRunSHA256": "61e8fcdddd7a9c932795fdb598a8572e00cd5067e9a17e2169a567f8075b1621",
+                "inkBoundsFontUnits": [
+                  107,
+                  -333,
+                  47402,
+                  1635
+                ],
+                "inkGlyphCount": 29,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "greek": {
+                "gid0Count": 16,
+                "glyphCount": 28,
+                "advance": 13572,
+                "glyphRunSHA256": "6ac4bf37e5f19919f889d62fd153d3db92c482e201adad9ace6206580819faf8",
+                "inkBoundsFontUnits": [
+                  928,
+                  -550,
+                  13500,
+                  1450
+                ],
+                "inkGlyphCount": 8,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": [
+                  "U+0391",
+                  "U+0398",
+                  "U+0397",
+                  "U+039D",
+                  "U+039A",
+                  "U+03B1",
+                  "U+03BB",
+                  "U+03B7",
+                  "U+03AD",
+                  "U+03C1",
+                  "U+03BA",
+                  "U+03CC",
+                  "U+03C3",
+                  "U+03B5"
+                ]
+              },
+              "case_digits": {
+                "gid0Count": 0,
+                "glyphCount": 29,
+                "advance": 35850,
+                "glyphRunSHA256": "bb2fcae4e3ae89c511d5308a202785e1c3b5597f2cefe24e17d59b8e5509ad47",
+                "inkBoundsFontUnits": [
+                  8,
+                  -20,
+                  35757,
+                  1625
+                ],
+                "inkGlyphCount": 21,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "currency": {
+                "gid0Count": 0,
+                "glyphCount": 29,
+                "advance": 38519,
+                "glyphRunSHA256": "f8c9dc840c4edea6f1fee9044bc4a0a0f4c7579baf93982c6616a555fb4e9f41",
+                "inkBoundsFontUnits": [
+                  100,
+                  -273,
+                  38390,
+                  1750
+                ],
+                "inkGlyphCount": 22,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "combining": {
+                "gid0Count": 0,
+                "glyphCount": 9,
+                "advance": 11035,
+                "glyphRunSHA256": "1e08e0422839526df15a4d26523977247dbb3a47ac1144c83fd5bffdb9343ffd",
+                "inkBoundsFontUnits": [
+                  8,
+                  -10,
+                  11019,
+                  2010
+                ],
+                "inkGlyphCount": 5,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": [
+                  "U+0308",
+                  "U+0301",
+                  "U+0303"
+                ]
+              }
+            },
+            "uppercaseMapped": 26,
+            "lowercaseMapped": 26,
+            "anatomyByGlyph": {
+              "A": {
+                "glyph": "A",
+                "advance": 1707,
+                "inkBounds": [
+                  8,
+                  0,
+                  1702,
+                  1440
+                ],
+                "flattenedContourCount": 2
+              },
+              "H": {
+                "glyph": "H",
+                "advance": 1879,
+                "inkBounds": [
+                  67,
+                  0,
+                  1812,
+                  1440
+                ],
+                "flattenedContourCount": 1
+              },
+              "M": {
+                "glyph": "M",
+                "advance": 2220,
+                "inkBounds": [
+                  107,
+                  0,
+                  2133,
+                  1440
+                ],
+                "flattenedContourCount": 1
+              },
+              "R": {
+                "glyph": "R",
+                "advance": 1703,
+                "inkBounds": [
+                  100,
+                  0,
+                  1683,
+                  1440
+                ],
+                "flattenedContourCount": 2
+              },
+              "S": {
+                "glyph": "S",
+                "advance": 1529,
+                "inkBounds": [
+                  111,
+                  -20,
+                  1471,
+                  1460
+                ],
+                "flattenedContourCount": 1
+              },
+              "a": {
+                "glyph": "a",
+                "advance": 1368,
+                "inkBounds": [
+                  76,
+                  -10,
+                  1366,
+                  1080
+                ],
+                "flattenedContourCount": 2
+              },
+              "h": {
+                "glyph": "h",
+                "advance": 1706,
+                "inkBounds": [
+                  126,
+                  0,
+                  1620,
+                  1625
+                ],
+                "flattenedContourCount": 1
+              },
+              "m": {
+                "glyph": "m",
+                "advance": 2389,
+                "inkBounds": [
+                  127,
+                  0,
+                  2361,
+                  1080
+                ],
+                "flattenedContourCount": 1
+              },
+              "r": {
+                "glyph": "r",
+                "advance": 1362,
+                "inkBounds": [
+                  110,
+                  0,
+                  1304,
+                  1080
+                ],
+                "flattenedContourCount": 1
+              },
+              "s": {
+                "glyph": "s",
+                "advance": 1195,
+                "inkBounds": [
+                  73,
+                  2,
+                  1166,
+                  1100
+                ],
+                "flattenedContourCount": 1
+              },
+              "0": {
+                "glyph": "zero",
+                "advance": 1698,
+                "inkBounds": [
+                  129,
+                  -20,
+                  1569,
+                  1460
+                ],
+                "flattenedContourCount": 2
+              },
+              "2": {
+                "glyph": "two",
+                "advance": 1529,
+                "inkBounds": [
+                  112,
+                  -15,
+                  1471,
+                  1455
+                ],
+                "flattenedContourCount": 1
+              },
+              "6": {
+                "glyph": "six",
+                "advance": 1529,
+                "inkBounds": [
+                  67,
+                  -10,
+                  1456,
+                  1450
+                ],
+                "flattenedContourCount": 2
+              },
+              "8": {
+                "glyph": "eight",
+                "advance": 1529,
+                "inkBounds": [
+                  57,
+                  -10,
+                  1472,
+                  1450
+                ],
+                "flattenedContourCount": 3
+              },
+              "9": {
+                "glyph": "nine",
+                "advance": 1529,
+                "inkBounds": [
+                  98,
+                  -10,
+                  1431,
+                  1450
+                ],
+                "flattenedContourCount": 2
+              }
+            },
+            "pairSpacing": [
+              {
+                "pair": "AV",
+                "kernOnAdvance": 3410,
+                "kernOffAdvance": 3410,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": 2,
+                "kernOffHorizontalInkBoxGap": 2,
+                "gid0Count": 0
+              },
+              {
+                "pair": "VA",
+                "kernOnAdvance": 3410,
+                "kernOffAdvance": 3410,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": 4,
+                "kernOffHorizontalInkBoxGap": 4,
+                "gid0Count": 0
+              },
+              {
+                "pair": "HA",
+                "kernOnAdvance": 3586,
+                "kernOffAdvance": 3586,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": 75,
+                "kernOffHorizontalInkBoxGap": 75,
+                "gid0Count": 0
+              },
+              {
+                "pair": "TT",
+                "kernOnAdvance": 3744,
+                "kernOffAdvance": 3744,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": 147,
+                "kernOffHorizontalInkBoxGap": 147,
+                "gid0Count": 0
+              },
+              {
+                "pair": "WA",
+                "kernOnAdvance": 4261,
+                "kernOffAdvance": 4261,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": 5,
+                "kernOffHorizontalInkBoxGap": 5,
+                "gid0Count": 0
+              },
+              {
+                "pair": "ST",
+                "kernOnAdvance": 3401,
+                "kernOffAdvance": 3401,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": 128,
+                "kernOffHorizontalInkBoxGap": 128,
+                "gid0Count": 0
+              },
+              {
+                "pair": "OO",
+                "kernOnAdvance": 3414,
+                "kernOffAdvance": 3414,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": 167,
+                "kernOffHorizontalInkBoxGap": 167,
+                "gid0Count": 0
+              },
+              {
+                "pair": "RA",
+                "kernOnAdvance": 3410,
+                "kernOffAdvance": 3410,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": 28,
+                "kernOffHorizontalInkBoxGap": 28,
+                "gid0Count": 0
+              },
+              {
+                "pair": "Ta",
+                "kernOnAdvance": 3240,
+                "kernOffAdvance": 3240,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": 153,
+                "kernOffHorizontalInkBoxGap": 153,
+                "gid0Count": 0
+              },
+              {
+                "pair": "To",
+                "kernOnAdvance": 3407,
+                "kernOffAdvance": 3407,
+                "advanceDelta": 0,
+                "kernOnHorizontalInkBoxGap": 191,
+                "kernOffHorizontalInkBoxGap": 191,
+                "gid0Count": 0
+              }
+            ],
+            "scope": "Default exact-source LTR OT; contours and bounds for sampled capitals/lowercase/numerals; kern toggles and signed horizontal ink-box gap, not actual ink intersection. Visual morphology is a specialist design comparison, not an automated taxonomy or reconstruction of historical printing."
+          },
+          "rasterTopology": [
+            {
+              "sizePx": 14,
+              "glyphs": {
+                "A": {
+                  "inkPixels": 66,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 3,
+                  "maskSize": [
+                    12,
+                    10
+                  ],
+                  "alphaCoverage": 0.50039
+                },
+                "B": {
+                  "inkPixels": 71,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 2,
+                  "enclosedBackgroundPixels": 8,
+                  "maskSize": [
+                    11,
+                    10
+                  ],
+                  "alphaCoverage": 0.59112
+                },
+                "E": {
+                  "inkPixels": 64,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 0,
+                  "enclosedBackgroundPixels": 0,
+                  "maskSize": [
+                    10,
+                    10
+                  ],
+                  "alphaCoverage": 0.58212
+                },
+                "O": {
+                  "inkPixels": 67,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 21,
+                  "maskSize": [
+                    12,
+                    11
+                  ],
+                  "alphaCoverage": 0.48526
+                },
+                "S": {
+                  "inkPixels": 64,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 0,
+                  "enclosedBackgroundPixels": 0,
+                  "maskSize": [
+                    11,
+                    11
+                  ],
+                  "alphaCoverage": 0.49204
+                },
+                "a": {
+                  "inkPixels": 44,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 1,
+                  "maskSize": [
+                    10,
+                    9
+                  ],
+                  "alphaCoverage": 0.47054
+                },
+                "e": {
+                  "inkPixels": 42,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 2,
+                  "maskSize": [
+                    9,
+                    9
+                  ],
+                  "alphaCoverage": 0.48724
+                },
+                "o": {
+                  "inkPixels": 43,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 9,
+                  "maskSize": [
+                    11,
+                    9
+                  ],
+                  "alphaCoverage": 0.44322
+                },
+                "0": {
+                  "inkPixels": 65,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 17,
+                  "maskSize": [
+                    12,
+                    11
+                  ],
+                  "alphaCoverage": 0.46497
+                },
+                "6": {
+                  "inkPixels": 62,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 7,
+                  "maskSize": [
+                    10,
+                    11
+                  ],
+                  "alphaCoverage": 0.54684
+                },
+                "8": {
+                  "inkPixels": 66,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 2,
+                  "enclosedBackgroundPixels": 12,
+                  "maskSize": [
+                    11,
+                    11
+                  ],
+                  "alphaCoverage": 0.52653
+                },
+                "9": {
+                  "inkPixels": 59,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 6,
+                  "maskSize": [
+                    10,
+                    11
+                  ],
+                  "alphaCoverage": 0.52307
+                }
+              },
+              "mappedGlyphCount": 12,
+              "glyphsWithZeroThresholdInk": [],
+              "glyphsWithMultipleInkComponents": [],
+              "maxInkComponents": 1,
+              "sumInkComponents": 12,
+              "sumEnclosedBackgroundComponents": 12,
+              "medianAlphaCoverage": 0.49621
+            },
+            {
+              "sizePx": 24,
+              "glyphs": {
+                "A": {
+                  "inkPixels": 184,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 11,
+                  "maskSize": [
+                    20,
+                    17
+                  ],
+                  "alphaCoverage": 0.51789
+                },
+                "B": {
+                  "inkPixels": 202,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 2,
+                  "enclosedBackgroundPixels": 32,
+                  "maskSize": [
+                    18,
+                    17
+                  ],
+                  "alphaCoverage": 0.6233
+                },
+                "E": {
+                  "inkPixels": 185,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 0,
+                  "enclosedBackgroundPixels": 0,
+                  "maskSize": [
+                    18,
+                    17
+                  ],
+                  "alphaCoverage": 0.55839
+                },
+                "O": {
+                  "inkPixels": 186,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 62,
+                  "maskSize": [
+                    20,
+                    19
+                  ],
+                  "alphaCoverage": 0.49303
+                },
+                "S": {
+                  "inkPixels": 175,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 0,
+                  "enclosedBackgroundPixels": 0,
+                  "maskSize": [
+                    18,
+                    19
+                  ],
+                  "alphaCoverage": 0.51018
+                },
+                "a": {
+                  "inkPixels": 126,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 7,
+                  "maskSize": [
+                    17,
+                    14
+                  ],
+                  "alphaCoverage": 0.52155
+                },
+                "e": {
+                  "inkPixels": 115,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 7,
+                  "maskSize": [
+                    16,
+                    14
+                  ],
+                  "alphaCoverage": 0.51663
+                },
+                "o": {
+                  "inkPixels": 127,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 28,
+                  "maskSize": [
+                    18,
+                    14
+                  ],
+                  "alphaCoverage": 0.51092
+                },
+                "0": {
+                  "inkPixels": 186,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 58,
+                  "maskSize": [
+                    20,
+                    19
+                  ],
+                  "alphaCoverage": 0.47203
+                },
+                "6": {
+                  "inkPixels": 175,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 21,
+                  "maskSize": [
+                    18,
+                    18
+                  ],
+                  "alphaCoverage": 0.54494
+                },
+                "8": {
+                  "inkPixels": 191,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 2,
+                  "enclosedBackgroundPixels": 36,
+                  "maskSize": [
+                    18,
+                    18
+                  ],
+                  "alphaCoverage": 0.57779
+                },
+                "9": {
+                  "inkPixels": 171,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 21,
+                  "maskSize": [
+                    18,
+                    18
+                  ],
+                  "alphaCoverage": 0.5217
+                }
+              },
+              "mappedGlyphCount": 12,
+              "glyphsWithZeroThresholdInk": [],
+              "glyphsWithMultipleInkComponents": [],
+              "maxInkComponents": 1,
+              "sumInkComponents": 12,
+              "sumEnclosedBackgroundComponents": 12,
+              "medianAlphaCoverage": 0.51972
+            },
+            {
+              "sizePx": 48,
+              "glyphs": {
+                "A": {
+                  "inkPixels": 710,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 51,
+                  "maskSize": [
+                    40,
+                    34
+                  ],
+                  "alphaCoverage": 0.51725
+                },
+                "B": {
+                  "inkPixels": 753,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 2,
+                  "enclosedBackgroundPixels": 148,
+                  "maskSize": [
+                    36,
+                    34
+                  ],
+                  "alphaCoverage": 0.6216
+                },
+                "E": {
+                  "inkPixels": 667,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 0,
+                  "enclosedBackgroundPixels": 0,
+                  "maskSize": [
+                    36,
+                    34
+                  ],
+                  "alphaCoverage": 0.55712
+                },
+                "O": {
+                  "inkPixels": 753,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 242,
+                  "maskSize": [
+                    40,
+                    36
+                  ],
+                  "alphaCoverage": 0.51913
+                },
+                "S": {
+                  "inkPixels": 697,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 0,
+                  "enclosedBackgroundPixels": 0,
+                  "maskSize": [
+                    36,
+                    36
+                  ],
+                  "alphaCoverage": 0.53622
+                },
+                "a": {
+                  "inkPixels": 506,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 29,
+                  "maskSize": [
+                    33,
+                    27
+                  ],
+                  "alphaCoverage": 0.55511
+                },
+                "e": {
+                  "inkPixels": 453,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 33,
+                  "maskSize": [
+                    32,
+                    27
+                  ],
+                  "alphaCoverage": 0.53342
+                },
+                "o": {
+                  "inkPixels": 519,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 114,
+                  "maskSize": [
+                    36,
+                    27
+                  ],
+                  "alphaCoverage": 0.5275
+                },
+                "0": {
+                  "inkPixels": 710,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 230,
+                  "maskSize": [
+                    40,
+                    36
+                  ],
+                  "alphaCoverage": 0.49735
+                },
+                "6": {
+                  "inkPixels": 706,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 83,
+                  "maskSize": [
+                    36,
+                    35
+                  ],
+                  "alphaCoverage": 0.55727
+                },
+                "8": {
+                  "inkPixels": 749,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 2,
+                  "enclosedBackgroundPixels": 153,
+                  "maskSize": [
+                    36,
+                    35
+                  ],
+                  "alphaCoverage": 0.59058
+                },
+                "9": {
+                  "inkPixels": 672,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 83,
+                  "maskSize": [
+                    36,
+                    35
+                  ],
+                  "alphaCoverage": 0.53364
+                }
+              },
+              "mappedGlyphCount": 12,
+              "glyphsWithZeroThresholdInk": [],
+              "glyphsWithMultipleInkComponents": [],
+              "maxInkComponents": 1,
+              "sumInkComponents": 12,
+              "sumEnclosedBackgroundComponents": 12,
+              "medianAlphaCoverage": 0.53493
+            },
+            {
+              "sizePx": 96,
+              "glyphs": {
+                "A": {
+                  "inkPixels": 2795,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 200,
+                  "maskSize": [
+                    80,
+                    68
+                  ],
+                  "alphaCoverage": 0.51616
+                },
+                "B": {
+                  "inkPixels": 3058,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 2,
+                  "enclosedBackgroundPixels": 575,
+                  "maskSize": [
+                    72,
+                    68
+                  ],
+                  "alphaCoverage": 0.62076
+                },
+                "E": {
+                  "inkPixels": 2726,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 0,
+                  "enclosedBackgroundPixels": 0,
+                  "maskSize": [
+                    72,
+                    68
+                  ],
+                  "alphaCoverage": 0.55665
+                },
+                "O": {
+                  "inkPixels": 2989,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 972,
+                  "maskSize": [
+                    80,
+                    70
+                  ],
+                  "alphaCoverage": 0.53293
+                },
+                "S": {
+                  "inkPixels": 2778,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 0,
+                  "enclosedBackgroundPixels": 0,
+                  "maskSize": [
+                    72,
+                    70
+                  ],
+                  "alphaCoverage": 0.55027
+                },
+                "a": {
+                  "inkPixels": 1970,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 121,
+                  "maskSize": [
+                    65,
+                    52
+                  ],
+                  "alphaCoverage": 0.58375
+                },
+                "e": {
+                  "inkPixels": 1843,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 135,
+                  "maskSize": [
+                    64,
+                    52
+                  ],
+                  "alphaCoverage": 0.55279
+                },
+                "o": {
+                  "inkPixels": 2042,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 463,
+                  "maskSize": [
+                    72,
+                    52
+                  ],
+                  "alphaCoverage": 0.54664
+                },
+                "0": {
+                  "inkPixels": 2856,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 910,
+                  "maskSize": [
+                    80,
+                    70
+                  ],
+                  "alphaCoverage": 0.51057
+                },
+                "6": {
+                  "inkPixels": 2803,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 339,
+                  "maskSize": [
+                    72,
+                    69
+                  ],
+                  "alphaCoverage": 0.5643
+                },
+                "8": {
+                  "inkPixels": 2968,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 2,
+                  "enclosedBackgroundPixels": 633,
+                  "maskSize": [
+                    72,
+                    69
+                  ],
+                  "alphaCoverage": 0.5981
+                },
+                "9": {
+                  "inkPixels": 2688,
+                  "inkComponents": 1,
+                  "enclosedBackgroundComponents": 1,
+                  "enclosedBackgroundPixels": 339,
+                  "maskSize": [
+                    72,
+                    69
+                  ],
+                  "alphaCoverage": 0.54063
+                }
+              },
+              "mappedGlyphCount": 12,
+              "glyphsWithZeroThresholdInk": [],
+              "glyphsWithMultipleInkComponents": [],
+              "maxInkComponents": 1,
+              "sumInkComponents": 12,
+              "sumEnclosedBackgroundComponents": 12,
+              "medianAlphaCoverage": 0.55153
+            }
+          ],
+          "caseAndDigitPairs": [
+            {
+              "pair": "O/0",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "I/1",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "l/1",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "I/l",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "B/8",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "S/5",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "Z/2",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "A/a",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            }
+          ]
+        }
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Sturdy faceted/spiked contour with generous spacing; less elaborate compact poster/label candidate; intended display role, no automatic small-text qualification.",
+      "nextGate": "Intended-size display anatomy, optical case/digit distinction, Unicode and punctuation coverage, terminal/inline/counter visibility, spacing and native/portable export parity; no implicit recasing, fallback, synthetic effects, font editing or runtime admission.",
+      "visualReview": {
+        "status": "SPECIMEN_INSPECTED_NOT_NATIVE_ADMISSION",
+        "observations": "Arbutus: strong faceted/spiked contours, large counters and generous spacing; most visually robust compact sample of this set, not a general small-text qualification.",
+        "specimen": "Catalog/Specimens/Q18-tuscan.png",
+        "anatomySpecimen": "Catalog/Specimens/Q18-tuscan-anatomy.png",
+        "limit": "HB exact-source raster snapshot; 14 px zoom nearest neighbor only. No universal rendering/legibility, native/export or final role proof."
+      }
+    }
+  ],
+  "remainingAcquisitions": [],
+  "measurement": {
+    "fontToolsVersion": "4.60.2",
+    "pythonUnicodeVersion": "13.0.0",
+    "harfBuzzVersion": "hb-shape (HarfBuzz) 15.2.0",
+    "pillowVersion": "11.3.0",
+    "cmap": "Best Unicode cmap; .notdef excluded. Raw codepoint slots, not proof of semantic correctness.",
+    "tuscan": "Exact-face LTR OpenType shaping, flattened TrueType contours and ink bounds, sampled kerning toggles and signed horizontal ink-box gaps; FreeType 4-connected per-glyph topology at alpha >=128 with exterior padding. No automated taxonomy, actual contour intersection, physical print or native/export proof.",
+    "rasterGlyphs": "ABEOSaeo0689",
+    "rasterSizesPx": [
+      14,
+      24,
+      48,
+      96
+    ]
+  },
+  "policy": "Preserve semantic Unicode including case and intentional styling. Explicit specialist role and actual native face weights/styles only; no implicit fallback/admission."
+}

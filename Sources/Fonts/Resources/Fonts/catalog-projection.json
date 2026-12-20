@@ -3,7 +3,7 @@
   "catalogRevision": "R1-VENDOR-R0",
   "catalogSource": {
     "path": "Catalog/FontCatalog-R1.json",
-    "commit": "3f38e53c285886ad4bb0f452a5facd8c5eaac4bc"
+    "commit": "9ae236698e6338e718636006041600790b5f56bc"
   },
   "aliases": {},
   "families": [
@@ -774,7 +774,7 @@
       "category": "blackletter",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "unifrakturcook",
@@ -819,7 +819,7 @@
       "category": "display",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "anton",
@@ -828,7 +828,7 @@
       "category": "display",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "bebas-neue",
@@ -837,7 +837,7 @@
       "category": "display",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "bungee",
@@ -846,7 +846,7 @@
       "category": "display",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "ultra",
@@ -855,7 +855,7 @@
       "category": "display",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "alfa-slab-one",
@@ -864,7 +864,7 @@
       "category": "display",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "syncopate",
@@ -873,7 +873,7 @@
       "category": "display",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "playfair-display",
@@ -882,7 +882,7 @@
       "category": "display",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "cinzel",
@@ -891,7 +891,7 @@
       "category": "display",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "libertinus-serif-display",
@@ -900,7 +900,7 @@
       "category": "display",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "instrument-serif",
@@ -909,7 +909,7 @@
       "category": "display",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "abril-fatface",
@@ -918,7 +918,7 @@
       "category": "display",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "gfs-nicefore",

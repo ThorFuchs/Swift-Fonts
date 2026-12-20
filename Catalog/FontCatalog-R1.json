@@ -4175,8 +4175,10 @@
         ]
       },
       "qualification": {
-        "status": "R0_LINUX_PASS_APPLE_EXPORT_HOLD",
-        "nextGate": "CoreText, Swift integration, PDF / EPUB, OTS"
+        "status": "Q23_R0_PUA_SOURCE_AND_MACOS_REFERENCE_PASS_PRODUCT_EXPORT_HOLD",
+        "qcEvidence": "Catalog/FontQA-Q23-pua-ornaments-intake.json",
+        "assetLock": "Catalog/OrnamentQA-Q23-pua.lock.json",
+        "nextGate": "Actual Swift Typography/consumer explicit owning-family ornament ID resolver. Never persist bare PUA as semantic text, no global PUA fallback or ASCII substitution. iOS/iPadOS/visionOS runtime and accessibility, PDF/EPUB decorative artifact/export embedding and extraction, OTS/acceptance and final distribution review."
       }
     },
     {
@@ -4201,8 +4203,10 @@
         ]
       },
       "qualification": {
-        "status": "R0_LINUX_PASS_APPLE_EXPORT_HOLD",
-        "nextGate": "CoreText, Swift integration, PDF / EPUB, OTS"
+        "status": "Q23_R0_PUA_SOURCE_AND_MACOS_REFERENCE_PASS_PRODUCT_EXPORT_HOLD",
+        "qcEvidence": "Catalog/FontQA-Q23-pua-ornaments-intake.json",
+        "assetLock": "Catalog/OrnamentQA-Q23-pua.lock.json",
+        "nextGate": "Actual Swift Typography/consumer explicit owning-family ornament ID resolver. Never persist bare PUA as semantic text, no global PUA fallback or ASCII substitution. iOS/iPadOS/visionOS runtime and accessibility, PDF/EPUB decorative artifact/export embedding and extraction, OTS/acceptance and final distribution review."
       }
     }
   ],

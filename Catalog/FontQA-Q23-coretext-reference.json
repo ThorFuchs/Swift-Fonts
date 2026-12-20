@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "wave": "Q23",
+  "families": ["ornaments.historical", "ornaments.flourish"],
+  "status": "PASS_LOCAL_MACOS_EXPLICIT_OWNING_FACE_REFERENCE",
+  "testFile": "Tests/FontsTests/PUAOrnamentsTests.swift",
+  "testFileSHA256": "cb77772a9a51af74cae8ff99cc5feac92e9a3e738e161d9b724ff1696051447a",
+  "fontSHA256": {
+    "ornaments.historical": "706df427227ec54766b0f854994a69649b3d5207d81e3b8daa8fe51faca031a5",
+    "ornaments.flourish": "078aa04ef97b301c09edd5ebc4f115587c872b0305133544af0fcbe8f9e81029"
+  },
+  "environment": {
+    "macOS": "27.3 (26C5035r)",
+    "swift": "Apple Swift 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)",
+    "testTarget": "arm64e-apple-macos14.0",
+    "pointSize": 40
+  },
+  "testResults": {
+    "puaOrnamentsUseOnlyApprovedFamilyLocalPrivateIDs": "PASS",
+    "puaOrnamentsShapeInOwningExactCoreTextFaceWithoutFallback": "PASS",
+    "entireLocalSwiftSuite": "21/21 PASS, including Q22 tests",
+    "explicitSingleGlyphRuns": 40,
+    "historicalRuns": 29,
+    "flourishRuns": 11,
+    "asciiMissingNominalMappings": 256,
+    "otherFamilyAndClassicMissingNominalMappings": 166
+  },
+  "assertions": [
+    "CGFont opened directly from each exact bundled TTF/OTF; CTFont created from that file without global registration.",
+    "Every selected PUA scalar shapes to exactly one CTLine glyph run using its owning PostScript name, one nonzero nominal-matching glyph and correct logical UTF-16 range.",
+    "Each advance agrees with the catalog metric scaled to 40 pt within 0.05 pt.",
+    "Both exact faces have no nominal mapping for any of the 128 ASCII code units, the other private family's inventory or any Classic Unicode scalar. This is a direct font lookup, not a CTLine fallback guarantee for unsupported characters."
+  ],
+  "negativeIntegrityChecks": [
+    "Junicode source TTF one-byte mutation rejected",
+    "Foglihten source OTF one-byte mutation rejected",
+    "Historical derived TTF one-byte mutation rejected",
+    "Flourish derived OTF one-byte mutation rejected",
+    "Junicode OFL notice one-byte mutation rejected",
+    "Foglihten OFL notice one-byte mutation rejected",
+    "Historical canonical SVG one-byte mutation rejected",
+    "Flourish canonical SVG one-byte mutation rejected",
+    "shared registry byte-only whitespace mutation rejected"
+  ],
+  "notQualified": [
+    "actual consumer Swift Typography/RawDoc renderer and owning-font ID resolver",
+    "iOS/iPadOS/visionOS runtime",
+    "PDF/EPUB export, text extraction, accessibility and embedding",
+    "OTS parser and final distribution review"
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "version": 1,
+  "wave": "Q23",
+  "families": [
+    "ornaments.historical",
+    "ornaments.flourish"
+  ],
+  "status": "EXISTING_R0_SOURCE_AND_DERIVED_ASSETS_VERIFIED",
+  "sourceRepositoryCommit": "16c4124e01f7e488d983ea199e0c02a6498a6800",
+  "policy": "Existing canonical R0 sources and derived resources. No duplicated wave vendor files or runtime asset changes. 40 disjoint BMP PUA scalars, all default picker; no ASCII or standard Unicode. Semantic identity is stable ornament ID and owning family, never bare PUA scalar.",
+  "files": [
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/fonts/OrnamentsFlourish-Regular.otf",
+      "bytes": 8352,
+      "sha256": "078aa04ef97b301c09edd5ebc4f115587c872b0305133544af0fcbe8f9e81029",
+      "gitBlobSha": "363ab097f7d5b31312df64b17a87d8deab63e98d"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/fonts/OrnamentsHistorical-Regular.ttf",
+      "bytes": 44016,
+      "sha256": "706df427227ec54766b0f854994a69649b3d5207d81e3b8daa8fe51faca031a5",
+      "gitBlobSha": "3fb948511628bc35e12f404c8c7ce76fbf27f865"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/licenses/Foglihten-OFL.txt",
+      "bytes": 4504,
+      "sha256": "57afedac625b5abfcd90f5e1af553b9ea3998c4c73e1520c7d02e58445e8c282",
+      "gitBlobSha": "f3b432988f56c037a8e6fb0debc6c706d9bad5f5"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/licenses/Junicode-OFL.txt",
+      "bytes": 4356,
+      "sha256": "6078ed582d53a416f761fd2fdeb384320b69191bf316234c21aabe71e2416822",
+      "gitBlobSha": "c4a55906ca637069c9dedc0881a8719c4e97ae24"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/ornaments.json",
+      "bytes": 70991,
+      "sha256": "b80a3afbffaede4363c4a444a35854e78c0f0f3c3bd9ccfd8e4d011b7781b0be",
+      "gitBlobSha": "87dbf552fafd0c85684c3356b21109c52a4ba068"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.flourish.e0f5.svg",
+      "bytes": 331,
+      "sha256": "e5c65679262b4b1b7701e650061729629689bf3a3b45d77f56eb77b95995886c",
+      "gitBlobSha": "7ad90b870f75f7e41285491718e1555052e2e15e"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.flourish.e0f6.svg",
+      "bytes": 426,
+      "sha256": "9ab452eb6ebd8f487741dc82f05b17176141af741b6c12e8f22fe62bb4c9089d",
+      "gitBlobSha": "4ab8a0cefc2177a51b0995162c801ded70301479"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.flourish.e0f7.svg",
+      "bytes": 10512,
+      "sha256": "723b99d096dee3fa15ea97e20e135a1ae655664ee83b4e59d6e88fa4bccf9222",
+      "gitBlobSha": "aff6ee1ca6de73fed5d59ebf5f6e044cbe34d203"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.flourish.e0f8.svg",
+      "bytes": 1734,
+      "sha256": "caf8007032220b16b0e39c25f5043a78981292b127751eef3806273bc7c10d43",
+      "gitBlobSha": "57b0d5a83acca08fd41cad1c4185c625b45c1c52"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.flourish.e0f9.svg",
+      "bytes": 1851,
+      "sha256": "af0c141b607131b1fef153cf2763d30b8b5e8b51aa73219721ea702e900ddd80",
+      "gitBlobSha": "ddb1adbbe29607f868f141f058cf77fd06fc2ba6"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.flourish.e0fa.svg",
+      "bytes": 1259,
+      "sha256": "4e36a8c80f9e01ce7e5d64fb4d6026da5ea4fb5d755dba0c26f6bf9f6bdc8065",
+      "gitBlobSha": "572449d2fd48eda9fea2c70dedddb2745cbaa7ab"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.flourish.e0fb.svg",
+      "bytes": 1217,
+      "sha256": "086e499949fe86657ed3f5e12b854b984c6a0aa34406ab3afe32c6fadee0f180",
+      "gitBlobSha": "cc61ab25a279877117b45c9540ef6b588f25b1c1"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.flourish.e0fc.svg",
+      "bytes": 913,
+      "sha256": "d7cf68e438782c8a0582a29e3086fbcdbef6998c80c425adcf9ebb35c9b243e7",
+      "gitBlobSha": "dbfde3bac086f595e1540ceac1f17c215019759a"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.flourish.e0fd.svg",
+      "bytes": 917,
+      "sha256": "5710f1e4cc63f55569f6f1e01c94bce6424302a533b23ac4e654c9f69c57bfdb",
+      "gitBlobSha": "020de1b5f65d499c0ef97feffa7c8b128f092c38"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.flourish.e0fe.svg",
+      "bytes": 911,
+      "sha256": "a330a4461d4f9baf228c8fb8f09a6d7f48251b7229943b90debc22247ca548eb",
+      "gitBlobSha": "86919485be9d4d70c7f4f82224231872d11e449d"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.flourish.e0ff.svg",
+      "bytes": 907,
+      "sha256": "cfb205c82a763d96e0718587305f16557eae636cba4c15514ed1610f795f4cdf",
+      "gitBlobSha": "24566341ff63619cd68e6115207c89fc143bad17"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.historical.e270.svg",
+      "bytes": 3731,
+      "sha256": "009fd99c271c0a30bb0dc0a33254bbe95b41329abcc3c6c928e6854484beac20",
+      "gitBlobSha": "00c9c540a2cc29ea3e30963a5eec6a72f62a98c7"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.historical.e27d.svg",
+      "bytes": 2061,
+      "sha256": "3c8d8feec79fbee776a918a81286fcd07fb72e65f2d37ac793f7194b40eec21b",
+      "gitBlobSha": "c48aa6fb1b5d38a65d084e415fa7c8764fd97b2c"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.historical.e670.svg",
+      "bytes": 5359,
+      "sha256": "cf34d042c7cff1144f79ef4783116249532f5187e7d8014154cfee0dd31c1bb1",
+      "gitBlobSha": "693399eb14c47e5e4fca953318a6dc9d215eff90"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.historical.e67d.svg",
+      "bytes": 2444,
+      "sha256": "e2631a111fad1b767caec81d28b56d859209d4bf0559a3ab650df9ee24a47752",
+      "gitBlobSha": "31c8b6ddad25ec9c0fc0afa14240566b06137119"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.historical.e68a.svg",
+      "bytes": 3442,
+      "sha256": "34d32a1b16a4a7cf25d7f43f7a6140954bf3b0bac9a1785770641cf1e88d1bd1",
+      "gitBlobSha": "8552c5fb3f1e399fa62bb0cca26857d0e0f8208f"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.historical.e736.svg",
+      "bytes": 4443,
+      "sha256": "a09483af0c264979e57269f4984bd10258b0b2c78166de9a77545ceada524ee6",
+      "gitBlobSha": "309acf3be43f5a4fbe0e19233e2aee7a680b581a"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.historical.e8b0.svg",
+      "bytes": 2912,
+      "sha256": "e9a19ecf8cfcd74b23269351cd7417501c50834a96b39e905263d2719703f1ac",
+      "gitBlobSha": "08c12587b7f314570412d0f3b23f4b3175d90f25"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.historical.e8b1.svg",
+      "bytes": 2908,
+      "sha256": "69f1d4201bacc36507989e7f996730aa88aee9871b3b6128087bd91abd895798",
+      "gitBlobSha": "d105619628351a6de9b6869bdc44736c2113ffca"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.historical.ef90.svg",
+      "bytes": 5271,
+      "sha256": "b8d3883abd247d2db68a65f8213181492440af2fcc4295c7877773320e119cbb",
+      "gitBlobSha": "1333d68ce7a85aa33b490b2be4c3739a0f19d95d"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.historical.ef91.svg",
+      "bytes": 5250,
+      "sha256": "fd1453f56b739a83dd4c95340feacd2131efbcc986a038e56189b7bd8b21507a",
+      "gitBlobSha": "c1a10fdef0070ff4361b15a825f1a1e26b8f9967"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.historical.ef92.svg",
+      "bytes": 5311,
+      "sha256": "75f79e20e40219be49ea327856b87f07b23dc3710a76514e9ad511f3dd857893",
+      "gitBlobSha": "57bd084041a87fed7aeb4c402cdc14566e3d248f"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.historical.ef93.svg",
+      "bytes": 5293,
+      "sha256": "bd3046de21e8aeed7bb1aaf5d8e7384482fdbd11ce1c723d5110e2485e64d17e",
+      "gitBlobSha": "26a996bde6facf35e20eb5ca697418adbfe99c12"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.historical.ef94.svg",
+      "bytes": 5293,
+      "sha256": "d67f62b05fb6870adac5a8574dd819640da3c98bd03045d5a96ff2f91156b973",
+      "gitBlobSha": "cf45c420c0cba9c5d51b462348ca11c711326534"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.historical.ef95.svg",
+      "bytes": 5318,
+      "sha256": "7b593e587c2704104a6100a30976b38e1e76f8d701bc124ca4dfe18ebfeec7a2",
+      "gitBlobSha": "d78567ba05e96ef51daa78a519d4360dcd7eaca5"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.historical.ef96.svg",
+      "bytes": 5329,
+      "sha256": "afd96616e8fa7f63f8dda65f13cbf79091745599210497bd76c002173e3ff867",
+      "gitBlobSha": "af6039073a8574ee8e2983579c0085fa82fb9d50"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.historical.ef97.svg",
+      "bytes": 5330,
+      "sha256": "a6b20c4feb6171dcc07bb6bd54163cf70f4d7146ab1607efa913096c5754a504",
+      "gitBlobSha": "04e1ccbd40644d1a1f74c71a33db02f4f3a8169e"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.historical.ef98.svg",
+      "bytes": 16794,
+      "sha256": "61628cee45a45496ec028eeae5c8fb3d647468f108efc8a6990503fb3c61128a",
+      "gitBlobSha": "19250e7a7590f54956bde8961a6c25f1677d78d3"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.historical.ef99.svg",
+      "bytes": 16815,
+      "sha256": "e577fcf102a5c21b3262f49060496b116fcaa51dbcbaa0d2c46c102aa88348a5",
+      "gitBlobSha": "50e2214c6ff0b720d44d8120466e8b793c577a12"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.historical.ef9a.svg",
+      "bytes": 18504,
+      "sha256": "63813172d90f11503d648b923b6f852973ed018301335927e22630c289a692aa",
+      "gitBlobSha": "daf098f241270c79eec5656d6f01f6a329e2b7a1"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.historical.ef9b.svg",
+      "bytes": 6895,
+      "sha256": "97d5ed9b6a5f16bf73f8299d545622eafd7b87c3800bf3a6c96a8f69677d0c6a",
+      "gitBlobSha": "eabf4bef03e20178ec0010139c6aded8ec6bf136"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.historical.ef9c.svg",
+      "bytes": 6838,
+      "sha256": "bb36214df88c5d9a6e65c42492aa46eec46c8fd20f7f9afab9137c182f64c24b",
+      "gitBlobSha": "1eb96cb8f245885045aa57592fe144927ec8ab86"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.historical.ef9f.svg",
+      "bytes": 1652,
+      "sha256": "d60140a0e389dc25b36605fd067add88660e6192f4d0d7e64f267b1166f2d5c9",
+      "gitBlobSha": "a3ad93f792b89f4ca6f1800095538715b3917d0d"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.historical.f011.svg",
+      "bytes": 5023,
+      "sha256": "9dd1ef49ee5e1dfbde5e7aa915c3ead047e066af442ce7b9c535b926011d7b12",
+      "gitBlobSha": "89e2bdb31919509169ea6e71544da025f3d0257b"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.historical.f014.svg",
+      "bytes": 21848,
+      "sha256": "4ee339d7cbfeee36d8e30614277de2bf8be6469db13ff442002db7e2833b6137",
+      "gitBlobSha": "a70daaa78fd30f93d543e9694805aa525abdc7f9"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.historical.f018.svg",
+      "bytes": 6580,
+      "sha256": "e5dd247dc4b23502ca67241d03bee9d6244021d15c73e4b80d685331015f6d99",
+      "gitBlobSha": "3fe83e349204e3d14e3d6a897eae50c640367a13"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.historical.f019.svg",
+      "bytes": 6609,
+      "sha256": "ae184fd5c5ee9c50be792dee7625361b04bd724b98075b538107874c32c88d42",
+      "gitBlobSha": "c4c5d1e762088e2781fa34d3d5ef59c755f076ef"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.historical.f01b.svg",
+      "bytes": 8076,
+      "sha256": "e057f3c134ae8d3fefbee2cdddf9175601e2f68f4423d691e7c1bb245506c33a",
+      "gitBlobSha": "86ac53a4f2dfd0aa0c15fedb39dad16355c55c9a"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.historical.f01d.svg",
+      "bytes": 5017,
+      "sha256": "ab1b1f041e33a4d8c573382eb072cec2ca624f7e87805e7dd26dbabde22219e1",
+      "gitBlobSha": "eda3c941c7e24f2c72d35c04208a38911c274f5b"
+    },
+    {
+      "path": "Sources/Fonts/Resources/Fonts/Ornaments/vectors/ornament.historical.f01e.svg",
+      "bytes": 5021,
+      "sha256": "7963a7df2481b6c84171ca2b634bd661366abaa4e1ede36aa12361fb36bffabb",
+      "gitBlobSha": "6e4ee262ce65606fb542e463b14655a86a18b6b0"
+    },
+    {
+      "path": "Vendor/Ornaments/R0/sources/FoglihtenNo07.otf",
+      "bytes": 504532,
+      "sha256": "51a7ae0119fc874e425df341f5535ab2a81576176041780a9792e9e28f400302",
+      "gitBlobSha": "077b8944e8d57089113d84dfeb255d262f089bb8"
+    },
+    {
+      "path": "Vendor/Ornaments/R0/sources/Junicode-Regular.ttf",
+      "bytes": 1043236,
+      "sha256": "1cf12039709603afe6aa2ae9d0910c11ed9b2b1bd975b38f04290a42d1821552",
+      "gitBlobSha": "a02e8508ad254ee9277668b63ddf09d7e656196e"
+    }
+  ]
+}

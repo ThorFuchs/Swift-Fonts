@@ -1,0 +1,1925 @@
+{
+  "schemaVersion": 1,
+  "wave": "Q23",
+  "status": "PASS_SOURCE_PUA_SHAPING_VECTOR_UNHINTED_REFERENCE",
+  "fontTools": "4.60.2",
+  "pillow": "11.3.0",
+  "freeTypePillow": "2.13.3",
+  "freeTypeSystem": "2.15.0",
+  "harfBuzz": "hb-shape (HarfBuzz) 15.2.0",
+  "rasterSizesPx": [
+    16,
+    32,
+    96
+  ],
+  "families": [
+    {
+      "family": "ornaments.historical",
+      "sourceSHA256": "1cf12039709603afe6aa2ae9d0910c11ed9b2b1bd975b38f04290a42d1821552",
+      "derivedSHA256": "706df427227ec54766b0f854994a69649b3d5207d81e3b8daa8fe51faca031a5",
+      "sourceOrnmTargets": 29,
+      "sourceOrnmMappings": [
+        {
+          "lookup": 85,
+          "baseGlyph": "bullet",
+          "ornamentGlyphs": [
+            "uniE270",
+            "uniE27D",
+            "uniE670",
+            "uniE67D",
+            "uniE68A",
+            "uniE736",
+            "uniE8B0",
+            "uniE8B1",
+            "uniEF90",
+            "uniEF91",
+            "uniEF92",
+            "uniEF93",
+            "uniEF98",
+            "uniEF99",
+            "uniEF94",
+            "uniEF95",
+            "uniEF96",
+            "uniEF97",
+            "uniEF9A",
+            "uniEF9B",
+            "uniEF9C",
+            "uniF018",
+            "uniF019",
+            "uniF014",
+            "uniEF9F",
+            "uniF011",
+            "uniF01D",
+            "uniF01E",
+            "uniF01B"
+          ]
+        },
+        {
+          "lookup": 86,
+          "baseGlyph": "A",
+          "ornamentGlyphs": [
+            "uniF01D"
+          ]
+        },
+        {
+          "lookup": 86,
+          "baseGlyph": "B",
+          "ornamentGlyphs": [
+            "uniF01E"
+          ]
+        },
+        {
+          "lookup": 86,
+          "baseGlyph": "C",
+          "ornamentGlyphs": [
+            "uniF01B"
+          ]
+        },
+        {
+          "lookup": 86,
+          "baseGlyph": "a",
+          "ornamentGlyphs": [
+            "uniE270"
+          ]
+        },
+        {
+          "lookup": 86,
+          "baseGlyph": "b",
+          "ornamentGlyphs": [
+            "uniE27D"
+          ]
+        },
+        {
+          "lookup": 86,
+          "baseGlyph": "c",
+          "ornamentGlyphs": [
+            "uniE670"
+          ]
+        },
+        {
+          "lookup": 86,
+          "baseGlyph": "d",
+          "ornamentGlyphs": [
+            "uniE67D"
+          ]
+        },
+        {
+          "lookup": 86,
+          "baseGlyph": "e",
+          "ornamentGlyphs": [
+            "uniE68A"
+          ]
+        },
+        {
+          "lookup": 86,
+          "baseGlyph": "f",
+          "ornamentGlyphs": [
+            "uniE736"
+          ]
+        },
+        {
+          "lookup": 86,
+          "baseGlyph": "g",
+          "ornamentGlyphs": [
+            "uniE8B0"
+          ]
+        },
+        {
+          "lookup": 86,
+          "baseGlyph": "h",
+          "ornamentGlyphs": [
+            "uniE8B1"
+          ]
+        },
+        {
+          "lookup": 86,
+          "baseGlyph": "i",
+          "ornamentGlyphs": [
+            "uniEF90"
+          ]
+        },
+        {
+          "lookup": 86,
+          "baseGlyph": "j",
+          "ornamentGlyphs": [
+            "uniEF91"
+          ]
+        },
+        {
+          "lookup": 86,
+          "baseGlyph": "k",
+          "ornamentGlyphs": [
+            "uniEF92"
+          ]
+        },
+        {
+          "lookup": 86,
+          "baseGlyph": "l",
+          "ornamentGlyphs": [
+            "uniEF93"
+          ]
+        },
+        {
+          "lookup": 86,
+          "baseGlyph": "m",
+          "ornamentGlyphs": [
+            "uniEF98"
+          ]
+        },
+        {
+          "lookup": 86,
+          "baseGlyph": "n",
+          "ornamentGlyphs": [
+            "uniEF99"
+          ]
+        },
+        {
+          "lookup": 86,
+          "baseGlyph": "o",
+          "ornamentGlyphs": [
+            "uniEF94"
+          ]
+        },
+        {
+          "lookup": 86,
+          "baseGlyph": "p",
+          "ornamentGlyphs": [
+            "uniEF95"
+          ]
+        },
+        {
+          "lookup": 86,
+          "baseGlyph": "q",
+          "ornamentGlyphs": [
+            "uniEF96"
+          ]
+        },
+        {
+          "lookup": 86,
+          "baseGlyph": "r",
+          "ornamentGlyphs": [
+            "uniEF97"
+          ]
+        },
+        {
+          "lookup": 86,
+          "baseGlyph": "s",
+          "ornamentGlyphs": [
+            "uniEF9A"
+          ]
+        },
+        {
+          "lookup": 86,
+          "baseGlyph": "t",
+          "ornamentGlyphs": [
+            "uniEF9B"
+          ]
+        },
+        {
+          "lookup": 86,
+          "baseGlyph": "u",
+          "ornamentGlyphs": [
+            "uniEF9C"
+          ]
+        },
+        {
+          "lookup": 86,
+          "baseGlyph": "v",
+          "ornamentGlyphs": [
+            "uniF018"
+          ]
+        },
+        {
+          "lookup": 86,
+          "baseGlyph": "w",
+          "ornamentGlyphs": [
+            "uniF019"
+          ]
+        },
+        {
+          "lookup": 86,
+          "baseGlyph": "x",
+          "ornamentGlyphs": [
+            "uniF014"
+          ]
+        },
+        {
+          "lookup": 86,
+          "baseGlyph": "y",
+          "ornamentGlyphs": [
+            "uniEF9F"
+          ]
+        },
+        {
+          "lookup": 86,
+          "baseGlyph": "z",
+          "ornamentGlyphs": [
+            "uniF011"
+          ]
+        }
+      ],
+      "counts": {
+        "puaScalars": 29,
+        "asciiMappings": 0,
+        "publicUnicodeMappings": 0,
+        "outlineMetricsSVGExact": 29,
+        "singleGlyphNoFallback": 29,
+        "nonemptyRaster": 87,
+        "exactDefaultRaster": 87,
+        "exactUnhintedRaster": 87,
+        "asciiMissingGlyphsWithOrnm": 94,
+        "otherFamilyAndClassicMissingGlyphs": 74
+      },
+      "cmapSubtables": [
+        {
+          "platform": 0,
+          "encoding": 3,
+          "format": 4,
+          "mappedScalars": 29
+        },
+        {
+          "platform": 3,
+          "encoding": 1,
+          "format": 4,
+          "mappedScalars": 29
+        }
+      ],
+      "ornaments": [
+        {
+          "id": "ornament.historical.e270",
+          "scalar": "U+E270",
+          "sourceGlyph": "uniE270",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 4296,
+          "derivedGlyphID": 1,
+          "advance": 878,
+          "bounds": [
+            49,
+            -22,
+            830,
+            788
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.historical.e27d",
+          "scalar": "U+E27D",
+          "sourceGlyph": "uniE27D",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 4297,
+          "derivedGlyphID": 2,
+          "advance": 447,
+          "bounds": [
+            0,
+            -1,
+            447,
+            434
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.historical.e670",
+          "scalar": "U+E670",
+          "sourceGlyph": "uniE670",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 4298,
+          "derivedGlyphID": 3,
+          "advance": 979,
+          "bounds": [
+            49,
+            -187,
+            931,
+            755
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.historical.e67d",
+          "scalar": "U+E67D",
+          "sourceGlyph": "uniE67D",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 4299,
+          "derivedGlyphID": 4,
+          "advance": 906,
+          "bounds": [
+            49,
+            -126,
+            857,
+            735
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.historical.e68a",
+          "scalar": "U+E68A",
+          "sourceGlyph": "uniE68A",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 4300,
+          "derivedGlyphID": 5,
+          "advance": 839,
+          "bounds": [
+            49,
+            -121,
+            790,
+            742
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.historical.e736",
+          "scalar": "U+E736",
+          "sourceGlyph": "uniE736",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 4301,
+          "derivedGlyphID": 6,
+          "advance": 1019,
+          "bounds": [
+            50,
+            -150,
+            971,
+            771
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.historical.e8b0",
+          "scalar": "U+E8B0",
+          "sourceGlyph": "uniE8B0",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 4302,
+          "derivedGlyphID": 7,
+          "advance": 966,
+          "bounds": [
+            5,
+            -119,
+            961,
+            490
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.historical.e8b1",
+          "scalar": "U+E8B1",
+          "sourceGlyph": "uniE8B1",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 4303,
+          "derivedGlyphID": 8,
+          "advance": 966,
+          "bounds": [
+            5,
+            -119,
+            961,
+            490
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.historical.ef90",
+          "scalar": "U+EF90",
+          "sourceGlyph": "uniEF90",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 4304,
+          "derivedGlyphID": 9,
+          "advance": 1000,
+          "bounds": [
+            33,
+            -171,
+            967,
+            763
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.historical.ef91",
+          "scalar": "U+EF91",
+          "sourceGlyph": "uniEF91",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 4305,
+          "derivedGlyphID": 10,
+          "advance": 1000,
+          "bounds": [
+            33,
+            -171,
+            967,
+            763
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.historical.ef92",
+          "scalar": "U+EF92",
+          "sourceGlyph": "uniEF92",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 4306,
+          "derivedGlyphID": 11,
+          "advance": 1000,
+          "bounds": [
+            33,
+            -171,
+            967,
+            763
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.historical.ef93",
+          "scalar": "U+EF93",
+          "sourceGlyph": "uniEF93",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 4307,
+          "derivedGlyphID": 12,
+          "advance": 1000,
+          "bounds": [
+            33,
+            -171,
+            967,
+            763
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.historical.ef94",
+          "scalar": "U+EF94",
+          "sourceGlyph": "uniEF94",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 4308,
+          "derivedGlyphID": 13,
+          "advance": 1000,
+          "bounds": [
+            26,
+            -203,
+            978,
+            792
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.historical.ef95",
+          "scalar": "U+EF95",
+          "sourceGlyph": "uniEF95",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 4309,
+          "derivedGlyphID": 14,
+          "advance": 1000,
+          "bounds": [
+            26,
+            -203,
+            978,
+            792
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.historical.ef96",
+          "scalar": "U+EF96",
+          "sourceGlyph": "uniEF96",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 4310,
+          "derivedGlyphID": 15,
+          "advance": 1000,
+          "bounds": [
+            26,
+            -203,
+            978,
+            792
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.historical.ef97",
+          "scalar": "U+EF97",
+          "sourceGlyph": "uniEF97",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 4311,
+          "derivedGlyphID": 16,
+          "advance": 1000,
+          "bounds": [
+            26,
+            -203,
+            978,
+            792
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.historical.ef98",
+          "scalar": "U+EF98",
+          "sourceGlyph": "uniEF98",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 4312,
+          "derivedGlyphID": 17,
+          "advance": 1000,
+          "bounds": [
+            12,
+            -179,
+            984,
+            782
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.historical.ef99",
+          "scalar": "U+EF99",
+          "sourceGlyph": "uniEF99",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 4313,
+          "derivedGlyphID": 18,
+          "advance": 1000,
+          "bounds": [
+            12,
+            -179,
+            985,
+            782
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.historical.ef9a",
+          "scalar": "U+EF9A",
+          "sourceGlyph": "uniEF9A",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 4314,
+          "derivedGlyphID": 19,
+          "advance": 1000,
+          "bounds": [
+            17.0,
+            -203,
+            993,
+            796
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.historical.ef9b",
+          "scalar": "U+EF9B",
+          "sourceGlyph": "uniEF9B",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 4315,
+          "derivedGlyphID": 20,
+          "advance": 1000,
+          "bounds": [
+            27,
+            -173,
+            983,
+            769
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.historical.ef9c",
+          "scalar": "U+EF9C",
+          "sourceGlyph": "uniEF9C",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 4316,
+          "derivedGlyphID": 21,
+          "advance": 1000,
+          "bounds": [
+            27,
+            -173,
+            983,
+            769
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.historical.ef9f",
+          "scalar": "U+EF9F",
+          "sourceGlyph": "uniEF9F",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 4317,
+          "derivedGlyphID": 22,
+          "advance": 931,
+          "bounds": [
+            0,
+            -5,
+            931,
+            424
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.historical.f011",
+          "scalar": "U+F011",
+          "sourceGlyph": "uniF011",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 4318,
+          "derivedGlyphID": 23,
+          "advance": 928,
+          "bounds": [
+            49,
+            -71,
+            879,
+            775
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.historical.f014",
+          "scalar": "U+F014",
+          "sourceGlyph": "uniF014",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 4319,
+          "derivedGlyphID": 24,
+          "advance": 1000,
+          "bounds": [
+            11,
+            -190,
+            992,
+            782
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.historical.f018",
+          "scalar": "U+F018",
+          "sourceGlyph": "uniF018",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 4320,
+          "derivedGlyphID": 25,
+          "advance": 1000,
+          "bounds": [
+            27,
+            -173,
+            983,
+            769
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.historical.f019",
+          "scalar": "U+F019",
+          "sourceGlyph": "uniF019",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 4321,
+          "derivedGlyphID": 26,
+          "advance": 1000,
+          "bounds": [
+            27,
+            -173,
+            983,
+            769
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.historical.f01b",
+          "scalar": "U+F01B",
+          "sourceGlyph": "uniF01B",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 4322,
+          "derivedGlyphID": 27,
+          "advance": 1000,
+          "bounds": [
+            8,
+            -9,
+            998,
+            322
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.historical.f01d",
+          "scalar": "U+F01D",
+          "sourceGlyph": "uniF01D",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 4323,
+          "derivedGlyphID": 28,
+          "advance": 1000,
+          "bounds": [
+            10.653846153846153,
+            32,
+            1000,
+            694
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.historical.f01e",
+          "scalar": "U+F01E",
+          "sourceGlyph": "uniF01E",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 4324,
+          "derivedGlyphID": 29,
+          "advance": 1000,
+          "bounds": [
+            0,
+            32,
+            989.3461538461538,
+            694
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family": "ornaments.flourish",
+      "sourceSHA256": "51a7ae0119fc874e425df341f5535ab2a81576176041780a9792e9e28f400302",
+      "derivedSHA256": "078aa04ef97b301c09edd5ebc4f115587c872b0305133544af0fcbe8f9e81029",
+      "sourceOrnmTargets": 11,
+      "sourceOrnmMappings": [
+        {
+          "lookup": 11,
+          "baseGlyph": "parenleft",
+          "ornamentGlyphs": [
+            "parenleft.orn"
+          ]
+        },
+        {
+          "lookup": 11,
+          "baseGlyph": "parenright",
+          "ornamentGlyphs": [
+            "parenright.orn"
+          ]
+        },
+        {
+          "lookup": 11,
+          "baseGlyph": "slash",
+          "ornamentGlyphs": [
+            "slash.orn"
+          ]
+        },
+        {
+          "lookup": 11,
+          "baseGlyph": "less",
+          "ornamentGlyphs": [
+            "less.orn"
+          ]
+        },
+        {
+          "lookup": 11,
+          "baseGlyph": "greater",
+          "ornamentGlyphs": [
+            "greater.orn"
+          ]
+        },
+        {
+          "lookup": 11,
+          "baseGlyph": "bracketleft",
+          "ornamentGlyphs": [
+            "bracketleft.orn"
+          ]
+        },
+        {
+          "lookup": 11,
+          "baseGlyph": "backslash",
+          "ornamentGlyphs": [
+            "backslash.orn"
+          ]
+        },
+        {
+          "lookup": 11,
+          "baseGlyph": "bracketright",
+          "ornamentGlyphs": [
+            "bracketright.orn"
+          ]
+        },
+        {
+          "lookup": 11,
+          "baseGlyph": "braceleft",
+          "ornamentGlyphs": [
+            "braceleft.orn"
+          ]
+        },
+        {
+          "lookup": 11,
+          "baseGlyph": "bar",
+          "ornamentGlyphs": [
+            "bar.orn"
+          ]
+        },
+        {
+          "lookup": 11,
+          "baseGlyph": "braceright",
+          "ornamentGlyphs": [
+            "braceright.orn"
+          ]
+        }
+      ],
+      "counts": {
+        "puaScalars": 11,
+        "asciiMappings": 0,
+        "publicUnicodeMappings": 0,
+        "outlineMetricsSVGExact": 11,
+        "singleGlyphNoFallback": 11,
+        "nonemptyRaster": 33,
+        "exactDefaultRaster": 33,
+        "exactUnhintedRaster": 33,
+        "asciiMissingGlyphsWithOrnm": 94,
+        "otherFamilyAndClassicMissingGlyphs": 92
+      },
+      "cmapSubtables": [
+        {
+          "platform": 0,
+          "encoding": 3,
+          "format": 4,
+          "mappedScalars": 11
+        },
+        {
+          "platform": 3,
+          "encoding": 1,
+          "format": 4,
+          "mappedScalars": 11
+        }
+      ],
+      "ornaments": [
+        {
+          "id": "ornament.flourish.e0f5",
+          "scalar": "U+E0F5",
+          "sourceGlyph": "less.orn",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 728,
+          "derivedGlyphID": 1,
+          "advance": 782,
+          "bounds": [
+            45,
+            415,
+            812,
+            802
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.flourish.e0f6",
+          "scalar": "U+E0F6",
+          "sourceGlyph": "greater.orn",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 729,
+          "derivedGlyphID": 2,
+          "advance": 858,
+          "bounds": [
+            27.999969482421875,
+            667,
+            888,
+            835
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.flourish.e0f7",
+          "scalar": "U+E0F7",
+          "sourceGlyph": "bar.orn",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 730,
+          "derivedGlyphID": 3,
+          "advance": 4400,
+          "bounds": [
+            45.0,
+            -277.0,
+            4355.0001220703125,
+            780.97998046875
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.flourish.e0f8",
+          "scalar": "U+E0F8",
+          "sourceGlyph": "slash.orn",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 731,
+          "derivedGlyphID": 4,
+          "advance": 1417,
+          "bounds": [
+            35.0,
+            78.0,
+            1382.0,
+            519.0
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.flourish.e0f9",
+          "scalar": "U+E0F9",
+          "sourceGlyph": "backslash.orn",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 732,
+          "derivedGlyphID": 5,
+          "advance": 1750,
+          "bounds": [
+            35.0,
+            46.0,
+            1715.0,
+            541.0
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.flourish.e0fa",
+          "scalar": "U+E0FA",
+          "sourceGlyph": "parenleft.orn",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 733,
+          "derivedGlyphID": 6,
+          "advance": 1120,
+          "bounds": [
+            35.0,
+            67.0,
+            1085.0,
+            504.0
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.flourish.e0fb",
+          "scalar": "U+E0FB",
+          "sourceGlyph": "parenright.orn",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 734,
+          "derivedGlyphID": 7,
+          "advance": 1120,
+          "bounds": [
+            35,
+            67.0,
+            1085.0,
+            504.0
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.flourish.e0fc",
+          "scalar": "U+E0FC",
+          "sourceGlyph": "bracketleft.orn",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 735,
+          "derivedGlyphID": 8,
+          "advance": 1100,
+          "bounds": [
+            35.0,
+            90,
+            1065.0,
+            499
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.flourish.e0fd",
+          "scalar": "U+E0FD",
+          "sourceGlyph": "bracketright.orn",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 736,
+          "derivedGlyphID": 9,
+          "advance": 1100,
+          "bounds": [
+            35.0,
+            90,
+            1065.0,
+            499
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.flourish.e0fe",
+          "scalar": "U+E0FE",
+          "sourceGlyph": "braceleft.orn",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 737,
+          "derivedGlyphID": 10,
+          "advance": 1100,
+          "bounds": [
+            35.0,
+            90,
+            1065.0,
+            499.0
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        },
+        {
+          "id": "ornament.flourish.e0ff",
+          "scalar": "U+E0FF",
+          "sourceGlyph": "braceright.orn",
+          "sourceOrnmTarget": true,
+          "sourceGlyphID": 738,
+          "derivedGlyphID": 11,
+          "advance": 1100,
+          "bounds": [
+            35.0,
+            90.0,
+            1065.0,
+            499
+          ],
+          "outlineMetricsSVGExact": true,
+          "singleGlyphNoFallback": true,
+          "ornmNoEffectOnDerived": true,
+          "raster": [
+            {
+              "px": 16,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 32,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            },
+            {
+              "px": 96,
+              "nonempty": true,
+              "exactDefaultRaster": true,
+              "exactUnhintedRaster": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "limitations": "PUA scalars are font-local, never Unicode text semantics. Historical default hinted rasters can differ from full Junicode after removal of ordinary alphabet; retain measured witness, no change to originals. No product embedding/accessibility/export qualification."
+}

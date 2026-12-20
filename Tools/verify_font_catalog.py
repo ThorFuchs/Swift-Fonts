@@ -367,6 +367,13 @@ def main():
         require(classic["sourceCustody"]["status"]=="RUNTIME_FILES_PRESENT" and classic["runtime"]["status"]=="REGISTERED_ASSET","Unexpected W22 runtime/source role")
         from verify_unicode_ornaments import verify_classic
         verify_classic(ROOT)
+    pua=[x for x in rows if x["selector"] in ("ornaments.historical","ornaments.flourish")]
+    q23_lock="Catalog/OrnamentQA-Q23-pua.lock.json"
+    if (ROOT/q23_lock).is_file() or any(x["qualification"]["status"].startswith("Q23_") or x["qualification"].get("assetLock")==q23_lock for x in pua):
+        require(len(pua)==2 and all(x["qualification"].get("assetLock")==q23_lock for x in pua),"Q23 asset lock reference mismatch")
+        require(all(x["sourceCustody"]["status"]=="RUNTIME_FILES_PRESENT" and x["runtime"]["status"]=="REGISTERED_ASSET" for x in pua),"Unexpected W23 runtime/source role")
+        from verify_pua_ornaments import verify_pua
+        verify_pua(ROOT)
     print(f"FONT_CATALOG_PASS: {len(rows)} identities; {len(registered)} registered runtime; {len(custody)} source families; {totals[2]} font binaries; {totals[1]} exact files; {totals[3]} bytes")
 
 if __name__=="__main__":

@@ -6,14 +6,25 @@
       "type": "gitTree",
       "repository": "https://github.com/google/fonts",
       "commit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+    },
+    {
+      "type": "publisherArchive",
+      "repository": "https://typodermicfonts.com/public-domain/",
+      "release": "4.001",
+      "archiveURL": "https://typodermicfonts.com/assets/downloads/cc0-fonts/deftone-stylus.zip",
+      "archiveSha256": "9a9527ee830addc97a04b7457cfa2e4beb69b34b23de57b3ef42bbb244047628",
+      "archiveBytes": 92704,
+      "archivePath": "Vendor/Archives/retro/deftonestylus/deftone-stylus.zip",
+      "archiveFilename": "deftone-stylus.zip",
+      "archiveGitBlobSha": "f096340ab119d6f1087f20bf2257db24ef05a167"
     }
   ],
   "counts": {
-    "families": 6,
-    "files": 33,
-    "fontFiles": 6,
-    "bytes": 527566,
-    "fontBytes": 456668
+    "families": 7,
+    "files": 35,
+    "fontFiles": 7,
+    "bytes": 821232,
+    "fontBytes": 502520
   },
   "files": [
     {
@@ -191,6 +202,30 @@
       "ok": true,
       "originType": "gitTree",
       "upstreamGitBlobSha": "d23608d336524cb067bee4cff23dd96276e52bf0"
+    },
+    {
+      "path": "Vendor/Fonts/retro/deftonestylus/Deftone Stylus.otf",
+      "sha": "6adad108d61de83faf24db2e2c9d52922671833a",
+      "sha256": "9b04fa598e86010a22b55147dd4962817c1346d69b3bc48c23078352e5ed8989",
+      "bytes": 45852,
+      "family": "deftonestylus",
+      "kind": "font",
+      "ok": true,
+      "originType": "publisherArchive",
+      "archiveSha256": "9a9527ee830addc97a04b7457cfa2e4beb69b34b23de57b3ef42bbb244047628",
+      "archiveMember": "Deftone Stylus.otf"
+    },
+    {
+      "path": "Vendor/Fonts/retro/deftonestylus/read-this.html",
+      "sha": "9fd1715eaec414dc2394b7d305244af86a19cbfc",
+      "sha256": "4e7b5a58c9b26ac66c79b7ea50cd3b73e654c8a46332c67cb12ca71217c8bac3",
+      "bytes": 247814,
+      "family": "deftonestylus",
+      "kind": "license",
+      "ok": true,
+      "originType": "publisherArchive",
+      "archiveSha256": "9a9527ee830addc97a04b7457cfa2e4beb69b34b23de57b3ef42bbb244047628",
+      "archiveMember": "read-this.html"
     },
     {
       "path": "Vendor/Fonts/retro/fontdinerswanky/DESCRIPTION.en_us.html",

@@ -1,0 +1,3842 @@
+{
+  "schemaVersion": 1,
+  "wave": "Q14",
+  "status": "PARTIAL_SOURCE_CUSTODY_PASS_CMAP_AND_RETRO_SHAPING_PROBED_DESIGN_NATIVE_HOLD",
+  "sourceLock": "Catalog/FontVendor-W14-retro.lock.json",
+  "families": [
+    {
+      "selector": "retro.googie",
+      "family": "Fontdiner Swanky",
+      "fontFiles": 1,
+      "license": "Apache-2.0",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞ",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "≤≥",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+      },
+      "versions": [
+        "Version 1.001"
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "nativeItalicCount": 0,
+      "sampledShaping": {
+        "googie": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "mixed": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "german": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "maxGid0": 18
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "kerning": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "joins": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        }
+      },
+      "caseAndWidthByFace": [
+        {
+          "filename": "FontdinerSwanky-Regular.ttf",
+          "postScriptName": "FontdinerSwanky-Regular",
+          "case": {
+            "mappedPairs": 26,
+            "identicalNominalPairs": 0,
+            "identicalShapedPairs": 0,
+            "medianLowerUpperInkHeightRatio": 0.90972,
+            "pairs": [
+              {
+                "upper": "A",
+                "lower": "a",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.64449,
+                "runEqual": false
+              },
+              {
+                "upper": "B",
+                "lower": "b",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.14994,
+                "runEqual": false
+              },
+              {
+                "upper": "C",
+                "lower": "c",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.66823,
+                "runEqual": false
+              },
+              {
+                "upper": "D",
+                "lower": "d",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.3518,
+                "runEqual": false
+              },
+              {
+                "upper": "E",
+                "lower": "e",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.70157,
+                "runEqual": false
+              },
+              {
+                "upper": "F",
+                "lower": "f",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.75758,
+                "runEqual": false
+              },
+              {
+                "upper": "G",
+                "lower": "g",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.40389,
+                "runEqual": false
+              },
+              {
+                "upper": "H",
+                "lower": "h",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.18159,
+                "runEqual": false
+              },
+              {
+                "upper": "I",
+                "lower": "i",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.02516,
+                "runEqual": false
+              },
+              {
+                "upper": "J",
+                "lower": "j",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.23874,
+                "runEqual": false
+              },
+              {
+                "upper": "K",
+                "lower": "k",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.11098,
+                "runEqual": false
+              },
+              {
+                "upper": "L",
+                "lower": "l",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.19925,
+                "runEqual": false
+              },
+              {
+                "upper": "M",
+                "lower": "m",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.64629,
+                "runEqual": false
+              },
+              {
+                "upper": "N",
+                "lower": "n",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.62125,
+                "runEqual": false
+              },
+              {
+                "upper": "O",
+                "lower": "o",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.77294,
+                "runEqual": false
+              },
+              {
+                "upper": "P",
+                "lower": "p",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.19303,
+                "runEqual": false
+              },
+              {
+                "upper": "Q",
+                "lower": "q",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.83042,
+                "runEqual": false
+              },
+              {
+                "upper": "R",
+                "lower": "r",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.68152,
+                "runEqual": false
+              },
+              {
+                "upper": "S",
+                "lower": "s",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.80143,
+                "runEqual": false
+              },
+              {
+                "upper": "T",
+                "lower": "t",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.34229,
+                "runEqual": false
+              },
+              {
+                "upper": "U",
+                "lower": "u",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.78745,
+                "runEqual": false
+              },
+              {
+                "upper": "V",
+                "lower": "v",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.78979,
+                "runEqual": false
+              },
+              {
+                "upper": "W",
+                "lower": "w",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.75707,
+                "runEqual": false
+              },
+              {
+                "upper": "X",
+                "lower": "x",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.91108,
+                "runEqual": false
+              },
+              {
+                "upper": "Y",
+                "lower": "y",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.37838,
+                "runEqual": false
+              },
+              {
+                "upper": "Z",
+                "lower": "z",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.90835,
+                "runEqual": false
+              }
+            ]
+          },
+          "advanceInEms": {
+            "googie": 15.58203,
+            "mixed": 17.51758,
+            "german": 20.83398,
+            "greek": 9.92285,
+            "case_digits": 15.48438,
+            "kerning": 14.95508,
+            "joins": 19.84277,
+            "combining": 4.49316
+          },
+          "axisProbes": [],
+          "caseAndDigitPairs": [
+            {
+              "pair": "O/0",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "I/1",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "l/1",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "B/8",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "S/5",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "Z/2",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "a/A",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "e/E",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            }
+          ],
+          "sameOutlineASCII": [],
+          "featureToggles": [
+            {
+              "tag": "kern",
+              "sample": "kerning",
+              "changedRun": true,
+              "on": {
+                "gid0Count": 0,
+                "glyphCount": 24,
+                "advance": 15314,
+                "glyphRunSHA256": "5e6312badc80c7017735cec89739f94045088c4de3c8014ab3094ff1dfc43454",
+                "inkBoundsFontUnits": [
+                  -164,
+                  -460,
+                  15519,
+                  741
+                ],
+                "inkGlyphCount": 18,
+                "leftOverhang": 164,
+                "rightOverhang": 205,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1024,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "off": {
+                "gid0Count": 0,
+                "glyphCount": 24,
+                "advance": 16194,
+                "glyphRunSHA256": "1b2d762bf02c81792599e66d305e550fa0db71ed55bb44da21044265236f235f",
+                "inkBoundsFontUnits": [
+                  -164,
+                  -460,
+                  16399,
+                  741
+                ],
+                "inkGlyphCount": 18,
+                "leftOverhang": 164,
+                "rightOverhang": 205,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1024,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              }
+            }
+          ],
+          "puaMappedScalars": 0,
+          "inkBoundsBySample": {
+            "googie": {
+              "leftOverhang": 0,
+              "rightOverhang": 55,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "mixed": {
+              "leftOverhang": 82,
+              "rightOverhang": 82,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "german": {
+              "leftOverhang": 82,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "greek": {
+              "leftOverhang": 0,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "case_digits": {
+              "leftOverhang": 164,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "kerning": {
+              "leftOverhang": 164,
+              "rightOverhang": 205,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "joins": {
+              "leftOverhang": 102,
+              "rightOverhang": 82,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "combining": {
+              "leftOverhang": 164,
+              "rightOverhang": 82,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            }
+          }
+        }
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Default candidate for angular Googie/diner display ornament; joyful headline accents, not body copy.",
+      "nextGate": "Intended-size display design, case/digit distinction, Western Latin and Greek coverage, role separation, glyph bounds, kerning/joins and native/portable export parity; no implicit fallback, synthetic faces, source case rewriting or runtime admission.",
+      "visualReview": {
+        "status": "SAMPLED_SOURCE_SPECIMEN_INSPECTED",
+        "specimen": "Catalog/Specimens/Q14-retro.png",
+        "finding": "Quirky angular serifs, distinctive Googie headline; at 14 px forms are busy. Sampled left/right ink overhang, avoid clipping to advances."
+      }
+    },
+    {
+      "selector": "retro.atomic",
+      "family": "Atomic Age",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 1.008; ttfautohint (v1.4.1) -l 6 -r 46 -G 0 -x 0 -H 200 -D latn -f none -m \"\" -w g -X \"\""
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "nativeItalicCount": 0,
+      "sampledShaping": {
+        "googie": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "mixed": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "german": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "maxGid0": 16
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "kerning": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "joins": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        }
+      },
+      "caseAndWidthByFace": [
+        {
+          "filename": "AtomicAge-Regular.ttf",
+          "postScriptName": "AtomicAge-Regular",
+          "case": {
+            "mappedPairs": 26,
+            "identicalNominalPairs": 0,
+            "identicalShapedPairs": 0,
+            "medianLowerUpperInkHeightRatio": 0.80327,
+            "pairs": [
+              {
+                "upper": "A",
+                "lower": "a",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.69129,
+                "runEqual": false
+              },
+              {
+                "upper": "B",
+                "lower": "b",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.04947,
+                "runEqual": false
+              },
+              {
+                "upper": "C",
+                "lower": "c",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.69129,
+                "runEqual": false
+              },
+              {
+                "upper": "D",
+                "lower": "d",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.04881,
+                "runEqual": false
+              },
+              {
+                "upper": "E",
+                "lower": "e",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.69063,
+                "runEqual": false
+              },
+              {
+                "upper": "F",
+                "lower": "f",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.1901,
+                "runEqual": false
+              },
+              {
+                "upper": "G",
+                "lower": "g",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.84334,
+                "runEqual": false
+              },
+              {
+                "upper": "H",
+                "lower": "h",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.04881,
+                "runEqual": false
+              },
+              {
+                "upper": "I",
+                "lower": "i",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.07256,
+                "runEqual": false
+              },
+              {
+                "upper": "J",
+                "lower": "j",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.42942,
+                "runEqual": false
+              },
+              {
+                "upper": "K",
+                "lower": "k",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.04947,
+                "runEqual": false
+              },
+              {
+                "upper": "L",
+                "lower": "l",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.04947,
+                "runEqual": false
+              },
+              {
+                "upper": "M",
+                "lower": "m",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.69129,
+                "runEqual": false
+              },
+              {
+                "upper": "N",
+                "lower": "n",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.69129,
+                "runEqual": false
+              },
+              {
+                "upper": "O",
+                "lower": "o",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.69063,
+                "runEqual": false
+              },
+              {
+                "upper": "P",
+                "lower": "p",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.04749,
+                "runEqual": false
+              },
+              {
+                "upper": "Q",
+                "lower": "q",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.04749,
+                "runEqual": false
+              },
+              {
+                "upper": "R",
+                "lower": "r",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.76319,
+                "runEqual": false
+              },
+              {
+                "upper": "S",
+                "lower": "s",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.73021,
+                "runEqual": false
+              },
+              {
+                "upper": "T",
+                "lower": "t",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.95251,
+                "runEqual": false
+              },
+              {
+                "upper": "U",
+                "lower": "u",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.69063,
+                "runEqual": false
+              },
+              {
+                "upper": "V",
+                "lower": "v",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.69063,
+                "runEqual": false
+              },
+              {
+                "upper": "W",
+                "lower": "w",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.69018,
+                "runEqual": false
+              },
+              {
+                "upper": "X",
+                "lower": "x",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.69063,
+                "runEqual": false
+              },
+              {
+                "upper": "Y",
+                "lower": "y",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.04749,
+                "runEqual": false
+              },
+              {
+                "upper": "Z",
+                "lower": "z",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.69063,
+                "runEqual": false
+              }
+            ]
+          },
+          "advanceInEms": {
+            "googie": 13.80615,
+            "mixed": 17.125,
+            "german": 20.04102,
+            "greek": 21.56152,
+            "case_digits": 14.39014,
+            "kerning": 13.604,
+            "joins": 19.18213,
+            "combining": 4.44775
+          },
+          "axisProbes": [],
+          "caseAndDigitPairs": [
+            {
+              "pair": "O/0",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "I/1",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "l/1",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "B/8",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "S/5",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "Z/2",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "a/A",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "e/E",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            }
+          ],
+          "sameOutlineASCII": [],
+          "featureToggles": [
+            {
+              "tag": "kern",
+              "sample": "kerning",
+              "changedRun": false,
+              "on": {
+                "gid0Count": 0,
+                "glyphCount": 24,
+                "advance": 27861,
+                "glyphRunSHA256": "eca06f76d50d3b9bac6931a718815ccbe2d7b5b0ef29fc5b3f8cbce9909dba48",
+                "inkBoundsFontUnits": [
+                  -4,
+                  -541,
+                  27785,
+                  1517
+                ],
+                "inkGlyphCount": 18,
+                "leftOverhang": 4,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "off": {
+                "gid0Count": 0,
+                "glyphCount": 24,
+                "advance": 27861,
+                "glyphRunSHA256": "eca06f76d50d3b9bac6931a718815ccbe2d7b5b0ef29fc5b3f8cbce9909dba48",
+                "inkBoundsFontUnits": [
+                  -4,
+                  -541,
+                  27785,
+                  1517
+                ],
+                "inkGlyphCount": 18,
+                "leftOverhang": 4,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              }
+            },
+            {
+              "tag": "liga",
+              "sample": "joins",
+              "changedRun": true,
+              "on": {
+                "gid0Count": 0,
+                "glyphCount": 34,
+                "advance": 39285,
+                "glyphRunSHA256": "6e67aaaced1648f1fdd8ecc1b30f9775e74d9bb0385d9c6dcece69448bd8dd77",
+                "inkBoundsFontUnits": [
+                  220,
+                  -525,
+                  39272,
+                  1626
+                ],
+                "inkGlyphCount": 30,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "off": {
+                "gid0Count": 0,
+                "glyphCount": 35,
+                "advance": 39285,
+                "glyphRunSHA256": "45c68a5d0b51ddd68a6328deacec0ed5810193868b1582f98276b31328fc8422",
+                "inkBoundsFontUnits": [
+                  220,
+                  -525,
+                  39272,
+                  1626
+                ],
+                "inkGlyphCount": 31,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              }
+            }
+          ],
+          "puaMappedScalars": 4,
+          "inkBoundsBySample": {
+            "googie": {
+              "leftOverhang": 0,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "mixed": {
+              "leftOverhang": 0,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "german": {
+              "leftOverhang": 0,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "greek": {
+              "leftOverhang": 40,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "case_digits": {
+              "leftOverhang": 4,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "kerning": {
+              "leftOverhang": 4,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "joins": {
+              "leftOverhang": 0,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "combining": {
+              "leftOverhang": 4,
+              "rightOverhang": 10,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            }
+          }
+        }
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Atomic-age mechanical automobile lettering; independent, unjoined glyphs, explicit intended headline scale.",
+      "nextGate": "Intended-size display design, case/digit distinction, Western Latin and Greek coverage, role separation, glyph bounds, kerning/joins and native/portable export parity; no implicit fallback, synthetic faces, source case rewriting or runtime admission.",
+      "visualReview": {
+        "status": "SAMPLED_SOURCE_SPECIMEN_INSPECTED",
+        "specimen": "Catalog/Specimens/Q14-retro.png",
+        "finding": "Separated mechanical forms, capital-like squared geometry. Highly legible larger display; compare 0/O and I/1 optical confusion before identifiers."
+      }
+    },
+    {
+      "selector": "retro.diner",
+      "family": "Cherry Cream Soda",
+      "fontFiles": 1,
+      "license": "Apache-2.0",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞ",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "≤≥",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+      },
+      "versions": [
+        "Version 1.001"
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "nativeItalicCount": 0,
+      "sampledShaping": {
+        "googie": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "mixed": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "german": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "maxGid0": 18
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "kerning": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "joins": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        }
+      },
+      "caseAndWidthByFace": [
+        {
+          "filename": "CherryCreamSoda-Regular.ttf",
+          "postScriptName": "CherryCreamSoda-Regular",
+          "case": {
+            "mappedPairs": 26,
+            "identicalNominalPairs": 0,
+            "identicalShapedPairs": 0,
+            "medianLowerUpperInkHeightRatio": 0.83228,
+            "pairs": [
+              {
+                "upper": "A",
+                "lower": "a",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.74014,
+                "runEqual": false
+              },
+              {
+                "upper": "B",
+                "lower": "b",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.98663,
+                "runEqual": false
+              },
+              {
+                "upper": "C",
+                "lower": "c",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.66757,
+                "runEqual": false
+              },
+              {
+                "upper": "D",
+                "lower": "d",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "E",
+                "lower": "e",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.71099,
+                "runEqual": false
+              },
+              {
+                "upper": "F",
+                "lower": "f",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.12754,
+                "runEqual": false
+              },
+              {
+                "upper": "G",
+                "lower": "g",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.94385,
+                "runEqual": false
+              },
+              {
+                "upper": "H",
+                "lower": "h",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.00136,
+                "runEqual": false
+              },
+              {
+                "upper": "I",
+                "lower": "i",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.97422,
+                "runEqual": false
+              },
+              {
+                "upper": "J",
+                "lower": "j",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.24833,
+                "runEqual": false
+              },
+              {
+                "upper": "K",
+                "lower": "k",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.00271,
+                "runEqual": false
+              },
+              {
+                "upper": "L",
+                "lower": "l",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.00271,
+                "runEqual": false
+              },
+              {
+                "upper": "M",
+                "lower": "m",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.67571,
+                "runEqual": false
+              },
+              {
+                "upper": "N",
+                "lower": "n",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.69064,
+                "runEqual": false
+              },
+              {
+                "upper": "O",
+                "lower": "o",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.65957,
+                "runEqual": false
+              },
+              {
+                "upper": "P",
+                "lower": "p",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.00949,
+                "runEqual": false
+              },
+              {
+                "upper": "Q",
+                "lower": "q",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.99468,
+                "runEqual": false
+              },
+              {
+                "upper": "R",
+                "lower": "r",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.64993,
+                "runEqual": false
+              },
+              {
+                "upper": "S",
+                "lower": "s",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.72667,
+                "runEqual": false
+              },
+              {
+                "upper": "T",
+                "lower": "t",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.92443,
+                "runEqual": false
+              },
+              {
+                "upper": "U",
+                "lower": "u",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.6897,
+                "runEqual": false
+              },
+              {
+                "upper": "V",
+                "lower": "v",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.67118,
+                "runEqual": false
+              },
+              {
+                "upper": "W",
+                "lower": "w",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.67209,
+                "runEqual": false
+              },
+              {
+                "upper": "X",
+                "lower": "x",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.67707,
+                "runEqual": false
+              },
+              {
+                "upper": "Y",
+                "lower": "y",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.98915,
+                "runEqual": false
+              },
+              {
+                "upper": "Z",
+                "lower": "z",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.6622,
+                "runEqual": false
+              }
+            ]
+          },
+          "advanceInEms": {
+            "googie": 16.49902,
+            "mixed": 18.36719,
+            "german": 22.43262,
+            "greek": 11.37012,
+            "case_digits": 16.82031,
+            "kerning": 15.21387,
+            "joins": 19.84863,
+            "combining": 4.83203
+          },
+          "axisProbes": [],
+          "caseAndDigitPairs": [
+            {
+              "pair": "O/0",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "I/1",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "l/1",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "B/8",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "S/5",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "Z/2",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "a/A",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "e/E",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            }
+          ],
+          "sameOutlineASCII": [],
+          "featureToggles": [
+            {
+              "tag": "kern",
+              "sample": "kerning",
+              "changedRun": true,
+              "on": {
+                "gid0Count": 0,
+                "glyphCount": 24,
+                "advance": 15579,
+                "glyphRunSHA256": "51ae61f71c71911b2131fad725623a0b3030939043ad09476ae57cc63f3c2417",
+                "inkBoundsFontUnits": [
+                  -5,
+                  -227,
+                  15594,
+                  741
+                ],
+                "inkGlyphCount": 18,
+                "leftOverhang": 5,
+                "rightOverhang": 15,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1024,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "off": {
+                "gid0Count": 0,
+                "glyphCount": 24,
+                "advance": 15732,
+                "glyphRunSHA256": "321a05c700365cfb1a2d5741dee7765f322a5b444a29b3529a9b3cfbfd08a355",
+                "inkBoundsFontUnits": [
+                  -5,
+                  -227,
+                  15747,
+                  741
+                ],
+                "inkGlyphCount": 18,
+                "leftOverhang": 5,
+                "rightOverhang": 15,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1024,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              }
+            }
+          ],
+          "puaMappedScalars": 0,
+          "inkBoundsBySample": {
+            "googie": {
+              "leftOverhang": 0,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "mixed": {
+              "leftOverhang": 0,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "german": {
+              "leftOverhang": 0,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "greek": {
+              "leftOverhang": 0,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "case_digits": {
+              "leftOverhang": 5,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "kerning": {
+              "leftOverhang": 5,
+              "rightOverhang": 15,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "joins": {
+              "leftOverhang": 0,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "combining": {
+              "leftOverhang": 5,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            }
+          }
+        }
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Friendly soda-fountain and drive-in lettering; retain distinct from Fontdiner Swanky and Ranchers.",
+      "nextGate": "Intended-size display design, case/digit distinction, Western Latin and Greek coverage, role separation, glyph bounds, kerning/joins and native/portable export parity; no implicit fallback, synthetic faces, source case rewriting or runtime admission.",
+      "visualReview": {
+        "status": "SAMPLED_SOURCE_SPECIMEN_INSPECTED",
+        "specimen": "Catalog/Specimens/Q14-retro.png",
+        "finding": "Broad cheerful rounded geometry, materially distinct from angular Googie. Strong headline/diner sign candidate."
+      }
+    },
+    {
+      "selector": "retro.signage",
+      "family": "Ranchers",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞ",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+      },
+      "versions": [
+        "Version 1.000; ttfautohint (v0.8) -G 200 -r 50"
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "nativeItalicCount": 0,
+      "sampledShaping": {
+        "googie": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "mixed": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "german": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "maxGid0": 16
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "kerning": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "joins": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        }
+      },
+      "caseAndWidthByFace": [
+        {
+          "filename": "Ranchers-Regular.ttf",
+          "postScriptName": "Ranchers-Regular",
+          "case": {
+            "mappedPairs": 26,
+            "identicalNominalPairs": 0,
+            "identicalShapedPairs": 0,
+            "medianLowerUpperInkHeightRatio": 0.77797,
+            "pairs": [
+              {
+                "upper": "A",
+                "lower": "a",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.75795,
+                "runEqual": false
+              },
+              {
+                "upper": "B",
+                "lower": "b",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.01308,
+                "runEqual": false
+              },
+              {
+                "upper": "C",
+                "lower": "c",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.73722,
+                "runEqual": false
+              },
+              {
+                "upper": "D",
+                "lower": "d",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.01308,
+                "runEqual": false
+              },
+              {
+                "upper": "E",
+                "lower": "e",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.75243,
+                "runEqual": false
+              },
+              {
+                "upper": "F",
+                "lower": "f",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.02311,
+                "runEqual": false
+              },
+              {
+                "upper": "G",
+                "lower": "g",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.95244,
+                "runEqual": false
+              },
+              {
+                "upper": "H",
+                "lower": "h",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.02812,
+                "runEqual": false
+              },
+              {
+                "upper": "I",
+                "lower": "i",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.01467,
+                "runEqual": false
+              },
+              {
+                "upper": "J",
+                "lower": "j",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.23281,
+                "runEqual": false
+              },
+              {
+                "upper": "K",
+                "lower": "k",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.02686,
+                "runEqual": false
+              },
+              {
+                "upper": "L",
+                "lower": "l",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.02812,
+                "runEqual": false
+              },
+              {
+                "upper": "M",
+                "lower": "m",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.7445,
+                "runEqual": false
+              },
+              {
+                "upper": "N",
+                "lower": "n",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.7445,
+                "runEqual": false
+              },
+              {
+                "upper": "O",
+                "lower": "o",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.73722,
+                "runEqual": false
+              },
+              {
+                "upper": "P",
+                "lower": "p",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.95181,
+                "runEqual": false
+              },
+              {
+                "upper": "Q",
+                "lower": "q",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.79798,
+                "runEqual": false
+              },
+              {
+                "upper": "R",
+                "lower": "r",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.73373,
+                "runEqual": false
+              },
+              {
+                "upper": "S",
+                "lower": "s",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.73722,
+                "runEqual": false
+              },
+              {
+                "upper": "T",
+                "lower": "t",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.88264,
+                "runEqual": false
+              },
+              {
+                "upper": "U",
+                "lower": "u",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.73373,
+                "runEqual": false
+              },
+              {
+                "upper": "V",
+                "lower": "v",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.73105,
+                "runEqual": false
+              },
+              {
+                "upper": "W",
+                "lower": "w",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.73105,
+                "runEqual": false
+              },
+              {
+                "upper": "X",
+                "lower": "x",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.73195,
+                "runEqual": false
+              },
+              {
+                "upper": "Y",
+                "lower": "y",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.95232,
+                "runEqual": false
+              },
+              {
+                "upper": "Z",
+                "lower": "z",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.73105,
+                "runEqual": false
+              }
+            ]
+          },
+          "advanceInEms": {
+            "googie": 10.606,
+            "mixed": 12.376,
+            "german": 14.89,
+            "greek": 13.955,
+            "case_digits": 10.441,
+            "kerning": 9.434,
+            "joins": 13.523,
+            "combining": 2.983
+          },
+          "axisProbes": [],
+          "caseAndDigitPairs": [
+            {
+              "pair": "O/0",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "I/1",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "l/1",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "B/8",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "S/5",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "Z/2",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "a/A",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "e/E",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            }
+          ],
+          "sameOutlineASCII": [],
+          "featureToggles": [
+            {
+              "tag": "kern",
+              "sample": "kerning",
+              "changedRun": true,
+              "on": {
+                "gid0Count": 0,
+                "glyphCount": 24,
+                "advance": 9434,
+                "glyphRunSHA256": "4a55e862f7f3c684474c225b99fc1081e7501e2f21a09af3f4bbceda353ca2c3",
+                "inkBoundsFontUnits": [
+                  -4,
+                  -181,
+                  9438,
+                  830
+                ],
+                "inkGlyphCount": 18,
+                "leftOverhang": 4,
+                "rightOverhang": 4,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "off": {
+                "gid0Count": 0,
+                "glyphCount": 24,
+                "advance": 10084,
+                "glyphRunSHA256": "fb3577ae41d8f068553acb652e24e6b3616831d1ccbca7b2bebb9c2b1fc26771",
+                "inkBoundsFontUnits": [
+                  -4,
+                  -181,
+                  10088,
+                  830
+                ],
+                "inkGlyphCount": 18,
+                "leftOverhang": 4,
+                "rightOverhang": 4,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              }
+            },
+            {
+              "tag": "liga",
+              "sample": "joins",
+              "changedRun": true,
+              "on": {
+                "gid0Count": 0,
+                "glyphCount": 34,
+                "advance": 13523,
+                "glyphRunSHA256": "820eb22f760d885205aba55259e9863816f60c77c54dc339db76f2778b7fb926",
+                "inkBoundsFontUnits": [
+                  25,
+                  -11,
+                  13500,
+                  841
+                ],
+                "inkGlyphCount": 30,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "off": {
+                "gid0Count": 0,
+                "glyphCount": 35,
+                "advance": 13508,
+                "glyphRunSHA256": "f04bc6cbabe1936be7fa21cf22fdbe6746ceb10d72ec7fee19f996fa2f0528a9",
+                "inkBoundsFontUnits": [
+                  25,
+                  -11,
+                  13485,
+                  841
+                ],
+                "inkGlyphCount": 31,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              }
+            }
+          ],
+          "puaMappedScalars": 1,
+          "inkBoundsBySample": {
+            "googie": {
+              "leftOverhang": 0,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "mixed": {
+              "leftOverhang": 0,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "german": {
+              "leftOverhang": 0,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "greek": {
+              "leftOverhang": 0,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "case_digits": {
+              "leftOverhang": 4,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "kerning": {
+              "leftOverhang": 4,
+              "rightOverhang": 4,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "joins": {
+              "leftOverhang": 0,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "combining": {
+              "leftOverhang": 4,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            }
+          }
+        }
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Bold informal sign painting, not a Western/Tuscan classification.",
+      "nextGate": "Intended-size display design, case/digit distinction, Western Latin and Greek coverage, role separation, glyph bounds, kerning/joins and native/portable export parity; no implicit fallback, synthetic faces, source case rewriting or runtime admission.",
+      "visualReview": {
+        "status": "SAMPLED_SOURCE_SPECIMEN_INSPECTED",
+        "specimen": "Catalog/Specimens/Q14-retro.png",
+        "finding": "Narrow and heavy sign-painter-like construction. Dense counters and narrow spacing at 14 px; favor short headlines."
+      }
+    },
+    {
+      "selector": "retro.pulp",
+      "family": "Carter One",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞ",
+        "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "≤≥",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+      },
+      "versions": [
+        "Version 1.000"
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "nativeItalicCount": 0,
+      "sampledShaping": {
+        "googie": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "mixed": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "german": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "maxGid0": 16
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "kerning": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "joins": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        }
+      },
+      "caseAndWidthByFace": [
+        {
+          "filename": "CarterOne.ttf",
+          "postScriptName": "CarterOne",
+          "case": {
+            "mappedPairs": 26,
+            "identicalNominalPairs": 0,
+            "identicalShapedPairs": 0,
+            "medianLowerUpperInkHeightRatio": 0.86403,
+            "pairs": [
+              {
+                "upper": "A",
+                "lower": "a",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.76749,
+                "runEqual": false
+              },
+              {
+                "upper": "B",
+                "lower": "b",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.05724,
+                "runEqual": false
+              },
+              {
+                "upper": "C",
+                "lower": "c",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.76842,
+                "runEqual": false
+              },
+              {
+                "upper": "D",
+                "lower": "d",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.05446,
+                "runEqual": false
+              },
+              {
+                "upper": "E",
+                "lower": "e",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.7664,
+                "runEqual": false
+              },
+              {
+                "upper": "F",
+                "lower": "f",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.09203,
+                "runEqual": false
+              },
+              {
+                "upper": "G",
+                "lower": "g",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.08679,
+                "runEqual": false
+              },
+              {
+                "upper": "H",
+                "lower": "h",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0636,
+                "runEqual": false
+              },
+              {
+                "upper": "I",
+                "lower": "i",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0928,
+                "runEqual": false
+              },
+              {
+                "upper": "J",
+                "lower": "j",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.25064,
+                "runEqual": false
+              },
+              {
+                "upper": "K",
+                "lower": "k",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.06416,
+                "runEqual": false
+              },
+              {
+                "upper": "L",
+                "lower": "l",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.04319,
+                "runEqual": false
+              },
+              {
+                "upper": "M",
+                "lower": "m",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.77626,
+                "runEqual": false
+              },
+              {
+                "upper": "N",
+                "lower": "n",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.77205,
+                "runEqual": false
+              },
+              {
+                "upper": "O",
+                "lower": "o",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.73424,
+                "runEqual": false
+              },
+              {
+                "upper": "P",
+                "lower": "p",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.05932,
+                "runEqual": false
+              },
+              {
+                "upper": "Q",
+                "lower": "q",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.95886,
+                "runEqual": false
+              },
+              {
+                "upper": "R",
+                "lower": "r",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.76314,
+                "runEqual": false
+              },
+              {
+                "upper": "S",
+                "lower": "s",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.76842,
+                "runEqual": false
+              },
+              {
+                "upper": "T",
+                "lower": "t",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.94809,
+                "runEqual": false
+              },
+              {
+                "upper": "U",
+                "lower": "u",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.7659,
+                "runEqual": false
+              },
+              {
+                "upper": "V",
+                "lower": "v",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.75795,
+                "runEqual": false
+              },
+              {
+                "upper": "W",
+                "lower": "w",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.76833,
+                "runEqual": false
+              },
+              {
+                "upper": "X",
+                "lower": "x",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.77997,
+                "runEqual": false
+              },
+              {
+                "upper": "Y",
+                "lower": "y",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.04288,
+                "runEqual": false
+              },
+              {
+                "upper": "Z",
+                "lower": "z",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.76705,
+                "runEqual": false
+              }
+            ]
+          },
+          "advanceInEms": {
+            "googie": 12.94238,
+            "mixed": 15.37305,
+            "german": 18.05322,
+            "greek": 9.43066,
+            "case_digits": 13.10156,
+            "kerning": 12.11523,
+            "joins": 17.85498,
+            "combining": 3.97363
+          },
+          "axisProbes": [],
+          "caseAndDigitPairs": [
+            {
+              "pair": "O/0",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "I/1",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "l/1",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "B/8",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "S/5",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "Z/2",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "a/A",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "e/E",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            }
+          ],
+          "sameOutlineASCII": [],
+          "featureToggles": [
+            {
+              "tag": "kern",
+              "sample": "kerning",
+              "changedRun": true,
+              "on": {
+                "gid0Count": 0,
+                "glyphCount": 24,
+                "advance": 24812,
+                "glyphRunSHA256": "b0c09ace0883c570c37b3aea41d6e4e9830847ed1582eaef21c66db00fbf06b1",
+                "inkBoundsFontUnits": [
+                  43,
+                  -465,
+                  24849,
+                  1481
+                ],
+                "inkGlyphCount": 18,
+                "leftOverhang": 0,
+                "rightOverhang": 37,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "off": {
+                "gid0Count": 0,
+                "glyphCount": 24,
+                "advance": 26129,
+                "glyphRunSHA256": "56f6f36111a2ec89506c78ce9c07f1fe0e7bb17f95f849f5ca1b3cefc2ea192a",
+                "inkBoundsFontUnits": [
+                  43,
+                  -465,
+                  26166,
+                  1481
+                ],
+                "inkGlyphCount": 18,
+                "leftOverhang": 0,
+                "rightOverhang": 37,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              }
+            }
+          ],
+          "puaMappedScalars": 0,
+          "inkBoundsBySample": {
+            "googie": {
+              "leftOverhang": 0,
+              "rightOverhang": 101,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "mixed": {
+              "leftOverhang": 0,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "german": {
+              "leftOverhang": 0,
+              "rightOverhang": 63,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "greek": {
+              "leftOverhang": 0,
+              "rightOverhang": 63,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "case_digits": {
+              "leftOverhang": 0,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "kerning": {
+              "leftOverhang": 0,
+              "rightOverhang": 37,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "joins": {
+              "leftOverhang": 0,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "combining": {
+              "leftOverhang": 0,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            }
+          }
+        }
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Slanted pulp/commercial advertising emphasis, native source style rather than synthetic italic. Inspect ink overhang.",
+      "nextGate": "Intended-size display design, case/digit distinction, Western Latin and Greek coverage, role separation, glyph bounds, kerning/joins and native/portable export parity; no implicit fallback, synthetic faces, source case rewriting or runtime admission.",
+      "visualReview": {
+        "status": "SAMPLED_SOURCE_SPECIMEN_INSPECTED",
+        "specimen": "Catalog/Specimens/Q14-retro.png",
+        "finding": "Energetic sloped heavy forms (source style Regular, no synthetic italic); sampled right overhang. Strong advertising emphasis; not general body."
+      }
+    },
+    {
+      "selector": "retro.space-age",
+      "family": "Michroma",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̣"
+      },
+      "versions": [
+        "Version 1.100; ttfautohint (v1.8.4.7-5d5b);gftools[0.9.29]"
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "nativeItalicCount": 0,
+      "sampledShaping": {
+        "googie": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "mixed": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "german": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "maxGid0": 16
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "kerning": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "joins": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        }
+      },
+      "caseAndWidthByFace": [
+        {
+          "filename": "Michroma-Regular.ttf",
+          "postScriptName": "Michroma-Regular",
+          "case": {
+            "mappedPairs": 26,
+            "identicalNominalPairs": 0,
+            "identicalShapedPairs": 0,
+            "medianLowerUpperInkHeightRatio": 0.82696,
+            "pairs": [
+              {
+                "upper": "A",
+                "lower": "a",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.77865,
+                "runEqual": false
+              },
+              {
+                "upper": "B",
+                "lower": "b",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.01432,
+                "runEqual": false
+              },
+              {
+                "upper": "C",
+                "lower": "c",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.7475,
+                "runEqual": false
+              },
+              {
+                "upper": "D",
+                "lower": "d",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.01432,
+                "runEqual": false
+              },
+              {
+                "upper": "E",
+                "lower": "e",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.77865,
+                "runEqual": false
+              },
+              {
+                "upper": "F",
+                "lower": "f",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.04688,
+                "runEqual": false
+              },
+              {
+                "upper": "G",
+                "lower": "g",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.00812,
+                "runEqual": false
+              },
+              {
+                "upper": "H",
+                "lower": "h",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "I",
+                "lower": "i",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "J",
+                "lower": "j",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.25,
+                "runEqual": false
+              },
+              {
+                "upper": "K",
+                "lower": "k",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "L",
+                "lower": "l",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "M",
+                "lower": "m",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.77083,
+                "runEqual": false
+              },
+              {
+                "upper": "N",
+                "lower": "n",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.76432,
+                "runEqual": false
+              },
+              {
+                "upper": "O",
+                "lower": "o",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.7475,
+                "runEqual": false
+              },
+              {
+                "upper": "P",
+                "lower": "p",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.01432,
+                "runEqual": false
+              },
+              {
+                "upper": "Q",
+                "lower": "q",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.87528,
+                "runEqual": false
+              },
+              {
+                "upper": "R",
+                "lower": "r",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.76107,
+                "runEqual": false
+              },
+              {
+                "upper": "S",
+                "lower": "s",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.7475,
+                "runEqual": false
+              },
+              {
+                "upper": "T",
+                "lower": "t",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.95508,
+                "runEqual": false
+              },
+              {
+                "upper": "U",
+                "lower": "u",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.74872,
+                "runEqual": false
+              },
+              {
+                "upper": "V",
+                "lower": "v",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.75,
+                "runEqual": false
+              },
+              {
+                "upper": "W",
+                "lower": "w",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.75,
+                "runEqual": false
+              },
+              {
+                "upper": "X",
+                "lower": "x",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.75,
+                "runEqual": false
+              },
+              {
+                "upper": "Y",
+                "lower": "y",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "Z",
+                "lower": "z",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.75,
+                "runEqual": false
+              }
+            ]
+          },
+          "advanceInEms": {
+            "googie": 19.7207,
+            "mixed": 20.60107,
+            "german": 25.68555,
+            "greek": 21.01855,
+            "case_digits": 18.35791,
+            "kerning": 19.33496,
+            "joins": 22.3501,
+            "combining": 5.28955
+          },
+          "axisProbes": [],
+          "caseAndDigitPairs": [
+            {
+              "pair": "O/0",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "I/1",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "l/1",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "B/8",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "S/5",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "Z/2",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "a/A",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "e/E",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            }
+          ],
+          "sameOutlineASCII": [
+            [
+              "I",
+              "l"
+            ]
+          ],
+          "featureToggles": [
+            {
+              "tag": "kern",
+              "sample": "kerning",
+              "changedRun": true,
+              "on": {
+                "gid0Count": 0,
+                "glyphCount": 24,
+                "advance": 39598,
+                "glyphRunSHA256": "90a86430f0954de833f05cb950bdc275e07d5a41c050591f7f478e937b3ae4e1",
+                "inkBoundsFontUnits": [
+                  64,
+                  -384,
+                  39534,
+                  1536
+                ],
+                "inkGlyphCount": 18,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "off": {
+                "gid0Count": 0,
+                "glyphCount": 24,
+                "advance": 40062,
+                "glyphRunSHA256": "9b7c75eb83cd99359ee566e409b1c95237414ed85552bc89aafa340dbbc546f8",
+                "inkBoundsFontUnits": [
+                  64,
+                  -384,
+                  39998,
+                  1536
+                ],
+                "inkGlyphCount": 18,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              }
+            },
+            {
+              "tag": "liga",
+              "sample": "joins",
+              "changedRun": false,
+              "on": {
+                "gid0Count": 0,
+                "glyphCount": 35,
+                "advance": 45773,
+                "glyphRunSHA256": "af272342c8cffec490cc4b7dc818eab6f6900b97df97cdda6622e8ba0a038ec7",
+                "inkBoundsFontUnits": [
+                  132,
+                  -22,
+                  45648,
+                  1608
+                ],
+                "inkGlyphCount": 31,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "off": {
+                "gid0Count": 0,
+                "glyphCount": 35,
+                "advance": 45773,
+                "glyphRunSHA256": "af272342c8cffec490cc4b7dc818eab6f6900b97df97cdda6622e8ba0a038ec7",
+                "inkBoundsFontUnits": [
+                  132,
+                  -22,
+                  45648,
+                  1608
+                ],
+                "inkGlyphCount": 31,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              }
+            },
+            {
+              "tag": "mark",
+              "sample": "combining",
+              "changedRun": false,
+              "on": {
+                "gid0Count": 0,
+                "glyphCount": 9,
+                "advance": 10833,
+                "glyphRunSHA256": "bed52e6925eae9ca4844579cf0aa5c8423b9e399b858ba67fd3930172b20e62e",
+                "inkBoundsFontUnits": [
+                  64,
+                  -22,
+                  10701,
+                  1920
+                ],
+                "inkGlyphCount": 5,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "off": {
+                "gid0Count": 0,
+                "glyphCount": 9,
+                "advance": 10833,
+                "glyphRunSHA256": "bed52e6925eae9ca4844579cf0aa5c8423b9e399b858ba67fd3930172b20e62e",
+                "inkBoundsFontUnits": [
+                  64,
+                  -22,
+                  10701,
+                  1920
+                ],
+                "inkGlyphCount": 5,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              }
+            },
+            {
+              "tag": "mkmk",
+              "sample": "combining",
+              "changedRun": false,
+              "on": {
+                "gid0Count": 0,
+                "glyphCount": 9,
+                "advance": 10833,
+                "glyphRunSHA256": "bed52e6925eae9ca4844579cf0aa5c8423b9e399b858ba67fd3930172b20e62e",
+                "inkBoundsFontUnits": [
+                  64,
+                  -22,
+                  10701,
+                  1920
+                ],
+                "inkGlyphCount": 5,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "off": {
+                "gid0Count": 0,
+                "glyphCount": 9,
+                "advance": 10833,
+                "glyphRunSHA256": "bed52e6925eae9ca4844579cf0aa5c8423b9e399b858ba67fd3930172b20e62e",
+                "inkBoundsFontUnits": [
+                  64,
+                  -22,
+                  10701,
+                  1920
+                ],
+                "inkGlyphCount": 5,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              }
+            },
+            {
+              "tag": "ss01",
+              "sample": "joins",
+              "changedRun": false,
+              "on": {
+                "gid0Count": 0,
+                "glyphCount": 35,
+                "advance": 45773,
+                "glyphRunSHA256": "af272342c8cffec490cc4b7dc818eab6f6900b97df97cdda6622e8ba0a038ec7",
+                "inkBoundsFontUnits": [
+                  132,
+                  -22,
+                  45648,
+                  1608
+                ],
+                "inkGlyphCount": 31,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "off": {
+                "gid0Count": 0,
+                "glyphCount": 35,
+                "advance": 45773,
+                "glyphRunSHA256": "af272342c8cffec490cc4b7dc818eab6f6900b97df97cdda6622e8ba0a038ec7",
+                "inkBoundsFontUnits": [
+                  132,
+                  -22,
+                  45648,
+                  1608
+                ],
+                "inkGlyphCount": 31,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              }
+            },
+            {
+              "tag": "ss02",
+              "sample": "joins",
+              "changedRun": false,
+              "on": {
+                "gid0Count": 0,
+                "glyphCount": 35,
+                "advance": 45773,
+                "glyphRunSHA256": "af272342c8cffec490cc4b7dc818eab6f6900b97df97cdda6622e8ba0a038ec7",
+                "inkBoundsFontUnits": [
+                  132,
+                  -22,
+                  45648,
+                  1608
+                ],
+                "inkGlyphCount": 31,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "off": {
+                "gid0Count": 0,
+                "glyphCount": 35,
+                "advance": 45773,
+                "glyphRunSHA256": "af272342c8cffec490cc4b7dc818eab6f6900b97df97cdda6622e8ba0a038ec7",
+                "inkBoundsFontUnits": [
+                  132,
+                  -22,
+                  45648,
+                  1608
+                ],
+                "inkGlyphCount": 31,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 2048,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              }
+            }
+          ],
+          "puaMappedScalars": 0,
+          "inkBoundsBySample": {
+            "googie": {
+              "leftOverhang": 0,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "mixed": {
+              "leftOverhang": 0,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "german": {
+              "leftOverhang": 0,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "greek": {
+              "leftOverhang": 0,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "case_digits": {
+              "leftOverhang": 0,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "kerning": {
+              "leftOverhang": 0,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "joins": {
+              "leftOverhang": 0,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            },
+            "combining": {
+              "leftOverhang": 0,
+              "rightOverhang": 0,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0
+            }
+          }
+        }
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Space-age rounded-rectangle extended lettering; distinct mid-century-inspired role, not generic techno fallback.",
+      "nextGate": "Intended-size display design, case/digit distinction, Western Latin and Greek coverage, role separation, glyph bounds, kerning/joins and native/portable export parity; no implicit fallback, synthetic faces, source case rewriting or runtime admission.",
+      "visualReview": {
+        "status": "SAMPLED_SOURCE_SPECIMEN_INSPECTED",
+        "specimen": "Catalog/Specimens/Q14-retro.png",
+        "finding": "Wide rounded-square geometry. Identical drawing-command hashes for I/l even with distinct nominal glyph IDs; avoid identifiers without optical review. Very wide and thin relative to Ranchers."
+      }
+    }
+  ],
+  "remainingAcquisitions": [
+    {
+      "selector": "retro.automotive",
+      "family": "Deftone Stylus",
+      "status": "HOLD_EXACT_ACQUISITION",
+      "source": "https://typodermicfonts.com/public-domain/",
+      "archiveURL": "https://typodermicfonts.com/assets/downloads/cc0-fonts/deftone-stylus.zip",
+      "finding": "Original author lists family as CC0/public domain and direct individual ZIP; network acquisition blocked. Secondary reference from pinned Git repo has explicit embedded CC0 dedication and accompanying license PDF, not author ZIP byte-corroborated. Do not silently substitute."
+    }
+  ],
+  "measurement": {
+    "fontToolsVersion": "4.60.2",
+    "pythonUnicodeVersion": "13.0.0",
+    "harfBuzzVersion": "hb-shape (HarfBuzz) 15.2.0",
+    "cmap": "Best Unicode cmap; .notdef excluded. Raw codepoint slots, not proof of semantic correctness.",
+    "retro": "Exact-face LTR OpenType shaping, sample uppercase/lowercase mappings and ink heights, em-normalized advances, pair distinction, feature toggles and ink-bound diagnostics; no visual semantic proof, native/export or runtime admission."
+  },
+  "policy": "Preserve semantic Unicode including case and intentional styling. Explicit specialist role and actual native face weights/styles only; no implicit fallback/admission.",
+  "referenceOnly": [
+    {
+      "selector": "retro.automotive",
+      "status": "SOURCE_HOLD",
+      "referenceKind": "SECONDARY_COPY_WITH_EMBEDDED_CC0_NOT_AUTHOR_ARCHIVE_CORROBORATED",
+      "source": "https://github.com/Jorgelino328/overclocked/blob/c3e96d93e3d67478a12ed56d8152a6cba562bf01/assets/fonts/public_domain/opentype_fonts/Deftone%20Stylus.otf",
+      "sourceLicense": "https://github.com/Jorgelino328/overclocked/blob/c3e96d93e3d67478a12ed56d8152a6cba562bf01/assets/fonts/public_domain/License.pdf",
+      "licenseGitBlobSha": "0cca72a4e020b7ce64f31903a7597fe861be011c",
+      "file": "Deftone Stylus.otf",
+      "bytes": 45852,
+      "sha256": "9b04fa598e86010a22b55147dd4962817c1346d69b3bc48c23078352e5ed8989",
+      "gitBlobSha": "6adad108d61de83faf24db2e2c9d52922671833a",
+      "version": "Version 4.001",
+      "postScriptName": "DeftoneStylus-Regular",
+      "glyphCount": 396,
+      "cmapMappedScalars": 394,
+      "embeddedLicense": "CC0-1.0, Raymond Larabie 2024; co-located License.pdf also confirms dedication",
+      "missingProbeGlyphs": {
+        "latin_basic": "",
+        "latin_western": "ẞ",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+      },
+      "font": {
+        "family": "Deftone Stylus",
+        "style": "Regular",
+        "postScriptName": "DeftoneStylus-Regular",
+        "versionName": "Version 4.001",
+        "fontRevision": 4.0009918212890625,
+        "fsType": 0,
+        "weightClass": 400,
+        "italic": false,
+        "unitsPerEm": 1000,
+        "glyphCount": 396,
+        "cmapMappedScalars": 394,
+        "axes": [],
+        "missingProbeGlyphs": {
+          "latin_basic": "",
+          "latin_western": "ẞ",
+          "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+          "punctuation": "",
+          "ascii_printable": "",
+          "latin1_letters": "",
+          "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+          "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+        },
+        "unicodeBlockMappedScalars": {
+          "Basic Latin": 97,
+          "Currency Symbols": 2,
+          "General Punctuation": 16,
+          "Geometric Shapes": 1,
+          "Latin Extended Additional": 8,
+          "Latin Extended-A": 113,
+          "Latin Extended-B": 4,
+          "Latin-1 Supplement": 91,
+          "Letterlike Symbols": 2,
+          "Mathematical Operators": 6,
+          "Number Forms": 6,
+          "Private Use Area": 23,
+          "Spacing Modifier Letters": 8,
+          "Superscripts and Subscripts": 17
+        },
+        "coreRangeCoverage": {
+          "basic_latin_printable": {
+            "mapped": 95,
+            "rangeSlots": 95
+          },
+          "latin_1_supplement": {
+            "mapped": 91,
+            "rangeSlots": 128
+          },
+          "latin_extended_a": {
+            "mapped": 113,
+            "rangeSlots": 128
+          },
+          "latin_extended_b": {
+            "mapped": 4,
+            "rangeSlots": 208
+          },
+          "combining_diacritical_marks": {
+            "mapped": 0,
+            "rangeSlots": 112
+          },
+          "greek_and_coptic": {
+            "mapped": 0,
+            "rangeSlots": 144
+          },
+          "greek_extended": {
+            "mapped": 0,
+            "rangeSlots": 256
+          },
+          "general_punctuation": {
+            "mapped": 16,
+            "rangeSlots": 112
+          },
+          "currency_symbols": {
+            "mapped": 2,
+            "rangeSlots": 48
+          },
+          "mathematical_operators": {
+            "mapped": 6,
+            "rangeSlots": 256
+          }
+        },
+        "puaMappedScalars": 23,
+        "features": {
+          "GSUB": [
+            "frac",
+            "liga",
+            "sinf",
+            "sups"
+          ],
+          "GPOS": [
+            "kern"
+          ]
+        },
+        "tables": [
+          "CFF ",
+          "DSIG",
+          "GDEF",
+          "GPOS",
+          "GSUB",
+          "OS/2",
+          "cmap",
+          "head",
+          "hhea",
+          "hmtx",
+          "maxp",
+          "name",
+          "post"
+        ],
+        "displayWitness": {
+          "probes": {
+            "head_caps": {
+              "gid0Count": 0,
+              "glyphCount": 26,
+              "advance": 13429,
+              "glyphRunSHA256": "b42d471720ecc600d8fbe85d3438879f34793cf7973358bc0586d84a9ae4af71",
+              "inkBoundsFontUnits": [
+                175,
+                -187,
+                13573,
+                756
+              ],
+              "inkGlyphCount": 22,
+              "leftOverhang": 0,
+              "rightOverhang": 144,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0,
+              "unitsPerEm": 1000,
+              "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+              "nominalMissingScalars": []
+            },
+            "head_mixed": {
+              "gid0Count": 0,
+              "glyphCount": 26,
+              "advance": 11309,
+              "glyphRunSHA256": "f78c9a8e40af7e87303b4721d43d697818fcf7168817401d57da02be73d931f2",
+              "inkBoundsFontUnits": [
+                175,
+                -187,
+                11453,
+                747
+              ],
+              "inkGlyphCount": 22,
+              "leftOverhang": 0,
+              "rightOverhang": 144,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0,
+              "unitsPerEm": 1000,
+              "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+              "nominalMissingScalars": []
+            },
+            "german": {
+              "gid0Count": 0,
+              "glyphCount": 34,
+              "advance": 15774,
+              "glyphRunSHA256": "96d8a83479d63fd947d1f13749194540c1a900336dab10a78a4eaffb4600ab82",
+              "inkBoundsFontUnits": [
+                79,
+                -187,
+                16078,
+                750
+              ],
+              "inkGlyphCount": 28,
+              "leftOverhang": 0,
+              "rightOverhang": 304,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0,
+              "unitsPerEm": 1000,
+              "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+              "nominalMissingScalars": []
+            },
+            "case_digits": {
+              "gid0Count": 0,
+              "glyphCount": 29,
+              "advance": 11879,
+              "glyphRunSHA256": "94187b6ecef4c49f89406cb26b191db276c63a32ada04d6a5b267c5d73a1b4e0",
+              "inkBoundsFontUnits": [
+                119,
+                -3,
+                12054,
+                756
+              ],
+              "inkGlyphCount": 21,
+              "leftOverhang": 0,
+              "rightOverhang": 175,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0,
+              "unitsPerEm": 1000,
+              "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+              "nominalMissingScalars": []
+            },
+            "punctuation": {
+              "gid0Count": 1,
+              "glyphCount": 29,
+              "advance": 10933,
+              "glyphRunSHA256": "36c70ffa60ff1f16308901bcb2cde20918545ee0087acb8101abeaf593d785be",
+              "inkBoundsFontUnits": [
+                234,
+                -187,
+                11221,
+                954
+              ],
+              "inkGlyphCount": 19,
+              "leftOverhang": 0,
+              "rightOverhang": 288,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0,
+              "unitsPerEm": 1000,
+              "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+              "nominalMissingScalars": [
+                "U+1E9E"
+              ]
+            },
+            "combining": {
+              "gid0Count": 0,
+              "glyphCount": 9,
+              "advance": 3411,
+              "glyphRunSHA256": "47f22ea00b5bc2ebc42da4a94bb4ec0cb228b5e69aac3b55e9ebbe80d31a92bf",
+              "inkBoundsFontUnits": [
+                119,
+                -3,
+                3614,
+                954
+              ],
+              "inkGlyphCount": 5,
+              "leftOverhang": 0,
+              "rightOverhang": 203,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0,
+              "unitsPerEm": 1000,
+              "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+              "nominalMissingScalars": [
+                "U+0308",
+                "U+0301",
+                "U+0303"
+              ]
+            },
+            "greek": {
+              "gid0Count": 18,
+              "glyphCount": 28,
+              "advance": 17681,
+              "glyphRunSHA256": "523fb2ab8dea43cf665fcf39b1d27ecec398bfaab41da9e483459dc93c7c449e",
+              "inkBoundsFontUnits": [
+                57,
+                -187,
+                17985,
+                818
+              ],
+              "inkGlyphCount": 24,
+              "leftOverhang": 0,
+              "rightOverhang": 304,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0,
+              "unitsPerEm": 1000,
+              "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+              "nominalMissingScalars": [
+                "U+0391",
+                "U+0398",
+                "U+0397",
+                "U+039D",
+                "U+039A",
+                "U+03B1",
+                "U+03BB",
+                "U+03B7",
+                "U+03BC",
+                "U+03AD",
+                "U+03C1",
+                "U+03BA",
+                "U+03CC",
+                "U+03C3",
+                "U+03B5"
+              ]
+            }
+          },
+          "advanceInEms": {
+            "head_caps": 13.429,
+            "head_mixed": 11.309,
+            "german": 15.774,
+            "case_digits": 11.879,
+            "punctuation": 10.933,
+            "combining": 3.411,
+            "greek": 17.681
+          },
+          "case": {
+            "mappedPairs": 26,
+            "identicalNominalPairs": 0,
+            "identicalShapedPairs": 0,
+            "medianLowerUpperInkHeightRatio": 0.65153,
+            "pairs": [
+              {
+                "upper": "A",
+                "lower": "a",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.572,
+                "runEqual": false
+              },
+              {
+                "upper": "B",
+                "lower": "b",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.996,
+                "runEqual": false
+              },
+              {
+                "upper": "C",
+                "lower": "c",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.572,
+                "runEqual": false
+              },
+              {
+                "upper": "D",
+                "lower": "d",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.996,
+                "runEqual": false
+              },
+              {
+                "upper": "E",
+                "lower": "e",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.572,
+                "runEqual": false
+              },
+              {
+                "upper": "F",
+                "lower": "f",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.25033,
+                "runEqual": false
+              },
+              {
+                "upper": "G",
+                "lower": "g",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.65632,
+                "runEqual": false
+              },
+              {
+                "upper": "H",
+                "lower": "h",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.996,
+                "runEqual": false
+              },
+              {
+                "upper": "I",
+                "lower": "i",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.85141,
+                "runEqual": false
+              },
+              {
+                "upper": "J",
+                "lower": "j",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.87794,
+                "runEqual": false
+              },
+              {
+                "upper": "K",
+                "lower": "k",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.996,
+                "runEqual": false
+              },
+              {
+                "upper": "L",
+                "lower": "l",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.99075,
+                "runEqual": false
+              },
+              {
+                "upper": "M",
+                "lower": "m",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.59867,
+                "runEqual": false
+              },
+              {
+                "upper": "N",
+                "lower": "n",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.59867,
+                "runEqual": false
+              },
+              {
+                "upper": "O",
+                "lower": "o",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.60474,
+                "runEqual": false
+              },
+              {
+                "upper": "P",
+                "lower": "p",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.8166,
+                "runEqual": false
+              },
+              {
+                "upper": "Q",
+                "lower": "q",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.64674,
+                "runEqual": false
+              },
+              {
+                "upper": "R",
+                "lower": "r",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.60667,
+                "runEqual": false
+              },
+              {
+                "upper": "S",
+                "lower": "s",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.724,
+                "runEqual": false
+              },
+              {
+                "upper": "T",
+                "lower": "t",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.98925,
+                "runEqual": false
+              },
+              {
+                "upper": "U",
+                "lower": "u",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.59867,
+                "runEqual": false
+              },
+              {
+                "upper": "V",
+                "lower": "v",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.59867,
+                "runEqual": false
+              },
+              {
+                "upper": "W",
+                "lower": "w",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.61333,
+                "runEqual": false
+              },
+              {
+                "upper": "X",
+                "lower": "x",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.576,
+                "runEqual": false
+              },
+              {
+                "upper": "Y",
+                "lower": "y",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.69807,
+                "runEqual": false
+              },
+              {
+                "upper": "Z",
+                "lower": "z",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.59572,
+                "runEqual": false
+              }
+            ]
+          },
+          "axisProbes": [],
+          "featureToggles": [
+            {
+              "tag": "kern",
+              "sample": "head_mixed",
+              "on": {
+                "gid0Count": 0,
+                "glyphCount": 26,
+                "advance": 11309,
+                "glyphRunSHA256": "f78c9a8e40af7e87303b4721d43d697818fcf7168817401d57da02be73d931f2",
+                "inkBoundsFontUnits": [
+                  175,
+                  -187,
+                  11453,
+                  747
+                ],
+                "inkGlyphCount": 22,
+                "leftOverhang": 0,
+                "rightOverhang": 144,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "nominalMissingScalars": []
+              },
+              "off": {
+                "gid0Count": 0,
+                "glyphCount": 26,
+                "advance": 11479,
+                "glyphRunSHA256": "1e5d2134d43bdf47770365425d915946e9cd1bc01c8bc78b3b85daeabf203239",
+                "inkBoundsFontUnits": [
+                  175,
+                  -187,
+                  11623,
+                  747
+                ],
+                "inkGlyphCount": 22,
+                "leftOverhang": 0,
+                "rightOverhang": 144,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "nominalMissingScalars": []
+              },
+              "changesRun": true
+            },
+            {
+              "tag": "liga",
+              "sample": "head_mixed",
+              "on": {
+                "gid0Count": 0,
+                "glyphCount": 26,
+                "advance": 11309,
+                "glyphRunSHA256": "f78c9a8e40af7e87303b4721d43d697818fcf7168817401d57da02be73d931f2",
+                "inkBoundsFontUnits": [
+                  175,
+                  -187,
+                  11453,
+                  747
+                ],
+                "inkGlyphCount": 22,
+                "leftOverhang": 0,
+                "rightOverhang": 144,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "nominalMissingScalars": []
+              },
+              "off": {
+                "gid0Count": 0,
+                "glyphCount": 26,
+                "advance": 11309,
+                "glyphRunSHA256": "f78c9a8e40af7e87303b4721d43d697818fcf7168817401d57da02be73d931f2",
+                "inkBoundsFontUnits": [
+                  175,
+                  -187,
+                  11453,
+                  747
+                ],
+                "inkGlyphCount": 22,
+                "leftOverhang": 0,
+                "rightOverhang": 144,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "nominalMissingScalars": []
+              },
+              "changesRun": false
+            }
+          ],
+          "scope": "Sampled nominal cmap, exact-font LTR OpenType default/one-axis extrema. Ink-height ratios indicate case style, not semantic proof. Advances not fixed-width or kerning guarantees. No native/export or final typography admission."
+        },
+        "retroWitness": {
+          "probes": {
+            "googie": {
+              "gid0Count": 0,
+              "glyphCount": 24,
+              "advance": 11706,
+              "glyphRunSHA256": "25829b8eb8defc40c71004568cbda19dd6a8b7496a9bfda19606ee0b49987816",
+              "inkBoundsFontUnits": [
+                153,
+                -187,
+                11892,
+                813
+              ],
+              "inkGlyphCount": 20,
+              "leftOverhang": 0,
+              "rightOverhang": 186,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0,
+              "unitsPerEm": 1000,
+              "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+              "missingNominal": []
+            },
+            "mixed": {
+              "gid0Count": 0,
+              "glyphCount": 29,
+              "advance": 12717,
+              "glyphRunSHA256": "f4606983e4d4980b69283e6f82a80205ea06177cb8168127043f08d6c3ec86fc",
+              "inkBoundsFontUnits": [
+                79,
+                -187,
+                12921,
+                747
+              ],
+              "inkGlyphCount": 24,
+              "leftOverhang": 0,
+              "rightOverhang": 204,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0,
+              "unitsPerEm": 1000,
+              "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+              "missingNominal": []
+            },
+            "german": {
+              "gid0Count": 0,
+              "glyphCount": 34,
+              "advance": 15650,
+              "glyphRunSHA256": "9b4321ac1170d63939c5146a0cefeefac426e18199c56d9900d830a395f709fa",
+              "inkBoundsFontUnits": [
+                79,
+                -187,
+                15954,
+                750
+              ],
+              "inkGlyphCount": 28,
+              "leftOverhang": 0,
+              "rightOverhang": 304,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0,
+              "unitsPerEm": 1000,
+              "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+              "missingNominal": []
+            },
+            "greek": {
+              "gid0Count": 18,
+              "glyphCount": 28,
+              "advance": 17557,
+              "glyphRunSHA256": "ea18bb36d78b2afae509a2b5b248d5da1e5112379c405c708aa2ca6e6f7f162f",
+              "inkBoundsFontUnits": [
+                57,
+                -187,
+                17861,
+                818
+              ],
+              "inkGlyphCount": 24,
+              "leftOverhang": 0,
+              "rightOverhang": 304,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0,
+              "unitsPerEm": 1000,
+              "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+              "missingNominal": [
+                "U+0391",
+                "U+0398",
+                "U+0397",
+                "U+039D",
+                "U+039A",
+                "U+03B1",
+                "U+03BB",
+                "U+03B7",
+                "U+03BC",
+                "U+03AD",
+                "U+03C1",
+                "U+03BA",
+                "U+03CC",
+                "U+03C3",
+                "U+03B5"
+              ]
+            },
+            "case_digits": {
+              "gid0Count": 0,
+              "glyphCount": 29,
+              "advance": 11879,
+              "glyphRunSHA256": "94187b6ecef4c49f89406cb26b191db276c63a32ada04d6a5b267c5d73a1b4e0",
+              "inkBoundsFontUnits": [
+                119,
+                -3,
+                12054,
+                756
+              ],
+              "inkGlyphCount": 21,
+              "leftOverhang": 0,
+              "rightOverhang": 175,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0,
+              "unitsPerEm": 1000,
+              "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+              "missingNominal": []
+            },
+            "kerning": {
+              "gid0Count": 0,
+              "glyphCount": 24,
+              "advance": 11133,
+              "glyphRunSHA256": "bbc1b4b5927092657654d3246059af5c7ba69a73d81009e28835098f0fb32638",
+              "inkBoundsFontUnits": [
+                119,
+                -187,
+                11421,
+                747
+              ],
+              "inkGlyphCount": 18,
+              "leftOverhang": 0,
+              "rightOverhang": 288,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0,
+              "unitsPerEm": 1000,
+              "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+              "missingNominal": []
+            },
+            "joins": {
+              "gid0Count": 0,
+              "glyphCount": 34,
+              "advance": 14699,
+              "glyphRunSHA256": "e9fc3a28affb8e4cb98072221b85c59e60ed6cc0be79b7e07672fe8c54527724",
+              "inkBoundsFontUnits": [
+                79,
+                -187,
+                14903,
+                747
+              ],
+              "inkGlyphCount": 30,
+              "leftOverhang": 0,
+              "rightOverhang": 204,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0,
+              "unitsPerEm": 1000,
+              "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+              "missingNominal": []
+            },
+            "combining": {
+              "gid0Count": 0,
+              "glyphCount": 9,
+              "advance": 3411,
+              "glyphRunSHA256": "47f22ea00b5bc2ebc42da4a94bb4ec0cb228b5e69aac3b55e9ebbe80d31a92bf",
+              "inkBoundsFontUnits": [
+                119,
+                -3,
+                3614,
+                954
+              ],
+              "inkGlyphCount": 5,
+              "leftOverhang": 0,
+              "rightOverhang": 203,
+              "aboveHheaAscent": 0,
+              "belowHheaDescent": 0,
+              "unitsPerEm": 1000,
+              "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+              "missingNominal": [
+                "U+0308",
+                "U+0301",
+                "U+0303"
+              ]
+            }
+          },
+          "advanceInEms": {
+            "googie": 11.706,
+            "mixed": 12.717,
+            "german": 15.65,
+            "greek": 17.557,
+            "case_digits": 11.879,
+            "kerning": 11.133,
+            "joins": 14.699,
+            "combining": 3.411
+          },
+          "caseAndDigitPairs": [
+            {
+              "pair": "O/0",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "I/1",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "l/1",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "B/8",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "S/5",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "Z/2",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "a/A",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            },
+            {
+              "pair": "e/E",
+              "bothMapped": true,
+              "sameNominalGlyph": false,
+              "sameShapedRun": false
+            }
+          ],
+          "sameOutlineASCII": [],
+          "featureToggles": [
+            {
+              "tag": "kern",
+              "sample": "kerning",
+              "changedRun": true,
+              "on": {
+                "gid0Count": 0,
+                "glyphCount": 24,
+                "advance": 11133,
+                "glyphRunSHA256": "bbc1b4b5927092657654d3246059af5c7ba69a73d81009e28835098f0fb32638",
+                "inkBoundsFontUnits": [
+                  119,
+                  -187,
+                  11421,
+                  747
+                ],
+                "inkGlyphCount": 18,
+                "leftOverhang": 0,
+                "rightOverhang": 288,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "off": {
+                "gid0Count": 0,
+                "glyphCount": 24,
+                "advance": 11616,
+                "glyphRunSHA256": "13c530f3d39209a258890a03bd6dc1d161219761623152ae0c9a5d47412d8116",
+                "inkBoundsFontUnits": [
+                  119,
+                  -187,
+                  11904,
+                  747
+                ],
+                "inkGlyphCount": 18,
+                "leftOverhang": 0,
+                "rightOverhang": 288,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              }
+            },
+            {
+              "tag": "liga",
+              "sample": "joins",
+              "changedRun": true,
+              "on": {
+                "gid0Count": 0,
+                "glyphCount": 34,
+                "advance": 14699,
+                "glyphRunSHA256": "e9fc3a28affb8e4cb98072221b85c59e60ed6cc0be79b7e07672fe8c54527724",
+                "inkBoundsFontUnits": [
+                  79,
+                  -187,
+                  14903,
+                  747
+                ],
+                "inkGlyphCount": 30,
+                "leftOverhang": 0,
+                "rightOverhang": 204,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              },
+              "off": {
+                "gid0Count": 0,
+                "glyphCount": 35,
+                "advance": 14749,
+                "glyphRunSHA256": "06175dd4b1a47c93f7f9c685e1785455d2a7a15acc5df161049e09e744239e91",
+                "inkBoundsFontUnits": [
+                  79,
+                  -187,
+                  14953,
+                  747
+                ],
+                "inkGlyphCount": 31,
+                "leftOverhang": 0,
+                "rightOverhang": 204,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "missingNominal": []
+              }
+            }
+          ],
+          "scope": "Default-coordinate exact-face HarfBuzz OT. Distinct nominal/run glyphs do not prove optical distinction. Outline-command aliases not proof of geometric equivalence. Numeric ink bounds/kerning not physical signage, continuous script joins, native layout or export qualification."
+        }
+      },
+      "visualReferenceOnly": true,
+      "visualReview": {
+        "status": "REFERENCE_ONLY_VISUALLY_INSPECTED",
+        "finding": "Connected slanted constructed script. Larger sample joins look coherent; open counters and tight spaces at 14 px warrant explicit intended-size review. kern and liga toggles change sampled runs. No join geometry/export qualification, no tracking policy inferred."
+      }
+    }
+  ]
+}

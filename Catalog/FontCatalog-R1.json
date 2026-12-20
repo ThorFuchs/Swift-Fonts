@@ -2886,14 +2886,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
       "designRationale": "Apache-2.0 exact Google Fonts package; quirky angular serif, atomic-age Googie diner/poster exuberance",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W14_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/retro/fontdinerswanky",
+        "lock": "Catalog/FontVendor-W14-retro.lock.json",
+        "files": 1,
+        "license": "Apache-2.0",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W14_SOURCE_VERIFIED_Q14_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size display design, case/digit distinction, Western Latin and Greek coverage, role separation, glyph bounds, kerning/joins and native/portable export parity; no implicit fallback, synthetic faces, source case rewriting or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q14-retro-intake.json"
       }
     },
     {
@@ -2905,14 +2913,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
       "designRationale": "OFL-1.1; derived from written 1950s American automobile badges, reimagined as distinct unjoined mechanical letters",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W14_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/retro/atomicage",
+        "lock": "Catalog/FontVendor-W14-retro.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W14_SOURCE_VERIFIED_Q14_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size display design, case/digit distinction, Western Latin and Greek coverage, role separation, glyph bounds, kerning/joins and native/portable export parity; no implicit fallback, synthetic faces, source case rewriting or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q14-retro-intake.json"
       }
     },
     {
@@ -2924,14 +2940,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
       "designRationale": "Apache-2.0 exact Google Fonts package; broad cheerful soda-fountain/drive-in lettering; do not conflate with the commercial Cherry Soda listing",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W14_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/retro/cherrycreamsoda",
+        "lock": "Catalog/FontVendor-W14-retro.lock.json",
+        "files": 1,
+        "license": "Apache-2.0",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W14_SOURCE_VERIFIED_Q14_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size display design, case/digit distinction, Western Latin and Greek coverage, role separation, glyph bounds, kerning/joins and native/portable export parity; no implicit fallback, synthetic faces, source case rewriting or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q14-retro-intake.json"
       }
     },
     {
@@ -2943,14 +2967,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
       "designRationale": "OFL-1.1; informal heavy sans, relaxed 1950s sign-painter interpretation, not a Western-family slot despite the name",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W14_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/retro/ranchers",
+        "lock": "Catalog/FontVendor-W14-retro.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W14_SOURCE_VERIFIED_Q14_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size display design, case/digit distinction, Western Latin and Greek coverage, role separation, glyph bounds, kerning/joins and native/portable export parity; no implicit fallback, synthetic faces, source case rewriting or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q14-retro-intake.json"
       }
     },
     {
@@ -2962,14 +2994,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
       "designRationale": "OFL-1.1; reimagined mid-20th-century commercial advertising and pulp-cover forms, energetic slanted emphasis",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W14_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/retro/carterone",
+        "lock": "Catalog/FontVendor-W14-retro.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W14_SOURCE_VERIFIED_Q14_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size display design, case/digit distinction, Western Latin and Greek coverage, role separation, glyph bounds, kerning/joins and native/portable export parity; no implicit fallback, synthetic faces, source case rewriting or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q14-retro-intake.json"
       }
     },
     {
@@ -2981,14 +3021,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
       "designRationale": "OFL-1.1; 1952 Microgramma / 1962 Eurostile idiom, modern homage to rounded-square space-age futurism (European origins, international reception)",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W14_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/retro/michroma",
+        "lock": "Catalog/FontVendor-W14-retro.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W14_SOURCE_VERIFIED_Q14_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size display design, case/digit distinction, Western Latin and Greek coverage, role separation, glyph bounds, kerning/joins and native/portable export parity; no implicit fallback, synthetic faces, source case rewriting or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q14-retro-intake.json"
       }
     },
     {
@@ -3006,8 +3054,9 @@
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "Q14_SOURCE_ACQUISITION_HOLD",
+        "qcEvidence": "Catalog/FontQA-Q14-retro-intake.json",
+        "nextGate": "Acquire and byte-verify original direct author ZIP including CC0 notice, compare with measured v4.001 secondary reference; inspect connected joins, overhang, PUA scope and native/export. No substitution or admission."
       }
     },
     {
@@ -3835,7 +3884,7 @@
     "acceptedDesignOrAsset": 146,
     "proposals": 3,
     "registeredRuntime": 5,
-    "vendoredSourceFamilies": 93,
+    "vendoredSourceFamilies": 99,
     "categoryCounts": {
       "sans": 11,
       "serif": 10,

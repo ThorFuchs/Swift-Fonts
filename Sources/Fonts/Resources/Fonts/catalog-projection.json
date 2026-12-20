@@ -3,7 +3,7 @@
   "catalogRevision": "R1-VENDOR-R0",
   "catalogSource": {
     "path": "Catalog/FontCatalog-R1.json",
-    "commit": "f45b139a8e5b7628505117afc6abcd92aabaad7d"
+    "commit": "fa8a449fa9985a85a62ae0bd4b45785b36c2c22c"
   },
   "aliases": {},
   "families": [
@@ -1080,7 +1080,7 @@
       "category": "retro",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "rubik-distressed",

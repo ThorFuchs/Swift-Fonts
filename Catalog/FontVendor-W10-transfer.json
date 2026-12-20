@@ -6,14 +6,25 @@
       "type": "gitTree",
       "repository": "https://github.com/google/fonts",
       "commit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+    },
+    {
+      "type": "gitArchive",
+      "repository": "https://codeberg.org/m-casanova/MalaTemporaCurrunt",
+      "commit": "3bf5eeee3676404793616824db660e31277ba125",
+      "archiveURL": "https://codeberg.org/m-casanova/MalaTemporaCurrunt",
+      "archiveSha256": "3f3372a86a1e9df736d6c28fa2606fe69d293ccc5cc931594a7a107552e475e9",
+      "archiveBytes": 489349,
+      "archiveFilename": "MalaTemporaCurrunt-main.zip",
+      "archiveAcquisition": "Repository More operations → Download ZIP, archived main; commit recorded in ZIP comment. URL is repository download locator, not direct ZIP URL.",
+      "release": "1.121"
     }
   ],
   "counts": {
-    "families": 5,
-    "files": 28,
-    "fontFiles": 5,
-    "bytes": 466022,
-    "fontBytes": 414244
+    "families": 6,
+    "files": 34,
+    "fontFiles": 7,
+    "bytes": 697948,
+    "fontBytes": 558172
   },
   "files": [
     {
@@ -136,6 +147,78 @@
       "ok": true,
       "originType": "gitTree",
       "upstreamGitBlobSha": "5105582730a6b7522a4e92c9f15e35a8ac6930b8"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/malatemporacurrunt/MalaTemporaCurrunt.otf",
+      "sha": "f4b8b1bd570a5579b862d013dca39798f2b44e24",
+      "sha256": "93d141db376d46c47dbfd2090b48723352e0d82bd6fee415280f2041439bb879",
+      "bytes": 71964,
+      "family": "malatemporacurrunt",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitArchive",
+      "archiveSha256": "3f3372a86a1e9df736d6c28fa2606fe69d293ccc5cc931594a7a107552e475e9",
+      "archiveMember": "malatemporacurrunt/font/MalaTemporaCurrunt.otf"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/malatemporacurrunt/MalaTemporaCurrunt.ttf",
+      "sha": "f4b8b1bd570a5579b862d013dca39798f2b44e24",
+      "sha256": "93d141db376d46c47dbfd2090b48723352e0d82bd6fee415280f2041439bb879",
+      "bytes": 71964,
+      "family": "malatemporacurrunt",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitArchive",
+      "archiveSha256": "3f3372a86a1e9df736d6c28fa2606fe69d293ccc5cc931594a7a107552e475e9",
+      "archiveMember": "malatemporacurrunt/font/MalaTemporaCurrunt.ttf"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/malatemporacurrunt/MalaTemporaCurrunt.woff",
+      "sha": "be59811bdf9fa3646bbe1eee90c73baaf059edb5",
+      "sha256": "808fbd46939f339ec74b71081317f7f49a509ec726e45ff3805a27781ac5e67a",
+      "bytes": 44000,
+      "family": "malatemporacurrunt",
+      "kind": "webfont",
+      "ok": true,
+      "originType": "gitArchive",
+      "archiveSha256": "3f3372a86a1e9df736d6c28fa2606fe69d293ccc5cc931594a7a107552e475e9",
+      "archiveMember": "malatemporacurrunt/font/MalaTemporaCurrunt.woff"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/malatemporacurrunt/MalaTemporaCurrunt.woff2",
+      "sha": "d0d8ff128081578e2e2e35d43e12d74abbdb58e3",
+      "sha256": "2e9b4fc4f8c7f522fba6c2a62b7bbd8b1bdb952d227b07d6abea09aacb218ee7",
+      "bytes": 37960,
+      "family": "malatemporacurrunt",
+      "kind": "webfont",
+      "ok": true,
+      "originType": "gitArchive",
+      "archiveSha256": "3f3372a86a1e9df736d6c28fa2606fe69d293ccc5cc931594a7a107552e475e9",
+      "archiveMember": "malatemporacurrunt/font/MalaTemporaCurrunt.woff2"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/malatemporacurrunt/OFL.txt",
+      "sha": "48ae6488812a3bd32ae4a855ae391b01c5dd57c0",
+      "sha256": "6b552e740ff39c8695bd3c7d9da9771260bfa86b59cb688d6c48e9fd6b68a944",
+      "bytes": 4433,
+      "family": "malatemporacurrunt",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitArchive",
+      "archiveSha256": "3f3372a86a1e9df736d6c28fa2606fe69d293ccc5cc931594a7a107552e475e9",
+      "archiveMember": "malatemporacurrunt/OFL.txt"
+    },
+    {
+      "path": "Vendor/Fonts/blackletter/malatemporacurrunt/README.md",
+      "sha": "926e84d60184e7a445eeb053d58b2547c5b5865e",
+      "sha256": "962c93f990ea51b0380a200496fe099dfc625ef715337af474152457bfca1d17",
+      "bytes": 1605,
+      "family": "malatemporacurrunt",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitArchive",
+      "archiveSha256": "3f3372a86a1e9df736d6c28fa2606fe69d293ccc5cc931594a7a107552e475e9",
+      "archiveMember": "malatemporacurrunt/README.md"
     },
     {
       "path": "Vendor/Fonts/blackletter/pirataone/DESCRIPTION.en_us.html",

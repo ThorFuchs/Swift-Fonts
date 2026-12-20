@@ -31,6 +31,8 @@ def verify_publisher_archive(origin, source, sources, category, fid, family, sel
     if "archiveAcquisition" in origin:
         keys+=("archiveAcquisition",)
         require(origin["archiveAcquisition"] in ("authorHostedDownloadPage","authorUploadDirectLink"),f"Unknown publisher acquisition {selector}")
+    if "memberScope" in origin:
+        keys+=("memberScope",)
     require({k:origin[k] for k in keys} in sources,f"Unlisted publisher origin {selector}")
     require("commit" not in origin and "upstreamCommit" not in source,f"Publisher release must not claim Git commit {selector}")
     require(source["upstreamRepository"]==origin["repository"] and source["upstreamRelease"]==origin["release"] and source["archiveSha256"]==origin["archiveSha256"] and source["upstreamArchiveURL"]==origin["archiveURL"], f"Publisher origin mismatch {selector}")
@@ -53,8 +55,40 @@ def verify_publisher_archive(origin, source, sources, category, fid, family, sel
     with zipfile.ZipFile(io.BytesIO(data)) as z:
         infos=z.infolist()
         names=[i.filename for i in infos]
-        require(len(names)==len(set(names)) and set(names)==set(entries),f"Publisher archive member set mismatch {selector}")
-        for i in infos:
+        require(len(names)==len(set(names)),f"Duplicate publisher archive path {selector}")
+        if "memberScope" in origin:
+            # Preserve a full publisher archive, but admit only one explicit direct
+            # family directory and exact co-located notices. Other families in the
+            # archive remain outside Vendor/Fonts and catalog source counts.
+            scope=origin["memberScope"]
+            require(set(scope)=={"directDirectory","coLocatedMembers"},f"Invalid publisher archive scope {selector}")
+            directory=scope["directDirectory"]
+            require(isinstance(directory,str) and all(part(c) for c in directory.split("/")),f"Unsafe selected publisher directory {selector}")
+            parent=directory.rpartition("/")[0]
+            notices=scope["coLocatedMembers"]
+            require(isinstance(notices,list) and len(notices)==len(set(notices)) and notices,f"Invalid publisher notice selection {selector}")
+            for member in notices:
+                require(isinstance(member,str) and all(part(c) for c in member.split("/")) and member.rpartition("/")[0]==parent,f"Notice must be co-located with selected family {member}")
+            regular=set()
+            normalized=set()
+            for i in infos:
+                member=i.filename.rstrip("/") if i.is_dir() else i.filename
+                require(all(part(c) for c in member.split("/")),f"Unsafe archive member {i.filename}")
+                require(member not in normalized,f"Conflicting archive path {member}")
+                normalized.add(member)
+                kind=(i.external_attr>>16)&0o170000
+                require(kind in ((0,0o040000) if i.is_dir() else (0,0o100000)),f"Non-regular archive member {i.filename}")
+                if not i.is_dir():regular.add(member)
+            require(set(notices)<=regular,f"Missing scoped publisher notice {selector}")
+            direct={n for n in regular if n.rpartition("/")[0]==directory}
+            require(direct and set(entries)==direct|set(notices),f"Scoped publisher archive member set mismatch {selector}")
+            require(all(entries[n]["kind"] in ("license","metadata","notice") for n in notices),f"Publisher notice scope includes font {selector}")
+            selected=[i for i in infos if i.filename in entries]
+        else:
+            # All-member archive behavior is intentionally unchanged.
+            require(set(names)==set(entries),f"Publisher archive member set mismatch {selector}")
+            selected=infos
+        for i in selected:
             member=i.filename
             require(not i.is_dir() and not member.startswith("/") and all(part(c) for c in member.split("/")),f"Unsafe archive member {member}")
             require((i.external_attr >> 16)&0o170000 != 0o120000,f"Publisher archive symlink {member}")

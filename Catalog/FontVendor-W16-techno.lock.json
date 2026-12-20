@@ -13,6 +13,24 @@
       "type": "gitTree",
       "repository": "https://github.com/google/fonts",
       "commit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+    },
+    {
+      "type": "publisherArchive",
+      "repository": "https://github.com/keshikan/DSEG",
+      "release": "v0.46",
+      "archiveURL": "https://github.com/keshikan/DSEG/releases/download/v0.46/fonts-DSEG_v046.zip",
+      "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+      "archiveBytes": 1095157,
+      "archivePath": "Vendor/Archives/techno/dseg7classic/fonts-DSEG_v046.zip",
+      "archiveFilename": "fonts-DSEG_v046.zip",
+      "archiveGitBlobSha": "6074244f0ff26be33cd2b9ad3944ac60ed880f82",
+      "memberScope": {
+        "directDirectory": "fonts-DSEG_v046/DSEG7-Classic",
+        "coLocatedMembers": [
+          "fonts-DSEG_v046/DSEG-LICENSE.txt",
+          "fonts-DSEG_v046/README.md"
+        ]
+      }
     }
   ],
   "root": "Vendor/Fonts/techno",
@@ -85,11 +103,11 @@
     "rasterGlyphs": "AEOPXadei0689"
   },
   "counts": {
-    "families": 7,
-    "files": 40,
-    "fontFiles": 8,
-    "bytes": 1762148,
-    "fontBytes": 1697912
+    "families": 8,
+    "files": 60,
+    "fontFiles": 14,
+    "bytes": 1983567,
+    "fontBytes": 1837880
   },
   "families": [
     {
@@ -9748,6 +9766,4690 @@
           "originType": "gitTree",
           "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/vt323/upstream_info.md",
           "upstreamGitBlobSha": "a0d52432a310469470761f3f5e2fa6c3be48c1b3"
+        }
+      ]
+    },
+    {
+      "id": "dseg7classic",
+      "selector": "techno.digital",
+      "family": "DSEG7 Classic",
+      "license": "OFL-1.1",
+      "sourceDirectory": "fonts-DSEG_v046/DSEG7-Classic",
+      "origin": {
+        "type": "publisherArchive",
+        "repository": "https://github.com/keshikan/DSEG",
+        "release": "v0.46",
+        "archiveURL": "https://github.com/keshikan/DSEG/releases/download/v0.46/fonts-DSEG_v046.zip",
+        "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+        "archiveBytes": 1095157,
+        "archivePath": "Vendor/Archives/techno/dseg7classic/fonts-DSEG_v046.zip",
+        "archiveFilename": "fonts-DSEG_v046.zip",
+        "archiveGitBlobSha": "6074244f0ff26be33cd2b9ad3944ac60ed880f82",
+        "memberScope": {
+          "directDirectory": "fonts-DSEG_v046/DSEG7-Classic",
+          "coLocatedMembers": [
+            "fonts-DSEG_v046/DSEG-LICENSE.txt",
+            "fonts-DSEG_v046/README.md"
+          ]
+        }
+      },
+      "status": "VENDORED_CANDIDATE",
+      "files": [
+        {
+          "kind": "license",
+          "filename": "DSEG-LICENSE.txt",
+          "sourcePath": "fonts-DSEG_v046/DSEG-LICENSE.txt",
+          "bytes": 4487,
+          "sha256": "c6ee0567859cb7cc8d992149bbd96ad359ef65fb7355f7feae0547555ffacd23",
+          "gitBlobSha": "ad4c0bf52af7d90b4b91459964a991f50f262ed8",
+          "originType": "publisherArchive",
+          "url": "https://github.com/keshikan/DSEG/releases/download/v0.46/fonts-DSEG_v046.zip",
+          "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+          "archiveMember": "fonts-DSEG_v046/DSEG-LICENSE.txt"
+        },
+        {
+          "kind": "font",
+          "filename": "DSEG7Classic-Bold.ttf",
+          "sourcePath": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Bold.ttf",
+          "bytes": 23040,
+          "sha256": "d16181c4eeae29e695ca547ee9be437d01d4909ac1f8f349f04176dc6858873b",
+          "gitBlobSha": "5f71db4e77e20594a8ccd5ce110878742094dc34",
+          "originType": "publisherArchive",
+          "url": "https://github.com/keshikan/DSEG/releases/download/v0.46/fonts-DSEG_v046.zip",
+          "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+          "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Bold.ttf",
+          "font": {
+            "family": "DSEG7 Classic",
+            "style": "Bold",
+            "postScriptName": "DSEG7Classic-Bold",
+            "versionName": "Version 0.46",
+            "fontRevision": 0.459991455078125,
+            "fsType": 8,
+            "weightClass": 700,
+            "italic": false,
+            "unitsPerEm": 1000,
+            "glyphCount": 72,
+            "cmapMappedScalars": 69,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "ÄÖÜäöüßẞÀéèêëîïôöùûüÿæœÆŒñçåøÅØŠŽŁł€£¥",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "–—‘’“”…•−×÷≤≥",
+              "ascii_printable": "\"#$%&'()*+,/;<=>?@[\\]^`{|}~",
+              "latin1_letters": "ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿ",
+              "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+            },
+            "unicodeBlockMappedScalars": {
+              "Basic Latin": 68,
+              "Latin-1 Supplement": 1
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 68,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 1,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 0,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 0,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 0,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 0,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 0,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [],
+              "GPOS": []
+            },
+            "tables": [
+              "FFTM",
+              "GDEF",
+              "OS/2",
+              "cmap",
+              "cvt ",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post"
+            ],
+            "segmentWitness": {
+              "probes": {
+                "clock": {
+                  "gid0Count": 0,
+                  "glyphCount": 8,
+                  "advance": 5296,
+                  "glyphRunSHA256": "fbdaa9555d276301a35a7787f2f951a9ce5d6c2d05e810f8d34dad3b45b28446",
+                  "inkBoundsFontUnits": [
+                    593,
+                    0,
+                    5197,
+                    1000
+                  ],
+                  "inkGlyphCount": 8,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "temperature": {
+                  "gid0Count": 0,
+                  "glyphCount": 9,
+                  "advance": 5912,
+                  "glyphRunSHA256": "d224d6537b5e05d8759b357e79f434ab9657fd18b9079b8de601d00332b80a4a",
+                  "inkBoundsFontUnits": [
+                    99,
+                    0,
+                    5813,
+                    1000
+                  ],
+                  "inkGlyphCount": 8,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "digits": {
+                  "gid0Count": 0,
+                  "glyphCount": 10,
+                  "advance": 8160,
+                  "glyphRunSHA256": "7727e227e198eefbae6a5a5ad59beb5592c66371fd19871ae6770886c4b56c31",
+                  "inkBoundsFontUnits": [
+                    99,
+                    0,
+                    8061,
+                    1000
+                  ],
+                  "inkGlyphCount": 10,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "decimal": {
+                  "gid0Count": 0,
+                  "glyphCount": 3,
+                  "advance": 1632,
+                  "glyphRunSHA256": "551f028e50b119cd4f6e70b79fcd4c47af97a3541f875a1e0c1ea0ccb1727d95",
+                  "inkBoundsFontUnits": [
+                    593,
+                    0,
+                    1533,
+                    1000
+                  ],
+                  "inkGlyphCount": 3,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "without_decimal": {
+                  "gid0Count": 0,
+                  "glyphCount": 2,
+                  "advance": 1632,
+                  "glyphRunSHA256": "d59573236b553249bb378d39d7ef3f7e5739fb3856bd957a469e6a8ba7e034a9",
+                  "inkBoundsFontUnits": [
+                    593,
+                    0,
+                    1533,
+                    1000
+                  ],
+                  "inkGlyphCount": 2,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "empty_cell": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 816,
+                  "glyphRunSHA256": "ae17cdd8b9ff66b98f7f8e5d262cc50b0d342498087b018e9f92ec19677b00aa",
+                  "inkBoundsFontUnits": null,
+                  "inkGlyphCount": 0,
+                  "leftOverhang": null,
+                  "rightOverhang": null,
+                  "aboveHheaAscent": null,
+                  "belowHheaDescent": null,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "blank": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 200,
+                  "glyphRunSHA256": "0a9a9563a76cd8a3106f16ed817ddbfa17f4227ebb9f02393af9a090c69d335e",
+                  "inkBoundsFontUnits": null,
+                  "inkGlyphCount": 0,
+                  "leftOverhang": null,
+                  "rightOverhang": null,
+                  "aboveHheaAscent": null,
+                  "belowHheaDescent": null,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "all_segments": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 816,
+                  "glyphRunSHA256": "f8dede6c8a191919264bf64145fd8a5777bac2dfee86b43d45b124780b07c347",
+                  "inkBoundsFontUnits": [
+                    99,
+                    0,
+                    717,
+                    1000
+                  ],
+                  "inkGlyphCount": 1,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "underscore": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 816,
+                  "glyphRunSHA256": "b05a198adc681adaceced04ff093e385dec7931a762383d88d156e1310e9c6f5",
+                  "inkBoundsFontUnits": [
+                    144,
+                    0,
+                    672,
+                    124
+                  ],
+                  "inkGlyphCount": 1,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "degree": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 816,
+                  "glyphRunSHA256": "ef22ffd2f19d6960cf6948a13dee4514f1a9346012b247327796b2d2c5c21437",
+                  "inkBoundsFontUnits": [
+                    99,
+                    438,
+                    717,
+                    1000
+                  ],
+                  "inkGlyphCount": 1,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "case": {
+                  "gid0Count": 0,
+                  "glyphCount": 8,
+                  "advance": 5296,
+                  "glyphRunSHA256": "bee08ad76c0c8fe304c7172c3077b6275c7d49156a410c1dc365f022761a0d2f",
+                  "inkBoundsFontUnits": [
+                    99,
+                    0,
+                    5152,
+                    1000
+                  ],
+                  "inkGlyphCount": 6,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "unsupported": {
+                  "gid0Count": 4,
+                  "glyphCount": 7,
+                  "advance": 2056,
+                  "glyphRunSHA256": "dc6d6c8f8db70a9753450fb8f632a22af11700d3ab8b4fda116bd8fd8f4f5dcf",
+                  "inkBoundsFontUnits": [
+                    33,
+                    0,
+                    1990,
+                    666
+                  ],
+                  "inkGlyphCount": 4,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": [
+                    "U+002B",
+                    "U+1E9E",
+                    "U+03A9",
+                    "U+007E"
+                  ]
+                }
+              },
+              "specialGlyphs": {
+                "0": {
+                  "glyph": "zero",
+                  "advance": 816,
+                  "leftSideBearing": 99,
+                  "bounds": [
+                    99,
+                    0,
+                    717,
+                    1000
+                  ]
+                },
+                "1": {
+                  "glyph": "one",
+                  "advance": 816,
+                  "leftSideBearing": 593,
+                  "bounds": [
+                    593,
+                    45,
+                    717,
+                    955
+                  ]
+                },
+                "2": {
+                  "glyph": "two",
+                  "advance": 816,
+                  "leftSideBearing": 99,
+                  "bounds": [
+                    99,
+                    0,
+                    717,
+                    1000
+                  ]
+                },
+                "3": {
+                  "glyph": "three",
+                  "advance": 816,
+                  "leftSideBearing": 144,
+                  "bounds": [
+                    144,
+                    0,
+                    717,
+                    1000
+                  ]
+                },
+                "4": {
+                  "glyph": "four",
+                  "advance": 816,
+                  "leftSideBearing": 99,
+                  "bounds": [
+                    99,
+                    45,
+                    717,
+                    955
+                  ]
+                },
+                "5": {
+                  "glyph": "five",
+                  "advance": 816,
+                  "leftSideBearing": 99,
+                  "bounds": [
+                    99,
+                    0,
+                    717,
+                    1000
+                  ]
+                },
+                "6": {
+                  "glyph": "six",
+                  "advance": 816,
+                  "leftSideBearing": 99,
+                  "bounds": [
+                    99,
+                    0,
+                    717,
+                    1000
+                  ]
+                },
+                "7": {
+                  "glyph": "seven",
+                  "advance": 816,
+                  "leftSideBearing": 99,
+                  "bounds": [
+                    99,
+                    45,
+                    717,
+                    1000
+                  ]
+                },
+                "8": {
+                  "glyph": "eight",
+                  "advance": 816,
+                  "leftSideBearing": 99,
+                  "bounds": [
+                    99,
+                    0,
+                    717,
+                    1000
+                  ]
+                },
+                "9": {
+                  "glyph": "nine",
+                  "advance": 816,
+                  "leftSideBearing": 99,
+                  "bounds": [
+                    99,
+                    0,
+                    717,
+                    1000
+                  ]
+                },
+                " ": {
+                  "glyph": "space",
+                  "advance": 200,
+                  "leftSideBearing": 0,
+                  "bounds": null
+                },
+                "!": {
+                  "glyph": "exclam",
+                  "advance": 816,
+                  "leftSideBearing": 0,
+                  "bounds": null
+                },
+                "-": {
+                  "glyph": "hyphen",
+                  "advance": 816,
+                  "leftSideBearing": 175,
+                  "bounds": [
+                    175,
+                    438,
+                    640,
+                    562
+                  ]
+                },
+                ".": {
+                  "glyph": "period",
+                  "advance": 0,
+                  "leftSideBearing": -62,
+                  "bounds": [
+                    -62.0,
+                    0.0,
+                    62.0,
+                    124.0
+                  ]
+                },
+                ":": {
+                  "glyph": "colon",
+                  "advance": 200,
+                  "leftSideBearing": 38,
+                  "bounds": [
+                    38.0,
+                    219.0,
+                    162.0,
+                    754.0
+                  ]
+                },
+                "_": {
+                  "glyph": "underscore",
+                  "advance": 816,
+                  "leftSideBearing": 144,
+                  "bounds": [
+                    144,
+                    0,
+                    672,
+                    124
+                  ]
+                },
+                "°": {
+                  "glyph": "degree",
+                  "advance": 816,
+                  "leftSideBearing": 99,
+                  "bounds": [
+                    99,
+                    438,
+                    717,
+                    1000
+                  ]
+                },
+                "~": {
+                  "glyph": null,
+                  "advance": null,
+                  "leftSideBearing": null,
+                  "bounds": null
+                },
+                "+": {
+                  "glyph": null,
+                  "advance": null,
+                  "leftSideBearing": null,
+                  "bounds": null
+                }
+              },
+              "digitDistinctOutlineCount": 10,
+              "casePairsSameDrawing": [
+                "A/a",
+                "B/b",
+                "C/c",
+                "D/d",
+                "E/e",
+                "F/f",
+                "G/g",
+                "H/h",
+                "I/i",
+                "J/j",
+                "K/k",
+                "L/l",
+                "M/m",
+                "N/n",
+                "O/o",
+                "P/p",
+                "Q/q",
+                "R/r",
+                "S/s",
+                "T/t",
+                "U/u",
+                "V/v",
+                "W/w",
+                "X/x",
+                "Y/y",
+                "Z/z"
+              ],
+              "periodZeroAdvance": true,
+              "decimalAdvanceMatchesPlain": true,
+              "blankColonAdvanceEqual": true,
+              "emptyCellNoInk": true,
+              "emptyCellMatchesDigitAdvance": true,
+              "allSegmentsEight": true,
+              "scope": "Sampled font-coordinate cmap/advance/glyph bounds and exact LTR OT shaping, no general device/grid/layout/export or text role qualification."
+            }
+          }
+        },
+        {
+          "kind": "webfont",
+          "filename": "DSEG7Classic-Bold.woff",
+          "sourcePath": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Bold.woff",
+          "bytes": 7124,
+          "sha256": "5e5f0884ddbb64754d6441491dabc72d8fc42831615bbe4f4ff19a34f75d9584",
+          "gitBlobSha": "4737610ad1842a0b31a2b54bdc65aa1f42425e66",
+          "originType": "publisherArchive",
+          "url": "https://github.com/keshikan/DSEG/releases/download/v0.46/fonts-DSEG_v046.zip",
+          "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+          "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Bold.woff",
+          "font": {
+            "family": "DSEG7 Classic",
+            "style": "Bold",
+            "postScriptName": "DSEG7Classic-Bold",
+            "versionName": "Version 0.46",
+            "fontRevision": 0.459991455078125,
+            "fsType": 8,
+            "weightClass": 700,
+            "italic": false,
+            "unitsPerEm": 1000,
+            "glyphCount": 70,
+            "cmapMappedScalars": 69,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "ÄÖÜäöüßẞÀéèêëîïôöùûüÿæœÆŒñçåøÅØŠŽŁł€£¥",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "–—‘’“”…•−×÷≤≥",
+              "ascii_printable": "\"#$%&'()*+,/;<=>?@[\\]^`{|}~",
+              "latin1_letters": "ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿ",
+              "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+            },
+            "unicodeBlockMappedScalars": {
+              "Basic Latin": 68,
+              "Latin-1 Supplement": 1
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 68,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 1,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 0,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 0,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 0,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 0,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 0,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [],
+              "GPOS": []
+            },
+            "tables": [
+              "CFF ",
+              "FFTM",
+              "GDEF",
+              "OS/2",
+              "cmap",
+              "head",
+              "hhea",
+              "hmtx",
+              "maxp",
+              "name",
+              "post"
+            ]
+          }
+        },
+        {
+          "kind": "webfont",
+          "filename": "DSEG7Classic-Bold.woff2",
+          "sourcePath": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Bold.woff2",
+          "bytes": 5132,
+          "sha256": "ec2e7499bc8ac8f8225e1fb6a5d45ff6083c6e2b0efbaf99d37fa7b42a5767ff",
+          "gitBlobSha": "558eec408af275c2f840e012edcff769deff8902",
+          "originType": "publisherArchive",
+          "url": "https://github.com/keshikan/DSEG/releases/download/v0.46/fonts-DSEG_v046.zip",
+          "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+          "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Bold.woff2",
+          "font": {
+            "family": "DSEG7 Classic",
+            "style": "Bold",
+            "postScriptName": "DSEG7Classic-Bold",
+            "versionName": "Version 0.46",
+            "fontRevision": 0.459991455078125,
+            "fsType": 8,
+            "weightClass": 700,
+            "italic": false,
+            "unitsPerEm": 1000,
+            "glyphCount": 72,
+            "cmapMappedScalars": 69,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "ÄÖÜäöüßẞÀéèêëîïôöùûüÿæœÆŒñçåøÅØŠŽŁł€£¥",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "–—‘’“”…•−×÷≤≥",
+              "ascii_printable": "\"#$%&'()*+,/;<=>?@[\\]^`{|}~",
+              "latin1_letters": "ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿ",
+              "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+            },
+            "unicodeBlockMappedScalars": {
+              "Basic Latin": 68,
+              "Latin-1 Supplement": 1
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 68,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 1,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 0,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 0,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 0,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 0,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 0,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [],
+              "GPOS": []
+            },
+            "tables": [
+              "FFTM",
+              "GDEF",
+              "OS/2",
+              "cmap",
+              "cvt ",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post"
+            ]
+          }
+        },
+        {
+          "kind": "font",
+          "filename": "DSEG7Classic-BoldItalic.ttf",
+          "sourcePath": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-BoldItalic.ttf",
+          "bytes": 23464,
+          "sha256": "92a2031f3645b9b02adf5457adddefde47cadd05190514b24ab7a1a7fff20456",
+          "gitBlobSha": "de0b43a76ddcd48da693c9c7d9244c7ca955b5ad",
+          "originType": "publisherArchive",
+          "url": "https://github.com/keshikan/DSEG/releases/download/v0.46/fonts-DSEG_v046.zip",
+          "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+          "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-BoldItalic.ttf",
+          "font": {
+            "family": "DSEG7 Classic",
+            "style": "Bold Italic",
+            "postScriptName": "DSEG7Classic-BoldItalic",
+            "versionName": "Version 0.46",
+            "fontRevision": 0.459991455078125,
+            "fsType": 8,
+            "weightClass": 700,
+            "italic": true,
+            "unitsPerEm": 1000,
+            "glyphCount": 72,
+            "cmapMappedScalars": 69,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "ÄÖÜäöüßẞÀéèêëîïôöùûüÿæœÆŒñçåøÅØŠŽŁł€£¥",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "–—‘’“”…•−×÷≤≥",
+              "ascii_printable": "\"#$%&'()*+,/;<=>?@[\\]^`{|}~",
+              "latin1_letters": "ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿ",
+              "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+            },
+            "unicodeBlockMappedScalars": {
+              "Basic Latin": 68,
+              "Latin-1 Supplement": 1
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 68,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 1,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 0,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 0,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 0,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 0,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 0,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [],
+              "GPOS": []
+            },
+            "tables": [
+              "FFTM",
+              "GDEF",
+              "OS/2",
+              "cmap",
+              "cvt ",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post"
+            ],
+            "segmentWitness": {
+              "probes": {
+                "clock": {
+                  "gid0Count": 0,
+                  "glyphCount": 8,
+                  "advance": 5296,
+                  "glyphRunSHA256": "2827abb3b8824b82a8dac16fba43369c6bf8eb2569d756a827f01f0ae64b9d4e",
+                  "inkBoundsFontUnits": [
+                    562,
+                    0,
+                    5196,
+                    1000
+                  ],
+                  "inkGlyphCount": 8,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "temperature": {
+                  "gid0Count": 0,
+                  "glyphCount": 9,
+                  "advance": 5912,
+                  "glyphRunSHA256": "1ce3cd7a2832ea0dc69c48981c5f32540a30690f3f37312fdce1e8427dfe074f",
+                  "inkBoundsFontUnits": [
+                    62,
+                    0,
+                    5812,
+                    1000
+                  ],
+                  "inkGlyphCount": 8,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "digits": {
+                  "gid0Count": 0,
+                  "glyphCount": 10,
+                  "advance": 8160,
+                  "glyphRunSHA256": "ffb0472410743b74c13ecf8a6662e1d3d64cb99c6904d6d25f5fbf478301ed9c",
+                  "inkBoundsFontUnits": [
+                    62,
+                    0,
+                    8098,
+                    1000
+                  ],
+                  "inkGlyphCount": 10,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "decimal": {
+                  "gid0Count": 0,
+                  "glyphCount": 3,
+                  "advance": 1632,
+                  "glyphRunSHA256": "2676467d8cd050585c95bebdc408a383073e20b2102c56f3f458e861a352d70c",
+                  "inkBoundsFontUnits": [
+                    562,
+                    0,
+                    1570,
+                    1000
+                  ],
+                  "inkGlyphCount": 3,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "without_decimal": {
+                  "gid0Count": 0,
+                  "glyphCount": 2,
+                  "advance": 1632,
+                  "glyphRunSHA256": "0681bff941cbfc5a77de2829a668d2c7a2d0ad50525a16ee918664be481e8011",
+                  "inkBoundsFontUnits": [
+                    562,
+                    0,
+                    1570,
+                    1000
+                  ],
+                  "inkGlyphCount": 2,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "empty_cell": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 816,
+                  "glyphRunSHA256": "ae17cdd8b9ff66b98f7f8e5d262cc50b0d342498087b018e9f92ec19677b00aa",
+                  "inkBoundsFontUnits": null,
+                  "inkGlyphCount": 0,
+                  "leftOverhang": null,
+                  "rightOverhang": null,
+                  "aboveHheaAscent": null,
+                  "belowHheaDescent": null,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "blank": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 200,
+                  "glyphRunSHA256": "0a9a9563a76cd8a3106f16ed817ddbfa17f4227ebb9f02393af9a090c69d335e",
+                  "inkBoundsFontUnits": null,
+                  "inkGlyphCount": 0,
+                  "leftOverhang": null,
+                  "rightOverhang": null,
+                  "aboveHheaAscent": null,
+                  "belowHheaDescent": null,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "all_segments": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 816,
+                  "glyphRunSHA256": "96fd6d5946d9c6ea51b2ef9681ca29f594de0dd014aba16758eab6d85282be6b",
+                  "inkBoundsFontUnits": [
+                    62,
+                    0,
+                    754,
+                    1000
+                  ],
+                  "inkGlyphCount": 1,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "underscore": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 816,
+                  "glyphRunSHA256": "78bd22e2132e56888b6be6b6b6a17cb9e656c758659ccd557c215fb98f875082",
+                  "inkBoundsFontUnits": [
+                    103,
+                    0,
+                    631,
+                    124
+                  ],
+                  "inkGlyphCount": 1,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "degree": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 816,
+                  "glyphRunSHA256": "f5b7930c6c9a19c6ab9a9845a663bbf7070e6f79cedcaa011f334f8e11921420",
+                  "inkBoundsFontUnits": [
+                    100,
+                    438,
+                    754,
+                    1000
+                  ],
+                  "inkGlyphCount": 1,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "case": {
+                  "gid0Count": 0,
+                  "glyphCount": 8,
+                  "advance": 5296,
+                  "glyphRunSHA256": "029567f91036527d20b9ebf88aa16c948c8b2099986fa51fc54e74c42aad0f05",
+                  "inkBoundsFontUnits": [
+                    62,
+                    0,
+                    5120,
+                    1000
+                  ],
+                  "inkGlyphCount": 6,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "unsupported": {
+                  "gid0Count": 4,
+                  "glyphCount": 7,
+                  "advance": 2056,
+                  "glyphRunSHA256": "dc6d6c8f8db70a9753450fb8f632a22af11700d3ab8b4fda116bd8fd8f4f5dcf",
+                  "inkBoundsFontUnits": [
+                    33,
+                    0,
+                    1990,
+                    666
+                  ],
+                  "inkGlyphCount": 4,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": [
+                    "U+002B",
+                    "U+1E9E",
+                    "U+03A9",
+                    "U+007E"
+                  ]
+                }
+              },
+              "specialGlyphs": {
+                "0": {
+                  "glyph": "zero",
+                  "advance": 816,
+                  "leftSideBearing": 62,
+                  "bounds": [
+                    62,
+                    0,
+                    754,
+                    1000
+                  ]
+                },
+                "1": {
+                  "glyph": "one",
+                  "advance": 816,
+                  "leftSideBearing": 562,
+                  "bounds": [
+                    562,
+                    45,
+                    754,
+                    955
+                  ]
+                },
+                "2": {
+                  "glyph": "two",
+                  "advance": 816,
+                  "leftSideBearing": 62,
+                  "bounds": [
+                    62,
+                    0,
+                    754,
+                    1000
+                  ]
+                },
+                "3": {
+                  "glyph": "three",
+                  "advance": 816,
+                  "leftSideBearing": 103,
+                  "bounds": [
+                    103,
+                    0,
+                    754,
+                    1000
+                  ]
+                },
+                "4": {
+                  "glyph": "four",
+                  "advance": 816,
+                  "leftSideBearing": 100,
+                  "bounds": [
+                    100,
+                    45,
+                    754,
+                    955
+                  ]
+                },
+                "5": {
+                  "glyph": "five",
+                  "advance": 816,
+                  "leftSideBearing": 100,
+                  "bounds": [
+                    100,
+                    0,
+                    716,
+                    1000
+                  ]
+                },
+                "6": {
+                  "glyph": "six",
+                  "advance": 816,
+                  "leftSideBearing": 62,
+                  "bounds": [
+                    62,
+                    0,
+                    716,
+                    1000
+                  ]
+                },
+                "7": {
+                  "glyph": "seven",
+                  "advance": 816,
+                  "leftSideBearing": 100,
+                  "bounds": [
+                    100,
+                    45,
+                    754,
+                    1000
+                  ]
+                },
+                "8": {
+                  "glyph": "eight",
+                  "advance": 816,
+                  "leftSideBearing": 62,
+                  "bounds": [
+                    62,
+                    0,
+                    754,
+                    1000
+                  ]
+                },
+                "9": {
+                  "glyph": "nine",
+                  "advance": 816,
+                  "leftSideBearing": 100,
+                  "bounds": [
+                    100,
+                    0,
+                    754,
+                    1000
+                  ]
+                },
+                " ": {
+                  "glyph": "space",
+                  "advance": 200,
+                  "leftSideBearing": 0,
+                  "bounds": null
+                },
+                "!": {
+                  "glyph": "exclam",
+                  "advance": 816,
+                  "leftSideBearing": 0,
+                  "bounds": null
+                },
+                "-": {
+                  "glyph": "hyphen",
+                  "advance": 816,
+                  "leftSideBearing": 175,
+                  "bounds": [
+                    175,
+                    438,
+                    640,
+                    562
+                  ]
+                },
+                ".": {
+                  "glyph": "period",
+                  "advance": 0,
+                  "leftSideBearing": -106,
+                  "bounds": [
+                    -106.0,
+                    0.0,
+                    18.0,
+                    124.0
+                  ]
+                },
+                ":": {
+                  "glyph": "colon",
+                  "advance": 200,
+                  "leftSideBearing": 20,
+                  "bounds": [
+                    20.0,
+                    219.0,
+                    180.0,
+                    754.0
+                  ]
+                },
+                "_": {
+                  "glyph": "underscore",
+                  "advance": 816,
+                  "leftSideBearing": 103,
+                  "bounds": [
+                    103,
+                    0,
+                    631,
+                    124
+                  ]
+                },
+                "°": {
+                  "glyph": "degree",
+                  "advance": 816,
+                  "leftSideBearing": 100,
+                  "bounds": [
+                    100,
+                    438,
+                    754,
+                    1000
+                  ]
+                },
+                "~": {
+                  "glyph": null,
+                  "advance": null,
+                  "leftSideBearing": null,
+                  "bounds": null
+                },
+                "+": {
+                  "glyph": null,
+                  "advance": null,
+                  "leftSideBearing": null,
+                  "bounds": null
+                }
+              },
+              "digitDistinctOutlineCount": 10,
+              "casePairsSameDrawing": [
+                "A/a",
+                "B/b",
+                "C/c",
+                "D/d",
+                "E/e",
+                "F/f",
+                "G/g",
+                "H/h",
+                "I/i",
+                "J/j",
+                "K/k",
+                "L/l",
+                "M/m",
+                "N/n",
+                "O/o",
+                "P/p",
+                "Q/q",
+                "R/r",
+                "S/s",
+                "T/t",
+                "U/u",
+                "V/v",
+                "W/w",
+                "X/x",
+                "Y/y",
+                "Z/z"
+              ],
+              "periodZeroAdvance": true,
+              "decimalAdvanceMatchesPlain": true,
+              "blankColonAdvanceEqual": true,
+              "emptyCellNoInk": true,
+              "emptyCellMatchesDigitAdvance": true,
+              "allSegmentsEight": true,
+              "scope": "Sampled font-coordinate cmap/advance/glyph bounds and exact LTR OT shaping, no general device/grid/layout/export or text role qualification."
+            }
+          }
+        },
+        {
+          "kind": "webfont",
+          "filename": "DSEG7Classic-BoldItalic.woff",
+          "sourcePath": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-BoldItalic.woff",
+          "bytes": 7060,
+          "sha256": "7718815f438f24b962ed45d1a17e0d2f21035de6c19387693740f7e51b21def3",
+          "gitBlobSha": "a75fbd37d21f2957a68da80257d10136c6698eb7",
+          "originType": "publisherArchive",
+          "url": "https://github.com/keshikan/DSEG/releases/download/v0.46/fonts-DSEG_v046.zip",
+          "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+          "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-BoldItalic.woff",
+          "font": {
+            "family": "DSEG7 Classic",
+            "style": "Bold Italic",
+            "postScriptName": "DSEG7Classic-BoldItalic",
+            "versionName": "Version 0.46",
+            "fontRevision": 0.459991455078125,
+            "fsType": 8,
+            "weightClass": 700,
+            "italic": true,
+            "unitsPerEm": 1000,
+            "glyphCount": 70,
+            "cmapMappedScalars": 69,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "ÄÖÜäöüßẞÀéèêëîïôöùûüÿæœÆŒñçåøÅØŠŽŁł€£¥",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "–—‘’“”…•−×÷≤≥",
+              "ascii_printable": "\"#$%&'()*+,/;<=>?@[\\]^`{|}~",
+              "latin1_letters": "ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿ",
+              "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+            },
+            "unicodeBlockMappedScalars": {
+              "Basic Latin": 68,
+              "Latin-1 Supplement": 1
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 68,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 1,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 0,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 0,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 0,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 0,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 0,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [],
+              "GPOS": []
+            },
+            "tables": [
+              "CFF ",
+              "FFTM",
+              "GDEF",
+              "OS/2",
+              "cmap",
+              "head",
+              "hhea",
+              "hmtx",
+              "maxp",
+              "name",
+              "post"
+            ]
+          }
+        },
+        {
+          "kind": "webfont",
+          "filename": "DSEG7Classic-BoldItalic.woff2",
+          "sourcePath": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-BoldItalic.woff2",
+          "bytes": 5168,
+          "sha256": "2ecdad41a391ad3addce4e2888ed75c85ac02d7326b2a54854c26f902168e748",
+          "gitBlobSha": "096a08a218952ed58139ffcf07e07d271453a0ba",
+          "originType": "publisherArchive",
+          "url": "https://github.com/keshikan/DSEG/releases/download/v0.46/fonts-DSEG_v046.zip",
+          "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+          "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-BoldItalic.woff2",
+          "font": {
+            "family": "DSEG7 Classic",
+            "style": "Bold Italic",
+            "postScriptName": "DSEG7Classic-BoldItalic",
+            "versionName": "Version 0.46",
+            "fontRevision": 0.459991455078125,
+            "fsType": 8,
+            "weightClass": 700,
+            "italic": true,
+            "unitsPerEm": 1000,
+            "glyphCount": 72,
+            "cmapMappedScalars": 69,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "ÄÖÜäöüßẞÀéèêëîïôöùûüÿæœÆŒñçåøÅØŠŽŁł€£¥",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "–—‘’“”…•−×÷≤≥",
+              "ascii_printable": "\"#$%&'()*+,/;<=>?@[\\]^`{|}~",
+              "latin1_letters": "ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿ",
+              "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+            },
+            "unicodeBlockMappedScalars": {
+              "Basic Latin": 68,
+              "Latin-1 Supplement": 1
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 68,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 1,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 0,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 0,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 0,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 0,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 0,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [],
+              "GPOS": []
+            },
+            "tables": [
+              "FFTM",
+              "GDEF",
+              "OS/2",
+              "cmap",
+              "cvt ",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post"
+            ]
+          }
+        },
+        {
+          "kind": "font",
+          "filename": "DSEG7Classic-Italic.ttf",
+          "sourcePath": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Italic.ttf",
+          "bytes": 23604,
+          "sha256": "ac657e847d8f6cc2741b2e94c6863207ff349e3a989381dbaaa979fffaf7d22e",
+          "gitBlobSha": "56383ba3258132779b13e5baecb1d7b98c1ed2c6",
+          "originType": "publisherArchive",
+          "url": "https://github.com/keshikan/DSEG/releases/download/v0.46/fonts-DSEG_v046.zip",
+          "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+          "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Italic.ttf",
+          "font": {
+            "family": "DSEG7 Classic",
+            "style": "Italic",
+            "postScriptName": "DSEG7Classic-Italic",
+            "versionName": "Version 0.46",
+            "fontRevision": 0.459991455078125,
+            "fsType": 8,
+            "weightClass": 400,
+            "italic": true,
+            "unitsPerEm": 1000,
+            "glyphCount": 72,
+            "cmapMappedScalars": 69,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "ÄÖÜäöüßẞÀéèêëîïôöùûüÿæœÆŒñçåøÅØŠŽŁł€£¥",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "–—‘’“”…•−×÷≤≥",
+              "ascii_printable": "\"#$%&'()*+,/;<=>?@[\\]^`{|}~",
+              "latin1_letters": "ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿ",
+              "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+            },
+            "unicodeBlockMappedScalars": {
+              "Basic Latin": 68,
+              "Latin-1 Supplement": 1
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 68,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 1,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 0,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 0,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 0,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 0,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 0,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [],
+              "GPOS": []
+            },
+            "tables": [
+              "FFTM",
+              "GDEF",
+              "OS/2",
+              "cmap",
+              "cvt ",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post"
+            ],
+            "segmentWitness": {
+              "probes": {
+                "clock": {
+                  "gid0Count": 0,
+                  "glyphCount": 8,
+                  "advance": 5296,
+                  "glyphRunSHA256": "a8292e31fe36ae73674a24dd21dd436b8f8b1562abf6770fee1d6bf24457c940",
+                  "inkBoundsFontUnits": [
+                    590,
+                    0,
+                    5196,
+                    1000
+                  ],
+                  "inkGlyphCount": 8,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "temperature": {
+                  "gid0Count": 0,
+                  "glyphCount": 9,
+                  "advance": 5912,
+                  "glyphRunSHA256": "1355a52798978f875f6f58cab2c8ad6b7109fdfa30186ba0a9e8c0ef8270b41b",
+                  "inkBoundsFontUnits": [
+                    62,
+                    0,
+                    5812,
+                    1000
+                  ],
+                  "inkGlyphCount": 8,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "digits": {
+                  "gid0Count": 0,
+                  "glyphCount": 10,
+                  "advance": 8160,
+                  "glyphRunSHA256": "4fd6a0fdf8af81cf5bd1101f8c92bc49f4d8faab9c4ae013da790ddd949c3509",
+                  "inkBoundsFontUnits": [
+                    62,
+                    0,
+                    8098,
+                    1000
+                  ],
+                  "inkGlyphCount": 10,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "decimal": {
+                  "gid0Count": 0,
+                  "glyphCount": 3,
+                  "advance": 1632,
+                  "glyphRunSHA256": "e883a962a6ba32cae859b724621d4b4ab24903b97b46ef894cfdc2b273dda526",
+                  "inkBoundsFontUnits": [
+                    590,
+                    0,
+                    1570,
+                    1000
+                  ],
+                  "inkGlyphCount": 3,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "without_decimal": {
+                  "gid0Count": 0,
+                  "glyphCount": 2,
+                  "advance": 1632,
+                  "glyphRunSHA256": "c982f92f90aaf96008fe64a96098716c19b8279ef520c5cf82a15c00f4c57269",
+                  "inkBoundsFontUnits": [
+                    590,
+                    0,
+                    1570,
+                    1000
+                  ],
+                  "inkGlyphCount": 2,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "empty_cell": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 816,
+                  "glyphRunSHA256": "ae17cdd8b9ff66b98f7f8e5d262cc50b0d342498087b018e9f92ec19677b00aa",
+                  "inkBoundsFontUnits": null,
+                  "inkGlyphCount": 0,
+                  "leftOverhang": null,
+                  "rightOverhang": null,
+                  "aboveHheaAscent": null,
+                  "belowHheaDescent": null,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "blank": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 200,
+                  "glyphRunSHA256": "0a9a9563a76cd8a3106f16ed817ddbfa17f4227ebb9f02393af9a090c69d335e",
+                  "inkBoundsFontUnits": null,
+                  "inkGlyphCount": 0,
+                  "leftOverhang": null,
+                  "rightOverhang": null,
+                  "aboveHheaAscent": null,
+                  "belowHheaDescent": null,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "all_segments": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 816,
+                  "glyphRunSHA256": "96fd6d5946d9c6ea51b2ef9681ca29f594de0dd014aba16758eab6d85282be6b",
+                  "inkBoundsFontUnits": [
+                    62,
+                    0,
+                    754,
+                    1000
+                  ],
+                  "inkGlyphCount": 1,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "underscore": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 816,
+                  "glyphRunSHA256": "a1c556ce347d4684b3268adcdbdf90d442d4dbd2361c6391b529a7ab30495492",
+                  "inkBoundsFontUnits": [
+                    103,
+                    0,
+                    631,
+                    93
+                  ],
+                  "inkGlyphCount": 1,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "degree": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 816,
+                  "glyphRunSHA256": "b9b5615a7d4104b37ada300c61175edcf409ace3463d0851c0049f697b6c51d7",
+                  "inkBoundsFontUnits": [
+                    100,
+                    453,
+                    754,
+                    1000
+                  ],
+                  "inkGlyphCount": 1,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "case": {
+                  "gid0Count": 0,
+                  "glyphCount": 8,
+                  "advance": 5296,
+                  "glyphRunSHA256": "4fdce22bf01bcc5e3b1d64e7f37b7b404b9188bcf3e757970a5f0023ed69f43e",
+                  "inkBoundsFontUnits": [
+                    62,
+                    0,
+                    5151,
+                    1000
+                  ],
+                  "inkGlyphCount": 6,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "unsupported": {
+                  "gid0Count": 4,
+                  "glyphCount": 7,
+                  "advance": 2056,
+                  "glyphRunSHA256": "dc6d6c8f8db70a9753450fb8f632a22af11700d3ab8b4fda116bd8fd8f4f5dcf",
+                  "inkBoundsFontUnits": [
+                    33,
+                    0,
+                    1990,
+                    666
+                  ],
+                  "inkGlyphCount": 4,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": [
+                    "U+002B",
+                    "U+1E9E",
+                    "U+03A9",
+                    "U+007E"
+                  ]
+                }
+              },
+              "specialGlyphs": {
+                "0": {
+                  "glyph": "zero",
+                  "advance": 816,
+                  "leftSideBearing": 62,
+                  "bounds": [
+                    62,
+                    0,
+                    754,
+                    1000
+                  ]
+                },
+                "1": {
+                  "glyph": "one",
+                  "advance": 816,
+                  "leftSideBearing": 590,
+                  "bounds": [
+                    590,
+                    45,
+                    754,
+                    955
+                  ]
+                },
+                "2": {
+                  "glyph": "two",
+                  "advance": 816,
+                  "leftSideBearing": 62,
+                  "bounds": [
+                    62,
+                    0,
+                    754,
+                    1000
+                  ]
+                },
+                "3": {
+                  "glyph": "three",
+                  "advance": 816,
+                  "leftSideBearing": 103,
+                  "bounds": [
+                    103,
+                    0,
+                    754,
+                    1000
+                  ]
+                },
+                "4": {
+                  "glyph": "four",
+                  "advance": 816,
+                  "leftSideBearing": 100,
+                  "bounds": [
+                    100,
+                    45,
+                    754,
+                    955
+                  ]
+                },
+                "5": {
+                  "glyph": "five",
+                  "advance": 816,
+                  "leftSideBearing": 100,
+                  "bounds": [
+                    100,
+                    0,
+                    716,
+                    1000
+                  ]
+                },
+                "6": {
+                  "glyph": "six",
+                  "advance": 816,
+                  "leftSideBearing": 62,
+                  "bounds": [
+                    62,
+                    0,
+                    716,
+                    1000
+                  ]
+                },
+                "7": {
+                  "glyph": "seven",
+                  "advance": 816,
+                  "leftSideBearing": 100,
+                  "bounds": [
+                    100,
+                    45,
+                    754,
+                    1000
+                  ]
+                },
+                "8": {
+                  "glyph": "eight",
+                  "advance": 816,
+                  "leftSideBearing": 62,
+                  "bounds": [
+                    62,
+                    0,
+                    754,
+                    1000
+                  ]
+                },
+                "9": {
+                  "glyph": "nine",
+                  "advance": 816,
+                  "leftSideBearing": 100,
+                  "bounds": [
+                    100,
+                    0,
+                    754,
+                    1000
+                  ]
+                },
+                " ": {
+                  "glyph": "space",
+                  "advance": 200,
+                  "leftSideBearing": 0,
+                  "bounds": null
+                },
+                "!": {
+                  "glyph": "exclam",
+                  "advance": 816,
+                  "leftSideBearing": 0,
+                  "bounds": null
+                },
+                "-": {
+                  "glyph": "hyphen",
+                  "advance": 816,
+                  "leftSideBearing": 144,
+                  "bounds": [
+                    144,
+                    453,
+                    671,
+                    547
+                  ]
+                },
+                ".": {
+                  "glyph": "period",
+                  "advance": 0,
+                  "leftSideBearing": -106,
+                  "bounds": [
+                    -106.0,
+                    0.0,
+                    18.0,
+                    124.0
+                  ]
+                },
+                ":": {
+                  "glyph": "colon",
+                  "advance": 200,
+                  "leftSideBearing": 20,
+                  "bounds": [
+                    20.0,
+                    219.0,
+                    180.0,
+                    754.0
+                  ]
+                },
+                "_": {
+                  "glyph": "underscore",
+                  "advance": 816,
+                  "leftSideBearing": 103,
+                  "bounds": [
+                    103,
+                    0,
+                    631,
+                    93
+                  ]
+                },
+                "°": {
+                  "glyph": "degree",
+                  "advance": 816,
+                  "leftSideBearing": 100,
+                  "bounds": [
+                    100,
+                    453,
+                    754,
+                    1000
+                  ]
+                },
+                "~": {
+                  "glyph": null,
+                  "advance": null,
+                  "leftSideBearing": null,
+                  "bounds": null
+                },
+                "+": {
+                  "glyph": null,
+                  "advance": null,
+                  "leftSideBearing": null,
+                  "bounds": null
+                }
+              },
+              "digitDistinctOutlineCount": 10,
+              "casePairsSameDrawing": [
+                "A/a",
+                "B/b",
+                "C/c",
+                "D/d",
+                "E/e",
+                "F/f",
+                "G/g",
+                "H/h",
+                "I/i",
+                "J/j",
+                "K/k",
+                "L/l",
+                "M/m",
+                "N/n",
+                "O/o",
+                "P/p",
+                "Q/q",
+                "R/r",
+                "S/s",
+                "T/t",
+                "U/u",
+                "V/v",
+                "W/w",
+                "X/x",
+                "Y/y",
+                "Z/z"
+              ],
+              "periodZeroAdvance": true,
+              "decimalAdvanceMatchesPlain": true,
+              "blankColonAdvanceEqual": true,
+              "emptyCellNoInk": true,
+              "emptyCellMatchesDigitAdvance": true,
+              "allSegmentsEight": true,
+              "scope": "Sampled font-coordinate cmap/advance/glyph bounds and exact LTR OT shaping, no general device/grid/layout/export or text role qualification."
+            }
+          }
+        },
+        {
+          "kind": "webfont",
+          "filename": "DSEG7Classic-Italic.woff",
+          "sourcePath": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Italic.woff",
+          "bytes": 7056,
+          "sha256": "1c05c43871492e30d7ba89a97e882494707cde22a1ad71a4bed429c88579b72a",
+          "gitBlobSha": "c868a381c87eab5dbc10493642ca1b1fe22945a2",
+          "originType": "publisherArchive",
+          "url": "https://github.com/keshikan/DSEG/releases/download/v0.46/fonts-DSEG_v046.zip",
+          "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+          "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Italic.woff",
+          "font": {
+            "family": "DSEG7 Classic",
+            "style": "Italic",
+            "postScriptName": "DSEG7Classic-Italic",
+            "versionName": "Version 0.46",
+            "fontRevision": 0.459991455078125,
+            "fsType": 8,
+            "weightClass": 400,
+            "italic": true,
+            "unitsPerEm": 1000,
+            "glyphCount": 70,
+            "cmapMappedScalars": 69,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "ÄÖÜäöüßẞÀéèêëîïôöùûüÿæœÆŒñçåøÅØŠŽŁł€£¥",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "–—‘’“”…•−×÷≤≥",
+              "ascii_printable": "\"#$%&'()*+,/;<=>?@[\\]^`{|}~",
+              "latin1_letters": "ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿ",
+              "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+            },
+            "unicodeBlockMappedScalars": {
+              "Basic Latin": 68,
+              "Latin-1 Supplement": 1
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 68,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 1,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 0,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 0,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 0,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 0,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 0,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [],
+              "GPOS": []
+            },
+            "tables": [
+              "CFF ",
+              "FFTM",
+              "GDEF",
+              "OS/2",
+              "cmap",
+              "head",
+              "hhea",
+              "hmtx",
+              "maxp",
+              "name",
+              "post"
+            ]
+          }
+        },
+        {
+          "kind": "webfont",
+          "filename": "DSEG7Classic-Italic.woff2",
+          "sourcePath": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Italic.woff2",
+          "bytes": 5124,
+          "sha256": "383af6b9f743706d055459521e1cd2de8b080ce25300fc78661edec3d1129580",
+          "gitBlobSha": "937675ecba9a9cfccf92ffe131ee53f2c339178b",
+          "originType": "publisherArchive",
+          "url": "https://github.com/keshikan/DSEG/releases/download/v0.46/fonts-DSEG_v046.zip",
+          "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+          "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Italic.woff2",
+          "font": {
+            "family": "DSEG7 Classic",
+            "style": "Italic",
+            "postScriptName": "DSEG7Classic-Italic",
+            "versionName": "Version 0.46",
+            "fontRevision": 0.459991455078125,
+            "fsType": 8,
+            "weightClass": 400,
+            "italic": true,
+            "unitsPerEm": 1000,
+            "glyphCount": 72,
+            "cmapMappedScalars": 69,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "ÄÖÜäöüßẞÀéèêëîïôöùûüÿæœÆŒñçåøÅØŠŽŁł€£¥",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "–—‘’“”…•−×÷≤≥",
+              "ascii_printable": "\"#$%&'()*+,/;<=>?@[\\]^`{|}~",
+              "latin1_letters": "ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿ",
+              "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+            },
+            "unicodeBlockMappedScalars": {
+              "Basic Latin": 68,
+              "Latin-1 Supplement": 1
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 68,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 1,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 0,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 0,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 0,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 0,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 0,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [],
+              "GPOS": []
+            },
+            "tables": [
+              "FFTM",
+              "GDEF",
+              "OS/2",
+              "cmap",
+              "cvt ",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post"
+            ]
+          }
+        },
+        {
+          "kind": "font",
+          "filename": "DSEG7Classic-Light.ttf",
+          "sourcePath": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Light.ttf",
+          "bytes": 23088,
+          "sha256": "8f6bf9cb8980101ee5fd375737cf8377dcb9d69fe45ca0d5bb82db99e631f44a",
+          "gitBlobSha": "642e9824673dec17dd45968f352ca96a714d55d4",
+          "originType": "publisherArchive",
+          "url": "https://github.com/keshikan/DSEG/releases/download/v0.46/fonts-DSEG_v046.zip",
+          "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+          "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Light.ttf",
+          "font": {
+            "family": "DSEG7 Classic",
+            "style": "Light",
+            "postScriptName": "DSEG7Classic-Light",
+            "versionName": "Version 0.46",
+            "fontRevision": 0.459991455078125,
+            "fsType": 8,
+            "weightClass": 300,
+            "italic": false,
+            "unitsPerEm": 1000,
+            "glyphCount": 72,
+            "cmapMappedScalars": 69,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "ÄÖÜäöüßẞÀéèêëîïôöùûüÿæœÆŒñçåøÅØŠŽŁł€£¥",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "–—‘’“”…•−×÷≤≥",
+              "ascii_printable": "\"#$%&'()*+,/;<=>?@[\\]^`{|}~",
+              "latin1_letters": "ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿ",
+              "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+            },
+            "unicodeBlockMappedScalars": {
+              "Basic Latin": 68,
+              "Latin-1 Supplement": 1
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 68,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 1,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 0,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 0,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 0,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 0,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 0,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [],
+              "GPOS": []
+            },
+            "tables": [
+              "FFTM",
+              "GDEF",
+              "OS/2",
+              "cmap",
+              "cvt ",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post"
+            ],
+            "segmentWitness": {
+              "probes": {
+                "clock": {
+                  "gid0Count": 0,
+                  "glyphCount": 8,
+                  "advance": 5296,
+                  "glyphRunSHA256": "ff256164c7c0c679cbe048f846e640a5673085b74a58e24bee2977bfa3d0cb63",
+                  "inkBoundsFontUnits": [
+                    655,
+                    0,
+                    5197,
+                    1000
+                  ],
+                  "inkGlyphCount": 8,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "temperature": {
+                  "gid0Count": 0,
+                  "glyphCount": 9,
+                  "advance": 5912,
+                  "glyphRunSHA256": "f8f220df8f3ef58209451a6326ef9007d92d8680d0795be8fe17538fa578b28b",
+                  "inkBoundsFontUnits": [
+                    99,
+                    0,
+                    5813,
+                    1000
+                  ],
+                  "inkGlyphCount": 8,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "digits": {
+                  "gid0Count": 0,
+                  "glyphCount": 10,
+                  "advance": 8160,
+                  "glyphRunSHA256": "f95ffa1a1822b65dd81c4f1b170c8e4cfdb2b7163de67b87a6d2393c51fcc9fe",
+                  "inkBoundsFontUnits": [
+                    99,
+                    0,
+                    8061,
+                    1000
+                  ],
+                  "inkGlyphCount": 10,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "decimal": {
+                  "gid0Count": 0,
+                  "glyphCount": 3,
+                  "advance": 1632,
+                  "glyphRunSHA256": "4874fa8c12616ca9318dfe2512f8180cc4c726f8119736bd236d611f0c811468",
+                  "inkBoundsFontUnits": [
+                    655,
+                    0,
+                    1533,
+                    1000
+                  ],
+                  "inkGlyphCount": 3,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "without_decimal": {
+                  "gid0Count": 0,
+                  "glyphCount": 2,
+                  "advance": 1632,
+                  "glyphRunSHA256": "bbea534fe87a5e659e456f6f2b3da71840db314caa1de947372904725db8ebe3",
+                  "inkBoundsFontUnits": [
+                    655,
+                    0,
+                    1533,
+                    1000
+                  ],
+                  "inkGlyphCount": 2,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "empty_cell": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 816,
+                  "glyphRunSHA256": "ae17cdd8b9ff66b98f7f8e5d262cc50b0d342498087b018e9f92ec19677b00aa",
+                  "inkBoundsFontUnits": null,
+                  "inkGlyphCount": 0,
+                  "leftOverhang": null,
+                  "rightOverhang": null,
+                  "aboveHheaAscent": null,
+                  "belowHheaDescent": null,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "blank": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 200,
+                  "glyphRunSHA256": "0a9a9563a76cd8a3106f16ed817ddbfa17f4227ebb9f02393af9a090c69d335e",
+                  "inkBoundsFontUnits": null,
+                  "inkGlyphCount": 0,
+                  "leftOverhang": null,
+                  "rightOverhang": null,
+                  "aboveHheaAscent": null,
+                  "belowHheaDescent": null,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "all_segments": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 816,
+                  "glyphRunSHA256": "f8dede6c8a191919264bf64145fd8a5777bac2dfee86b43d45b124780b07c347",
+                  "inkBoundsFontUnits": [
+                    99,
+                    0,
+                    717,
+                    1000
+                  ],
+                  "inkGlyphCount": 1,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "underscore": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 816,
+                  "glyphRunSHA256": "fe1fbb8e5c37f463ffa06a9b687cbda4da72a58f400a8174f31b6c43e2854276",
+                  "inkBoundsFontUnits": [
+                    141,
+                    0,
+                    675,
+                    62
+                  ],
+                  "inkGlyphCount": 1,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "degree": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 816,
+                  "glyphRunSHA256": "1348afd53dbb372aba8737bd50f00d4133c03ad3cf000fa5de46d1e24d5ebce8",
+                  "inkBoundsFontUnits": [
+                    99,
+                    469,
+                    717,
+                    1000
+                  ],
+                  "inkGlyphCount": 1,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "case": {
+                  "gid0Count": 0,
+                  "glyphCount": 8,
+                  "advance": 5296,
+                  "glyphRunSHA256": "936ee9ddb13377a5777e6d62766820e793b481d023c5cc528ae44b6ad286ff9b",
+                  "inkBoundsFontUnits": [
+                    99,
+                    0,
+                    5155,
+                    1000
+                  ],
+                  "inkGlyphCount": 6,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "unsupported": {
+                  "gid0Count": 4,
+                  "glyphCount": 7,
+                  "advance": 2056,
+                  "glyphRunSHA256": "dc6d6c8f8db70a9753450fb8f632a22af11700d3ab8b4fda116bd8fd8f4f5dcf",
+                  "inkBoundsFontUnits": [
+                    33,
+                    0,
+                    1990,
+                    666
+                  ],
+                  "inkGlyphCount": 4,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": [
+                    "U+002B",
+                    "U+1E9E",
+                    "U+03A9",
+                    "U+007E"
+                  ]
+                }
+              },
+              "specialGlyphs": {
+                "0": {
+                  "glyph": "zero",
+                  "advance": 816,
+                  "leftSideBearing": 99,
+                  "bounds": [
+                    99,
+                    0,
+                    717,
+                    1000
+                  ]
+                },
+                "1": {
+                  "glyph": "one",
+                  "advance": 816,
+                  "leftSideBearing": 655,
+                  "bounds": [
+                    655,
+                    42,
+                    717,
+                    958
+                  ]
+                },
+                "2": {
+                  "glyph": "two",
+                  "advance": 816,
+                  "leftSideBearing": 99,
+                  "bounds": [
+                    99,
+                    0,
+                    717,
+                    1000
+                  ]
+                },
+                "3": {
+                  "glyph": "three",
+                  "advance": 816,
+                  "leftSideBearing": 141,
+                  "bounds": [
+                    141,
+                    0,
+                    717,
+                    1000
+                  ]
+                },
+                "4": {
+                  "glyph": "four",
+                  "advance": 816,
+                  "leftSideBearing": 99,
+                  "bounds": [
+                    99,
+                    42,
+                    717,
+                    958
+                  ]
+                },
+                "5": {
+                  "glyph": "five",
+                  "advance": 816,
+                  "leftSideBearing": 99,
+                  "bounds": [
+                    99,
+                    0,
+                    717,
+                    1000
+                  ]
+                },
+                "6": {
+                  "glyph": "six",
+                  "advance": 816,
+                  "leftSideBearing": 99,
+                  "bounds": [
+                    99,
+                    0,
+                    717,
+                    1000
+                  ]
+                },
+                "7": {
+                  "glyph": "seven",
+                  "advance": 816,
+                  "leftSideBearing": 99,
+                  "bounds": [
+                    99,
+                    42,
+                    717,
+                    1000
+                  ]
+                },
+                "8": {
+                  "glyph": "eight",
+                  "advance": 816,
+                  "leftSideBearing": 99,
+                  "bounds": [
+                    99,
+                    0,
+                    717,
+                    1000
+                  ]
+                },
+                "9": {
+                  "glyph": "nine",
+                  "advance": 816,
+                  "leftSideBearing": 99,
+                  "bounds": [
+                    99,
+                    0,
+                    717,
+                    1000
+                  ]
+                },
+                " ": {
+                  "glyph": "space",
+                  "advance": 200,
+                  "leftSideBearing": 0,
+                  "bounds": null
+                },
+                "!": {
+                  "glyph": "exclam",
+                  "advance": 816,
+                  "leftSideBearing": 0,
+                  "bounds": null
+                },
+                "-": {
+                  "glyph": "hyphen",
+                  "advance": 816,
+                  "leftSideBearing": 141,
+                  "bounds": [
+                    141,
+                    469,
+                    675,
+                    531
+                  ]
+                },
+                ".": {
+                  "glyph": "period",
+                  "advance": 0,
+                  "leftSideBearing": -62,
+                  "bounds": [
+                    -62.0,
+                    0.0,
+                    62.0,
+                    124.0
+                  ]
+                },
+                ":": {
+                  "glyph": "colon",
+                  "advance": 200,
+                  "leftSideBearing": 38,
+                  "bounds": [
+                    38.0,
+                    219.0,
+                    162.0,
+                    754.0
+                  ]
+                },
+                "_": {
+                  "glyph": "underscore",
+                  "advance": 816,
+                  "leftSideBearing": 141,
+                  "bounds": [
+                    141,
+                    0,
+                    675,
+                    62
+                  ]
+                },
+                "°": {
+                  "glyph": "degree",
+                  "advance": 816,
+                  "leftSideBearing": 99,
+                  "bounds": [
+                    99,
+                    469,
+                    717,
+                    1000
+                  ]
+                },
+                "~": {
+                  "glyph": null,
+                  "advance": null,
+                  "leftSideBearing": null,
+                  "bounds": null
+                },
+                "+": {
+                  "glyph": null,
+                  "advance": null,
+                  "leftSideBearing": null,
+                  "bounds": null
+                }
+              },
+              "digitDistinctOutlineCount": 10,
+              "casePairsSameDrawing": [
+                "A/a",
+                "B/b",
+                "C/c",
+                "D/d",
+                "E/e",
+                "F/f",
+                "G/g",
+                "H/h",
+                "I/i",
+                "J/j",
+                "K/k",
+                "L/l",
+                "M/m",
+                "N/n",
+                "O/o",
+                "P/p",
+                "Q/q",
+                "R/r",
+                "S/s",
+                "T/t",
+                "U/u",
+                "V/v",
+                "W/w",
+                "X/x",
+                "Y/y",
+                "Z/z"
+              ],
+              "periodZeroAdvance": true,
+              "decimalAdvanceMatchesPlain": true,
+              "blankColonAdvanceEqual": true,
+              "emptyCellNoInk": true,
+              "emptyCellMatchesDigitAdvance": true,
+              "allSegmentsEight": true,
+              "scope": "Sampled font-coordinate cmap/advance/glyph bounds and exact LTR OT shaping, no general device/grid/layout/export or text role qualification."
+            }
+          }
+        },
+        {
+          "kind": "webfont",
+          "filename": "DSEG7Classic-Light.woff",
+          "sourcePath": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Light.woff",
+          "bytes": 7020,
+          "sha256": "e0bbb3648f94e31498bdd8afd4002f391d70837a999cb4401b59a1f9bc547256",
+          "gitBlobSha": "322b6293ea93d859acb0a885b251ce3831fcc179",
+          "originType": "publisherArchive",
+          "url": "https://github.com/keshikan/DSEG/releases/download/v0.46/fonts-DSEG_v046.zip",
+          "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+          "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Light.woff",
+          "font": {
+            "family": "DSEG7 Classic",
+            "style": "Light",
+            "postScriptName": "DSEG7Classic-Light",
+            "versionName": "Version 0.46",
+            "fontRevision": 0.459991455078125,
+            "fsType": 8,
+            "weightClass": 300,
+            "italic": false,
+            "unitsPerEm": 1000,
+            "glyphCount": 70,
+            "cmapMappedScalars": 69,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "ÄÖÜäöüßẞÀéèêëîïôöùûüÿæœÆŒñçåøÅØŠŽŁł€£¥",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "–—‘’“”…•−×÷≤≥",
+              "ascii_printable": "\"#$%&'()*+,/;<=>?@[\\]^`{|}~",
+              "latin1_letters": "ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿ",
+              "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+            },
+            "unicodeBlockMappedScalars": {
+              "Basic Latin": 68,
+              "Latin-1 Supplement": 1
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 68,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 1,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 0,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 0,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 0,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 0,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 0,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [],
+              "GPOS": []
+            },
+            "tables": [
+              "CFF ",
+              "FFTM",
+              "GDEF",
+              "OS/2",
+              "cmap",
+              "head",
+              "hhea",
+              "hmtx",
+              "maxp",
+              "name",
+              "post"
+            ]
+          }
+        },
+        {
+          "kind": "webfont",
+          "filename": "DSEG7Classic-Light.woff2",
+          "sourcePath": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Light.woff2",
+          "bytes": 5128,
+          "sha256": "149b8e1c74bdaca608fd38fec9e3e867752897ff49770705251162715d8b1850",
+          "gitBlobSha": "68cff7bdbe38e5b05f461c1380852c72c327280a",
+          "originType": "publisherArchive",
+          "url": "https://github.com/keshikan/DSEG/releases/download/v0.46/fonts-DSEG_v046.zip",
+          "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+          "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Light.woff2",
+          "font": {
+            "family": "DSEG7 Classic",
+            "style": "Light",
+            "postScriptName": "DSEG7Classic-Light",
+            "versionName": "Version 0.46",
+            "fontRevision": 0.459991455078125,
+            "fsType": 8,
+            "weightClass": 300,
+            "italic": false,
+            "unitsPerEm": 1000,
+            "glyphCount": 72,
+            "cmapMappedScalars": 69,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "ÄÖÜäöüßẞÀéèêëîïôöùûüÿæœÆŒñçåøÅØŠŽŁł€£¥",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "–—‘’“”…•−×÷≤≥",
+              "ascii_printable": "\"#$%&'()*+,/;<=>?@[\\]^`{|}~",
+              "latin1_letters": "ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿ",
+              "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+            },
+            "unicodeBlockMappedScalars": {
+              "Basic Latin": 68,
+              "Latin-1 Supplement": 1
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 68,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 1,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 0,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 0,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 0,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 0,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 0,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [],
+              "GPOS": []
+            },
+            "tables": [
+              "FFTM",
+              "GDEF",
+              "OS/2",
+              "cmap",
+              "cvt ",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post"
+            ]
+          }
+        },
+        {
+          "kind": "font",
+          "filename": "DSEG7Classic-LightItalic.ttf",
+          "sourcePath": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-LightItalic.ttf",
+          "bytes": 23500,
+          "sha256": "9e839412848b95879949de1eac6faacfc0d74efeab32bb1bc85815ba315ce5f0",
+          "gitBlobSha": "5097587db2f4baf482a0424b7f1f8636a803a9bd",
+          "originType": "publisherArchive",
+          "url": "https://github.com/keshikan/DSEG/releases/download/v0.46/fonts-DSEG_v046.zip",
+          "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+          "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-LightItalic.ttf",
+          "font": {
+            "family": "DSEG7 Classic",
+            "style": "Light Italic",
+            "postScriptName": "DSEG7Classic-LightItalic",
+            "versionName": "Version 0.46",
+            "fontRevision": 0.459991455078125,
+            "fsType": 8,
+            "weightClass": 300,
+            "italic": true,
+            "unitsPerEm": 1000,
+            "glyphCount": 72,
+            "cmapMappedScalars": 69,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "ÄÖÜäöüßẞÀéèêëîïôöùûüÿæœÆŒñçåøÅØŠŽŁł€£¥",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "–—‘’“”…•−×÷≤≥",
+              "ascii_printable": "\"#$%&'()*+,/;<=>?@[\\]^`{|}~",
+              "latin1_letters": "ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿ",
+              "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+            },
+            "unicodeBlockMappedScalars": {
+              "Basic Latin": 68,
+              "Latin-1 Supplement": 1
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 68,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 1,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 0,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 0,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 0,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 0,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 0,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [],
+              "GPOS": []
+            },
+            "tables": [
+              "FFTM",
+              "GDEF",
+              "OS/2",
+              "cmap",
+              "cvt ",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post"
+            ],
+            "segmentWitness": {
+              "probes": {
+                "clock": {
+                  "gid0Count": 0,
+                  "glyphCount": 8,
+                  "advance": 5296,
+                  "glyphRunSHA256": "67f0a43317b0a699f84cd10a63a6c992aefd0fca7552f0179894e6d5bd35b4a9",
+                  "inkBoundsFontUnits": [
+                    618,
+                    0,
+                    5196,
+                    1000
+                  ],
+                  "inkGlyphCount": 8,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "temperature": {
+                  "gid0Count": 0,
+                  "glyphCount": 9,
+                  "advance": 5912,
+                  "glyphRunSHA256": "2317eed66e926ef4567040682d492da49b217de7d249961f624280986e34ec4b",
+                  "inkBoundsFontUnits": [
+                    62,
+                    0,
+                    5812,
+                    1000
+                  ],
+                  "inkGlyphCount": 8,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "digits": {
+                  "gid0Count": 0,
+                  "glyphCount": 10,
+                  "advance": 8160,
+                  "glyphRunSHA256": "57783c52b7ba1c76ea87882001680da7b219b668a2814903d2ab3677e06eb187",
+                  "inkBoundsFontUnits": [
+                    62,
+                    0,
+                    8098,
+                    1000
+                  ],
+                  "inkGlyphCount": 10,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "decimal": {
+                  "gid0Count": 0,
+                  "glyphCount": 3,
+                  "advance": 1632,
+                  "glyphRunSHA256": "00475dbcbb12790568cc24a1c5e02ba315d95b8d2416bff8b052f17484a7c7d6",
+                  "inkBoundsFontUnits": [
+                    618,
+                    0,
+                    1570,
+                    1000
+                  ],
+                  "inkGlyphCount": 3,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "without_decimal": {
+                  "gid0Count": 0,
+                  "glyphCount": 2,
+                  "advance": 1632,
+                  "glyphRunSHA256": "8f9f19cdaa8e4c3a5e97ad29e4067215bba984d3ecbbae9e2f9158375af4051c",
+                  "inkBoundsFontUnits": [
+                    618,
+                    0,
+                    1570,
+                    1000
+                  ],
+                  "inkGlyphCount": 2,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "empty_cell": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 816,
+                  "glyphRunSHA256": "ae17cdd8b9ff66b98f7f8e5d262cc50b0d342498087b018e9f92ec19677b00aa",
+                  "inkBoundsFontUnits": null,
+                  "inkGlyphCount": 0,
+                  "leftOverhang": null,
+                  "rightOverhang": null,
+                  "aboveHheaAscent": null,
+                  "belowHheaDescent": null,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "blank": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 200,
+                  "glyphRunSHA256": "0a9a9563a76cd8a3106f16ed817ddbfa17f4227ebb9f02393af9a090c69d335e",
+                  "inkBoundsFontUnits": null,
+                  "inkGlyphCount": 0,
+                  "leftOverhang": null,
+                  "rightOverhang": null,
+                  "aboveHheaAscent": null,
+                  "belowHheaDescent": null,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "all_segments": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 816,
+                  "glyphRunSHA256": "96fd6d5946d9c6ea51b2ef9681ca29f594de0dd014aba16758eab6d85282be6b",
+                  "inkBoundsFontUnits": [
+                    62,
+                    0,
+                    754,
+                    1000
+                  ],
+                  "inkGlyphCount": 1,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "underscore": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 816,
+                  "glyphRunSHA256": "aec0f0a3913f27b10c6c73db1c74843da5010652571542736814eaa85df8e3b3",
+                  "inkBoundsFontUnits": [
+                    100,
+                    0,
+                    634,
+                    62
+                  ],
+                  "inkGlyphCount": 1,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "degree": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 816,
+                  "glyphRunSHA256": "ae28e7d624842f5803c5f982bcaf64a16d1aeff3d1e29726ad54644528236122",
+                  "inkBoundsFontUnits": [
+                    100,
+                    469,
+                    754,
+                    1000
+                  ],
+                  "inkGlyphCount": 1,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "case": {
+                  "gid0Count": 0,
+                  "glyphCount": 8,
+                  "advance": 5296,
+                  "glyphRunSHA256": "c709c80a4639faf7376926d0f99a5d07575da8099d7e4df36877d1f7d7f1c1e7",
+                  "inkBoundsFontUnits": [
+                    62,
+                    0,
+                    5155,
+                    1000
+                  ],
+                  "inkGlyphCount": 6,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "unsupported": {
+                  "gid0Count": 4,
+                  "glyphCount": 7,
+                  "advance": 2056,
+                  "glyphRunSHA256": "dc6d6c8f8db70a9753450fb8f632a22af11700d3ab8b4fda116bd8fd8f4f5dcf",
+                  "inkBoundsFontUnits": [
+                    33,
+                    0,
+                    1990,
+                    666
+                  ],
+                  "inkGlyphCount": 4,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": [
+                    "U+002B",
+                    "U+1E9E",
+                    "U+03A9",
+                    "U+007E"
+                  ]
+                }
+              },
+              "specialGlyphs": {
+                "0": {
+                  "glyph": "zero",
+                  "advance": 816,
+                  "leftSideBearing": 62,
+                  "bounds": [
+                    62,
+                    0,
+                    754,
+                    1000
+                  ]
+                },
+                "1": {
+                  "glyph": "one",
+                  "advance": 816,
+                  "leftSideBearing": 618,
+                  "bounds": [
+                    618,
+                    42,
+                    754,
+                    958
+                  ]
+                },
+                "2": {
+                  "glyph": "two",
+                  "advance": 816,
+                  "leftSideBearing": 62,
+                  "bounds": [
+                    62,
+                    0,
+                    754,
+                    1000
+                  ]
+                },
+                "3": {
+                  "glyph": "three",
+                  "advance": 816,
+                  "leftSideBearing": 100,
+                  "bounds": [
+                    100,
+                    0,
+                    754,
+                    1000
+                  ]
+                },
+                "4": {
+                  "glyph": "four",
+                  "advance": 816,
+                  "leftSideBearing": 100,
+                  "bounds": [
+                    100,
+                    42,
+                    754,
+                    958
+                  ]
+                },
+                "5": {
+                  "glyph": "five",
+                  "advance": 816,
+                  "leftSideBearing": 100,
+                  "bounds": [
+                    100,
+                    0,
+                    716,
+                    1000
+                  ]
+                },
+                "6": {
+                  "glyph": "six",
+                  "advance": 816,
+                  "leftSideBearing": 62,
+                  "bounds": [
+                    62,
+                    0,
+                    716,
+                    1000
+                  ]
+                },
+                "7": {
+                  "glyph": "seven",
+                  "advance": 816,
+                  "leftSideBearing": 100,
+                  "bounds": [
+                    100,
+                    42,
+                    754,
+                    1000
+                  ]
+                },
+                "8": {
+                  "glyph": "eight",
+                  "advance": 816,
+                  "leftSideBearing": 62,
+                  "bounds": [
+                    62,
+                    0,
+                    754,
+                    1000
+                  ]
+                },
+                "9": {
+                  "glyph": "nine",
+                  "advance": 816,
+                  "leftSideBearing": 100,
+                  "bounds": [
+                    100,
+                    0,
+                    754,
+                    1000
+                  ]
+                },
+                " ": {
+                  "glyph": "space",
+                  "advance": 200,
+                  "leftSideBearing": 0,
+                  "bounds": null
+                },
+                "!": {
+                  "glyph": "exclam",
+                  "advance": 816,
+                  "leftSideBearing": 0,
+                  "bounds": null
+                },
+                "-": {
+                  "glyph": "hyphen",
+                  "advance": 816,
+                  "leftSideBearing": 141,
+                  "bounds": [
+                    141,
+                    469,
+                    675,
+                    531
+                  ]
+                },
+                ".": {
+                  "glyph": "period",
+                  "advance": 0,
+                  "leftSideBearing": -106,
+                  "bounds": [
+                    -106.0,
+                    0.0,
+                    18.0,
+                    124.0
+                  ]
+                },
+                ":": {
+                  "glyph": "colon",
+                  "advance": 200,
+                  "leftSideBearing": 20,
+                  "bounds": [
+                    20.0,
+                    219.0,
+                    180.0,
+                    754.0
+                  ]
+                },
+                "_": {
+                  "glyph": "underscore",
+                  "advance": 816,
+                  "leftSideBearing": 100,
+                  "bounds": [
+                    100,
+                    0,
+                    634,
+                    62
+                  ]
+                },
+                "°": {
+                  "glyph": "degree",
+                  "advance": 816,
+                  "leftSideBearing": 100,
+                  "bounds": [
+                    100,
+                    469,
+                    754,
+                    1000
+                  ]
+                },
+                "~": {
+                  "glyph": null,
+                  "advance": null,
+                  "leftSideBearing": null,
+                  "bounds": null
+                },
+                "+": {
+                  "glyph": null,
+                  "advance": null,
+                  "leftSideBearing": null,
+                  "bounds": null
+                }
+              },
+              "digitDistinctOutlineCount": 10,
+              "casePairsSameDrawing": [
+                "A/a",
+                "B/b",
+                "C/c",
+                "D/d",
+                "E/e",
+                "F/f",
+                "G/g",
+                "H/h",
+                "I/i",
+                "J/j",
+                "K/k",
+                "L/l",
+                "M/m",
+                "N/n",
+                "O/o",
+                "P/p",
+                "Q/q",
+                "R/r",
+                "S/s",
+                "T/t",
+                "U/u",
+                "V/v",
+                "W/w",
+                "X/x",
+                "Y/y",
+                "Z/z"
+              ],
+              "periodZeroAdvance": true,
+              "decimalAdvanceMatchesPlain": true,
+              "blankColonAdvanceEqual": true,
+              "emptyCellNoInk": true,
+              "emptyCellMatchesDigitAdvance": true,
+              "allSegmentsEight": true,
+              "scope": "Sampled font-coordinate cmap/advance/glyph bounds and exact LTR OT shaping, no general device/grid/layout/export or text role qualification."
+            }
+          }
+        },
+        {
+          "kind": "webfont",
+          "filename": "DSEG7Classic-LightItalic.woff",
+          "sourcePath": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-LightItalic.woff",
+          "bytes": 6972,
+          "sha256": "21106703c63ee8d084d8ffb5e882f9648e677c0584f9d7263f1dba060899de87",
+          "gitBlobSha": "c7e1909e41f7f6472bb96524a32b7685b4805854",
+          "originType": "publisherArchive",
+          "url": "https://github.com/keshikan/DSEG/releases/download/v0.46/fonts-DSEG_v046.zip",
+          "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+          "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-LightItalic.woff",
+          "font": {
+            "family": "DSEG7 Classic",
+            "style": "Light Italic",
+            "postScriptName": "DSEG7Classic-LightItalic",
+            "versionName": "Version 0.46",
+            "fontRevision": 0.459991455078125,
+            "fsType": 8,
+            "weightClass": 300,
+            "italic": true,
+            "unitsPerEm": 1000,
+            "glyphCount": 70,
+            "cmapMappedScalars": 69,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "ÄÖÜäöüßẞÀéèêëîïôöùûüÿæœÆŒñçåøÅØŠŽŁł€£¥",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "–—‘’“”…•−×÷≤≥",
+              "ascii_printable": "\"#$%&'()*+,/;<=>?@[\\]^`{|}~",
+              "latin1_letters": "ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿ",
+              "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+            },
+            "unicodeBlockMappedScalars": {
+              "Basic Latin": 68,
+              "Latin-1 Supplement": 1
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 68,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 1,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 0,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 0,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 0,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 0,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 0,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [],
+              "GPOS": []
+            },
+            "tables": [
+              "CFF ",
+              "FFTM",
+              "GDEF",
+              "OS/2",
+              "cmap",
+              "head",
+              "hhea",
+              "hmtx",
+              "maxp",
+              "name",
+              "post"
+            ]
+          }
+        },
+        {
+          "kind": "webfont",
+          "filename": "DSEG7Classic-LightItalic.woff2",
+          "sourcePath": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-LightItalic.woff2",
+          "bytes": 5196,
+          "sha256": "a72c4206ee9b65850d47a6e4b0c8a3296f970584e5a7e0135353c5c6dac3fc1d",
+          "gitBlobSha": "f72faa96eacf9f0e66b7a52dad2fae4ae6938505",
+          "originType": "publisherArchive",
+          "url": "https://github.com/keshikan/DSEG/releases/download/v0.46/fonts-DSEG_v046.zip",
+          "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+          "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-LightItalic.woff2",
+          "font": {
+            "family": "DSEG7 Classic",
+            "style": "Light Italic",
+            "postScriptName": "DSEG7Classic-LightItalic",
+            "versionName": "Version 0.46",
+            "fontRevision": 0.459991455078125,
+            "fsType": 8,
+            "weightClass": 300,
+            "italic": true,
+            "unitsPerEm": 1000,
+            "glyphCount": 72,
+            "cmapMappedScalars": 69,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "ÄÖÜäöüßẞÀéèêëîïôöùûüÿæœÆŒñçåøÅØŠŽŁł€£¥",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "–—‘’“”…•−×÷≤≥",
+              "ascii_printable": "\"#$%&'()*+,/;<=>?@[\\]^`{|}~",
+              "latin1_letters": "ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿ",
+              "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+            },
+            "unicodeBlockMappedScalars": {
+              "Basic Latin": 68,
+              "Latin-1 Supplement": 1
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 68,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 1,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 0,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 0,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 0,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 0,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 0,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [],
+              "GPOS": []
+            },
+            "tables": [
+              "FFTM",
+              "GDEF",
+              "OS/2",
+              "cmap",
+              "cvt ",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post"
+            ]
+          }
+        },
+        {
+          "kind": "font",
+          "filename": "DSEG7Classic-Regular.ttf",
+          "sourcePath": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Regular.ttf",
+          "bytes": 23272,
+          "sha256": "e3270928ced68082f32d3b62877a6741426116335ac0832919326341a8b5cfaf",
+          "gitBlobSha": "5e02edccf149c97c2c6f70f5f30799cfcf5ae4d9",
+          "originType": "publisherArchive",
+          "url": "https://github.com/keshikan/DSEG/releases/download/v0.46/fonts-DSEG_v046.zip",
+          "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+          "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Regular.ttf",
+          "font": {
+            "family": "DSEG7 Classic",
+            "style": "Regular",
+            "postScriptName": "DSEG7Classic-Regular",
+            "versionName": "Version 0.46",
+            "fontRevision": 0.459991455078125,
+            "fsType": 8,
+            "weightClass": 400,
+            "italic": false,
+            "unitsPerEm": 1000,
+            "glyphCount": 72,
+            "cmapMappedScalars": 69,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "ÄÖÜäöüßẞÀéèêëîïôöùûüÿæœÆŒñçåøÅØŠŽŁł€£¥",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "–—‘’“”…•−×÷≤≥",
+              "ascii_printable": "\"#$%&'()*+,/;<=>?@[\\]^`{|}~",
+              "latin1_letters": "ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿ",
+              "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+            },
+            "unicodeBlockMappedScalars": {
+              "Basic Latin": 68,
+              "Latin-1 Supplement": 1
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 68,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 1,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 0,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 0,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 0,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 0,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 0,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [],
+              "GPOS": []
+            },
+            "tables": [
+              "FFTM",
+              "GDEF",
+              "OS/2",
+              "cmap",
+              "cvt ",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post"
+            ],
+            "segmentWitness": {
+              "probes": {
+                "clock": {
+                  "gid0Count": 0,
+                  "glyphCount": 8,
+                  "advance": 5296,
+                  "glyphRunSHA256": "5cee67664b328efcbab04b7af2fe3dcf0befe1077dfbea80d1be6b6941252959",
+                  "inkBoundsFontUnits": [
+                    624,
+                    0,
+                    5197,
+                    1000
+                  ],
+                  "inkGlyphCount": 8,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "temperature": {
+                  "gid0Count": 0,
+                  "glyphCount": 9,
+                  "advance": 5912,
+                  "glyphRunSHA256": "46f8d7abc237e5b7bd9e6852b19f26dda4db4ac80c935261f27e1ddf6276aefe",
+                  "inkBoundsFontUnits": [
+                    99,
+                    0,
+                    5813,
+                    1000
+                  ],
+                  "inkGlyphCount": 8,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "digits": {
+                  "gid0Count": 0,
+                  "glyphCount": 10,
+                  "advance": 8160,
+                  "glyphRunSHA256": "4c443cd526f26e8ee74b499c9fade3c59e44fc256bad9e95c7d62cc6d078cd26",
+                  "inkBoundsFontUnits": [
+                    99,
+                    0,
+                    8061,
+                    1000
+                  ],
+                  "inkGlyphCount": 10,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "decimal": {
+                  "gid0Count": 0,
+                  "glyphCount": 3,
+                  "advance": 1632,
+                  "glyphRunSHA256": "57ef51301790687211826a88ad7e7403b37571e858bac875edf77287fee7d123",
+                  "inkBoundsFontUnits": [
+                    624,
+                    0,
+                    1533,
+                    1000
+                  ],
+                  "inkGlyphCount": 3,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "without_decimal": {
+                  "gid0Count": 0,
+                  "glyphCount": 2,
+                  "advance": 1632,
+                  "glyphRunSHA256": "ae09d67ece3b74aa6d2f2f9bae4cc47260e6aed7aa56fd46b1b4f38c256e02c8",
+                  "inkBoundsFontUnits": [
+                    624,
+                    0,
+                    1533,
+                    1000
+                  ],
+                  "inkGlyphCount": 2,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "empty_cell": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 816,
+                  "glyphRunSHA256": "ae17cdd8b9ff66b98f7f8e5d262cc50b0d342498087b018e9f92ec19677b00aa",
+                  "inkBoundsFontUnits": null,
+                  "inkGlyphCount": 0,
+                  "leftOverhang": null,
+                  "rightOverhang": null,
+                  "aboveHheaAscent": null,
+                  "belowHheaDescent": null,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "blank": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 200,
+                  "glyphRunSHA256": "0a9a9563a76cd8a3106f16ed817ddbfa17f4227ebb9f02393af9a090c69d335e",
+                  "inkBoundsFontUnits": null,
+                  "inkGlyphCount": 0,
+                  "leftOverhang": null,
+                  "rightOverhang": null,
+                  "aboveHheaAscent": null,
+                  "belowHheaDescent": null,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "all_segments": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 816,
+                  "glyphRunSHA256": "f8dede6c8a191919264bf64145fd8a5777bac2dfee86b43d45b124780b07c347",
+                  "inkBoundsFontUnits": [
+                    99,
+                    0,
+                    717,
+                    1000
+                  ],
+                  "inkGlyphCount": 1,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "underscore": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 816,
+                  "glyphRunSHA256": "2212090dcca34a0018aae0c8932e1c4ef3c24df0dfd450cd5518c28d7d347611",
+                  "inkBoundsFontUnits": [
+                    144,
+                    0,
+                    672,
+                    93
+                  ],
+                  "inkGlyphCount": 1,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "degree": {
+                  "gid0Count": 0,
+                  "glyphCount": 1,
+                  "advance": 816,
+                  "glyphRunSHA256": "d8971d3db9fa762ec23822cfcee22c69d693bcb053b5cc17a092e46609cab322",
+                  "inkBoundsFontUnits": [
+                    99,
+                    453,
+                    717,
+                    1000
+                  ],
+                  "inkGlyphCount": 1,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "case": {
+                  "gid0Count": 0,
+                  "glyphCount": 8,
+                  "advance": 5296,
+                  "glyphRunSHA256": "907dd6b412506ccfc27d3b4654a4557f8f9335b33e4ae14fb9038ea4fb06cb7f",
+                  "inkBoundsFontUnits": [
+                    99,
+                    0,
+                    5152,
+                    1000
+                  ],
+                  "inkGlyphCount": 6,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": []
+                },
+                "unsupported": {
+                  "gid0Count": 4,
+                  "glyphCount": 7,
+                  "advance": 2056,
+                  "glyphRunSHA256": "dc6d6c8f8db70a9753450fb8f632a22af11700d3ab8b4fda116bd8fd8f4f5dcf",
+                  "inkBoundsFontUnits": [
+                    33,
+                    0,
+                    1990,
+                    666
+                  ],
+                  "inkGlyphCount": 4,
+                  "leftOverhang": 0,
+                  "rightOverhang": 0,
+                  "aboveHheaAscent": 0,
+                  "belowHheaDescent": 0,
+                  "unitsPerEm": 1000,
+                  "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                  "missingNominal": [
+                    "U+002B",
+                    "U+1E9E",
+                    "U+03A9",
+                    "U+007E"
+                  ]
+                }
+              },
+              "specialGlyphs": {
+                "0": {
+                  "glyph": "zero",
+                  "advance": 816,
+                  "leftSideBearing": 99,
+                  "bounds": [
+                    99,
+                    0,
+                    717,
+                    1000
+                  ]
+                },
+                "1": {
+                  "glyph": "one",
+                  "advance": 816,
+                  "leftSideBearing": 624,
+                  "bounds": [
+                    624,
+                    45,
+                    717,
+                    955
+                  ]
+                },
+                "2": {
+                  "glyph": "two",
+                  "advance": 816,
+                  "leftSideBearing": 99,
+                  "bounds": [
+                    99,
+                    0,
+                    717,
+                    1000
+                  ]
+                },
+                "3": {
+                  "glyph": "three",
+                  "advance": 816,
+                  "leftSideBearing": 144,
+                  "bounds": [
+                    144,
+                    0,
+                    717,
+                    1000
+                  ]
+                },
+                "4": {
+                  "glyph": "four",
+                  "advance": 816,
+                  "leftSideBearing": 99,
+                  "bounds": [
+                    99,
+                    45,
+                    717,
+                    955
+                  ]
+                },
+                "5": {
+                  "glyph": "five",
+                  "advance": 816,
+                  "leftSideBearing": 99,
+                  "bounds": [
+                    99,
+                    0,
+                    717,
+                    1000
+                  ]
+                },
+                "6": {
+                  "glyph": "six",
+                  "advance": 816,
+                  "leftSideBearing": 99,
+                  "bounds": [
+                    99,
+                    0,
+                    717,
+                    1000
+                  ]
+                },
+                "7": {
+                  "glyph": "seven",
+                  "advance": 816,
+                  "leftSideBearing": 99,
+                  "bounds": [
+                    99,
+                    45,
+                    717,
+                    1000
+                  ]
+                },
+                "8": {
+                  "glyph": "eight",
+                  "advance": 816,
+                  "leftSideBearing": 99,
+                  "bounds": [
+                    99,
+                    0,
+                    717,
+                    1000
+                  ]
+                },
+                "9": {
+                  "glyph": "nine",
+                  "advance": 816,
+                  "leftSideBearing": 99,
+                  "bounds": [
+                    99,
+                    0,
+                    717,
+                    1000
+                  ]
+                },
+                " ": {
+                  "glyph": "space",
+                  "advance": 200,
+                  "leftSideBearing": 0,
+                  "bounds": null
+                },
+                "!": {
+                  "glyph": "exclam",
+                  "advance": 816,
+                  "leftSideBearing": 0,
+                  "bounds": null
+                },
+                "-": {
+                  "glyph": "hyphen",
+                  "advance": 816,
+                  "leftSideBearing": 144,
+                  "bounds": [
+                    144,
+                    453,
+                    671,
+                    547
+                  ]
+                },
+                ".": {
+                  "glyph": "period",
+                  "advance": 0,
+                  "leftSideBearing": -62,
+                  "bounds": [
+                    -62.0,
+                    0.0,
+                    62.0,
+                    124.0
+                  ]
+                },
+                ":": {
+                  "glyph": "colon",
+                  "advance": 200,
+                  "leftSideBearing": 38,
+                  "bounds": [
+                    38.0,
+                    219.0,
+                    162.0,
+                    754.0
+                  ]
+                },
+                "_": {
+                  "glyph": "underscore",
+                  "advance": 816,
+                  "leftSideBearing": 144,
+                  "bounds": [
+                    144,
+                    0,
+                    672,
+                    93
+                  ]
+                },
+                "°": {
+                  "glyph": "degree",
+                  "advance": 816,
+                  "leftSideBearing": 99,
+                  "bounds": [
+                    99,
+                    453,
+                    717,
+                    1000
+                  ]
+                },
+                "~": {
+                  "glyph": null,
+                  "advance": null,
+                  "leftSideBearing": null,
+                  "bounds": null
+                },
+                "+": {
+                  "glyph": null,
+                  "advance": null,
+                  "leftSideBearing": null,
+                  "bounds": null
+                }
+              },
+              "digitDistinctOutlineCount": 10,
+              "casePairsSameDrawing": [
+                "A/a",
+                "B/b",
+                "C/c",
+                "D/d",
+                "E/e",
+                "F/f",
+                "G/g",
+                "H/h",
+                "I/i",
+                "J/j",
+                "K/k",
+                "L/l",
+                "M/m",
+                "N/n",
+                "O/o",
+                "P/p",
+                "Q/q",
+                "R/r",
+                "S/s",
+                "T/t",
+                "U/u",
+                "V/v",
+                "W/w",
+                "X/x",
+                "Y/y",
+                "Z/z"
+              ],
+              "periodZeroAdvance": true,
+              "decimalAdvanceMatchesPlain": true,
+              "blankColonAdvanceEqual": true,
+              "emptyCellNoInk": true,
+              "emptyCellMatchesDigitAdvance": true,
+              "allSegmentsEight": true,
+              "scope": "Sampled font-coordinate cmap/advance/glyph bounds and exact LTR OT shaping, no general device/grid/layout/export or text role qualification."
+            }
+          }
+        },
+        {
+          "kind": "webfont",
+          "filename": "DSEG7Classic-Regular.woff",
+          "sourcePath": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Regular.woff",
+          "bytes": 7128,
+          "sha256": "fcff68b91834e83453dddf65cd9d840124bdfc322a3f72f03c6bc46be4bc0827",
+          "gitBlobSha": "99dded74d674605be66b78417eb9cd176a7db6b2",
+          "originType": "publisherArchive",
+          "url": "https://github.com/keshikan/DSEG/releases/download/v0.46/fonts-DSEG_v046.zip",
+          "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+          "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Regular.woff",
+          "font": {
+            "family": "DSEG7 Classic",
+            "style": "Regular",
+            "postScriptName": "DSEG7Classic-Regular",
+            "versionName": "Version 0.46",
+            "fontRevision": 0.459991455078125,
+            "fsType": 8,
+            "weightClass": 400,
+            "italic": false,
+            "unitsPerEm": 1000,
+            "glyphCount": 70,
+            "cmapMappedScalars": 69,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "ÄÖÜäöüßẞÀéèêëîïôöùûüÿæœÆŒñçåøÅØŠŽŁł€£¥",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "–—‘’“”…•−×÷≤≥",
+              "ascii_printable": "\"#$%&'()*+,/;<=>?@[\\]^`{|}~",
+              "latin1_letters": "ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿ",
+              "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+            },
+            "unicodeBlockMappedScalars": {
+              "Basic Latin": 68,
+              "Latin-1 Supplement": 1
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 68,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 1,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 0,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 0,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 0,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 0,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 0,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [],
+              "GPOS": []
+            },
+            "tables": [
+              "CFF ",
+              "FFTM",
+              "GDEF",
+              "OS/2",
+              "cmap",
+              "head",
+              "hhea",
+              "hmtx",
+              "maxp",
+              "name",
+              "post"
+            ]
+          }
+        },
+        {
+          "kind": "webfont",
+          "filename": "DSEG7Classic-Regular.woff2",
+          "sourcePath": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Regular.woff2",
+          "bytes": 5188,
+          "sha256": "8a61b7dbc89367dbc0face2541ed69a2bf0cc05b23d1064f670284ab61044481",
+          "gitBlobSha": "ff290602104cf8cea925a7cd753a2d07e49766e5",
+          "originType": "publisherArchive",
+          "url": "https://github.com/keshikan/DSEG/releases/download/v0.46/fonts-DSEG_v046.zip",
+          "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+          "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Regular.woff2",
+          "font": {
+            "family": "DSEG7 Classic",
+            "style": "Regular",
+            "postScriptName": "DSEG7Classic-Regular",
+            "versionName": "Version 0.46",
+            "fontRevision": 0.459991455078125,
+            "fsType": 8,
+            "weightClass": 400,
+            "italic": false,
+            "unitsPerEm": 1000,
+            "glyphCount": 72,
+            "cmapMappedScalars": 69,
+            "axes": [],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "ÄÖÜäöüßẞÀéèêëîïôöùûüÿæœÆŒñçåøÅØŠŽŁł€£¥",
+              "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+              "punctuation": "–—‘’“”…•−×÷≤≥",
+              "ascii_printable": "\"#$%&'()*+,/;<=>?@[\\]^`{|}~",
+              "latin1_letters": "ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿ",
+              "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+              "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+            },
+            "unicodeBlockMappedScalars": {
+              "Basic Latin": 68,
+              "Latin-1 Supplement": 1
+            },
+            "coreRangeCoverage": {
+              "basic_latin_printable": {
+                "mapped": 68,
+                "rangeSlots": 95
+              },
+              "latin_1_supplement": {
+                "mapped": 1,
+                "rangeSlots": 128
+              },
+              "latin_extended_a": {
+                "mapped": 0,
+                "rangeSlots": 128
+              },
+              "latin_extended_b": {
+                "mapped": 0,
+                "rangeSlots": 208
+              },
+              "combining_diacritical_marks": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "greek_and_coptic": {
+                "mapped": 0,
+                "rangeSlots": 144
+              },
+              "greek_extended": {
+                "mapped": 0,
+                "rangeSlots": 256
+              },
+              "general_punctuation": {
+                "mapped": 0,
+                "rangeSlots": 112
+              },
+              "currency_symbols": {
+                "mapped": 0,
+                "rangeSlots": 48
+              },
+              "mathematical_operators": {
+                "mapped": 0,
+                "rangeSlots": 256
+              }
+            },
+            "puaMappedScalars": 0,
+            "features": {
+              "GSUB": [],
+              "GPOS": []
+            },
+            "tables": [
+              "FFTM",
+              "GDEF",
+              "OS/2",
+              "cmap",
+              "cvt ",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "loca",
+              "maxp",
+              "name",
+              "post"
+            ]
+          }
+        },
+        {
+          "kind": "metadata",
+          "filename": "README.md",
+          "sourcePath": "fonts-DSEG_v046/README.md",
+          "bytes": 3668,
+          "sha256": "92d2963fa77e91c9796534c2972edb531df6f15daaddd45151fdf3893363efce",
+          "gitBlobSha": "8bcff1f8a4da53a72bd1f1b3dc9a4af19628394b",
+          "originType": "publisherArchive",
+          "url": "https://github.com/keshikan/DSEG/releases/download/v0.46/fonts-DSEG_v046.zip",
+          "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+          "archiveMember": "fonts-DSEG_v046/README.md"
         }
       ]
     },

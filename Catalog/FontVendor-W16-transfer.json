@@ -11,14 +11,32 @@
       "type": "gitTree",
       "repository": "https://github.com/google/fonts",
       "commit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+    },
+    {
+      "type": "publisherArchive",
+      "repository": "https://github.com/keshikan/DSEG",
+      "release": "v0.46",
+      "archiveURL": "https://github.com/keshikan/DSEG/releases/download/v0.46/fonts-DSEG_v046.zip",
+      "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+      "archiveBytes": 1095157,
+      "archivePath": "Vendor/Archives/techno/dseg7classic/fonts-DSEG_v046.zip",
+      "archiveFilename": "fonts-DSEG_v046.zip",
+      "archiveGitBlobSha": "6074244f0ff26be33cd2b9ad3944ac60ed880f82",
+      "memberScope": {
+        "directDirectory": "fonts-DSEG_v046/DSEG7-Classic",
+        "coLocatedMembers": [
+          "fonts-DSEG_v046/DSEG-LICENSE.txt",
+          "fonts-DSEG_v046/README.md"
+        ]
+      }
     }
   ],
   "counts": {
-    "families": 7,
-    "files": 40,
-    "fontFiles": 8,
-    "bytes": 1762148,
-    "fontBytes": 1697912
+    "families": 8,
+    "files": 60,
+    "fontFiles": 14,
+    "bytes": 1983567,
+    "fontBytes": 1837880
   },
   "files": [
     {
@@ -86,6 +104,246 @@
       "ok": true,
       "originType": "gitTree",
       "upstreamGitBlobSha": "f9b0c069a06ffd45c0238005b5aa8b9507623a17"
+    },
+    {
+      "path": "Vendor/Fonts/techno/dseg7classic/DSEG-LICENSE.txt",
+      "sha": "ad4c0bf52af7d90b4b91459964a991f50f262ed8",
+      "sha256": "c6ee0567859cb7cc8d992149bbd96ad359ef65fb7355f7feae0547555ffacd23",
+      "bytes": 4487,
+      "family": "dseg7classic",
+      "kind": "license",
+      "ok": true,
+      "originType": "publisherArchive",
+      "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+      "archiveMember": "fonts-DSEG_v046/DSEG-LICENSE.txt"
+    },
+    {
+      "path": "Vendor/Fonts/techno/dseg7classic/DSEG7Classic-Bold.ttf",
+      "sha": "5f71db4e77e20594a8ccd5ce110878742094dc34",
+      "sha256": "d16181c4eeae29e695ca547ee9be437d01d4909ac1f8f349f04176dc6858873b",
+      "bytes": 23040,
+      "family": "dseg7classic",
+      "kind": "font",
+      "ok": true,
+      "originType": "publisherArchive",
+      "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+      "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Bold.ttf"
+    },
+    {
+      "path": "Vendor/Fonts/techno/dseg7classic/DSEG7Classic-Bold.woff",
+      "sha": "4737610ad1842a0b31a2b54bdc65aa1f42425e66",
+      "sha256": "5e5f0884ddbb64754d6441491dabc72d8fc42831615bbe4f4ff19a34f75d9584",
+      "bytes": 7124,
+      "family": "dseg7classic",
+      "kind": "webfont",
+      "ok": true,
+      "originType": "publisherArchive",
+      "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+      "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Bold.woff"
+    },
+    {
+      "path": "Vendor/Fonts/techno/dseg7classic/DSEG7Classic-Bold.woff2",
+      "sha": "558eec408af275c2f840e012edcff769deff8902",
+      "sha256": "ec2e7499bc8ac8f8225e1fb6a5d45ff6083c6e2b0efbaf99d37fa7b42a5767ff",
+      "bytes": 5132,
+      "family": "dseg7classic",
+      "kind": "webfont",
+      "ok": true,
+      "originType": "publisherArchive",
+      "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+      "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Bold.woff2"
+    },
+    {
+      "path": "Vendor/Fonts/techno/dseg7classic/DSEG7Classic-BoldItalic.ttf",
+      "sha": "de0b43a76ddcd48da693c9c7d9244c7ca955b5ad",
+      "sha256": "92a2031f3645b9b02adf5457adddefde47cadd05190514b24ab7a1a7fff20456",
+      "bytes": 23464,
+      "family": "dseg7classic",
+      "kind": "font",
+      "ok": true,
+      "originType": "publisherArchive",
+      "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+      "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-BoldItalic.ttf"
+    },
+    {
+      "path": "Vendor/Fonts/techno/dseg7classic/DSEG7Classic-BoldItalic.woff",
+      "sha": "a75fbd37d21f2957a68da80257d10136c6698eb7",
+      "sha256": "7718815f438f24b962ed45d1a17e0d2f21035de6c19387693740f7e51b21def3",
+      "bytes": 7060,
+      "family": "dseg7classic",
+      "kind": "webfont",
+      "ok": true,
+      "originType": "publisherArchive",
+      "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+      "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-BoldItalic.woff"
+    },
+    {
+      "path": "Vendor/Fonts/techno/dseg7classic/DSEG7Classic-BoldItalic.woff2",
+      "sha": "096a08a218952ed58139ffcf07e07d271453a0ba",
+      "sha256": "2ecdad41a391ad3addce4e2888ed75c85ac02d7326b2a54854c26f902168e748",
+      "bytes": 5168,
+      "family": "dseg7classic",
+      "kind": "webfont",
+      "ok": true,
+      "originType": "publisherArchive",
+      "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+      "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-BoldItalic.woff2"
+    },
+    {
+      "path": "Vendor/Fonts/techno/dseg7classic/DSEG7Classic-Italic.ttf",
+      "sha": "56383ba3258132779b13e5baecb1d7b98c1ed2c6",
+      "sha256": "ac657e847d8f6cc2741b2e94c6863207ff349e3a989381dbaaa979fffaf7d22e",
+      "bytes": 23604,
+      "family": "dseg7classic",
+      "kind": "font",
+      "ok": true,
+      "originType": "publisherArchive",
+      "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+      "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Italic.ttf"
+    },
+    {
+      "path": "Vendor/Fonts/techno/dseg7classic/DSEG7Classic-Italic.woff",
+      "sha": "c868a381c87eab5dbc10493642ca1b1fe22945a2",
+      "sha256": "1c05c43871492e30d7ba89a97e882494707cde22a1ad71a4bed429c88579b72a",
+      "bytes": 7056,
+      "family": "dseg7classic",
+      "kind": "webfont",
+      "ok": true,
+      "originType": "publisherArchive",
+      "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+      "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Italic.woff"
+    },
+    {
+      "path": "Vendor/Fonts/techno/dseg7classic/DSEG7Classic-Italic.woff2",
+      "sha": "937675ecba9a9cfccf92ffe131ee53f2c339178b",
+      "sha256": "383af6b9f743706d055459521e1cd2de8b080ce25300fc78661edec3d1129580",
+      "bytes": 5124,
+      "family": "dseg7classic",
+      "kind": "webfont",
+      "ok": true,
+      "originType": "publisherArchive",
+      "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+      "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Italic.woff2"
+    },
+    {
+      "path": "Vendor/Fonts/techno/dseg7classic/DSEG7Classic-Light.ttf",
+      "sha": "642e9824673dec17dd45968f352ca96a714d55d4",
+      "sha256": "8f6bf9cb8980101ee5fd375737cf8377dcb9d69fe45ca0d5bb82db99e631f44a",
+      "bytes": 23088,
+      "family": "dseg7classic",
+      "kind": "font",
+      "ok": true,
+      "originType": "publisherArchive",
+      "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+      "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Light.ttf"
+    },
+    {
+      "path": "Vendor/Fonts/techno/dseg7classic/DSEG7Classic-Light.woff",
+      "sha": "322b6293ea93d859acb0a885b251ce3831fcc179",
+      "sha256": "e0bbb3648f94e31498bdd8afd4002f391d70837a999cb4401b59a1f9bc547256",
+      "bytes": 7020,
+      "family": "dseg7classic",
+      "kind": "webfont",
+      "ok": true,
+      "originType": "publisherArchive",
+      "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+      "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Light.woff"
+    },
+    {
+      "path": "Vendor/Fonts/techno/dseg7classic/DSEG7Classic-Light.woff2",
+      "sha": "68cff7bdbe38e5b05f461c1380852c72c327280a",
+      "sha256": "149b8e1c74bdaca608fd38fec9e3e867752897ff49770705251162715d8b1850",
+      "bytes": 5128,
+      "family": "dseg7classic",
+      "kind": "webfont",
+      "ok": true,
+      "originType": "publisherArchive",
+      "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+      "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Light.woff2"
+    },
+    {
+      "path": "Vendor/Fonts/techno/dseg7classic/DSEG7Classic-LightItalic.ttf",
+      "sha": "5097587db2f4baf482a0424b7f1f8636a803a9bd",
+      "sha256": "9e839412848b95879949de1eac6faacfc0d74efeab32bb1bc85815ba315ce5f0",
+      "bytes": 23500,
+      "family": "dseg7classic",
+      "kind": "font",
+      "ok": true,
+      "originType": "publisherArchive",
+      "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+      "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-LightItalic.ttf"
+    },
+    {
+      "path": "Vendor/Fonts/techno/dseg7classic/DSEG7Classic-LightItalic.woff",
+      "sha": "c7e1909e41f7f6472bb96524a32b7685b4805854",
+      "sha256": "21106703c63ee8d084d8ffb5e882f9648e677c0584f9d7263f1dba060899de87",
+      "bytes": 6972,
+      "family": "dseg7classic",
+      "kind": "webfont",
+      "ok": true,
+      "originType": "publisherArchive",
+      "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+      "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-LightItalic.woff"
+    },
+    {
+      "path": "Vendor/Fonts/techno/dseg7classic/DSEG7Classic-LightItalic.woff2",
+      "sha": "f72faa96eacf9f0e66b7a52dad2fae4ae6938505",
+      "sha256": "a72c4206ee9b65850d47a6e4b0c8a3296f970584e5a7e0135353c5c6dac3fc1d",
+      "bytes": 5196,
+      "family": "dseg7classic",
+      "kind": "webfont",
+      "ok": true,
+      "originType": "publisherArchive",
+      "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+      "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-LightItalic.woff2"
+    },
+    {
+      "path": "Vendor/Fonts/techno/dseg7classic/DSEG7Classic-Regular.ttf",
+      "sha": "5e02edccf149c97c2c6f70f5f30799cfcf5ae4d9",
+      "sha256": "e3270928ced68082f32d3b62877a6741426116335ac0832919326341a8b5cfaf",
+      "bytes": 23272,
+      "family": "dseg7classic",
+      "kind": "font",
+      "ok": true,
+      "originType": "publisherArchive",
+      "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+      "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Regular.ttf"
+    },
+    {
+      "path": "Vendor/Fonts/techno/dseg7classic/DSEG7Classic-Regular.woff",
+      "sha": "99dded74d674605be66b78417eb9cd176a7db6b2",
+      "sha256": "fcff68b91834e83453dddf65cd9d840124bdfc322a3f72f03c6bc46be4bc0827",
+      "bytes": 7128,
+      "family": "dseg7classic",
+      "kind": "webfont",
+      "ok": true,
+      "originType": "publisherArchive",
+      "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+      "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Regular.woff"
+    },
+    {
+      "path": "Vendor/Fonts/techno/dseg7classic/DSEG7Classic-Regular.woff2",
+      "sha": "ff290602104cf8cea925a7cd753a2d07e49766e5",
+      "sha256": "8a61b7dbc89367dbc0face2541ed69a2bf0cc05b23d1064f670284ab61044481",
+      "bytes": 5188,
+      "family": "dseg7classic",
+      "kind": "webfont",
+      "ok": true,
+      "originType": "publisherArchive",
+      "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+      "archiveMember": "fonts-DSEG_v046/DSEG7-Classic/DSEG7Classic-Regular.woff2"
+    },
+    {
+      "path": "Vendor/Fonts/techno/dseg7classic/README.md",
+      "sha": "8bcff1f8a4da53a72bd1f1b3dc9a4af19628394b",
+      "sha256": "92d2963fa77e91c9796534c2972edb531df6f15daaddd45151fdf3893363efce",
+      "bytes": 3668,
+      "family": "dseg7classic",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "publisherArchive",
+      "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+      "archiveMember": "fonts-DSEG_v046/README.md"
     },
     {
       "path": "Vendor/Fonts/techno/orbitron/DESCRIPTION.en_us.html",

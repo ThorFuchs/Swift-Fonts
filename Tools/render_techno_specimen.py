@@ -10,7 +10,7 @@ background='#111c29'; ink='#e1f4ec'; muted='#9fb7c3'; ruler='#365669'; accent='#
 head=ImageFont.truetype('/System/Library/Fonts/Supplemental/Arial Bold.ttf',30)
 label=ImageFont.truetype('/System/Library/Fonts/Supplemental/Arial Bold.ttf',18)
 body=ImageFont.truetype('/System/Library/Fonts/Supplemental/Arial.ttf',15)
-items=[(fam['family'],x['font']['style'],root/lock['root']/fam['id']/x['filename'],fam['id']) for fam in lock['families'] for x in fam['files'] if x['kind']=='font']
+items=[(fam['family'],x['font']['style'],root/lock['root']/fam['id']/x['filename'],fam['id']) for fam in lock['families'] if fam['id'] != 'dseg7classic' for x in fam['files'] if x['kind']=='font']
 with tempfile.TemporaryDirectory() as tmp:
  seq=0
  def render(path,s,size,script='Latn',lang='en',coords=None,zoom=1):
@@ -35,7 +35,7 @@ with tempfile.TemporaryDirectory() as tmp:
    top=y
    for im in col:img.paste(im,(x,top));top+=im.height
   y+=h;d.line((25,y-3,width-25,y-3),fill=ruler,width=1)
- d.text((25,y+10),'DSEG7 Classic — source acquisition HOLD; no binary represented',font=label,fill=muted)
+ d.text((25,y+10),('DSEG7 Classic — see Q16-dseg7-classic.png' if any(f['id']=='dseg7classic' for f in lock['families']) else 'DSEG7 Classic — source acquisition HOLD; no binary represented'),font=label,fill=muted)
  img.save(root/'Catalog/Specimens/Q16-techno.png',optimize=True)
  # Pixel raster comparison and exact variable variations. Zoom pixels by 3x, no interpolation.
  pixel=[(name,style,p) for name,style,p,fid in items if fid in ('pressstart2p','tiny5','vt323')]

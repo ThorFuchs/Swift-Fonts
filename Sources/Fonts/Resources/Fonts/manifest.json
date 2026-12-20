@@ -51,6 +51,16 @@
       "files": [
         "CascadiaMono/CascadiaMono-Regular.otf"
       ]
+    },
+    {
+      "id": "ibm-plex-sans",
+      "displayName": "IBM Plex Sans",
+      "version": "3.201",
+      "license": "OFL-1.1",
+      "files": [
+        "IBMPlexSans/IBMPlexSans[wdth,wght].ttf",
+        "IBMPlexSans/IBMPlexSans-Italic[wdth,wght].ttf"
+      ]
     }
   ]
 }

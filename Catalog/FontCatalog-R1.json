@@ -205,7 +205,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "REGISTERED_ASSET",
+        "familyId": "ibm-plex-sans",
+        "version": "3.201",
+        "license": "OFL-1.1",
+        "files": [
+          "IBMPlexSans/IBMPlexSans[wdth,wght].ttf",
+          "IBMPlexSans/IBMPlexSans-Italic[wdth,wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W01_SOURCE_VERIFIED_Q01_RECOMMENDATION_NATIVE_HOLD",
@@ -4214,7 +4221,7 @@
     "targetFamilies": 149,
     "acceptedDesignOrAsset": 146,
     "proposals": 3,
-    "registeredRuntime": 5,
+    "registeredRuntime": 6,
     "vendoredSourceFamilies": 139,
     "categoryCounts": {
       "sans": 11,

@@ -30,12 +30,12 @@ jobs:
         run: swift test
       - name: Build iOS simulator
         run: >-
-          xcodebuild build -scheme Swift-Fonts
+          xcodebuild build -scheme Swift-Fonts-Package
           -destination 'generic/platform=iOS Simulator'
           CODE_SIGNING_ALLOWED=NO
       - name: Build visionOS simulator
         run: >-
-          xcodebuild build -scheme Swift-Fonts
+          xcodebuild build -scheme Swift-Fonts-Package
           -destination 'generic/platform=visionOS Simulator'
           CODE_SIGNING_ALLOWED=NO
 

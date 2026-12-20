@@ -1,0 +1,1662 @@
+{
+  "pangoVersion": "pango-view (pango) 1.57.1",
+  "backend": "Fontconfig / FreeType / Cairo",
+  "references": [
+    {
+      "family": "IBM Plex Sans Arabic",
+      "logicalText": "Terminal 2 (مطار مسقط الدولي) A12",
+      "direction": "ltr",
+      "unknownGlyphs": 0,
+      "sourceSha256": "e6e883f90f8feb9bca05186b56b5425f31bb4e21bde7b2111ad981f1f54dbe39",
+      "runs": [
+        {
+          "text": "Terminal 2 (",
+          "bidiLevel": 0,
+          "font": {
+            "description": "IBM Plex Sans Arabic 32",
+            "checksum": "e6e883f90f8feb9bca05186b56b5425f31bb4e21bde7b2111ad981f1f54dbe39",
+            "matrix": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "glyphs": [
+            {
+              "glyph": 49,
+              "width": 22528,
+              "is-cluster-start": true,
+              "log-cluster": 0
+            },
+            {
+              "glyph": 6,
+              "width": 23552,
+              "is-cluster-start": true,
+              "log-cluster": 1
+            },
+            {
+              "glyph": 21,
+              "width": 16384,
+              "is-cluster-start": true,
+              "log-cluster": 2
+            },
+            {
+              "glyph": 16,
+              "width": 37888,
+              "is-cluster-start": true,
+              "log-cluster": 3
+            },
+            {
+              "glyph": 12,
+              "width": 11264,
+              "is-cluster-start": true,
+              "log-cluster": 4
+            },
+            {
+              "glyph": 17,
+              "width": 24576,
+              "is-cluster-start": true,
+              "log-cluster": 5
+            },
+            {
+              "glyph": 1,
+              "width": 23552,
+              "is-cluster-start": true,
+              "log-cluster": 6
+            },
+            {
+              "glyph": 15,
+              "width": 12288,
+              "is-cluster-start": true,
+              "log-cluster": 7
+            },
+            {
+              "glyph": 1700,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 8
+            },
+            {
+              "glyph": 60,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 9
+            },
+            {
+              "glyph": 1700,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 10
+            },
+            {
+              "glyph": 108,
+              "width": 14336,
+              "is-cluster-start": true,
+              "log-cluster": 11
+            }
+          ]
+        },
+        {
+          "text": "مطار مسقط الدولي",
+          "bidiLevel": 1,
+          "font": {
+            "description": "IBM Plex Sans Arabic 32",
+            "checksum": "e6e883f90f8feb9bca05186b56b5425f31bb4e21bde7b2111ad981f1f54dbe39",
+            "matrix": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "glyphs": [
+            {
+              "glyph": 1204,
+              "width": 31744,
+              "is-cluster-start": true,
+              "log-cluster": 26
+            },
+            {
+              "glyph": 952,
+              "width": 19456,
+              "is-cluster-start": true,
+              "log-cluster": 24
+            },
+            {
+              "glyph": 656,
+              "width": 23552,
+              "is-cluster-start": true,
+              "log-cluster": 22
+            },
+            {
+              "glyph": 474,
+              "width": 11264,
+              "is-cluster-start": true,
+              "log-cluster": 20
+            },
+            {
+              "glyph": 283,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 18
+            },
+            {
+              "glyph": 1700,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 17
+            },
+            {
+              "glyph": 723,
+              "width": 34816,
+              "is-cluster-start": true,
+              "log-cluster": 15
+            },
+            {
+              "glyph": 797,
+              "width": 19456,
+              "is-cluster-start": true,
+              "log-cluster": 13
+            },
+            {
+              "glyph": 356,
+              "width": 35840,
+              "is-cluster-start": true,
+              "log-cluster": 11
+            },
+            {
+              "glyph": 917,
+              "width": 21504,
+              "is-cluster-start": true,
+              "log-cluster": 9
+            },
+            {
+              "glyph": 1700,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 8
+            },
+            {
+              "glyph": 429,
+              "width": 11264,
+              "is-cluster-start": true,
+              "log-cluster": 6
+            },
+            {
+              "glyph": 290,
+              "width": 12288,
+              "is-cluster-start": true,
+              "log-cluster": 4
+            },
+            {
+              "glyph": 727,
+              "width": 29696,
+              "is-cluster-start": true,
+              "log-cluster": 2
+            },
+            {
+              "glyph": 917,
+              "width": 21504,
+              "is-cluster-start": true,
+              "log-cluster": 0
+            }
+          ]
+        },
+        {
+          "text": ") A12",
+          "bidiLevel": 0,
+          "font": {
+            "description": "IBM Plex Sans Arabic 32",
+            "checksum": "e6e883f90f8feb9bca05186b56b5425f31bb4e21bde7b2111ad981f1f54dbe39",
+            "matrix": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "glyphs": [
+            {
+              "glyph": 109,
+              "width": 14336,
+              "is-cluster-start": true,
+              "log-cluster": 0
+            },
+            {
+              "glyph": 1700,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 1
+            },
+            {
+              "glyph": 30,
+              "width": 27648,
+              "is-cluster-start": true,
+              "log-cluster": 2
+            },
+            {
+              "glyph": 59,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 3
+            },
+            {
+              "glyph": 60,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family": "IBM Plex Sans Arabic",
+      "logicalText": "مطار مسقط الدولي (Gate A12) 2026",
+      "direction": "rtl",
+      "unknownGlyphs": 0,
+      "sourceSha256": "e6e883f90f8feb9bca05186b56b5425f31bb4e21bde7b2111ad981f1f54dbe39",
+      "runs": [
+        {
+          "text": "2026",
+          "bidiLevel": 2,
+          "font": {
+            "description": "IBM Plex Sans Arabic 32",
+            "checksum": "e6e883f90f8feb9bca05186b56b5425f31bb4e21bde7b2111ad981f1f54dbe39",
+            "matrix": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "glyphs": [
+            {
+              "glyph": 72,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 0
+            },
+            {
+              "glyph": 68,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 1
+            },
+            {
+              "glyph": 72,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 2
+            },
+            {
+              "glyph": 76,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 3
+            }
+          ]
+        },
+        {
+          "text": ") ",
+          "bidiLevel": 1,
+          "font": {
+            "description": "IBM Plex Sans Arabic 32",
+            "checksum": "e6e883f90f8feb9bca05186b56b5425f31bb4e21bde7b2111ad981f1f54dbe39",
+            "matrix": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "glyphs": [
+            {
+              "glyph": 1700,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 1
+            },
+            {
+              "glyph": 108,
+              "width": 14336,
+              "is-cluster-start": true,
+              "log-cluster": 0
+            }
+          ]
+        },
+        {
+          "text": "Gate A12",
+          "bidiLevel": 2,
+          "font": {
+            "description": "IBM Plex Sans Arabic 32",
+            "checksum": "e6e883f90f8feb9bca05186b56b5425f31bb4e21bde7b2111ad981f1f54dbe39",
+            "matrix": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "glyphs": [
+            {
+              "glyph": 36,
+              "width": 30720,
+              "is-cluster-start": true,
+              "log-cluster": 0
+            },
+            {
+              "glyph": 1,
+              "width": 23552,
+              "is-cluster-start": true,
+              "log-cluster": 1
+            },
+            {
+              "glyph": 23,
+              "width": 15360,
+              "is-cluster-start": true,
+              "log-cluster": 2
+            },
+            {
+              "glyph": 6,
+              "width": 23552,
+              "is-cluster-start": true,
+              "log-cluster": 3
+            },
+            {
+              "glyph": 1700,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 4
+            },
+            {
+              "glyph": 30,
+              "width": 27648,
+              "is-cluster-start": true,
+              "log-cluster": 5
+            },
+            {
+              "glyph": 59,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 6
+            },
+            {
+              "glyph": 60,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 7
+            }
+          ]
+        },
+        {
+          "text": "مطار مسقط الدولي (",
+          "bidiLevel": 1,
+          "font": {
+            "description": "IBM Plex Sans Arabic 32",
+            "checksum": "e6e883f90f8feb9bca05186b56b5425f31bb4e21bde7b2111ad981f1f54dbe39",
+            "matrix": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "glyphs": [
+            {
+              "glyph": 109,
+              "width": 14336,
+              "is-cluster-start": true,
+              "log-cluster": 31
+            },
+            {
+              "glyph": 1700,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 30
+            },
+            {
+              "glyph": 1204,
+              "width": 31744,
+              "is-cluster-start": true,
+              "log-cluster": 26
+            },
+            {
+              "glyph": 952,
+              "width": 19456,
+              "is-cluster-start": true,
+              "log-cluster": 24
+            },
+            {
+              "glyph": 656,
+              "width": 23552,
+              "is-cluster-start": true,
+              "log-cluster": 22
+            },
+            {
+              "glyph": 474,
+              "width": 11264,
+              "is-cluster-start": true,
+              "log-cluster": 20
+            },
+            {
+              "glyph": 283,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 18
+            },
+            {
+              "glyph": 1700,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 17
+            },
+            {
+              "glyph": 723,
+              "width": 34816,
+              "is-cluster-start": true,
+              "log-cluster": 15
+            },
+            {
+              "glyph": 797,
+              "width": 19456,
+              "is-cluster-start": true,
+              "log-cluster": 13
+            },
+            {
+              "glyph": 356,
+              "width": 35840,
+              "is-cluster-start": true,
+              "log-cluster": 11
+            },
+            {
+              "glyph": 917,
+              "width": 21504,
+              "is-cluster-start": true,
+              "log-cluster": 9
+            },
+            {
+              "glyph": 1700,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 8
+            },
+            {
+              "glyph": 429,
+              "width": 11264,
+              "is-cluster-start": true,
+              "log-cluster": 6
+            },
+            {
+              "glyph": 290,
+              "width": 12288,
+              "is-cluster-start": true,
+              "log-cluster": 4
+            },
+            {
+              "glyph": 727,
+              "width": 29696,
+              "is-cluster-start": true,
+              "log-cluster": 2
+            },
+            {
+              "glyph": 917,
+              "width": 21504,
+              "is-cluster-start": true,
+              "log-cluster": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family": "IBM Plex Sans Arabic",
+      "logicalText": "Gate A12 ⁧مطار مسقط الدولي⁩ (2026)",
+      "direction": "ltr",
+      "unknownGlyphs": 0,
+      "sourceSha256": "e6e883f90f8feb9bca05186b56b5425f31bb4e21bde7b2111ad981f1f54dbe39",
+      "runs": [
+        {
+          "text": "Gate A12 ⁧",
+          "bidiLevel": 0,
+          "font": {
+            "description": "IBM Plex Sans Arabic 32",
+            "checksum": "e6e883f90f8feb9bca05186b56b5425f31bb4e21bde7b2111ad981f1f54dbe39",
+            "matrix": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "glyphs": [
+            {
+              "glyph": 36,
+              "width": 30720,
+              "is-cluster-start": true,
+              "log-cluster": 0
+            },
+            {
+              "glyph": 1,
+              "width": 23552,
+              "is-cluster-start": true,
+              "log-cluster": 1
+            },
+            {
+              "glyph": 23,
+              "width": 15360,
+              "is-cluster-start": true,
+              "log-cluster": 2
+            },
+            {
+              "glyph": 6,
+              "width": 23552,
+              "is-cluster-start": true,
+              "log-cluster": 3
+            },
+            {
+              "glyph": 1700,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 4
+            },
+            {
+              "glyph": 30,
+              "width": 27648,
+              "is-cluster-start": true,
+              "log-cluster": 5
+            },
+            {
+              "glyph": 59,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 6
+            },
+            {
+              "glyph": 60,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 7
+            },
+            {
+              "glyph": 1700,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 8
+            },
+            {
+              "glyph": 268435455,
+              "width": 0,
+              "is-cluster-start": true,
+              "log-cluster": 9
+            }
+          ]
+        },
+        {
+          "text": "مطار مسقط الدولي",
+          "bidiLevel": 1,
+          "font": {
+            "description": "IBM Plex Sans Arabic 32",
+            "checksum": "e6e883f90f8feb9bca05186b56b5425f31bb4e21bde7b2111ad981f1f54dbe39",
+            "matrix": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "glyphs": [
+            {
+              "glyph": 1204,
+              "width": 31744,
+              "is-cluster-start": true,
+              "log-cluster": 26
+            },
+            {
+              "glyph": 952,
+              "width": 19456,
+              "is-cluster-start": true,
+              "log-cluster": 24
+            },
+            {
+              "glyph": 656,
+              "width": 23552,
+              "is-cluster-start": true,
+              "log-cluster": 22
+            },
+            {
+              "glyph": 474,
+              "width": 11264,
+              "is-cluster-start": true,
+              "log-cluster": 20
+            },
+            {
+              "glyph": 283,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 18
+            },
+            {
+              "glyph": 1700,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 17
+            },
+            {
+              "glyph": 723,
+              "width": 34816,
+              "is-cluster-start": true,
+              "log-cluster": 15
+            },
+            {
+              "glyph": 797,
+              "width": 19456,
+              "is-cluster-start": true,
+              "log-cluster": 13
+            },
+            {
+              "glyph": 356,
+              "width": 35840,
+              "is-cluster-start": true,
+              "log-cluster": 11
+            },
+            {
+              "glyph": 917,
+              "width": 21504,
+              "is-cluster-start": true,
+              "log-cluster": 9
+            },
+            {
+              "glyph": 1700,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 8
+            },
+            {
+              "glyph": 429,
+              "width": 11264,
+              "is-cluster-start": true,
+              "log-cluster": 6
+            },
+            {
+              "glyph": 290,
+              "width": 12288,
+              "is-cluster-start": true,
+              "log-cluster": 4
+            },
+            {
+              "glyph": 727,
+              "width": 29696,
+              "is-cluster-start": true,
+              "log-cluster": 2
+            },
+            {
+              "glyph": 917,
+              "width": 21504,
+              "is-cluster-start": true,
+              "log-cluster": 0
+            }
+          ]
+        },
+        {
+          "text": "⁩ (2026)",
+          "bidiLevel": 0,
+          "font": {
+            "description": "IBM Plex Sans Arabic 32",
+            "checksum": "e6e883f90f8feb9bca05186b56b5425f31bb4e21bde7b2111ad981f1f54dbe39",
+            "matrix": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "glyphs": [
+            {
+              "glyph": 268435455,
+              "width": 0,
+              "is-cluster-start": true,
+              "log-cluster": 0
+            },
+            {
+              "glyph": 1700,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 3
+            },
+            {
+              "glyph": 108,
+              "width": 14336,
+              "is-cluster-start": true,
+              "log-cluster": 4
+            },
+            {
+              "glyph": 72,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 5
+            },
+            {
+              "glyph": 68,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 6
+            },
+            {
+              "glyph": 72,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 7
+            },
+            {
+              "glyph": 76,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 8
+            },
+            {
+              "glyph": 109,
+              "width": 14336,
+              "is-cluster-start": true,
+              "log-cluster": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family": "IBM Plex Sans Hebrew",
+      "logicalText": "Terminal 2 (נמל התעופה בן־גוריון) A12",
+      "direction": "ltr",
+      "unknownGlyphs": 0,
+      "sourceSha256": "1802e70e675f120aedfff98abc8160058e0c4ccbcf7020f500f33d028bae6725",
+      "runs": [
+        {
+          "text": "Terminal 2 (",
+          "bidiLevel": 0,
+          "font": {
+            "description": "IBM Plex Sans Hebrew 32",
+            "checksum": "1802e70e675f120aedfff98abc8160058e0c4ccbcf7020f500f33d028bae6725",
+            "matrix": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "glyphs": [
+            {
+              "glyph": 49,
+              "width": 22528,
+              "is-cluster-start": true,
+              "log-cluster": 0
+            },
+            {
+              "glyph": 6,
+              "width": 23552,
+              "is-cluster-start": true,
+              "log-cluster": 1
+            },
+            {
+              "glyph": 21,
+              "width": 16384,
+              "is-cluster-start": true,
+              "log-cluster": 2
+            },
+            {
+              "glyph": 16,
+              "width": 37888,
+              "is-cluster-start": true,
+              "log-cluster": 3
+            },
+            {
+              "glyph": 12,
+              "width": 11264,
+              "is-cluster-start": true,
+              "log-cluster": 4
+            },
+            {
+              "glyph": 17,
+              "width": 24576,
+              "is-cluster-start": true,
+              "log-cluster": 5
+            },
+            {
+              "glyph": 1,
+              "width": 23552,
+              "is-cluster-start": true,
+              "log-cluster": 6
+            },
+            {
+              "glyph": 15,
+              "width": 12288,
+              "is-cluster-start": true,
+              "log-cluster": 7
+            },
+            {
+              "glyph": 476,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 8
+            },
+            {
+              "glyph": 60,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 9
+            },
+            {
+              "glyph": 476,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 10
+            },
+            {
+              "glyph": 108,
+              "width": 14336,
+              "is-cluster-start": true,
+              "log-cluster": 11
+            }
+          ]
+        },
+        {
+          "text": "נמל התעופה בן־גוריון",
+          "bidiLevel": 1,
+          "font": {
+            "description": "IBM Plex Sans Hebrew 32",
+            "checksum": "1802e70e675f120aedfff98abc8160058e0c4ccbcf7020f500f33d028bae6725",
+            "matrix": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "glyphs": [
+            {
+              "glyph": 296,
+              "width": 11264,
+              "is-cluster-start": true,
+              "log-cluster": 36
+            },
+            {
+              "glyph": 286,
+              "width": 11264,
+              "is-cluster-start": true,
+              "log-cluster": 34
+            },
+            {
+              "glyph": 290,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 32
+            },
+            {
+              "glyph": 305,
+              "width": 22528,
+              "is-cluster-start": true,
+              "log-cluster": 30
+            },
+            {
+              "glyph": 286,
+              "width": 11264,
+              "is-cluster-start": true,
+              "log-cluster": 28
+            },
+            {
+              "glyph": 283,
+              "width": 18432,
+              "is-cluster-start": true,
+              "log-cluster": 26
+            },
+            {
+              "glyph": 354,
+              "width": 17408,
+              "is-cluster-start": true,
+              "log-cluster": 24
+            },
+            {
+              "glyph": 296,
+              "width": 11264,
+              "is-cluster-start": true,
+              "log-cluster": 22
+            },
+            {
+              "glyph": 282,
+              "width": 24576,
+              "is-cluster-start": true,
+              "log-cluster": 20
+            },
+            {
+              "glyph": 476,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 19
+            },
+            {
+              "glyph": 285,
+              "width": 27648,
+              "is-cluster-start": true,
+              "log-cluster": 17
+            },
+            {
+              "glyph": 301,
+              "width": 27648,
+              "is-cluster-start": true,
+              "log-cluster": 15
+            },
+            {
+              "glyph": 286,
+              "width": 11264,
+              "is-cluster-start": true,
+              "log-cluster": 13
+            },
+            {
+              "glyph": 299,
+              "width": 25600,
+              "is-cluster-start": true,
+              "log-cluster": 11
+            },
+            {
+              "glyph": 307,
+              "width": 28672,
+              "is-cluster-start": true,
+              "log-cluster": 9
+            },
+            {
+              "glyph": 285,
+              "width": 27648,
+              "is-cluster-start": true,
+              "log-cluster": 7
+            },
+            {
+              "glyph": 476,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 6
+            },
+            {
+              "glyph": 293,
+              "width": 20480,
+              "is-cluster-start": true,
+              "log-cluster": 4
+            },
+            {
+              "glyph": 295,
+              "width": 28672,
+              "is-cluster-start": true,
+              "log-cluster": 2
+            },
+            {
+              "glyph": 297,
+              "width": 15360,
+              "is-cluster-start": true,
+              "log-cluster": 0
+            }
+          ]
+        },
+        {
+          "text": ") A12",
+          "bidiLevel": 0,
+          "font": {
+            "description": "IBM Plex Sans Hebrew 32",
+            "checksum": "1802e70e675f120aedfff98abc8160058e0c4ccbcf7020f500f33d028bae6725",
+            "matrix": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "glyphs": [
+            {
+              "glyph": 109,
+              "width": 14336,
+              "is-cluster-start": true,
+              "log-cluster": 0
+            },
+            {
+              "glyph": 476,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 1
+            },
+            {
+              "glyph": 30,
+              "width": 27648,
+              "is-cluster-start": true,
+              "log-cluster": 2
+            },
+            {
+              "glyph": 59,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 3
+            },
+            {
+              "glyph": 60,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family": "IBM Plex Sans Hebrew",
+      "logicalText": "נמל התעופה בן־גוריון (Gate A12) 2026",
+      "direction": "rtl",
+      "unknownGlyphs": 0,
+      "sourceSha256": "1802e70e675f120aedfff98abc8160058e0c4ccbcf7020f500f33d028bae6725",
+      "runs": [
+        {
+          "text": "2026",
+          "bidiLevel": 2,
+          "font": {
+            "description": "IBM Plex Sans Hebrew 32",
+            "checksum": "1802e70e675f120aedfff98abc8160058e0c4ccbcf7020f500f33d028bae6725",
+            "matrix": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "glyphs": [
+            {
+              "glyph": 72,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 0
+            },
+            {
+              "glyph": 68,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 1
+            },
+            {
+              "glyph": 72,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 2
+            },
+            {
+              "glyph": 76,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 3
+            }
+          ]
+        },
+        {
+          "text": ") ",
+          "bidiLevel": 1,
+          "font": {
+            "description": "IBM Plex Sans Hebrew 32",
+            "checksum": "1802e70e675f120aedfff98abc8160058e0c4ccbcf7020f500f33d028bae6725",
+            "matrix": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "glyphs": [
+            {
+              "glyph": 476,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 1
+            },
+            {
+              "glyph": 108,
+              "width": 14336,
+              "is-cluster-start": true,
+              "log-cluster": 0
+            }
+          ]
+        },
+        {
+          "text": "Gate A12",
+          "bidiLevel": 2,
+          "font": {
+            "description": "IBM Plex Sans Hebrew 32",
+            "checksum": "1802e70e675f120aedfff98abc8160058e0c4ccbcf7020f500f33d028bae6725",
+            "matrix": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "glyphs": [
+            {
+              "glyph": 36,
+              "width": 30720,
+              "is-cluster-start": true,
+              "log-cluster": 0
+            },
+            {
+              "glyph": 1,
+              "width": 23552,
+              "is-cluster-start": true,
+              "log-cluster": 1
+            },
+            {
+              "glyph": 23,
+              "width": 15360,
+              "is-cluster-start": true,
+              "log-cluster": 2
+            },
+            {
+              "glyph": 6,
+              "width": 23552,
+              "is-cluster-start": true,
+              "log-cluster": 3
+            },
+            {
+              "glyph": 476,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 4
+            },
+            {
+              "glyph": 30,
+              "width": 27648,
+              "is-cluster-start": true,
+              "log-cluster": 5
+            },
+            {
+              "glyph": 59,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 6
+            },
+            {
+              "glyph": 60,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 7
+            }
+          ]
+        },
+        {
+          "text": "נמל התעופה בן־גוריון (",
+          "bidiLevel": 1,
+          "font": {
+            "description": "IBM Plex Sans Hebrew 32",
+            "checksum": "1802e70e675f120aedfff98abc8160058e0c4ccbcf7020f500f33d028bae6725",
+            "matrix": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "glyphs": [
+            {
+              "glyph": 109,
+              "width": 14336,
+              "is-cluster-start": true,
+              "log-cluster": 39
+            },
+            {
+              "glyph": 476,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 38
+            },
+            {
+              "glyph": 296,
+              "width": 11264,
+              "is-cluster-start": true,
+              "log-cluster": 36
+            },
+            {
+              "glyph": 286,
+              "width": 11264,
+              "is-cluster-start": true,
+              "log-cluster": 34
+            },
+            {
+              "glyph": 290,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 32
+            },
+            {
+              "glyph": 305,
+              "width": 22528,
+              "is-cluster-start": true,
+              "log-cluster": 30
+            },
+            {
+              "glyph": 286,
+              "width": 11264,
+              "is-cluster-start": true,
+              "log-cluster": 28
+            },
+            {
+              "glyph": 283,
+              "width": 18432,
+              "is-cluster-start": true,
+              "log-cluster": 26
+            },
+            {
+              "glyph": 354,
+              "width": 17408,
+              "is-cluster-start": true,
+              "log-cluster": 24
+            },
+            {
+              "glyph": 296,
+              "width": 11264,
+              "is-cluster-start": true,
+              "log-cluster": 22
+            },
+            {
+              "glyph": 282,
+              "width": 24576,
+              "is-cluster-start": true,
+              "log-cluster": 20
+            },
+            {
+              "glyph": 476,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 19
+            },
+            {
+              "glyph": 285,
+              "width": 27648,
+              "is-cluster-start": true,
+              "log-cluster": 17
+            },
+            {
+              "glyph": 301,
+              "width": 27648,
+              "is-cluster-start": true,
+              "log-cluster": 15
+            },
+            {
+              "glyph": 286,
+              "width": 11264,
+              "is-cluster-start": true,
+              "log-cluster": 13
+            },
+            {
+              "glyph": 299,
+              "width": 25600,
+              "is-cluster-start": true,
+              "log-cluster": 11
+            },
+            {
+              "glyph": 307,
+              "width": 28672,
+              "is-cluster-start": true,
+              "log-cluster": 9
+            },
+            {
+              "glyph": 285,
+              "width": 27648,
+              "is-cluster-start": true,
+              "log-cluster": 7
+            },
+            {
+              "glyph": 476,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 6
+            },
+            {
+              "glyph": 293,
+              "width": 20480,
+              "is-cluster-start": true,
+              "log-cluster": 4
+            },
+            {
+              "glyph": 295,
+              "width": 28672,
+              "is-cluster-start": true,
+              "log-cluster": 2
+            },
+            {
+              "glyph": 297,
+              "width": 15360,
+              "is-cluster-start": true,
+              "log-cluster": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family": "IBM Plex Sans Hebrew",
+      "logicalText": "Gate A12 ⁧נמל התעופה בן־גוריון⁩ (2026)",
+      "direction": "ltr",
+      "unknownGlyphs": 0,
+      "sourceSha256": "1802e70e675f120aedfff98abc8160058e0c4ccbcf7020f500f33d028bae6725",
+      "runs": [
+        {
+          "text": "Gate A12 ⁧",
+          "bidiLevel": 0,
+          "font": {
+            "description": "IBM Plex Sans Hebrew 32",
+            "checksum": "1802e70e675f120aedfff98abc8160058e0c4ccbcf7020f500f33d028bae6725",
+            "matrix": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "glyphs": [
+            {
+              "glyph": 36,
+              "width": 30720,
+              "is-cluster-start": true,
+              "log-cluster": 0
+            },
+            {
+              "glyph": 1,
+              "width": 23552,
+              "is-cluster-start": true,
+              "log-cluster": 1
+            },
+            {
+              "glyph": 23,
+              "width": 15360,
+              "is-cluster-start": true,
+              "log-cluster": 2
+            },
+            {
+              "glyph": 6,
+              "width": 23552,
+              "is-cluster-start": true,
+              "log-cluster": 3
+            },
+            {
+              "glyph": 476,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 4
+            },
+            {
+              "glyph": 30,
+              "width": 27648,
+              "is-cluster-start": true,
+              "log-cluster": 5
+            },
+            {
+              "glyph": 59,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 6
+            },
+            {
+              "glyph": 60,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 7
+            },
+            {
+              "glyph": 476,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 8
+            },
+            {
+              "glyph": 268435455,
+              "width": 0,
+              "is-cluster-start": true,
+              "log-cluster": 9
+            }
+          ]
+        },
+        {
+          "text": "נמל התעופה בן־גוריון",
+          "bidiLevel": 1,
+          "font": {
+            "description": "IBM Plex Sans Hebrew 32",
+            "checksum": "1802e70e675f120aedfff98abc8160058e0c4ccbcf7020f500f33d028bae6725",
+            "matrix": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "glyphs": [
+            {
+              "glyph": 296,
+              "width": 11264,
+              "is-cluster-start": true,
+              "log-cluster": 36
+            },
+            {
+              "glyph": 286,
+              "width": 11264,
+              "is-cluster-start": true,
+              "log-cluster": 34
+            },
+            {
+              "glyph": 290,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 32
+            },
+            {
+              "glyph": 305,
+              "width": 22528,
+              "is-cluster-start": true,
+              "log-cluster": 30
+            },
+            {
+              "glyph": 286,
+              "width": 11264,
+              "is-cluster-start": true,
+              "log-cluster": 28
+            },
+            {
+              "glyph": 283,
+              "width": 18432,
+              "is-cluster-start": true,
+              "log-cluster": 26
+            },
+            {
+              "glyph": 354,
+              "width": 17408,
+              "is-cluster-start": true,
+              "log-cluster": 24
+            },
+            {
+              "glyph": 296,
+              "width": 11264,
+              "is-cluster-start": true,
+              "log-cluster": 22
+            },
+            {
+              "glyph": 282,
+              "width": 24576,
+              "is-cluster-start": true,
+              "log-cluster": 20
+            },
+            {
+              "glyph": 476,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 19
+            },
+            {
+              "glyph": 285,
+              "width": 27648,
+              "is-cluster-start": true,
+              "log-cluster": 17
+            },
+            {
+              "glyph": 301,
+              "width": 27648,
+              "is-cluster-start": true,
+              "log-cluster": 15
+            },
+            {
+              "glyph": 286,
+              "width": 11264,
+              "is-cluster-start": true,
+              "log-cluster": 13
+            },
+            {
+              "glyph": 299,
+              "width": 25600,
+              "is-cluster-start": true,
+              "log-cluster": 11
+            },
+            {
+              "glyph": 307,
+              "width": 28672,
+              "is-cluster-start": true,
+              "log-cluster": 9
+            },
+            {
+              "glyph": 285,
+              "width": 27648,
+              "is-cluster-start": true,
+              "log-cluster": 7
+            },
+            {
+              "glyph": 476,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 6
+            },
+            {
+              "glyph": 293,
+              "width": 20480,
+              "is-cluster-start": true,
+              "log-cluster": 4
+            },
+            {
+              "glyph": 295,
+              "width": 28672,
+              "is-cluster-start": true,
+              "log-cluster": 2
+            },
+            {
+              "glyph": 297,
+              "width": 15360,
+              "is-cluster-start": true,
+              "log-cluster": 0
+            }
+          ]
+        },
+        {
+          "text": "⁩ (2026)",
+          "bidiLevel": 0,
+          "font": {
+            "description": "IBM Plex Sans Hebrew 32",
+            "checksum": "1802e70e675f120aedfff98abc8160058e0c4ccbcf7020f500f33d028bae6725",
+            "matrix": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "glyphs": [
+            {
+              "glyph": 268435455,
+              "width": 0,
+              "is-cluster-start": true,
+              "log-cluster": 0
+            },
+            {
+              "glyph": 476,
+              "width": 10240,
+              "is-cluster-start": true,
+              "log-cluster": 3
+            },
+            {
+              "glyph": 108,
+              "width": 14336,
+              "is-cluster-start": true,
+              "log-cluster": 4
+            },
+            {
+              "glyph": 72,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 5
+            },
+            {
+              "glyph": 68,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 6
+            },
+            {
+              "glyph": 72,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 7
+            },
+            {
+              "glyph": 76,
+              "width": 26624,
+              "is-cluster-start": true,
+              "log-cluster": 8
+            },
+            {
+              "glyph": 109,
+              "width": 14336,
+              "is-cluster-start": true,
+              "log-cluster": 9
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

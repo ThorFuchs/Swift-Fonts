@@ -1,0 +1,333 @@
+{
+  "schemaVersion": 2,
+  "status": "VERIFIED_SOURCE_BYTES",
+  "sources": [
+    {
+      "type": "gitTree",
+      "repository": "https://github.com/IBM/plex",
+      "commit": "ba3013d72a8419a22c758cc51c44e04ac7ea565b"
+    },
+    {
+      "type": "gitTree",
+      "repository": "https://github.com/adobe-fonts/source-han-sans",
+      "commit": "6c709ca72d3d7c46ab42ebecc1a26e7d69595a37"
+    }
+  ],
+  "counts": {
+    "families": 3,
+    "files": 28,
+    "fontFiles": 18,
+    "bytes": 41536524,
+    "fontBytes": 41487040
+  },
+  "files": [
+    {
+      "path": "Vendor/Fonts/language/adobe-source-han-sans/LICENSE.txt",
+      "sha": "3ff0ccaba06857bf292ade9a50f16a0f02b3b8d4",
+      "sha256": "fcac737e761ec63dbfbdce11030a1780161920d80315edba9c8beff1c2bac5a2",
+      "bytes": 4463,
+      "family": "adobe-source-han-sans",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "3ff0ccaba06857bf292ade9a50f16a0f02b3b8d4"
+    },
+    {
+      "path": "Vendor/Fonts/language/adobe-source-han-sans/README.md",
+      "sha": "ed4eed6648358b8ab63221357d352c0dd68b53bf",
+      "sha256": "922f92018f523e7a1c15f936889875c16a34ddc5065b11c49b6e0bcad70b7f7d",
+      "bytes": 15610,
+      "family": "adobe-source-han-sans",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "ed4eed6648358b8ab63221357d352c0dd68b53bf"
+    },
+    {
+      "path": "Vendor/Fonts/language/adobe-source-han-sans/SourceHanSans-Bold.ttc",
+      "sha": "5576342d62b2258b9edc5f5e451a6efe190a2117",
+      "sha256": "a5ac8e8f4508e8a1e453946595c804249d37d4ce9919f03b8beee1ca9f951092",
+      "bytes": 20008104,
+      "family": "adobe-source-han-sans",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "5576342d62b2258b9edc5f5e451a6efe190a2117"
+    },
+    {
+      "path": "Vendor/Fonts/language/adobe-source-han-sans/SourceHanSans-Regular.ttc",
+      "sha": "0200187f0cb0ed9b539b12dbc4d91bb7debe5482",
+      "sha256": "a6c02f75f3b56f36938bcc662eff728d6808d852db4d65835a47b489f042c5f7",
+      "bytes": 19573856,
+      "family": "adobe-source-han-sans",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "0200187f0cb0ed9b539b12dbc4d91bb7debe5482"
+    },
+    {
+      "path": "Vendor/Fonts/language/ibm-plex-sans-arabic/IBMPlexSansArabic-Bold.otf",
+      "sha": "0194c3dcf74e0f17e67f63f7963601c65c1c5d1e",
+      "sha256": "daf3c790fddc0e708dffab75de29c31f1f45845ad34454761ed9435a19331f31",
+      "bytes": 181172,
+      "family": "ibm-plex-sans-arabic",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "0194c3dcf74e0f17e67f63f7963601c65c1c5d1e"
+    },
+    {
+      "path": "Vendor/Fonts/language/ibm-plex-sans-arabic/IBMPlexSansArabic-ExtraLight.otf",
+      "sha": "2e81c3f84a3aa15034fb77482bcd23ade6c081fc",
+      "sha256": "365dce594ab5f0900b88d33334caf54616a30f414ce356e84d2cd881a054e0de",
+      "bytes": 174752,
+      "family": "ibm-plex-sans-arabic",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "2e81c3f84a3aa15034fb77482bcd23ade6c081fc"
+    },
+    {
+      "path": "Vendor/Fonts/language/ibm-plex-sans-arabic/IBMPlexSansArabic-Light.otf",
+      "sha": "80aeb9e8f7ea790c3aeca5ef42c941b5428051df",
+      "sha256": "3b42943410c727598f9bafb37ff991e8fd1314b893ad25ea8726c0345ecfdfa5",
+      "bytes": 176464,
+      "family": "ibm-plex-sans-arabic",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "80aeb9e8f7ea790c3aeca5ef42c941b5428051df"
+    },
+    {
+      "path": "Vendor/Fonts/language/ibm-plex-sans-arabic/IBMPlexSansArabic-Medium.otf",
+      "sha": "8c99b91313472630b622ba26e9dcb190f432f5b8",
+      "sha256": "2283a80b9afdd52ffbcc33dbeefc0fdef3cc94597cf69f0ab8906c462406290f",
+      "bytes": 178052,
+      "family": "ibm-plex-sans-arabic",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "8c99b91313472630b622ba26e9dcb190f432f5b8"
+    },
+    {
+      "path": "Vendor/Fonts/language/ibm-plex-sans-arabic/IBMPlexSansArabic-Regular.otf",
+      "sha": "4e7433c30ad1ee7fc8b6c3873043304fdfcca7a0",
+      "sha256": "e6e883f90f8feb9bca05186b56b5425f31bb4e21bde7b2111ad981f1f54dbe39",
+      "bytes": 170456,
+      "family": "ibm-plex-sans-arabic",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "4e7433c30ad1ee7fc8b6c3873043304fdfcca7a0"
+    },
+    {
+      "path": "Vendor/Fonts/language/ibm-plex-sans-arabic/IBMPlexSansArabic-SemiBold.otf",
+      "sha": "18989329307c1bfb947c56cb5ccc3d98b922cda3",
+      "sha256": "4796e4a97485d7109c5508c6148f721e611411cdd902e23c0c1c05a85ae40dc4",
+      "bytes": 179216,
+      "family": "ibm-plex-sans-arabic",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "18989329307c1bfb947c56cb5ccc3d98b922cda3"
+    },
+    {
+      "path": "Vendor/Fonts/language/ibm-plex-sans-arabic/IBMPlexSansArabic-Text.otf",
+      "sha": "545495a57b34c5c47db56609002b77980f9c1b75",
+      "sha256": "f14fe4bfb9a1231447c62f0d5d5538792e227c07a6c69b35fc50b3b1a4c8d025",
+      "bytes": 176312,
+      "family": "ibm-plex-sans-arabic",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "545495a57b34c5c47db56609002b77980f9c1b75"
+    },
+    {
+      "path": "Vendor/Fonts/language/ibm-plex-sans-arabic/IBMPlexSansArabic-Thin.otf",
+      "sha": "b52b402ca80fa7cda5116a183b6631ccd570d6be",
+      "sha256": "ba647b9573ecc695bc94e073f4d469c6ef741353b0eaa67aafa5659c50bba0ee",
+      "bytes": 168492,
+      "family": "ibm-plex-sans-arabic",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "b52b402ca80fa7cda5116a183b6631ccd570d6be"
+    },
+    {
+      "path": "Vendor/Fonts/language/ibm-plex-sans-arabic/PACKAGE-LICENSE.txt",
+      "sha": "c35c4c618fab33da8695177b3a6cefe0810b7b28",
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+      "bytes": 4456,
+      "family": "ibm-plex-sans-arabic",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "c35c4c618fab33da8695177b3a6cefe0810b7b28"
+    },
+    {
+      "path": "Vendor/Fonts/language/ibm-plex-sans-arabic/README.md",
+      "sha": "66506be11be33ed974ab0d1a5898403395b43b8e",
+      "sha256": "7c45234e23c886a388bae6c3fe2fa3c6e0b3e670ce0b96387338c3ba32538d81",
+      "bytes": 5164,
+      "family": "ibm-plex-sans-arabic",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "66506be11be33ed974ab0d1a5898403395b43b8e"
+    },
+    {
+      "path": "Vendor/Fonts/language/ibm-plex-sans-arabic/license.txt",
+      "sha": "f72f76504cd73cf2c00b140b2743c138320597b6",
+      "sha256": "91c25c350d3cac39da2736d74f7ba37ef648f5237a4e330a240615bc8d8c4360",
+      "bytes": 4360,
+      "family": "ibm-plex-sans-arabic",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "f72f76504cd73cf2c00b140b2743c138320597b6"
+    },
+    {
+      "path": "Vendor/Fonts/language/ibm-plex-sans-arabic/package.json",
+      "sha": "46dbd406924d781018d44219610b8218589a36e2",
+      "sha256": "57b46f6ce0c9248b573bb2682ad5d8bf7c5bccce122ed356fc26e2f46040942e",
+      "bytes": 725,
+      "family": "ibm-plex-sans-arabic",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "46dbd406924d781018d44219610b8218589a36e2"
+    },
+    {
+      "path": "Vendor/Fonts/language/ibm-plex-sans-hebrew/IBMPlexSansHebrew-Bold.otf",
+      "sha": "b6a5c26448581a78c804ad37ae655e7f52e09b5a",
+      "sha256": "f8b3da40a6faf0acb890c8f4b6087a77eea6a421e1902a492ec999f8b7817dbf",
+      "bytes": 63260,
+      "family": "ibm-plex-sans-hebrew",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "b6a5c26448581a78c804ad37ae655e7f52e09b5a"
+    },
+    {
+      "path": "Vendor/Fonts/language/ibm-plex-sans-hebrew/IBMPlexSansHebrew-ExtraLight.otf",
+      "sha": "1f034d5069c30a8366974cdbfca3753eb92dd70e",
+      "sha256": "3c1c8be751ac1b91531f72f7b49b07cf13666880f25c8c8ceb951ebd1ab8d675",
+      "bytes": 62776,
+      "family": "ibm-plex-sans-hebrew",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "1f034d5069c30a8366974cdbfca3753eb92dd70e"
+    },
+    {
+      "path": "Vendor/Fonts/language/ibm-plex-sans-hebrew/IBMPlexSansHebrew-Light.otf",
+      "sha": "2fd8ab32fc00e828912fd8bd299f1c9b8330d0cc",
+      "sha256": "3f5fac91c20e0604be8b487512201807fa7061610eebbc3723843965b7775213",
+      "bytes": 62640,
+      "family": "ibm-plex-sans-hebrew",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "2fd8ab32fc00e828912fd8bd299f1c9b8330d0cc"
+    },
+    {
+      "path": "Vendor/Fonts/language/ibm-plex-sans-hebrew/IBMPlexSansHebrew-Medium.otf",
+      "sha": "fab59fb7cef65c82f37b12161c21b2af9ee9ae4d",
+      "sha256": "f5c4e523179d12f851dd055dfc2df635ff122bde4fe3f4f279f1cfa884b65012",
+      "bytes": 63036,
+      "family": "ibm-plex-sans-hebrew",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "fab59fb7cef65c82f37b12161c21b2af9ee9ae4d"
+    },
+    {
+      "path": "Vendor/Fonts/language/ibm-plex-sans-hebrew/IBMPlexSansHebrew-Regular.otf",
+      "sha": "6665a751a910b436a798f7174d68b2babddeb477",
+      "sha256": "1802e70e675f120aedfff98abc8160058e0c4ccbcf7020f500f33d028bae6725",
+      "bytes": 60900,
+      "family": "ibm-plex-sans-hebrew",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "6665a751a910b436a798f7174d68b2babddeb477"
+    },
+    {
+      "path": "Vendor/Fonts/language/ibm-plex-sans-hebrew/IBMPlexSansHebrew-SemiBold.otf",
+      "sha": "4d5928c8fad42e23b3977ca1f017f600f976c55d",
+      "sha256": "d72d9f87523be9a639ccbbf54b88c0a571e001c57b38e3e970f5f20ea68e44b5",
+      "bytes": 63880,
+      "family": "ibm-plex-sans-hebrew",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "4d5928c8fad42e23b3977ca1f017f600f976c55d"
+    },
+    {
+      "path": "Vendor/Fonts/language/ibm-plex-sans-hebrew/IBMPlexSansHebrew-Text.otf",
+      "sha": "330b66b983ebaf13ec3bc37363b56637298631aa",
+      "sha256": "5f79e492ec41f2d080de745b40aad9bf47fe000c89194b98ab1ed1f33176e732",
+      "bytes": 62192,
+      "family": "ibm-plex-sans-hebrew",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "330b66b983ebaf13ec3bc37363b56637298631aa"
+    },
+    {
+      "path": "Vendor/Fonts/language/ibm-plex-sans-hebrew/IBMPlexSansHebrew-Thin.otf",
+      "sha": "97a72a02b8a297f62fe742c5e6e835645a7cc39c",
+      "sha256": "2fe62339d910ca3406ecd06f7ea479906f4105a730e779ef499bfab4737d80ae",
+      "bytes": 61480,
+      "family": "ibm-plex-sans-hebrew",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "97a72a02b8a297f62fe742c5e6e835645a7cc39c"
+    },
+    {
+      "path": "Vendor/Fonts/language/ibm-plex-sans-hebrew/PACKAGE-LICENSE.txt",
+      "sha": "c35c4c618fab33da8695177b3a6cefe0810b7b28",
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+      "bytes": 4456,
+      "family": "ibm-plex-sans-hebrew",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "c35c4c618fab33da8695177b3a6cefe0810b7b28"
+    },
+    {
+      "path": "Vendor/Fonts/language/ibm-plex-sans-hebrew/README.md",
+      "sha": "7d24f07d4993bdc6ffcf56fe30e702ed64dcc7fe",
+      "sha256": "39db60c0b888d70ccb3f6bbffa737adf0992f65e2341760d8a5239fc6fc0cd40",
+      "bytes": 5165,
+      "family": "ibm-plex-sans-hebrew",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "7d24f07d4993bdc6ffcf56fe30e702ed64dcc7fe"
+    },
+    {
+      "path": "Vendor/Fonts/language/ibm-plex-sans-hebrew/license.txt",
+      "sha": "f72f76504cd73cf2c00b140b2743c138320597b6",
+      "sha256": "91c25c350d3cac39da2736d74f7ba37ef648f5237a4e330a240615bc8d8c4360",
+      "bytes": 4360,
+      "family": "ibm-plex-sans-hebrew",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "f72f76504cd73cf2c00b140b2743c138320597b6"
+    },
+    {
+      "path": "Vendor/Fonts/language/ibm-plex-sans-hebrew/package.json",
+      "sha": "d68c65123f98baa1965bc85b1273011ff956325b",
+      "sha256": "39cdd95a2549a95039be1d0c0ca61e0448779883f3e25293c8840df189a70590",
+      "bytes": 725,
+      "family": "ibm-plex-sans-hebrew",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "d68c65123f98baa1965bc85b1273011ff956325b"
+    }
+  ]
+}

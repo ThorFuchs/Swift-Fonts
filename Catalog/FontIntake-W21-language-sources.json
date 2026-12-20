@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "wave": "W21",
+  "status": "COMPLETE",
+  "policy": "B07 supplementary scope only, no automatic fallback or runtime admission. Plex 8 original OTFs per family; initial runtime regular/bold candidate only. Adobe one family two static OTCs, five explicit regional implementations per weight, not five catalog families; no subset, synthetic or arbitrary Han default.",
+  "plexSourceMembers": [
+    {
+      "id": "ibm-plex-sans-arabic",
+      "repo": "IBM/plex",
+      "ref": "ba3013d72a8419a22c758cc51c44e04ac7ea565b",
+      "sourcePath": "packages/plex-sans-arabic/LICENSE.txt",
+      "filename": "PACKAGE-LICENSE.txt",
+      "kind": "license",
+      "sha": "c35c4c618fab33da8695177b3a6cefe0810b7b28",
+      "size": 4456
+    },
+    {
+      "id": "ibm-plex-sans-arabic",
+      "repo": "IBM/plex",
+      "ref": "ba3013d72a8419a22c758cc51c44e04ac7ea565b",
+      "sourcePath": "packages/plex-sans-arabic/README.md",
+      "filename": "README.md",
+      "kind": "metadata",
+      "sha": "66506be11be33ed974ab0d1a5898403395b43b8e",
+      "size": 5164
+    },
+    {
+      "id": "ibm-plex-sans-arabic",
+      "repo": "IBM/plex",
+      "ref": "ba3013d72a8419a22c758cc51c44e04ac7ea565b",
+      "sourcePath": "packages/plex-sans-arabic/fonts/complete/otf/IBMPlexSansArabic-Bold.otf",
+      "filename": "IBMPlexSansArabic-Bold.otf",
+      "kind": "font",
+      "sha": "0194c3dcf74e0f17e67f63f7963601c65c1c5d1e",
+      "size": 181172
+    },
+    {
+      "id": "ibm-plex-sans-arabic",
+      "repo": "IBM/plex",
+      "ref": "ba3013d72a8419a22c758cc51c44e04ac7ea565b",
+      "sourcePath": "packages/plex-sans-arabic/fonts/complete/otf/IBMPlexSansArabic-ExtraLight.otf",
+      "filename": "IBMPlexSansArabic-ExtraLight.otf",
+      "kind": "font",
+      "sha": "2e81c3f84a3aa15034fb77482bcd23ade6c081fc",
+      "size": 174752
+    },
+    {
+      "id": "ibm-plex-sans-arabic",
+      "repo": "IBM/plex",
+      "ref": "ba3013d72a8419a22c758cc51c44e04ac7ea565b",
+      "sourcePath": "packages/plex-sans-arabic/fonts/complete/otf/IBMPlexSansArabic-Light.otf",
+      "filename": "IBMPlexSansArabic-Light.otf",
+      "kind": "font",
+      "sha": "80aeb9e8f7ea790c3aeca5ef42c941b5428051df",
+      "size": 176464
+    },
+    {
+      "id": "ibm-plex-sans-arabic",
+      "repo": "IBM/plex",
+      "ref": "ba3013d72a8419a22c758cc51c44e04ac7ea565b",
+      "sourcePath": "packages/plex-sans-arabic/fonts/complete/otf/IBMPlexSansArabic-Medium.otf",
+      "filename": "IBMPlexSansArabic-Medium.otf",
+      "kind": "font",
+      "sha": "8c99b91313472630b622ba26e9dcb190f432f5b8",
+      "size": 178052
+    },
+    {
+      "id": "ibm-plex-sans-arabic",
+      "repo": "IBM/plex",
+      "ref": "ba3013d72a8419a22c758cc51c44e04ac7ea565b",
+      "sourcePath": "packages/plex-sans-arabic/fonts/complete/otf/IBMPlexSansArabic-Regular.otf",
+      "filename": "IBMPlexSansArabic-Regular.otf",
+      "kind": "font",
+      "sha": "4e7433c30ad1ee7fc8b6c3873043304fdfcca7a0",
+      "size": 170456
+    },
+    {
+      "id": "ibm-plex-sans-arabic",
+      "repo": "IBM/plex",
+      "ref": "ba3013d72a8419a22c758cc51c44e04ac7ea565b",
+      "sourcePath": "packages/plex-sans-arabic/fonts/complete/otf/IBMPlexSansArabic-SemiBold.otf",
+      "filename": "IBMPlexSansArabic-SemiBold.otf",
+      "kind": "font",
+      "sha": "18989329307c1bfb947c56cb5ccc3d98b922cda3",
+      "size": 179216
+    },
+    {
+      "id": "ibm-plex-sans-arabic",
+      "repo": "IBM/plex",
+      "ref": "ba3013d72a8419a22c758cc51c44e04ac7ea565b",
+      "sourcePath": "packages/plex-sans-arabic/fonts/complete/otf/IBMPlexSansArabic-Text.otf",
+      "filename": "IBMPlexSansArabic-Text.otf",
+      "kind": "font",
+      "sha": "545495a57b34c5c47db56609002b77980f9c1b75",
+      "size": 176312
+    },
+    {
+      "id": "ibm-plex-sans-arabic",
+      "repo": "IBM/plex",
+      "ref": "ba3013d72a8419a22c758cc51c44e04ac7ea565b",
+      "sourcePath": "packages/plex-sans-arabic/fonts/complete/otf/IBMPlexSansArabic-Thin.otf",
+      "filename": "IBMPlexSansArabic-Thin.otf",
+      "kind": "font",
+      "sha": "b52b402ca80fa7cda5116a183b6631ccd570d6be",
+      "size": 168492
+    },
+    {
+      "id": "ibm-plex-sans-arabic",
+      "repo": "IBM/plex",
+      "ref": "ba3013d72a8419a22c758cc51c44e04ac7ea565b",
+      "sourcePath": "packages/plex-sans-arabic/fonts/complete/otf/license.txt",
+      "filename": "license.txt",
+      "kind": "license",
+      "sha": "f72f76504cd73cf2c00b140b2743c138320597b6",
+      "size": 4360
+    },
+    {
+      "id": "ibm-plex-sans-arabic",
+      "repo": "IBM/plex",
+      "ref": "ba3013d72a8419a22c758cc51c44e04ac7ea565b",
+      "sourcePath": "packages/plex-sans-arabic/package.json",
+      "filename": "package.json",
+      "kind": "metadata",
+      "sha": "46dbd406924d781018d44219610b8218589a36e2",
+      "size": 725
+    },
+    {
+      "id": "ibm-plex-sans-hebrew",
+      "repo": "IBM/plex",
+      "ref": "ba3013d72a8419a22c758cc51c44e04ac7ea565b",
+      "sourcePath": "packages/plex-sans-hebrew/LICENSE.txt",
+      "filename": "PACKAGE-LICENSE.txt",
+      "kind": "license",
+      "sha": "c35c4c618fab33da8695177b3a6cefe0810b7b28",
+      "size": 4456
+    },
+    {
+      "id": "ibm-plex-sans-hebrew",
+      "repo": "IBM/plex",
+      "ref": "ba3013d72a8419a22c758cc51c44e04ac7ea565b",
+      "sourcePath": "packages/plex-sans-hebrew/README.md",
+      "filename": "README.md",
+      "kind": "metadata",
+      "sha": "7d24f07d4993bdc6ffcf56fe30e702ed64dcc7fe",
+      "size": 5165
+    },
+    {
+      "id": "ibm-plex-sans-hebrew",
+      "repo": "IBM/plex",
+      "ref": "ba3013d72a8419a22c758cc51c44e04ac7ea565b",
+      "sourcePath": "packages/plex-sans-hebrew/fonts/complete/otf/IBMPlexSansHebrew-Bold.otf",
+      "filename": "IBMPlexSansHebrew-Bold.otf",
+      "kind": "font",
+      "sha": "b6a5c26448581a78c804ad37ae655e7f52e09b5a",
+      "size": 63260
+    },
+    {
+      "id": "ibm-plex-sans-hebrew",
+      "repo": "IBM/plex",
+      "ref": "ba3013d72a8419a22c758cc51c44e04ac7ea565b",
+      "sourcePath": "packages/plex-sans-hebrew/fonts/complete/otf/IBMPlexSansHebrew-ExtraLight.otf",
+      "filename": "IBMPlexSansHebrew-ExtraLight.otf",
+      "kind": "font",
+      "sha": "1f034d5069c30a8366974cdbfca3753eb92dd70e",
+      "size": 62776
+    },
+    {
+      "id": "ibm-plex-sans-hebrew",
+      "repo": "IBM/plex",
+      "ref": "ba3013d72a8419a22c758cc51c44e04ac7ea565b",
+      "sourcePath": "packages/plex-sans-hebrew/fonts/complete/otf/IBMPlexSansHebrew-Light.otf",
+      "filename": "IBMPlexSansHebrew-Light.otf",
+      "kind": "font",
+      "sha": "2fd8ab32fc00e828912fd8bd299f1c9b8330d0cc",
+      "size": 62640
+    },
+    {
+      "id": "ibm-plex-sans-hebrew",
+      "repo": "IBM/plex",
+      "ref": "ba3013d72a8419a22c758cc51c44e04ac7ea565b",
+      "sourcePath": "packages/plex-sans-hebrew/fonts/complete/otf/IBMPlexSansHebrew-Medium.otf",
+      "filename": "IBMPlexSansHebrew-Medium.otf",
+      "kind": "font",
+      "sha": "fab59fb7cef65c82f37b12161c21b2af9ee9ae4d",
+      "size": 63036
+    },
+    {
+      "id": "ibm-plex-sans-hebrew",
+      "repo": "IBM/plex",
+      "ref": "ba3013d72a8419a22c758cc51c44e04ac7ea565b",
+      "sourcePath": "packages/plex-sans-hebrew/fonts/complete/otf/IBMPlexSansHebrew-Regular.otf",
+      "filename": "IBMPlexSansHebrew-Regular.otf",
+      "kind": "font",
+      "sha": "6665a751a910b436a798f7174d68b2babddeb477",
+      "size": 60900
+    },
+    {
+      "id": "ibm-plex-sans-hebrew",
+      "repo": "IBM/plex",
+      "ref": "ba3013d72a8419a22c758cc51c44e04ac7ea565b",
+      "sourcePath": "packages/plex-sans-hebrew/fonts/complete/otf/IBMPlexSansHebrew-SemiBold.otf",
+      "filename": "IBMPlexSansHebrew-SemiBold.otf",
+      "kind": "font",
+      "sha": "4d5928c8fad42e23b3977ca1f017f600f976c55d",
+      "size": 63880
+    },
+    {
+      "id": "ibm-plex-sans-hebrew",
+      "repo": "IBM/plex",
+      "ref": "ba3013d72a8419a22c758cc51c44e04ac7ea565b",
+      "sourcePath": "packages/plex-sans-hebrew/fonts/complete/otf/IBMPlexSansHebrew-Text.otf",
+      "filename": "IBMPlexSansHebrew-Text.otf",
+      "kind": "font",
+      "sha": "330b66b983ebaf13ec3bc37363b56637298631aa",
+      "size": 62192
+    },
+    {
+      "id": "ibm-plex-sans-hebrew",
+      "repo": "IBM/plex",
+      "ref": "ba3013d72a8419a22c758cc51c44e04ac7ea565b",
+      "sourcePath": "packages/plex-sans-hebrew/fonts/complete/otf/IBMPlexSansHebrew-Thin.otf",
+      "filename": "IBMPlexSansHebrew-Thin.otf",
+      "kind": "font",
+      "sha": "97a72a02b8a297f62fe742c5e6e835645a7cc39c",
+      "size": 61480
+    },
+    {
+      "id": "ibm-plex-sans-hebrew",
+      "repo": "IBM/plex",
+      "ref": "ba3013d72a8419a22c758cc51c44e04ac7ea565b",
+      "sourcePath": "packages/plex-sans-hebrew/fonts/complete/otf/license.txt",
+      "filename": "license.txt",
+      "kind": "license",
+      "sha": "f72f76504cd73cf2c00b140b2743c138320597b6",
+      "size": 4360
+    },
+    {
+      "id": "ibm-plex-sans-hebrew",
+      "repo": "IBM/plex",
+      "ref": "ba3013d72a8419a22c758cc51c44e04ac7ea565b",
+      "sourcePath": "packages/plex-sans-hebrew/package.json",
+      "filename": "package.json",
+      "kind": "metadata",
+      "sha": "d68c65123f98baa1965bc85b1273011ff956325b",
+      "size": 725
+    }
+  ],
+  "sourceHanSans": {
+    "release": "2.005R",
+    "commit": "6c709ca72d3d7c46ab42ebecc1a26e7d69595a37",
+    "members": [
+      {
+        "id": "adobe-source-han-sans",
+        "repo": "adobe-fonts/source-han-sans",
+        "ref": "6c709ca72d3d7c46ab42ebecc1a26e7d69595a37",
+        "sourcePath": "OTC/SourceHanSans-Regular.ttc",
+        "filename": "SourceHanSans-Regular.ttc",
+        "kind": "font",
+        "sha": "0200187f0cb0ed9b539b12dbc4d91bb7debe5482",
+        "size": 19573856,
+        "url": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/6c709ca72d3d7c46ab42ebecc1a26e7d69595a37/OTC/SourceHanSans-Regular.ttc",
+        "status": "SOURCE_VERIFIED"
+      },
+      {
+        "id": "adobe-source-han-sans",
+        "repo": "adobe-fonts/source-han-sans",
+        "ref": "6c709ca72d3d7c46ab42ebecc1a26e7d69595a37",
+        "sourcePath": "OTC/SourceHanSans-Bold.ttc",
+        "filename": "SourceHanSans-Bold.ttc",
+        "kind": "font",
+        "sha": "5576342d62b2258b9edc5f5e451a6efe190a2117",
+        "size": 20008104,
+        "url": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/6c709ca72d3d7c46ab42ebecc1a26e7d69595a37/OTC/SourceHanSans-Bold.ttc",
+        "status": "SOURCE_VERIFIED"
+      },
+      {
+        "id": "adobe-source-han-sans",
+        "repo": "adobe-fonts/source-han-sans",
+        "ref": "6c709ca72d3d7c46ab42ebecc1a26e7d69595a37",
+        "sourcePath": "LICENSE.txt",
+        "filename": "LICENSE.txt",
+        "kind": "license",
+        "sha": "3ff0ccaba06857bf292ade9a50f16a0f02b3b8d4",
+        "size": 4463,
+        "url": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/6c709ca72d3d7c46ab42ebecc1a26e7d69595a37/LICENSE.txt",
+        "status": "SOURCE_VERIFIED"
+      },
+      {
+        "id": "adobe-source-han-sans",
+        "repo": "adobe-fonts/source-han-sans",
+        "ref": "6c709ca72d3d7c46ab42ebecc1a26e7d69595a37",
+        "sourcePath": "README.md",
+        "filename": "README.md",
+        "kind": "metadata",
+        "sha": "ed4eed6648358b8ab63221357d352c0dd68b53bf",
+        "size": 15610,
+        "url": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/6c709ca72d3d7c46ab42ebecc1a26e7d69595a37/README.md",
+        "status": "SOURCE_VERIFIED"
+      }
+    ],
+    "supportedTargetLocales": [
+      "ja",
+      "ko",
+      "zh-Hans",
+      "zh-Hant-TW",
+      "zh-Hant-HK"
+    ]
+  }
+}

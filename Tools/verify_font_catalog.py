@@ -360,6 +360,13 @@ def main():
     require(cat["counts"]["registeredRuntime"]==len(registered) and cat["counts"]["vendoredSourceFamilies"]==len(custody)==totals[0],"Registry count mismatch")
     require(cat["counts"]["proposals"]==len(proposals) and cat["counts"]["acceptedDesignOrAsset"]==len(rows)-len(proposals),"Design counts mismatch")
     verify_alternatives(rows)
+    classic=next((x for x in rows if x["selector"]=="ornaments.classic"),None)
+    q22_lock="Catalog/OrnamentQA-Q22-classic.lock.json"
+    if (ROOT/q22_lock).is_file() or (classic and (classic["qualification"]["status"].startswith("Q22_") or classic["qualification"].get("assetLock")==q22_lock)):
+        require(classic and classic["qualification"].get("assetLock")==q22_lock,"Q22 asset lock reference mismatch")
+        require(classic["sourceCustody"]["status"]=="RUNTIME_FILES_PRESENT" and classic["runtime"]["status"]=="REGISTERED_ASSET","Unexpected W22 runtime/source role")
+        from verify_unicode_ornaments import verify_classic
+        verify_classic(ROOT)
     print(f"FONT_CATALOG_PASS: {len(rows)} identities; {len(registered)} registered runtime; {len(custody)} source families; {totals[2]} font binaries; {totals[1]} exact files; {totals[3]} bytes")
 
 if __name__=="__main__":

@@ -3048,15 +3048,24 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
       "designRationale": "CC0/public domain explicitly stated by designer as of April 2024; connected constructed italic script inspired by American garage signs/automotive logos of 1940s–50s; verify exact CC0 package and joins; deliberate period-led primary class not duplicate script entry",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W14_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/retro/deftonestylus",
+        "lock": "Catalog/FontVendor-W14-retro.lock.json",
+        "files": 1,
+        "license": "CC0-1.0",
+        "upstreamRepository": "https://typodermicfonts.com/public-domain/",
+        "upstreamRelease": "4.001",
+        "archiveSha256": "9a9527ee830addc97a04b7457cfa2e4beb69b34b23de57b3ef42bbb244047628",
+        "upstreamArchiveURL": "https://typodermicfonts.com/assets/downloads/cc0-fonts/deftone-stylus.zip"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "Q14_SOURCE_ACQUISITION_HOLD",
-        "qcEvidence": "Catalog/FontQA-Q14-retro-intake.json",
-        "nextGate": "Acquire and byte-verify original direct author ZIP including CC0 notice, compare with measured v4.001 secondary reference; inspect connected joins, overhang, PUA scope and native/export. No substitution or admission."
+        "status": "W14_SOURCE_VERIFIED_Q14_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size display design, case/digit distinction, Western Latin and Greek coverage, role separation, glyph bounds, kerning/joins and native/portable export parity; no implicit fallback, synthetic faces, source case rewriting or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q14-retro-intake.json"
       }
     },
     {
@@ -3884,7 +3893,7 @@
     "acceptedDesignOrAsset": 146,
     "proposals": 3,
     "registeredRuntime": 5,
-    "vendoredSourceFamilies": 99,
+    "vendoredSourceFamilies": 100,
     "categoryCounts": {
       "sans": 11,
       "serif": 10,

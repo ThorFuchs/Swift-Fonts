@@ -3,7 +3,7 @@
   "catalogRevision": "R1-VENDOR-R0",
   "catalogSource": {
     "path": "Catalog/FontCatalog-R1.json",
-    "commit": "0ce1fd70c2178d33303acb9d3e6c0a8ca39dfdf0"
+    "commit": "502e6b892fd2afaea87742686637dc2489fe58fd"
   },
   "aliases": {},
   "families": [

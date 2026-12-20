@@ -4147,8 +4147,10 @@
         ]
       },
       "qualification": {
-        "status": "R0_LINUX_PASS_APPLE_EXPORT_HOLD",
-        "nextGate": "CoreText, Swift integration, PDF / EPUB, OTS"
+        "status": "Q22_R0_SOURCE_AND_MACOS_REFERENCE_PASS_PRODUCT_EXPORT_HOLD",
+        "qcEvidence": "Catalog/FontQA-Q22-unicode-ornaments-intake.json",
+        "assetLock": "Catalog/OrnamentQA-Q22-classic.lock.json",
+        "nextGate": "Actual Swift Typography/consumer explicit ornament run integration, iOS/iPadOS/visionOS runtime and accessibility, PDF/EPUB semantic export and embedding, OTS/acceptance and final distribution review. No global font fallback or source/runtime changes."
       }
     },
     {

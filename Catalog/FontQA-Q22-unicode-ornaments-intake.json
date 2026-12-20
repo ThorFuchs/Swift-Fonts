@@ -1,0 +1,2141 @@
+{
+  "schemaVersion": 1,
+  "wave": "Q22",
+  "status": "PASS_SOURCE_SHAPING_VECTOR_REFERENCE",
+  "family": "ornaments.classic",
+  "sourceSHA256": "3ce38effdb615dd929c8b0f52768dfa2cd21f206e3824bc7df61e4074b41ae52",
+  "derivedSHA256": "fc11655cb19404b7cdbf8aa02742d3f031604ebc50ccd6a158842efac83f986d",
+  "unicodeDataVersion": "13.0.0",
+  "fontTools": "4.60.2",
+  "pillow": "11.3.0",
+  "freeType": "2.13.3",
+  "harfBuzz": "hb-shape (HarfBuzz) 15.2.0",
+  "counts": {
+    "unicodeScalars": 63,
+    "bmp": 15,
+    "supplementary": 48,
+    "ascii": 0,
+    "pua": 0,
+    "defaultPicker": 43,
+    "advancedOnly": 20,
+    "outlineMetricsSVGExact": 63,
+    "singleGlyphNoFallback": 63,
+    "nonemptyRaster": 189,
+    "exactDefaultRaster": 189,
+    "asciiMissingGlyphs": 94,
+    "puaProbeMissingGlyphs": 4
+  },
+  "cmapSubtables": [
+    {
+      "platform": 0,
+      "encoding": 3,
+      "format": 4,
+      "mappedScalars": 15
+    },
+    {
+      "platform": 0,
+      "encoding": 4,
+      "format": 12,
+      "mappedScalars": 63
+    },
+    {
+      "platform": 3,
+      "encoding": 1,
+      "format": 4,
+      "mappedScalars": 15
+    },
+    {
+      "platform": 3,
+      "encoding": 10,
+      "format": 12,
+      "mappedScalars": 63
+    }
+  ],
+  "rasterSizesPx": [
+    16,
+    32,
+    96
+  ],
+  "ornaments": [
+    {
+      "id": "ornament.classic.2619",
+      "scalar": "U+2619",
+      "unicodeName": "REVERSED ROTATED FLORAL HEART BULLET",
+      "sourceGlyphID": 1634,
+      "derivedGlyphID": 63,
+      "advance": 926,
+      "bounds": [
+        51,
+        -67,
+        875,
+        615
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.273b",
+      "scalar": "U+273B",
+      "unicodeName": "TEARDROP-SPOKED ASTERISK",
+      "sourceGlyphID": 389,
+      "derivedGlyphID": 1,
+      "advance": 750,
+      "bounds": [
+        51,
+        -44,
+        699,
+        676
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.273c",
+      "scalar": "U+273C",
+      "unicodeName": "OPEN CENTRE TEARDROP-SPOKED ASTERISK",
+      "sourceGlyphID": 390,
+      "derivedGlyphID": 2,
+      "advance": 750,
+      "bounds": [
+        51,
+        -44,
+        699,
+        676
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.273d",
+      "scalar": "U+273D",
+      "unicodeName": "HEAVY TEARDROP-SPOKED ASTERISK",
+      "sourceGlyphID": 391,
+      "derivedGlyphID": 3,
+      "advance": 742,
+      "bounds": [
+        51,
+        -46,
+        691,
+        678
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.273e",
+      "scalar": "U+273E",
+      "unicodeName": "SIX PETALLED BLACK AND WHITE FLORETTE",
+      "sourceGlyphID": 392,
+      "derivedGlyphID": 4,
+      "advance": 794,
+      "bounds": [
+        51,
+        -64,
+        743,
+        698
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.273f",
+      "scalar": "U+273F",
+      "unicodeName": "BLACK FLORETTE",
+      "sourceGlyphID": 393,
+      "derivedGlyphID": 5,
+      "advance": 838,
+      "bounds": [
+        51,
+        -20,
+        787,
+        696
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.2740",
+      "scalar": "U+2740",
+      "unicodeName": "WHITE FLORETTE",
+      "sourceGlyphID": 394,
+      "derivedGlyphID": 6,
+      "advance": 906,
+      "bounds": [
+        51,
+        -48,
+        855,
+        730
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.2741",
+      "scalar": "U+2741",
+      "unicodeName": "EIGHT PETALLED OUTLINED BLACK FLORETTE",
+      "sourceGlyphID": 395,
+      "derivedGlyphID": 7,
+      "advance": 886,
+      "bounds": [
+        51,
+        -78,
+        835,
+        706
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.2742",
+      "scalar": "U+2742",
+      "unicodeName": "CIRCLED OPEN CENTRE EIGHT POINTED STAR",
+      "sourceGlyphID": 396,
+      "derivedGlyphID": 8,
+      "advance": 827,
+      "bounds": [
+        51,
+        0,
+        776,
+        724
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.2743",
+      "scalar": "U+2743",
+      "unicodeName": "HEAVY TEARDROP-SPOKED PINWHEEL ASTERISK",
+      "sourceGlyphID": 397,
+      "derivedGlyphID": 9,
+      "advance": 734,
+      "bounds": [
+        51,
+        -48,
+        683,
+        676
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.2744",
+      "scalar": "U+2744",
+      "unicodeName": "SNOWFLAKE",
+      "sourceGlyphID": 398,
+      "derivedGlyphID": 10,
+      "advance": 758,
+      "bounds": [
+        51,
+        -58,
+        707,
+        688
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.2745",
+      "scalar": "U+2745",
+      "unicodeName": "TIGHT TRIFOLIATE SNOWFLAKE",
+      "sourceGlyphID": 399,
+      "derivedGlyphID": 11,
+      "advance": 738,
+      "bounds": [
+        51,
+        -45,
+        687,
+        679
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.2746",
+      "scalar": "U+2746",
+      "unicodeName": "HEAVY CHEVRON SNOWFLAKE",
+      "sourceGlyphID": 400,
+      "derivedGlyphID": 12,
+      "advance": 724,
+      "bounds": [
+        51,
+        -38,
+        673,
+        668
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.2766",
+      "scalar": "U+2766",
+      "unicodeName": "FLORAL HEART",
+      "sourceGlyphID": 427,
+      "derivedGlyphID": 13,
+      "advance": 784,
+      "bounds": [
+        51,
+        -138,
+        733,
+        686
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.2767",
+      "scalar": "U+2767",
+      "unicodeName": "ROTATED FLORAL HEART BULLET",
+      "sourceGlyphID": 428,
+      "derivedGlyphID": 14,
+      "advance": 926,
+      "bounds": [
+        51,
+        -67,
+        875,
+        615
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f650",
+      "scalar": "U+1F650",
+      "unicodeName": "NORTH WEST POINTING LEAF",
+      "sourceGlyphID": 1122,
+      "derivedGlyphID": 38,
+      "advance": 882,
+      "bounds": [
+        51,
+        -91,
+        831,
+        747
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f651",
+      "scalar": "U+1F651",
+      "unicodeName": "SOUTH WEST POINTING LEAF",
+      "sourceGlyphID": 1281,
+      "derivedGlyphID": 53,
+      "advance": 940,
+      "bounds": [
+        51,
+        -21,
+        889,
+        758
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f652",
+      "scalar": "U+1F652",
+      "unicodeName": "NORTH EAST POINTING LEAF",
+      "sourceGlyphID": 1116,
+      "derivedGlyphID": 35,
+      "advance": 940,
+      "bounds": [
+        51,
+        -43,
+        889,
+        736
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f653",
+      "scalar": "U+1F653",
+      "unicodeName": "SOUTH EAST POINTING LEAF",
+      "sourceGlyphID": 1275,
+      "derivedGlyphID": 50,
+      "advance": 881,
+      "bounds": [
+        51,
+        -66,
+        830,
+        772
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f654",
+      "scalar": "U+1F654",
+      "unicodeName": "TURNED NORTH WEST POINTING LEAF",
+      "sourceGlyphID": 1338,
+      "derivedGlyphID": 57,
+      "advance": 941,
+      "bounds": [
+        51,
+        -95,
+        890,
+        685
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f655",
+      "scalar": "U+1F655",
+      "unicodeName": "TURNED SOUTH WEST POINTING LEAF",
+      "sourceGlyphID": 1341,
+      "derivedGlyphID": 59,
+      "advance": 882,
+      "bounds": [
+        50,
+        -133,
+        831,
+        706
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f656",
+      "scalar": "U+1F656",
+      "unicodeName": "TURNED NORTH EAST POINTING LEAF",
+      "sourceGlyphID": 1337,
+      "derivedGlyphID": 56,
+      "advance": 882,
+      "bounds": [
+        51,
+        -109,
+        831,
+        729
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f657",
+      "scalar": "U+1F657",
+      "unicodeName": "TURNED SOUTH EAST POINTING LEAF",
+      "sourceGlyphID": 1340,
+      "derivedGlyphID": 58,
+      "advance": 940,
+      "bounds": [
+        51,
+        -86,
+        889,
+        693
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f658",
+      "scalar": "U+1F658",
+      "unicodeName": "NORTH WEST POINTING VINE LEAF",
+      "sourceGlyphID": 1126,
+      "derivedGlyphID": 39,
+      "advance": 981,
+      "bounds": [
+        51,
+        43,
+        930,
+        648
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f659",
+      "scalar": "U+1F659",
+      "unicodeName": "SOUTH WEST POINTING VINE LEAF",
+      "sourceGlyphID": 1285,
+      "derivedGlyphID": 54,
+      "advance": 981,
+      "bounds": [
+        51,
+        43,
+        930,
+        648
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f65a",
+      "scalar": "U+1F65A",
+      "unicodeName": "NORTH EAST POINTING VINE LEAF",
+      "sourceGlyphID": 1120,
+      "derivedGlyphID": 36,
+      "advance": 981,
+      "bounds": [
+        51,
+        43,
+        930,
+        648
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f65b",
+      "scalar": "U+1F65B",
+      "unicodeName": "SOUTH EAST POINTING VINE LEAF",
+      "sourceGlyphID": 1279,
+      "derivedGlyphID": 51,
+      "advance": 981,
+      "bounds": [
+        51,
+        43,
+        930,
+        648
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f65c",
+      "scalar": "U+1F65C",
+      "unicodeName": "HEAVY NORTH WEST POINTING VINE LEAF",
+      "sourceGlyphID": 972,
+      "derivedGlyphID": 23,
+      "advance": 1107,
+      "bounds": [
+        51,
+        -30,
+        1056,
+        720
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f65d",
+      "scalar": "U+1F65D",
+      "unicodeName": "HEAVY SOUTH WEST POINTING VINE LEAF",
+      "sourceGlyphID": 984,
+      "derivedGlyphID": 29,
+      "advance": 1107,
+      "bounds": [
+        51,
+        -30,
+        1056,
+        720
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f65e",
+      "scalar": "U+1F65E",
+      "unicodeName": "HEAVY NORTH EAST POINTING VINE LEAF",
+      "sourceGlyphID": 970,
+      "derivedGlyphID": 21,
+      "advance": 1107,
+      "bounds": [
+        51,
+        -30,
+        1056,
+        720
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f65f",
+      "scalar": "U+1F65F",
+      "unicodeName": "HEAVY SOUTH EAST POINTING VINE LEAF",
+      "sourceGlyphID": 982,
+      "derivedGlyphID": 27,
+      "advance": 1107,
+      "bounds": [
+        51,
+        -30,
+        1056,
+        720
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f660",
+      "scalar": "U+1F660",
+      "unicodeName": "NORTH WEST POINTING BUD",
+      "sourceGlyphID": 1121,
+      "derivedGlyphID": 37,
+      "advance": 975,
+      "bounds": [
+        51,
+        53,
+        924,
+        651
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f661",
+      "scalar": "U+1F661",
+      "unicodeName": "SOUTH WEST POINTING BUD",
+      "sourceGlyphID": 1280,
+      "derivedGlyphID": 52,
+      "advance": 975,
+      "bounds": [
+        51,
+        53,
+        924,
+        651
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f662",
+      "scalar": "U+1F662",
+      "unicodeName": "NORTH EAST POINTING BUD",
+      "sourceGlyphID": 1115,
+      "derivedGlyphID": 34,
+      "advance": 975,
+      "bounds": [
+        51,
+        53,
+        924,
+        651
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f663",
+      "scalar": "U+1F663",
+      "unicodeName": "SOUTH EAST POINTING BUD",
+      "sourceGlyphID": 1274,
+      "derivedGlyphID": 49,
+      "advance": 975,
+      "bounds": [
+        51,
+        53,
+        924,
+        651
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f664",
+      "scalar": "U+1F664",
+      "unicodeName": "HEAVY NORTH WEST POINTING BUD",
+      "sourceGlyphID": 971,
+      "derivedGlyphID": 22,
+      "advance": 1054,
+      "bounds": [
+        51,
+        33,
+        1003,
+        668
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f665",
+      "scalar": "U+1F665",
+      "unicodeName": "HEAVY SOUTH WEST POINTING BUD",
+      "sourceGlyphID": 983,
+      "derivedGlyphID": 28,
+      "advance": 1054,
+      "bounds": [
+        51,
+        33,
+        1003,
+        668
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f666",
+      "scalar": "U+1F666",
+      "unicodeName": "HEAVY NORTH EAST POINTING BUD",
+      "sourceGlyphID": 969,
+      "derivedGlyphID": 20,
+      "advance": 1054,
+      "bounds": [
+        51,
+        33,
+        1003,
+        668
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f667",
+      "scalar": "U+1F667",
+      "unicodeName": "HEAVY SOUTH EAST POINTING BUD",
+      "sourceGlyphID": 981,
+      "derivedGlyphID": 26,
+      "advance": 1054,
+      "bounds": [
+        51,
+        33,
+        1003,
+        668
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f668",
+      "scalar": "U+1F668",
+      "unicodeName": "HOLLOW QUILT SQUARE ORNAMENT",
+      "sourceGlyphID": 992,
+      "derivedGlyphID": 30,
+      "advance": 1020,
+      "bounds": [
+        51,
+        -102,
+        969,
+        815
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f669",
+      "scalar": "U+1F669",
+      "unicodeName": "HOLLOW QUILT SQUARE ORNAMENT IN BLACK SQUARE",
+      "sourceGlyphID": 993,
+      "derivedGlyphID": 31,
+      "advance": 1020,
+      "bounds": [
+        51,
+        -102,
+        969,
+        815
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f66a",
+      "scalar": "U+1F66A",
+      "unicodeName": "SOLID QUILT SQUARE ORNAMENT",
+      "sourceGlyphID": 1272,
+      "derivedGlyphID": 47,
+      "advance": 1020,
+      "bounds": [
+        51,
+        -102,
+        969,
+        816
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f66b",
+      "scalar": "U+1F66B",
+      "unicodeName": "SOLID QUILT SQUARE ORNAMENT IN BLACK SQUARE",
+      "sourceGlyphID": 1273,
+      "derivedGlyphID": 48,
+      "advance": 1020,
+      "bounds": [
+        51,
+        -101,
+        969,
+        814
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f66c",
+      "scalar": "U+1F66C",
+      "unicodeName": "LEFTWARDS ROCKET",
+      "sourceGlyphID": 1035,
+      "derivedGlyphID": 32,
+      "advance": 1065,
+      "bounds": [
+        51,
+        29,
+        1014,
+        694
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f66d",
+      "scalar": "U+1F66D",
+      "unicodeName": "UPWARDS ROCKET",
+      "sourceGlyphID": 1359,
+      "derivedGlyphID": 60,
+      "advance": 767,
+      "bounds": [
+        51,
+        -21,
+        716,
+        942
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f66e",
+      "scalar": "U+1F66E",
+      "unicodeName": "RIGHTWARDS ROCKET",
+      "sourceGlyphID": 1213,
+      "derivedGlyphID": 41,
+      "advance": 1065,
+      "bounds": [
+        51,
+        29,
+        1014,
+        694
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f66f",
+      "scalar": "U+1F66F",
+      "unicodeName": "DOWNWARDS ROCKET",
+      "sourceGlyphID": 886,
+      "derivedGlyphID": 16,
+      "advance": 767,
+      "bounds": [
+        51,
+        -82,
+        716,
+        881
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f670",
+      "scalar": "U+1F670",
+      "unicodeName": "SCRIPT LIGATURE ET ORNAMENT",
+      "sourceGlyphID": 1250,
+      "derivedGlyphID": 46,
+      "advance": 1270,
+      "bounds": [
+        168,
+        -126,
+        1160,
+        655
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f671",
+      "scalar": "U+1F671",
+      "unicodeName": "HEAVY SCRIPT LIGATURE ET ORNAMENT",
+      "sourceGlyphID": 978,
+      "derivedGlyphID": 25,
+      "advance": 1270,
+      "bounds": [
+        152,
+        -127,
+        1176,
+        670
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f672",
+      "scalar": "U+1F672",
+      "unicodeName": "LIGATURE OPEN ET ORNAMENT",
+      "sourceGlyphID": 1059,
+      "derivedGlyphID": 33,
+      "advance": 704,
+      "bounds": [
+        45,
+        -10,
+        680,
+        724
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f673",
+      "scalar": "U+1F673",
+      "unicodeName": "HEAVY LIGATURE OPEN ET ORNAMENT",
+      "sourceGlyphID": 968,
+      "derivedGlyphID": 19,
+      "advance": 766,
+      "bounds": [
+        34,
+        -10,
+        747,
+        724
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f674",
+      "scalar": "U+1F674",
+      "unicodeName": "HEAVY AMPERSAND ORNAMENT",
+      "sourceGlyphID": 949,
+      "derivedGlyphID": 17,
+      "advance": 844,
+      "bounds": [
+        47,
+        -10,
+        828,
+        724
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f675",
+      "scalar": "U+1F675",
+      "unicodeName": "SWASH AMPERSAND ORNAMENT",
+      "sourceGlyphID": 1303,
+      "derivedGlyphID": 55,
+      "advance": 1270,
+      "bounds": [
+        104,
+        -64,
+        1161,
+        723
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f676",
+      "scalar": "U+1F676",
+      "unicodeName": "SANS-SERIF HEAVY DOUBLE TURNED COMMA QUOTATION MARK ORNAMENT",
+      "sourceGlyphID": 1245,
+      "derivedGlyphID": 43,
+      "advance": 663,
+      "bounds": [
+        51,
+        327,
+        612,
+        774
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f677",
+      "scalar": "U+1F677",
+      "unicodeName": "SANS-SERIF HEAVY DOUBLE COMMA QUOTATION MARK ORNAMENT",
+      "sourceGlyphID": 1244,
+      "derivedGlyphID": 42,
+      "advance": 663,
+      "bounds": [
+        51,
+        327,
+        612,
+        774
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f678",
+      "scalar": "U+1F678",
+      "unicodeName": "SANS-SERIF HEAVY LOW DOUBLE COMMA QUOTATION MARK ORNAMENT",
+      "sourceGlyphID": 1246,
+      "derivedGlyphID": 44,
+      "advance": 663,
+      "bounds": [
+        51,
+        -173,
+        612,
+        274
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f679",
+      "scalar": "U+1F679",
+      "unicodeName": "HEAVY INTERROBANG ORNAMENT",
+      "sourceGlyphID": 964,
+      "derivedGlyphID": 18,
+      "advance": 698,
+      "bounds": [
+        51,
+        -9,
+        647,
+        724
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f67a",
+      "scalar": "U+1F67A",
+      "unicodeName": "SANS-SERIF INTERROBANG ORNAMENT",
+      "sourceGlyphID": 1247,
+      "derivedGlyphID": 45,
+      "advance": 495,
+      "bounds": [
+        51,
+        -11,
+        444,
+        724
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f67b",
+      "scalar": "U+1F67B",
+      "unicodeName": "HEAVY SANS-SERIF INTERROBANG ORNAMENT",
+      "sourceGlyphID": 977,
+      "derivedGlyphID": 24,
+      "advance": 589,
+      "bounds": [
+        51,
+        -12,
+        538,
+        724
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f67c",
+      "scalar": "U+1F67C",
+      "unicodeName": "VERY HEAVY SOLIDUS",
+      "sourceGlyphID": 1389,
+      "derivedGlyphID": 62,
+      "advance": 1270,
+      "bounds": [
+        0,
+        -293,
+        1270,
+        1069
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f67d",
+      "scalar": "U+1F67D",
+      "unicodeName": "VERY HEAVY REVERSE SOLIDUS",
+      "sourceGlyphID": 1386,
+      "derivedGlyphID": 61,
+      "advance": 1270,
+      "bounds": [
+        0,
+        -293,
+        1270,
+        1069
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f67e",
+      "scalar": "U+1F67E",
+      "unicodeName": "CHECKER BOARD",
+      "sourceGlyphID": 555,
+      "derivedGlyphID": 15,
+      "advance": 1362,
+      "bounds": [
+        0,
+        -293,
+        1362,
+        1069
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    },
+    {
+      "id": "ornament.classic.1f67f",
+      "scalar": "U+1F67F",
+      "unicodeName": "REVERSE CHECKER BOARD",
+      "sourceGlyphID": 1183,
+      "derivedGlyphID": 40,
+      "advance": 1362,
+      "bounds": [
+        0,
+        -293,
+        1362,
+        1069
+      ],
+      "outlineMetricsSVGExact": true,
+      "singleGlyphNoFallback": true,
+      "raster": [
+        {
+          "px": 16,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 32,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        },
+        {
+          "px": 96,
+          "nonempty": true,
+          "exactDefaultRaster": true
+        }
+      ]
+    }
+  ],
+  "limitations": "Sampled exact source and derived asset reference; no general symbol or text fallback. No product embedding/accessibility/export qualification."
+}

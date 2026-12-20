@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "wave": "Q22",
+  "family": "ornaments.classic",
+  "status": "PASS_LOCAL_MACOS_EXPLICIT_RUN_REFERENCE",
+  "testFile": "Tests/FontsTests/UnicodeOrnamentsTests.swift",
+  "testFileSHA256": "8cd9a1a43e69a03fb5babba55a66ce666a9aa96c8ff4b0a064ea5075ea5b845a",
+  "fontSHA256": "fc11655cb19404b7cdbf8aa02742d3f031604ebc50ccd6a158842efac83f986d",
+  "environment": {
+    "macOS": "27.3 (26C5035r)",
+    "swift": "Apple Swift 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)",
+    "testTarget": "arm64e-apple-macos14.0",
+    "pointSize": 40
+  },
+  "testResults": {
+    "classicOrnamentsUseOnlyApprovedSemanticUnicodeScalars": "PASS",
+    "classicOrnamentsShapeInExplicitCoreTextRunsWithoutFallback": "PASS",
+    "entireLocalSwiftSuite": "19/19 PASS",
+    "explicitSingleGlyphRuns": 63,
+    "supplementaryPlaneRuns": 48,
+    "asciiMissingNominalMappings": 128
+  },
+  "assertions": [
+    "CGFont opened directly from the exact bundled TTF; CTFont created from that file without global registration.",
+    "Each scalar shapes to exactly one CTLine glyph run using OrnamentsClassic-Regular, one nonzero nominal-matching glyph and correct logical UTF-16 range.",
+    "Each advance agrees with the catalog metric scaled to 40 pt within 0.05 pt.",
+    "All ASCII UTF-16 code units have no nominal mapping."
+  ],
+  "negativeIntegrityChecks": [
+    "source TTF one-byte mutation rejected",
+    "derived TTF one-byte mutation rejected",
+    "OFL notice one-byte mutation rejected",
+    "canonical SVG one-byte mutation rejected",
+    "registry byte-only whitespace mutation rejected"
+  ],
+  "notQualified": [
+    "actual consumer Swift Typography/RawDoc renderer and font manager",
+    "iOS/iPadOS/visionOS runtime",
+    "PDF/EPUB export, text extraction, accessibility and embedding",
+    "OTS parser and final distribution review"
+  ]
+}

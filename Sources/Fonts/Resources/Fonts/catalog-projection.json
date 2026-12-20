@@ -3,7 +3,7 @@
   "catalogRevision": "R1-VENDOR-R0",
   "catalogSource": {
     "path": "Catalog/FontCatalog-R1.json",
-    "commit": "9ae236698e6338e718636006041600790b5f56bc"
+    "commit": "e4bc0c9b02a630873e453cff971d274f31b5ab82"
   },
   "aliases": {},
   "families": [
@@ -936,7 +936,7 @@
       "category": "stencil",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "allerta-stencil",
@@ -945,7 +945,7 @@
       "category": "stencil",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "saira-stencil-one",
@@ -954,7 +954,7 @@
       "category": "stencil",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "stardos-stencil",
@@ -963,7 +963,7 @@
       "category": "stencil",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "big-shoulders-stencil",
@@ -972,7 +972,7 @@
       "category": "stencil",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "libertinus-serif-initials",

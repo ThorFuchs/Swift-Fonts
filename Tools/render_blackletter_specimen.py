@@ -8,7 +8,7 @@ bg='#fbf8f2';fg='#29323a'
 header=ImageFont.truetype('/System/Library/Fonts/Supplemental/Arial Bold.ttf',30)
 label=ImageFont.truetype('/System/Library/Fonts/Supplemental/Arial Bold.ttf',20)
 detail=ImageFont.truetype('/System/Library/Fonts/Supplemental/Arial.ttf',17)
-items=[('UnifrakturMaguntia','unifrakturmaguntia/UnifrakturMaguntia-Book.ttf'),('Pirata One','pirataone/PirataOne-Regular.ttf'),('UnifrakturCook','unifrakturcook/UnifrakturCook-Bold.ttf'),('Germania One','germaniaone/GermaniaOne-Regular.ttf'),('Grenze Gotisch','grenzegotisch/GrenzeGotisch[wght].ttf')]
+items=[('UnifrakturMaguntia','unifrakturmaguntia/UnifrakturMaguntia-Book.ttf'),('Pirata One','pirataone/PirataOne-Regular.ttf'),('UnifrakturCook','unifrakturcook/UnifrakturCook-Bold.ttf'),('Germania One','germaniaone/GermaniaOne-Regular.ttf'),('Grenze Gotisch','grenzegotisch/GrenzeGotisch[wght].ttf'),('Mala Tempora Currunt','malatemporacurrunt/MalaTemporaCurrunt.ttf')]
 samples=[('Fraktur – Schrift & Geschichte',37,'de',None),('Straße Maß Wasser Schloss ſ s ß ẞ',26,'de',None),('Auflage Schiffahrt Kaufmann',26,'de','liga=0,hlig=0,dlig=0'),('Auflage Schiffahrt Kaufmann',26,'de','liga=1,hlig=1,dlig=1')]
 with tempfile.TemporaryDirectory() as tmp:
  rows=[]
@@ -25,7 +25,7 @@ with tempfile.TemporaryDirectory() as tmp:
  lw=max(i.width for _,ims,_ in rows for i in ims[:2]);rw=max(i.width for _,ims,_ in rows for i in ims[2:])
  left=270;right=left+lw+30;width=max(1250,right+rw+25);height=104+sum(h for _,_,h in rows)+10
  sheet=Image.new('RGB',(width,height),bg);d=ImageDraw.Draw(sheet)
- d.text((24,14),'W10 / Blackletter — five source-confirmed candidates',font=header,fill=fg)
+ d.text((24,14),'W10 / Blackletter — six source-confirmed candidates',font=header,fill=fg)
  d.text((left,67),'Default · explicit long s and sharp s diagnostic',font=detail,fill='#6b625a')
  d.text((right,67),'Ligatures off (top) / on (bottom)',font=detail,fill='#6b625a')
  y=104
@@ -35,4 +35,4 @@ with tempfile.TemporaryDirectory() as tmp:
   sheet.paste(ims[2],(right,y));sheet.paste(ims[3],(right,y+ims[2].height+3))
   d.line((24,y+h-4,width-24,y+h-4),fill='#ded7cc',width=1)
   y+=h
- sheet.save(root/'Catalog/Specimens/Q10-blackletter-partial.png',optimize=True)
+ sheet.save(root/'Catalog/Specimens/Q10-blackletter-r1.png',optimize=True)

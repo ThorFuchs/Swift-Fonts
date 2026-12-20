@@ -2173,14 +2173,23 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
       "designRationale": "Michele Casanova's revival of the rotunda tradition; secondary listing says OFL; conditional authoritative license-bearing archive, mapping and shaping",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W10_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/blackletter/malatemporacurrunt",
+        "lock": "Catalog/FontVendor-W10-blackletter.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://codeberg.org/m-casanova/MalaTemporaCurrunt",
+        "upstreamCommit": "3bf5eeee3676404793616824db660e31277ba125",
+        "archiveSha256": "3f3372a86a1e9df736d6c28fa2606fe69d293ccc5cc931594a7a107552e475e9"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W10_SOURCE_VERIFIED_Q10_VISUAL_NATIVE_HOLD",
+        "nextGate": "Review intended-size legibility, semantic case/long-s/sharp-s mapping, German/Western Latin coverage, historical feature policy, variable extrema and native/portable export parity. Blackletter is not mathematical Fraktur; no implicit substitutions, fallback, synthetic italic or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q10-blackletter-intake.json"
       }
     },
     {
@@ -3678,7 +3687,7 @@
     "acceptedDesignOrAsset": 146,
     "proposals": 3,
     "registeredRuntime": 5,
-    "vendoredSourceFamilies": 74,
+    "vendoredSourceFamilies": 75,
     "categoryCounts": {
       "sans": 11,
       "serif": 10,

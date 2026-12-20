@@ -1,0 +1,4110 @@
+{
+  "schemaVersion": 1,
+  "wave": "Q11",
+  "status": "PARTIAL_SOURCE_CUSTODY_PASS_CMAP_AND_DISPLAY_SHAPING_PROBED_DESIGN_NATIVE_HOLD",
+  "sourceLock": "Catalog/FontVendor-W11-display.lock.json",
+  "families": [
+    {
+      "selector": "display.black",
+      "family": "Archivo Black",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞ",
+        "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+      },
+      "versions": [
+        "Version 1.006"
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "nativeItalicCount": 0,
+      "sampledShaping": {
+        "head_caps": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "head_mixed": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "german": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "punctuation": {
+          "facesWithoutGid0": 0,
+          "maxGid0": 1
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "maxGid0": 16
+        }
+      },
+      "caseAndWidthByFace": [
+        {
+          "filename": "ArchivoBlack-Regular.ttf",
+          "postScriptName": "ArchivoBlack-Regular",
+          "case": {
+            "mappedPairs": 26,
+            "identicalNominalPairs": 0,
+            "identicalShapedPairs": 0,
+            "medianLowerUpperInkHeightRatio": 0.84461,
+            "pairs": [
+              {
+                "upper": "A",
+                "lower": "a",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.80233,
+                "runEqual": false
+              },
+              {
+                "upper": "B",
+                "lower": "b",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.07122,
+                "runEqual": false
+              },
+              {
+                "upper": "C",
+                "lower": "c",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.77528,
+                "runEqual": false
+              },
+              {
+                "upper": "D",
+                "lower": "d",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.07122,
+                "runEqual": false
+              },
+              {
+                "upper": "E",
+                "lower": "e",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.80233,
+                "runEqual": false
+              },
+              {
+                "upper": "F",
+                "lower": "f",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.07122,
+                "runEqual": false
+              },
+              {
+                "upper": "G",
+                "lower": "g",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.17556,
+                "runEqual": false
+              },
+              {
+                "upper": "H",
+                "lower": "h",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.05378,
+                "runEqual": false
+              },
+              {
+                "upper": "I",
+                "lower": "i",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.05378,
+                "runEqual": false
+              },
+              {
+                "upper": "J",
+                "lower": "j",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.33571,
+                "runEqual": false
+              },
+              {
+                "upper": "K",
+                "lower": "k",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.05523,
+                "runEqual": false
+              },
+              {
+                "upper": "L",
+                "lower": "l",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.05378,
+                "runEqual": false
+              },
+              {
+                "upper": "M",
+                "lower": "m",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.78488,
+                "runEqual": false
+              },
+              {
+                "upper": "N",
+                "lower": "n",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.78488,
+                "runEqual": false
+              },
+              {
+                "upper": "O",
+                "lower": "o",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.77528,
+                "runEqual": false
+              },
+              {
+                "upper": "P",
+                "lower": "p",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.07122,
+                "runEqual": false
+              },
+              {
+                "upper": "Q",
+                "lower": "q",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.88688,
+                "runEqual": false
+              },
+              {
+                "upper": "R",
+                "lower": "r",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.78634,
+                "runEqual": false
+              },
+              {
+                "upper": "S",
+                "lower": "s",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.77528,
+                "runEqual": false
+              },
+              {
+                "upper": "T",
+                "lower": "t",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.01744,
+                "runEqual": false
+              },
+              {
+                "upper": "U",
+                "lower": "u",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.77143,
+                "runEqual": false
+              },
+              {
+                "upper": "V",
+                "lower": "v",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.76744,
+                "runEqual": false
+              },
+              {
+                "upper": "W",
+                "lower": "w",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.76744,
+                "runEqual": false
+              },
+              {
+                "upper": "X",
+                "lower": "x",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.76744,
+                "runEqual": false
+              },
+              {
+                "upper": "Y",
+                "lower": "y",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.07267,
+                "runEqual": false
+              },
+              {
+                "upper": "Z",
+                "lower": "z",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.76744,
+                "runEqual": false
+              }
+            ]
+          },
+          "advanceInEms": {
+            "head_caps": 17.823,
+            "head_mixed": 15.331,
+            "german": 20.85,
+            "case_digits": 15.722,
+            "punctuation": 14.624,
+            "combining": 4.778,
+            "greek": 18.0
+          },
+          "axisProbes": []
+        }
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Heavy grotesk, provisional general-purpose poster black; compare actual glyph differentiation at display sizes.",
+      "nextGate": "Intended-size design and case/number distinction, Western Latin and Greek coverage, weight-axis and upright/italic role checks; thin-stroke/counter/clipping/raster/export and native/portable parity; no implicit fallback, synthetic faces, case rewriting or runtime admission."
+    },
+    {
+      "selector": "display.condensed-black",
+      "family": "Anton",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΤΥΦΧΨαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΤΥΦΧΨαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 2.116; ttfautohint (v1.8.3)"
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "nativeItalicCount": 0,
+      "sampledShaping": {
+        "head_caps": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "head_mixed": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "german": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "punctuation": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "maxGid0": 18
+        }
+      },
+      "caseAndWidthByFace": [
+        {
+          "filename": "Anton-Regular.ttf",
+          "postScriptName": "Anton-Regular",
+          "case": {
+            "mappedPairs": 26,
+            "identicalNominalPairs": 0,
+            "identicalShapedPairs": 0,
+            "medianLowerUpperInkHeightRatio": 0.88504,
+            "pairs": [
+              {
+                "upper": "A",
+                "lower": "a",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.87045,
+                "runEqual": false
+              },
+              {
+                "upper": "B",
+                "lower": "b",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.00909,
+                "runEqual": false
+              },
+              {
+                "upper": "C",
+                "lower": "c",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.85491,
+                "runEqual": false
+              },
+              {
+                "upper": "D",
+                "lower": "d",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.00909,
+                "runEqual": false
+              },
+              {
+                "upper": "E",
+                "lower": "e",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.87045,
+                "runEqual": false
+              },
+              {
+                "upper": "F",
+                "lower": "f",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.01023,
+                "runEqual": false
+              },
+              {
+                "upper": "G",
+                "lower": "g",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.99107,
+                "runEqual": false
+              },
+              {
+                "upper": "H",
+                "lower": "h",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "I",
+                "lower": "i",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.07386,
+                "runEqual": false
+              },
+              {
+                "upper": "J",
+                "lower": "j",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.21059,
+                "runEqual": false
+              },
+              {
+                "upper": "K",
+                "lower": "k",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "L",
+                "lower": "l",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "M",
+                "lower": "m",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.86136,
+                "runEqual": false
+              },
+              {
+                "upper": "N",
+                "lower": "n",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.86136,
+                "runEqual": false
+              },
+              {
+                "upper": "O",
+                "lower": "o",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.85491,
+                "runEqual": false
+              },
+              {
+                "upper": "P",
+                "lower": "p",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.00341,
+                "runEqual": false
+              },
+              {
+                "upper": "Q",
+                "lower": "q",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.89964,
+                "runEqual": false
+              },
+              {
+                "upper": "R",
+                "lower": "r",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.8625,
+                "runEqual": false
+              },
+              {
+                "upper": "S",
+                "lower": "s",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.85491,
+                "runEqual": false
+              },
+              {
+                "upper": "T",
+                "lower": "t",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.00909,
+                "runEqual": false
+              },
+              {
+                "upper": "U",
+                "lower": "u",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.8536,
+                "runEqual": false
+              },
+              {
+                "upper": "V",
+                "lower": "v",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.85179,
+                "runEqual": false
+              },
+              {
+                "upper": "W",
+                "lower": "w",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.85227,
+                "runEqual": false
+              },
+              {
+                "upper": "X",
+                "lower": "x",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.85236,
+                "runEqual": false
+              },
+              {
+                "upper": "Y",
+                "lower": "y",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.99432,
+                "runEqual": false
+              },
+              {
+                "upper": "Z",
+                "lower": "z",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.85227,
+                "runEqual": false
+              }
+            ]
+          },
+          "advanceInEms": {
+            "head_caps": 11.12744,
+            "head_mixed": 10.87354,
+            "german": 15.01221,
+            "case_digits": 10.58398,
+            "punctuation": 11.07227,
+            "combining": 3.39209,
+            "greek": 12.35986
+          },
+          "axisProbes": []
+        }
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Condensed black specialist with tall narrow shapes; no synthetic horizontal compression.",
+      "nextGate": "Intended-size design and case/number distinction, Western Latin and Greek coverage, weight-axis and upright/italic role checks; thin-stroke/counter/clipping/raster/export and native/portable parity; no implicit fallback, synthetic faces, case rewriting or runtime admission."
+    },
+    {
+      "selector": "display.tall-caps",
+      "family": "Bebas Neue",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̣"
+      },
+      "versions": [
+        "Version 2.000"
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "nativeItalicCount": 0,
+      "sampledShaping": {
+        "head_caps": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "head_mixed": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "german": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "punctuation": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "maxGid0": 16
+        }
+      },
+      "caseAndWidthByFace": [
+        {
+          "filename": "BebasNeue-Regular.ttf",
+          "postScriptName": "BebasNeue-Regular",
+          "case": {
+            "mappedPairs": 26,
+            "identicalNominalPairs": 0,
+            "identicalShapedPairs": 0,
+            "medianLowerUpperInkHeightRatio": 1.0,
+            "pairs": [
+              {
+                "upper": "A",
+                "lower": "a",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "B",
+                "lower": "b",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "C",
+                "lower": "c",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "D",
+                "lower": "d",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "E",
+                "lower": "e",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "F",
+                "lower": "f",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "G",
+                "lower": "g",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "H",
+                "lower": "h",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "I",
+                "lower": "i",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "J",
+                "lower": "j",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "K",
+                "lower": "k",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "L",
+                "lower": "l",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "M",
+                "lower": "m",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "N",
+                "lower": "n",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "O",
+                "lower": "o",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "P",
+                "lower": "p",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "Q",
+                "lower": "q",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "R",
+                "lower": "r",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "S",
+                "lower": "s",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "T",
+                "lower": "t",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "U",
+                "lower": "u",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "V",
+                "lower": "v",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "W",
+                "lower": "w",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "X",
+                "lower": "x",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "Y",
+                "lower": "y",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "Z",
+                "lower": "z",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              }
+            ]
+          },
+          "advanceInEms": {
+            "head_caps": 9.24,
+            "head_mixed": 9.24,
+            "german": 12.26,
+            "case_digits": 8.829,
+            "punctuation": 8.662,
+            "combining": 2.634,
+            "greek": 15.256
+          },
+          "axisProbes": []
+        }
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Tall caps display; distinguish uppercase-like lowercase styling from case semantics.",
+      "nextGate": "Intended-size design and case/number distinction, Western Latin and Greek coverage, weight-axis and upright/italic role checks; thin-stroke/counter/clipping/raster/export and native/portable parity; no implicit fallback, synthetic faces, case rewriting or runtime admission."
+    },
+    {
+      "selector": "display.block",
+      "family": "Bungee",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 2.000"
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "nativeItalicCount": 0,
+      "sampledShaping": {
+        "head_caps": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "head_mixed": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "german": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "punctuation": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "maxGid0": 16
+        }
+      },
+      "caseAndWidthByFace": [
+        {
+          "filename": "Bungee-Regular.ttf",
+          "postScriptName": "Bungee-Regular",
+          "case": {
+            "mappedPairs": 26,
+            "identicalNominalPairs": 0,
+            "identicalShapedPairs": 0,
+            "medianLowerUpperInkHeightRatio": 1.0,
+            "pairs": [
+              {
+                "upper": "A",
+                "lower": "a",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "B",
+                "lower": "b",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "C",
+                "lower": "c",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "D",
+                "lower": "d",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "E",
+                "lower": "e",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "F",
+                "lower": "f",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "G",
+                "lower": "g",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "H",
+                "lower": "h",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "I",
+                "lower": "i",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "J",
+                "lower": "j",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "K",
+                "lower": "k",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "L",
+                "lower": "l",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "M",
+                "lower": "m",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "N",
+                "lower": "n",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "O",
+                "lower": "o",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "P",
+                "lower": "p",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "Q",
+                "lower": "q",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "R",
+                "lower": "r",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "S",
+                "lower": "s",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "T",
+                "lower": "t",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "U",
+                "lower": "u",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "V",
+                "lower": "v",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "W",
+                "lower": "w",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "X",
+                "lower": "x",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "Y",
+                "lower": "y",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "Z",
+                "lower": "z",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              }
+            ]
+          },
+          "advanceInEms": {
+            "head_caps": 16.183,
+            "head_mixed": 16.183,
+            "german": 21.604,
+            "case_digits": 16.064,
+            "punctuation": 13.859,
+            "combining": 4.498,
+            "greek": 21.812
+          },
+          "axisProbes": []
+        }
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Block signage specialist; keep regular source family distinct from other Bungee variants.",
+      "nextGate": "Intended-size design and case/number distinction, Western Latin and Greek coverage, weight-axis and upright/italic role checks; thin-stroke/counter/clipping/raster/export and native/portable parity; no implicit fallback, synthetic faces, case rewriting or runtime admission."
+    },
+    {
+      "selector": "display.slab-vintage",
+      "family": "Ultra",
+      "fontFiles": 1,
+      "license": "Apache-2.0",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞ",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+      },
+      "versions": [
+        "Version 1.001"
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "nativeItalicCount": 0,
+      "sampledShaping": {
+        "head_caps": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "head_mixed": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "german": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "punctuation": {
+          "facesWithoutGid0": 0,
+          "maxGid0": 1
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "maxGid0": 16
+        }
+      },
+      "caseAndWidthByFace": [
+        {
+          "filename": "Ultra-Regular.ttf",
+          "postScriptName": "Ultra-Regular",
+          "case": {
+            "mappedPairs": 26,
+            "identicalNominalPairs": 0,
+            "identicalShapedPairs": 0,
+            "medianLowerUpperInkHeightRatio": 0.88121,
+            "pairs": [
+              {
+                "upper": "A",
+                "lower": "a",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.80923,
+                "runEqual": false
+              },
+              {
+                "upper": "B",
+                "lower": "b",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0224,
+                "runEqual": false
+              },
+              {
+                "upper": "C",
+                "lower": "c",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.76478,
+                "runEqual": false
+              },
+              {
+                "upper": "D",
+                "lower": "d",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.02102,
+                "runEqual": false
+              },
+              {
+                "upper": "E",
+                "lower": "e",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.80788,
+                "runEqual": false
+              },
+              {
+                "upper": "F",
+                "lower": "f",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.05635,
+                "runEqual": false
+              },
+              {
+                "upper": "G",
+                "lower": "g",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.07905,
+                "runEqual": false
+              },
+              {
+                "upper": "H",
+                "lower": "h",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "I",
+                "lower": "i",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.05635,
+                "runEqual": false
+              },
+              {
+                "upper": "J",
+                "lower": "j",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.38507,
+                "runEqual": false
+              },
+              {
+                "upper": "K",
+                "lower": "k",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "L",
+                "lower": "l",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "M",
+                "lower": "m",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.77868,
+                "runEqual": false
+              },
+              {
+                "upper": "N",
+                "lower": "n",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.77868,
+                "runEqual": false
+              },
+              {
+                "upper": "O",
+                "lower": "o",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.76478,
+                "runEqual": false
+              },
+              {
+                "upper": "P",
+                "lower": "p",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.11948,
+                "runEqual": false
+              },
+              {
+                "upper": "Q",
+                "lower": "q",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.95318,
+                "runEqual": false
+              },
+              {
+                "upper": "R",
+                "lower": "r",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.7576,
+                "runEqual": false
+              },
+              {
+                "upper": "S",
+                "lower": "s",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.77135,
+                "runEqual": false
+              },
+              {
+                "upper": "T",
+                "lower": "t",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.03191,
+                "runEqual": false
+              },
+              {
+                "upper": "U",
+                "lower": "u",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.75231,
+                "runEqual": false
+              },
+              {
+                "upper": "V",
+                "lower": "v",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.74813,
+                "runEqual": false
+              },
+              {
+                "upper": "W",
+                "lower": "w",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.74813,
+                "runEqual": false
+              },
+              {
+                "upper": "X",
+                "lower": "x",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.74813,
+                "runEqual": false
+              },
+              {
+                "upper": "Y",
+                "lower": "y",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.12899,
+                "runEqual": false
+              },
+              {
+                "upper": "Z",
+                "lower": "z",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.74813,
+                "runEqual": false
+              }
+            ]
+          },
+          "advanceInEms": {
+            "head_caps": 19.1001,
+            "head_mixed": 17.28857,
+            "german": 23.41748,
+            "case_digits": 16.83398,
+            "punctuation": 15.84521,
+            "combining": 5.1123,
+            "greek": 22.34375
+          },
+          "axisProbes": []
+        }
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Vintage slab display specialist; Apache-2.0 package; not normal reading text.",
+      "nextGate": "Intended-size design and case/number distinction, Western Latin and Greek coverage, weight-axis and upright/italic role checks; thin-stroke/counter/clipping/raster/export and native/portable parity; no implicit fallback, synthetic faces, case rewriting or runtime admission."
+    },
+    {
+      "selector": "display.slab-black",
+      "family": "Alfa Slab One",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 2.000"
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "nativeItalicCount": 0,
+      "sampledShaping": {
+        "head_caps": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "head_mixed": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "german": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "punctuation": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "maxGid0": 18
+        }
+      },
+      "caseAndWidthByFace": [
+        {
+          "filename": "AlfaSlabOne-Regular.ttf",
+          "postScriptName": "AlfaSlabOne-Regular",
+          "case": {
+            "mappedPairs": 26,
+            "identicalNominalPairs": 0,
+            "identicalShapedPairs": 0,
+            "medianLowerUpperInkHeightRatio": 0.81748,
+            "pairs": [
+              {
+                "upper": "A",
+                "lower": "a",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.75064,
+                "runEqual": false
+              },
+              {
+                "upper": "B",
+                "lower": "b",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.01799,
+                "runEqual": false
+              },
+              {
+                "upper": "C",
+                "lower": "c",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.72457,
+                "runEqual": false
+              },
+              {
+                "upper": "D",
+                "lower": "d",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.01799,
+                "runEqual": false
+              },
+              {
+                "upper": "E",
+                "lower": "e",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.75064,
+                "runEqual": false
+              },
+              {
+                "upper": "F",
+                "lower": "f",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.01799,
+                "runEqual": false
+              },
+              {
+                "upper": "G",
+                "lower": "g",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "H",
+                "lower": "h",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "I",
+                "lower": "i",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "J",
+                "lower": "j",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.2803,
+                "runEqual": false
+              },
+              {
+                "upper": "K",
+                "lower": "k",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "L",
+                "lower": "l",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.00129,
+                "runEqual": false
+              },
+              {
+                "upper": "M",
+                "lower": "m",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.73265,
+                "runEqual": false
+              },
+              {
+                "upper": "N",
+                "lower": "n",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.73265,
+                "runEqual": false
+              },
+              {
+                "upper": "O",
+                "lower": "o",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.72457,
+                "runEqual": false
+              },
+              {
+                "upper": "P",
+                "lower": "p",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.01799,
+                "runEqual": false
+              },
+              {
+                "upper": "Q",
+                "lower": "q",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.91034,
+                "runEqual": false
+              },
+              {
+                "upper": "R",
+                "lower": "r",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.73265,
+                "runEqual": false
+              },
+              {
+                "upper": "S",
+                "lower": "s",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.72457,
+                "runEqual": false
+              },
+              {
+                "upper": "T",
+                "lower": "t",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.88432,
+                "runEqual": false
+              },
+              {
+                "upper": "U",
+                "lower": "u",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.7197,
+                "runEqual": false
+              },
+              {
+                "upper": "V",
+                "lower": "v",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.71465,
+                "runEqual": false
+              },
+              {
+                "upper": "W",
+                "lower": "w",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.71465,
+                "runEqual": false
+              },
+              {
+                "upper": "X",
+                "lower": "x",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.71465,
+                "runEqual": false
+              },
+              {
+                "upper": "Y",
+                "lower": "y",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.99357,
+                "runEqual": false
+              },
+              {
+                "upper": "Z",
+                "lower": "z",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.71465,
+                "runEqual": false
+              }
+            ]
+          },
+          "advanceInEms": {
+            "head_caps": 17.858,
+            "head_mixed": 15.277,
+            "german": 20.842,
+            "case_digits": 15.191,
+            "punctuation": 14.242,
+            "combining": 4.597,
+            "greek": 17.606
+          },
+          "axisProbes": []
+        }
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Heavy slab poster specialist; evaluate contrast and counters at intended size.",
+      "nextGate": "Intended-size design and case/number distinction, Western Latin and Greek coverage, weight-axis and upright/italic role checks; thin-stroke/counter/clipping/raster/export and native/portable parity; no implicit fallback, synthetic faces, case rewriting or runtime admission."
+    },
+    {
+      "selector": "display.wide-caps",
+      "family": "Syncopate",
+      "fontFiles": 2,
+      "license": "Apache-2.0",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞ",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+      },
+      "versions": [
+        "Version 001.001",
+        "Version 1.001 2011"
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "nativeItalicCount": 0,
+      "sampledShaping": {
+        "head_caps": {
+          "facesWithoutGid0": 2,
+          "maxGid0": 0
+        },
+        "head_mixed": {
+          "facesWithoutGid0": 2,
+          "maxGid0": 0
+        },
+        "german": {
+          "facesWithoutGid0": 2,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 2,
+          "maxGid0": 0
+        },
+        "punctuation": {
+          "facesWithoutGid0": 0,
+          "maxGid0": 1
+        },
+        "combining": {
+          "facesWithoutGid0": 2,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "maxGid0": 16
+        }
+      },
+      "caseAndWidthByFace": [
+        {
+          "filename": "Syncopate-Bold.ttf",
+          "postScriptName": "Syncopate-Bold",
+          "case": {
+            "mappedPairs": 26,
+            "identicalNominalPairs": 0,
+            "identicalShapedPairs": 0,
+            "medianLowerUpperInkHeightRatio": 1.0,
+            "pairs": [
+              {
+                "upper": "A",
+                "lower": "a",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.03785,
+                "runEqual": false
+              },
+              {
+                "upper": "B",
+                "lower": "b",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "C",
+                "lower": "c",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "D",
+                "lower": "d",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "E",
+                "lower": "e",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0524,
+                "runEqual": false
+              },
+              {
+                "upper": "F",
+                "lower": "f",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "G",
+                "lower": "g",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "H",
+                "lower": "h",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "I",
+                "lower": "i",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "J",
+                "lower": "j",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "K",
+                "lower": "k",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "L",
+                "lower": "l",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "M",
+                "lower": "m",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.02547,
+                "runEqual": false
+              },
+              {
+                "upper": "N",
+                "lower": "n",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.02547,
+                "runEqual": false
+              },
+              {
+                "upper": "O",
+                "lower": "o",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "P",
+                "lower": "p",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "Q",
+                "lower": "q",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.01444,
+                "runEqual": false
+              },
+              {
+                "upper": "R",
+                "lower": "r",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.02547,
+                "runEqual": false
+              },
+              {
+                "upper": "S",
+                "lower": "s",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "T",
+                "lower": "t",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "U",
+                "lower": "u",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.00142,
+                "runEqual": false
+              },
+              {
+                "upper": "V",
+                "lower": "v",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "W",
+                "lower": "w",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "X",
+                "lower": "x",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "Y",
+                "lower": "y",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.02693,
+                "runEqual": false
+              },
+              {
+                "upper": "Z",
+                "lower": "z",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              }
+            ]
+          },
+          "advanceInEms": {
+            "head_caps": 21.21777,
+            "head_mixed": 21.32568,
+            "german": 28.11182,
+            "case_digits": 19.90869,
+            "punctuation": 17.74854,
+            "combining": 6.39648,
+            "greek": 23.1167
+          },
+          "axisProbes": []
+        },
+        {
+          "filename": "Syncopate-Regular.ttf",
+          "postScriptName": "Syncopate-Regular",
+          "case": {
+            "mappedPairs": 26,
+            "identicalNominalPairs": 0,
+            "identicalShapedPairs": 0,
+            "medianLowerUpperInkHeightRatio": 1.0,
+            "pairs": [
+              {
+                "upper": "A",
+                "lower": "a",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.03785,
+                "runEqual": false
+              },
+              {
+                "upper": "B",
+                "lower": "b",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "C",
+                "lower": "c",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "D",
+                "lower": "d",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "E",
+                "lower": "e",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.02911,
+                "runEqual": false
+              },
+              {
+                "upper": "F",
+                "lower": "f",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "G",
+                "lower": "g",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "H",
+                "lower": "h",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "I",
+                "lower": "i",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "J",
+                "lower": "j",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "K",
+                "lower": "k",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "L",
+                "lower": "l",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "M",
+                "lower": "m",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.02402,
+                "runEqual": false
+              },
+              {
+                "upper": "N",
+                "lower": "n",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.02402,
+                "runEqual": false
+              },
+              {
+                "upper": "O",
+                "lower": "o",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "P",
+                "lower": "p",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "Q",
+                "lower": "q",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.99169,
+                "runEqual": false
+              },
+              {
+                "upper": "R",
+                "lower": "r",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.02547,
+                "runEqual": false
+              },
+              {
+                "upper": "S",
+                "lower": "s",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "T",
+                "lower": "t",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "U",
+                "lower": "u",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.00428,
+                "runEqual": false
+              },
+              {
+                "upper": "V",
+                "lower": "v",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "W",
+                "lower": "w",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "X",
+                "lower": "x",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "Y",
+                "lower": "y",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.01674,
+                "runEqual": false
+              },
+              {
+                "upper": "Z",
+                "lower": "z",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              }
+            ]
+          },
+          "advanceInEms": {
+            "head_caps": 19.36816,
+            "head_mixed": 19.57812,
+            "german": 25.72656,
+            "case_digits": 18.1167,
+            "punctuation": 16.57227,
+            "combining": 5.97949,
+            "greek": 22.43604
+          },
+          "axisProbes": []
+        }
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Wide caps-display specialist in two native cuts; preserve source case, Apache-2.0 package.",
+      "nextGate": "Intended-size design and case/number distinction, Western Latin and Greek coverage, weight-axis and upright/italic role checks; thin-stroke/counter/clipping/raster/export and native/portable parity; no implicit fallback, synthetic faces, case rewriting or runtime admission."
+    },
+    {
+      "selector": "display.editorial",
+      "family": "Playfair Display",
+      "fontFiles": 2,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 1.203"
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "nativeItalicCount": 1,
+      "sampledShaping": {
+        "head_caps": {
+          "facesWithoutGid0": 2,
+          "maxGid0": 0
+        },
+        "head_mixed": {
+          "facesWithoutGid0": 2,
+          "maxGid0": 0
+        },
+        "german": {
+          "facesWithoutGid0": 2,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 2,
+          "maxGid0": 0
+        },
+        "punctuation": {
+          "facesWithoutGid0": 2,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 2,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "maxGid0": 16
+        }
+      },
+      "caseAndWidthByFace": [
+        {
+          "filename": "PlayfairDisplay-Italic[wght].ttf",
+          "postScriptName": "PlayfairDisplay-Italic",
+          "case": {
+            "mappedPairs": 26,
+            "identicalNominalPairs": 0,
+            "identicalShapedPairs": 0,
+            "medianLowerUpperInkHeightRatio": 0.77846,
+            "pairs": [
+              {
+                "upper": "A",
+                "lower": "a",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.76017,
+                "runEqual": false
+              },
+              {
+                "upper": "B",
+                "lower": "b",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.14548,
+                "runEqual": false
+              },
+              {
+                "upper": "C",
+                "lower": "c",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.73641,
+                "runEqual": false
+              },
+              {
+                "upper": "D",
+                "lower": "d",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.14266,
+                "runEqual": false
+              },
+              {
+                "upper": "E",
+                "lower": "e",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.76554,
+                "runEqual": false
+              },
+              {
+                "upper": "F",
+                "lower": "f",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.37006,
+                "runEqual": false
+              },
+              {
+                "upper": "G",
+                "lower": "g",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.03804,
+                "runEqual": false
+              },
+              {
+                "upper": "H",
+                "lower": "h",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.14266,
+                "runEqual": false
+              },
+              {
+                "upper": "I",
+                "lower": "i",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.09322,
+                "runEqual": false
+              },
+              {
+                "upper": "J",
+                "lower": "j",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.02363,
+                "runEqual": false
+              },
+              {
+                "upper": "K",
+                "lower": "k",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.09918,
+                "runEqual": false
+              },
+              {
+                "upper": "L",
+                "lower": "l",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.14266,
+                "runEqual": false
+              },
+              {
+                "upper": "M",
+                "lower": "m",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.76017,
+                "runEqual": false
+              },
+              {
+                "upper": "N",
+                "lower": "n",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.65459,
+                "runEqual": false
+              },
+              {
+                "upper": "O",
+                "lower": "o",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.73641,
+                "runEqual": false
+              },
+              {
+                "upper": "P",
+                "lower": "p",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.21751,
+                "runEqual": false
+              },
+              {
+                "upper": "Q",
+                "lower": "q",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.78132,
+                "runEqual": false
+              },
+              {
+                "upper": "R",
+                "lower": "r",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.7313,
+                "runEqual": false
+              },
+              {
+                "upper": "S",
+                "lower": "s",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.73641,
+                "runEqual": false
+              },
+              {
+                "upper": "T",
+                "lower": "t",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.84945,
+                "runEqual": false
+              },
+              {
+                "upper": "U",
+                "lower": "u",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.75069,
+                "runEqual": false
+              },
+              {
+                "upper": "V",
+                "lower": "v",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.7756,
+                "runEqual": false
+              },
+              {
+                "upper": "W",
+                "lower": "w",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.7756,
+                "runEqual": false
+              },
+              {
+                "upper": "X",
+                "lower": "x",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.73641,
+                "runEqual": false
+              },
+              {
+                "upper": "Y",
+                "lower": "y",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.99169,
+                "runEqual": false
+              },
+              {
+                "upper": "Z",
+                "lower": "z",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.70699,
+                "runEqual": false
+              }
+            ]
+          },
+          "advanceInEms": {
+            "head_caps": 15.017,
+            "head_mixed": 11.883,
+            "german": 16.942,
+            "case_digits": 12.189,
+            "punctuation": 12.841,
+            "combining": 3.74,
+            "greek": 13.899
+          },
+          "axisProbes": [
+            {
+              "axis": "wght",
+              "coordinate": 400.0,
+              "headCaps": {
+                "gid0Count": 0,
+                "glyphCount": 26,
+                "advance": 15017,
+                "glyphRunSHA256": "ef684dc3a93b5293b2009ffd1c633001dfd92b59650cdd1dcd63dba7c415436e",
+                "inkBoundsFontUnits": [
+                  99,
+                  -14,
+                  15020,
+                  817
+                ],
+                "inkGlyphCount": 22,
+                "leftOverhang": 0,
+                "rightOverhang": 3,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "nominalMissingScalars": []
+              },
+              "headMixed": {
+                "gid0Count": 0,
+                "glyphCount": 25,
+                "advance": 11883,
+                "glyphRunSHA256": "b6de00cfb70ebebd6b0c16d663c2618e5723ffaa2c2a6c8170ad3ce46e0e9fc0",
+                "inkBoundsFontUnits": [
+                  99,
+                  -195,
+                  11886,
+                  817
+                ],
+                "inkGlyphCount": 21,
+                "leftOverhang": 0,
+                "rightOverhang": 3,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "nominalMissingScalars": []
+              }
+            },
+            {
+              "axis": "wght",
+              "coordinate": 900.0,
+              "headCaps": {
+                "gid0Count": 0,
+                "glyphCount": 26,
+                "advance": 16520,
+                "glyphRunSHA256": "fb1fb210041441a3c031f7e10696cec27d66af780d3b961326482147cf06ee9a",
+                "inkBoundsFontUnits": [
+                  78,
+                  -14,
+                  16493,
+                  886
+                ],
+                "inkGlyphCount": 22,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "nominalMissingScalars": []
+              },
+              "headMixed": {
+                "gid0Count": 0,
+                "glyphCount": 25,
+                "advance": 13018,
+                "glyphRunSHA256": "3d2009ddd294cc00415a7f787d21c1cf1fb80ef42a29851a05f9f9c320bd47f6",
+                "inkBoundsFontUnits": [
+                  79,
+                  -188,
+                  12991,
+                  886
+                ],
+                "inkGlyphCount": 21,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "nominalMissingScalars": []
+              }
+            }
+          ]
+        },
+        {
+          "filename": "PlayfairDisplay[wght].ttf",
+          "postScriptName": "PlayfairDisplay-Regular",
+          "case": {
+            "mappedPairs": 26,
+            "identicalNominalPairs": 0,
+            "identicalShapedPairs": 0,
+            "medianLowerUpperInkHeightRatio": 0.77469,
+            "pairs": [
+              {
+                "upper": "A",
+                "lower": "a",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.75175,
+                "runEqual": false
+              },
+              {
+                "upper": "B",
+                "lower": "b",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.12853,
+                "runEqual": false
+              },
+              {
+                "upper": "C",
+                "lower": "c",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.73777,
+                "runEqual": false
+              },
+              {
+                "upper": "D",
+                "lower": "d",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.12712,
+                "runEqual": false
+              },
+              {
+                "upper": "E",
+                "lower": "e",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.76695,
+                "runEqual": false
+              },
+              {
+                "upper": "F",
+                "lower": "f",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.10452,
+                "runEqual": false
+              },
+              {
+                "upper": "G",
+                "lower": "g",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.98777,
+                "runEqual": false
+              },
+              {
+                "upper": "H",
+                "lower": "h",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.10593,
+                "runEqual": false
+              },
+              {
+                "upper": "I",
+                "lower": "i",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.08051,
+                "runEqual": false
+              },
+              {
+                "upper": "J",
+                "lower": "j",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.06362,
+                "runEqual": false
+              },
+              {
+                "upper": "K",
+                "lower": "k",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.10734,
+                "runEqual": false
+              },
+              {
+                "upper": "L",
+                "lower": "l",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.10734,
+                "runEqual": false
+              },
+              {
+                "upper": "M",
+                "lower": "m",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.74194,
+                "runEqual": false
+              },
+              {
+                "upper": "N",
+                "lower": "n",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.74194,
+                "runEqual": false
+              },
+              {
+                "upper": "O",
+                "lower": "o",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.73777,
+                "runEqual": false
+              },
+              {
+                "upper": "P",
+                "lower": "p",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.00282,
+                "runEqual": false
+              },
+              {
+                "upper": "Q",
+                "lower": "q",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.78242,
+                "runEqual": false
+              },
+              {
+                "upper": "R",
+                "lower": "r",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.73269,
+                "runEqual": false
+              },
+              {
+                "upper": "S",
+                "lower": "s",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.74079,
+                "runEqual": false
+              },
+              {
+                "upper": "T",
+                "lower": "t",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.98164,
+                "runEqual": false
+              },
+              {
+                "upper": "U",
+                "lower": "u",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.74792,
+                "runEqual": false
+              },
+              {
+                "upper": "V",
+                "lower": "v",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.72931,
+                "runEqual": false
+              },
+              {
+                "upper": "W",
+                "lower": "w",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.73492,
+                "runEqual": false
+              },
+              {
+                "upper": "X",
+                "lower": "x",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.7274,
+                "runEqual": false
+              },
+              {
+                "upper": "Y",
+                "lower": "y",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.99294,
+                "runEqual": false
+              },
+              {
+                "upper": "Z",
+                "lower": "z",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.74153,
+                "runEqual": false
+              }
+            ]
+          },
+          "advanceInEms": {
+            "head_caps": 14.526,
+            "head_mixed": 12.377,
+            "german": 17.356,
+            "case_digits": 12.379,
+            "punctuation": 12.42,
+            "combining": 3.796,
+            "greek": 13.917
+          },
+          "axisProbes": [
+            {
+              "axis": "wght",
+              "coordinate": 400.0,
+              "headCaps": {
+                "gid0Count": 0,
+                "glyphCount": 26,
+                "advance": 14526,
+                "glyphRunSHA256": "8506eed6303723c50edf8d0c893108b66c662b79a3731a955f912f9fb994448d",
+                "inkBoundsFontUnits": [
+                  29,
+                  -14,
+                  14488,
+                  723
+                ],
+                "inkGlyphCount": 22,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "nominalMissingScalars": []
+              },
+              "headMixed": {
+                "gid0Count": 0,
+                "glyphCount": 26,
+                "advance": 12377,
+                "glyphRunSHA256": "640fc1c0d850c40480cee3d54680ef96cf682efe2e398998b63af2bad952930a",
+                "inkBoundsFontUnits": [
+                  29,
+                  -188,
+                  12339,
+                  783
+                ],
+                "inkGlyphCount": 22,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "nominalMissingScalars": []
+              }
+            },
+            {
+              "axis": "wght",
+              "coordinate": 900.0,
+              "headCaps": {
+                "gid0Count": 0,
+                "glyphCount": 26,
+                "advance": 15975,
+                "glyphRunSHA256": "9a5f6b75c7c7c11b69f83eef499215a618567272edc8a58b0916218232b26dfd",
+                "inkBoundsFontUnits": [
+                  23,
+                  -14,
+                  15950,
+                  723
+                ],
+                "inkGlyphCount": 22,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "nominalMissingScalars": []
+              },
+              "headMixed": {
+                "gid0Count": 0,
+                "glyphCount": 26,
+                "advance": 13187,
+                "glyphRunSHA256": "333b6ba2d7e91f8b3b21977086a20e9b5c212bc0344207923a7fd045292f4a00",
+                "inkBoundsFontUnits": [
+                  23,
+                  -188,
+                  13162,
+                  782
+                ],
+                "inkGlyphCount": 22,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "nominalMissingScalars": []
+              }
+            }
+          ]
+        }
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Editorial contrast serif in native upright/italic variable cuts; compare extrema without synthetic italic.",
+      "nextGate": "Intended-size design and case/number distinction, Western Latin and Greek coverage, weight-axis and upright/italic role checks; thin-stroke/counter/clipping/raster/export and native/portable parity; no implicit fallback, synthetic faces, case rewriting or runtime admission."
+    },
+    {
+      "selector": "display.inscriptional",
+      "family": "Cinzel",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞ",
+        "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̣"
+      },
+      "versions": [
+        "Version 2.000"
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "nativeItalicCount": 0,
+      "sampledShaping": {
+        "head_caps": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "head_mixed": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "german": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "punctuation": {
+          "facesWithoutGid0": 0,
+          "maxGid0": 1
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "maxGid0": 16
+        }
+      },
+      "caseAndWidthByFace": [
+        {
+          "filename": "Cinzel[wght].ttf",
+          "postScriptName": "Cinzel-Regular",
+          "case": {
+            "mappedPairs": 26,
+            "identicalNominalPairs": 0,
+            "identicalShapedPairs": 0,
+            "medianLowerUpperInkHeightRatio": 0.85814,
+            "pairs": [
+              {
+                "upper": "A",
+                "lower": "a",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.85994,
+                "runEqual": false
+              },
+              {
+                "upper": "B",
+                "lower": "b",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.85714,
+                "runEqual": false
+              },
+              {
+                "upper": "C",
+                "lower": "c",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.86264,
+                "runEqual": false
+              },
+              {
+                "upper": "D",
+                "lower": "d",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.85714,
+                "runEqual": false
+              },
+              {
+                "upper": "E",
+                "lower": "e",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.85794,
+                "runEqual": false
+              },
+              {
+                "upper": "F",
+                "lower": "f",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.85794,
+                "runEqual": false
+              },
+              {
+                "upper": "G",
+                "lower": "g",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.86264,
+                "runEqual": false
+              },
+              {
+                "upper": "H",
+                "lower": "h",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.85714,
+                "runEqual": false
+              },
+              {
+                "upper": "I",
+                "lower": "i",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.85714,
+                "runEqual": false
+              },
+              {
+                "upper": "J",
+                "lower": "j",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.86444,
+                "runEqual": false
+              },
+              {
+                "upper": "K",
+                "lower": "k",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.85714,
+                "runEqual": false
+              },
+              {
+                "upper": "L",
+                "lower": "l",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.85714,
+                "runEqual": false
+              },
+              {
+                "upper": "M",
+                "lower": "m",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.86264,
+                "runEqual": false
+              },
+              {
+                "upper": "N",
+                "lower": "n",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.86283,
+                "runEqual": false
+              },
+              {
+                "upper": "O",
+                "lower": "o",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.86264,
+                "runEqual": false
+              },
+              {
+                "upper": "P",
+                "lower": "p",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.85714,
+                "runEqual": false
+              },
+              {
+                "upper": "Q",
+                "lower": "q",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.86729,
+                "runEqual": false
+              },
+              {
+                "upper": "R",
+                "lower": "r",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.85714,
+                "runEqual": false
+              },
+              {
+                "upper": "S",
+                "lower": "s",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.86264,
+                "runEqual": false
+              },
+              {
+                "upper": "T",
+                "lower": "t",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.85814,
+                "runEqual": false
+              },
+              {
+                "upper": "U",
+                "lower": "u",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.85994,
+                "runEqual": false
+              },
+              {
+                "upper": "V",
+                "lower": "v",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.85994,
+                "runEqual": false
+              },
+              {
+                "upper": "W",
+                "lower": "w",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.86264,
+                "runEqual": false
+              },
+              {
+                "upper": "X",
+                "lower": "x",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.85714,
+                "runEqual": false
+              },
+              {
+                "upper": "Y",
+                "lower": "y",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.85714,
+                "runEqual": false
+              },
+              {
+                "upper": "Z",
+                "lower": "z",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.85814,
+                "runEqual": false
+              }
+            ]
+          },
+          "advanceInEms": {
+            "head_caps": 15.433,
+            "head_mixed": 14.867,
+            "german": 20.427,
+            "case_digits": 13.807,
+            "punctuation": 12.501,
+            "combining": 4.4,
+            "greek": 13.393
+          },
+          "axisProbes": [
+            {
+              "axis": "wght",
+              "coordinate": 400.0,
+              "headCaps": {
+                "gid0Count": 0,
+                "glyphCount": 26,
+                "advance": 15433,
+                "glyphRunSHA256": "550f63245f63e8c05e9bb087f36598817307da96efb1f61c91230ed2d6783ee9",
+                "inkBoundsFontUnits": [
+                  20,
+                  -16,
+                  15382,
+                  734
+                ],
+                "inkGlyphCount": 22,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "nominalMissingScalars": []
+              },
+              "headMixed": {
+                "gid0Count": 0,
+                "glyphCount": 26,
+                "advance": 14867,
+                "glyphRunSHA256": "e1a160e85e9683900bb8e17f67141e0fe4bcd37c8ce8abe22a0e427cc6460be2",
+                "inkBoundsFontUnits": [
+                  20,
+                  -16,
+                  14816,
+                  734
+                ],
+                "inkGlyphCount": 22,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "nominalMissingScalars": []
+              }
+            },
+            {
+              "axis": "wght",
+              "coordinate": 900.0,
+              "headCaps": {
+                "gid0Count": 0,
+                "glyphCount": 26,
+                "advance": 17426,
+                "glyphRunSHA256": "d4c336757b96cd9f7fd8ab2e2caa74e3ec94947b9365ede8f0adbabf7f61fd23",
+                "inkBoundsFontUnits": [
+                  10,
+                  -16,
+                  17388,
+                  750
+                ],
+                "inkGlyphCount": 22,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "nominalMissingScalars": []
+              },
+              "headMixed": {
+                "gid0Count": 0,
+                "glyphCount": 26,
+                "advance": 15863,
+                "glyphRunSHA256": "66e0b24c6912a746488b9b0d1cc7dc19172fa182fc5764fc03f0f1f36446ae7b",
+                "inkBoundsFontUnits": [
+                  10,
+                  -16,
+                  15825,
+                  750
+                ],
+                "inkGlyphCount": 22,
+                "leftOverhang": 0,
+                "rightOverhang": 0,
+                "aboveHheaAscent": 0,
+                "belowHheaDescent": 0,
+                "unitsPerEm": 1000,
+                "scope": "Nominal HB OT positioned glyph extents compared to hhea, not app clipping or allocated line-box proof.",
+                "nominalMissingScalars": []
+              }
+            }
+          ]
+        }
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Inscriptional capitals/small-cap-style candidate; use explicit case preserving style, no uppercase rewrite.",
+      "nextGate": "Intended-size design and case/number distinction, Western Latin and Greek coverage, weight-axis and upright/italic role checks; thin-stroke/counter/clipping/raster/export and native/portable parity; no implicit fallback, synthetic faces, case rewriting or runtime admission."
+    },
+    {
+      "selector": "display.libertinus",
+      "family": "Libertinus Serif Display",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "",
+        "combining_common": ""
+      },
+      "versions": [
+        "Version 7.051;RELEASE"
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "nativeItalicCount": 0,
+      "sampledShaping": {
+        "head_caps": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "head_mixed": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "german": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "punctuation": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        }
+      },
+      "caseAndWidthByFace": [
+        {
+          "filename": "LibertinusSerifDisplay-Regular.ttf",
+          "postScriptName": "LibertinusSerifDisplay-Regular",
+          "case": {
+            "mappedPairs": 26,
+            "identicalNominalPairs": 0,
+            "identicalShapedPairs": 0,
+            "medianLowerUpperInkHeightRatio": 0.71115,
+            "pairs": [
+              {
+                "upper": "A",
+                "lower": "a",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.64706,
+                "runEqual": false
+              },
+              {
+                "upper": "B",
+                "lower": "b",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.08244,
+                "runEqual": false
+              },
+              {
+                "upper": "C",
+                "lower": "c",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.64222,
+                "runEqual": false
+              },
+              {
+                "upper": "D",
+                "lower": "d",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.08397,
+                "runEqual": false
+              },
+              {
+                "upper": "E",
+                "lower": "e",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.65297,
+                "runEqual": false
+              },
+              {
+                "upper": "F",
+                "lower": "f",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.07002,
+                "runEqual": false
+              },
+              {
+                "upper": "G",
+                "lower": "g",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.02695,
+                "runEqual": false
+              },
+              {
+                "upper": "H",
+                "lower": "h",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.07328,
+                "runEqual": false
+              },
+              {
+                "upper": "I",
+                "lower": "i",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.99542,
+                "runEqual": false
+              },
+              {
+                "upper": "J",
+                "lower": "j",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0928,
+                "runEqual": false
+              },
+              {
+                "upper": "K",
+                "lower": "k",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.07328,
+                "runEqual": false
+              },
+              {
+                "upper": "L",
+                "lower": "l",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.07328,
+                "runEqual": false
+              },
+              {
+                "upper": "M",
+                "lower": "m",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.64939,
+                "runEqual": false
+              },
+              {
+                "upper": "N",
+                "lower": "n",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.64545,
+                "runEqual": false
+              },
+              {
+                "upper": "O",
+                "lower": "o",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.64222,
+                "runEqual": false
+              },
+              {
+                "upper": "P",
+                "lower": "p",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.01061,
+                "runEqual": false
+              },
+              {
+                "upper": "Q",
+                "lower": "q",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.76932,
+                "runEqual": false
+              },
+              {
+                "upper": "R",
+                "lower": "r",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.6406,
+                "runEqual": false
+              },
+              {
+                "upper": "S",
+                "lower": "s",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.64222,
+                "runEqual": false
+              },
+              {
+                "upper": "T",
+                "lower": "t",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.88502,
+                "runEqual": false
+              },
+              {
+                "upper": "U",
+                "lower": "u",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.64545,
+                "runEqual": false
+              },
+              {
+                "upper": "V",
+                "lower": "v",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.64199,
+                "runEqual": false
+              },
+              {
+                "upper": "W",
+                "lower": "w",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.64199,
+                "runEqual": false
+              },
+              {
+                "upper": "X",
+                "lower": "x",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.63969,
+                "runEqual": false
+              },
+              {
+                "upper": "Y",
+                "lower": "y",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "Z",
+                "lower": "z",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.63843,
+                "runEqual": false
+              }
+            ]
+          },
+          "advanceInEms": {
+            "head_caps": 14.252,
+            "head_mixed": 11.416,
+            "german": 15.772,
+            "case_digits": 11.768,
+            "punctuation": 11.569,
+            "combining": 3.62,
+            "greek": 13.558
+          },
+          "axisProbes": []
+        }
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Distinct display family/selector; exact Google Fonts TTF, not an asserted byte match to other Libertinus releases or text-serif font.",
+      "nextGate": "Intended-size design and case/number distinction, Western Latin and Greek coverage, weight-axis and upright/italic role checks; thin-stroke/counter/clipping/raster/export and native/portable parity; no implicit fallback, synthetic faces, case rewriting or runtime admission."
+    },
+    {
+      "selector": "display.fine",
+      "family": "Instrument Serif",
+      "fontFiles": 2,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "",
+        "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+        "punctuation": "≤≥",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̣"
+      },
+      "versions": [
+        "Version 1.000; ttfautohint (v1.8.4.7-5d5b);gftools[0.9.27]"
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "nativeItalicCount": 1,
+      "sampledShaping": {
+        "head_caps": {
+          "facesWithoutGid0": 2,
+          "maxGid0": 0
+        },
+        "head_mixed": {
+          "facesWithoutGid0": 2,
+          "maxGid0": 0
+        },
+        "german": {
+          "facesWithoutGid0": 2,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 2,
+          "maxGid0": 0
+        },
+        "punctuation": {
+          "facesWithoutGid0": 2,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 2,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "maxGid0": 18
+        }
+      },
+      "caseAndWidthByFace": [
+        {
+          "filename": "InstrumentSerif-Italic.ttf",
+          "postScriptName": "InstrumentSerif-Italic",
+          "case": {
+            "mappedPairs": 26,
+            "identicalNominalPairs": 0,
+            "identicalShapedPairs": 0,
+            "medianLowerUpperInkHeightRatio": 0.74676,
+            "pairs": [
+              {
+                "upper": "A",
+                "lower": "a",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.71918,
+                "runEqual": false
+              },
+              {
+                "upper": "B",
+                "lower": "b",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.04444,
+                "runEqual": false
+              },
+              {
+                "upper": "C",
+                "lower": "c",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.71042,
+                "runEqual": false
+              },
+              {
+                "upper": "D",
+                "lower": "d",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.04444,
+                "runEqual": false
+              },
+              {
+                "upper": "E",
+                "lower": "e",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.72917,
+                "runEqual": false
+              },
+              {
+                "upper": "F",
+                "lower": "f",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.03889,
+                "runEqual": false
+              },
+              {
+                "upper": "G",
+                "lower": "g",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.10149,
+                "runEqual": false
+              },
+              {
+                "upper": "H",
+                "lower": "h",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.04444,
+                "runEqual": false
+              },
+              {
+                "upper": "I",
+                "lower": "i",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.0,
+                "runEqual": false
+              },
+              {
+                "upper": "J",
+                "lower": "j",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.9893,
+                "runEqual": false
+              },
+              {
+                "upper": "K",
+                "lower": "k",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.04444,
+                "runEqual": false
+              },
+              {
+                "upper": "L",
+                "lower": "l",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.04583,
+                "runEqual": false
+              },
+              {
+                "upper": "M",
+                "lower": "m",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.72917,
+                "runEqual": false
+              },
+              {
+                "upper": "N",
+                "lower": "n",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.72016,
+                "runEqual": false
+              },
+              {
+                "upper": "O",
+                "lower": "o",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.71042,
+                "runEqual": false
+              },
+              {
+                "upper": "P",
+                "lower": "p",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.09444,
+                "runEqual": false
+              },
+              {
+                "upper": "Q",
+                "lower": "q",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.76296,
+                "runEqual": false
+              },
+              {
+                "upper": "R",
+                "lower": "r",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.70782,
+                "runEqual": false
+              },
+              {
+                "upper": "S",
+                "lower": "s",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.71042,
+                "runEqual": false
+              },
+              {
+                "upper": "T",
+                "lower": "t",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.89524,
+                "runEqual": false
+              },
+              {
+                "upper": "U",
+                "lower": "u",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.72016,
+                "runEqual": false
+              },
+              {
+                "upper": "V",
+                "lower": "v",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.71918,
+                "runEqual": false
+              },
+              {
+                "upper": "W",
+                "lower": "w",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.71918,
+                "runEqual": false
+              },
+              {
+                "upper": "X",
+                "lower": "x",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.73056,
+                "runEqual": false
+              },
+              {
+                "upper": "Y",
+                "lower": "y",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.01528,
+                "runEqual": false
+              },
+              {
+                "upper": "Z",
+                "lower": "z",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.70946,
+                "runEqual": false
+              }
+            ]
+          },
+          "advanceInEms": {
+            "head_caps": 10.937,
+            "head_mixed": 9.667,
+            "german": 13.473,
+            "case_digits": 9.416,
+            "punctuation": 10.078,
+            "combining": 2.988,
+            "greek": 13.526
+          },
+          "axisProbes": []
+        },
+        {
+          "filename": "InstrumentSerif-Regular.ttf",
+          "postScriptName": "InstrumentSerif-Regular",
+          "case": {
+            "mappedPairs": 26,
+            "identicalNominalPairs": 0,
+            "identicalShapedPairs": 0,
+            "medianLowerUpperInkHeightRatio": 0.74606,
+            "pairs": [
+              {
+                "upper": "A",
+                "lower": "a",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.71918,
+                "runEqual": false
+              },
+              {
+                "upper": "B",
+                "lower": "b",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.04028,
+                "runEqual": false
+              },
+              {
+                "upper": "C",
+                "lower": "c",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.71042,
+                "runEqual": false
+              },
+              {
+                "upper": "D",
+                "lower": "d",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.04028,
+                "runEqual": false
+              },
+              {
+                "upper": "E",
+                "lower": "e",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.72917,
+                "runEqual": false
+              },
+              {
+                "upper": "F",
+                "lower": "f",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.03889,
+                "runEqual": false
+              },
+              {
+                "upper": "G",
+                "lower": "g",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.10014,
+                "runEqual": false
+              },
+              {
+                "upper": "H",
+                "lower": "h",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.02778,
+                "runEqual": false
+              },
+              {
+                "upper": "I",
+                "lower": "i",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.98611,
+                "runEqual": false
+              },
+              {
+                "upper": "J",
+                "lower": "j",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.9893,
+                "runEqual": false
+              },
+              {
+                "upper": "K",
+                "lower": "k",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.02778,
+                "runEqual": false
+              },
+              {
+                "upper": "L",
+                "lower": "l",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.02778,
+                "runEqual": false
+              },
+              {
+                "upper": "M",
+                "lower": "m",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.71667,
+                "runEqual": false
+              },
+              {
+                "upper": "N",
+                "lower": "n",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.70782,
+                "runEqual": false
+              },
+              {
+                "upper": "O",
+                "lower": "o",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.71042,
+                "runEqual": false
+              },
+              {
+                "upper": "P",
+                "lower": "p",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.00139,
+                "runEqual": false
+              },
+              {
+                "upper": "Q",
+                "lower": "q",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.76296,
+                "runEqual": false
+              },
+              {
+                "upper": "R",
+                "lower": "r",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.70782,
+                "runEqual": false
+              },
+              {
+                "upper": "S",
+                "lower": "s",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.71042,
+                "runEqual": false
+              },
+              {
+                "upper": "T",
+                "lower": "t",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.89796,
+                "runEqual": false
+              },
+              {
+                "upper": "U",
+                "lower": "u",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.71193,
+                "runEqual": false
+              },
+              {
+                "upper": "V",
+                "lower": "v",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.71096,
+                "runEqual": false
+              },
+              {
+                "upper": "W",
+                "lower": "w",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.71096,
+                "runEqual": false
+              },
+              {
+                "upper": "X",
+                "lower": "x",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.70833,
+                "runEqual": false
+              },
+              {
+                "upper": "Y",
+                "lower": "y",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.99306,
+                "runEqual": false
+              },
+              {
+                "upper": "Z",
+                "lower": "z",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.72162,
+                "runEqual": false
+              }
+            ]
+          },
+          "advanceInEms": {
+            "head_caps": 10.931,
+            "head_mixed": 9.444,
+            "german": 13.151,
+            "case_digits": 9.254,
+            "punctuation": 10.107,
+            "combining": 2.815,
+            "greek": 13.524
+          },
+          "axisProbes": []
+        }
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Fine editorial contrast serif, real Regular and Italic; assess thin-stroke readability/export.",
+      "nextGate": "Intended-size design and case/number distinction, Western Latin and Greek coverage, weight-axis and upright/italic role checks; thin-stroke/counter/clipping/raster/export and native/portable parity; no implicit fallback, synthetic faces, case rewriting or runtime admission."
+    },
+    {
+      "selector": "display.fatface",
+      "family": "Abril Fatface",
+      "fontFiles": 1,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞ",
+        "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+      },
+      "versions": [
+        "Version 1.001"
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "nativeItalicCount": 0,
+      "sampledShaping": {
+        "head_caps": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "head_mixed": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "german": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "case_digits": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "punctuation": {
+          "facesWithoutGid0": 0,
+          "maxGid0": 1
+        },
+        "combining": {
+          "facesWithoutGid0": 1,
+          "maxGid0": 0
+        },
+        "greek": {
+          "facesWithoutGid0": 0,
+          "maxGid0": 16
+        }
+      },
+      "caseAndWidthByFace": [
+        {
+          "filename": "AbrilFatface-Regular.ttf",
+          "postScriptName": "AbrilFatface-Regular",
+          "case": {
+            "mappedPairs": 26,
+            "identicalNominalPairs": 0,
+            "identicalShapedPairs": 0,
+            "medianLowerUpperInkHeightRatio": 0.73695,
+            "pairs": [
+              {
+                "upper": "A",
+                "lower": "a",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.70255,
+                "runEqual": false
+              },
+              {
+                "upper": "B",
+                "lower": "b",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.08571,
+                "runEqual": false
+              },
+              {
+                "upper": "C",
+                "lower": "c",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.68793,
+                "runEqual": false
+              },
+              {
+                "upper": "D",
+                "lower": "d",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.08571,
+                "runEqual": false
+              },
+              {
+                "upper": "E",
+                "lower": "e",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.70857,
+                "runEqual": false
+              },
+              {
+                "upper": "F",
+                "lower": "f",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.10429,
+                "runEqual": false
+              },
+              {
+                "upper": "G",
+                "lower": "g",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.20111,
+                "runEqual": false
+              },
+              {
+                "upper": "H",
+                "lower": "h",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.07143,
+                "runEqual": false
+              },
+              {
+                "upper": "I",
+                "lower": "i",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.04429,
+                "runEqual": false
+              },
+              {
+                "upper": "J",
+                "lower": "j",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.38364,
+                "runEqual": false
+              },
+              {
+                "upper": "K",
+                "lower": "k",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.07143,
+                "runEqual": false
+              },
+              {
+                "upper": "L",
+                "lower": "l",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.07143,
+                "runEqual": false
+              },
+              {
+                "upper": "M",
+                "lower": "m",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.69429,
+                "runEqual": false
+              },
+              {
+                "upper": "N",
+                "lower": "n",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.69429,
+                "runEqual": false
+              },
+              {
+                "upper": "O",
+                "lower": "o",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.68793,
+                "runEqual": false
+              },
+              {
+                "upper": "P",
+                "lower": "p",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.03429,
+                "runEqual": false
+              },
+              {
+                "upper": "Q",
+                "lower": "q",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.76533,
+                "runEqual": false
+              },
+              {
+                "upper": "R",
+                "lower": "r",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.68451,
+                "runEqual": false
+              },
+              {
+                "upper": "S",
+                "lower": "s",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.69071,
+                "runEqual": false
+              },
+              {
+                "upper": "T",
+                "lower": "t",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.94429,
+                "runEqual": false
+              },
+              {
+                "upper": "U",
+                "lower": "u",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.68451,
+                "runEqual": false
+              },
+              {
+                "upper": "V",
+                "lower": "v",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.67042,
+                "runEqual": false
+              },
+              {
+                "upper": "W",
+                "lower": "w",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.67042,
+                "runEqual": false
+              },
+              {
+                "upper": "X",
+                "lower": "x",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.68,
+                "runEqual": false
+              },
+              {
+                "upper": "Y",
+                "lower": "y",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 1.03714,
+                "runEqual": false
+              },
+              {
+                "upper": "Z",
+                "lower": "z",
+                "nominalGlyphEqual": false,
+                "inkHeightRatio": 0.68,
+                "runEqual": false
+              }
+            ]
+          },
+          "advanceInEms": {
+            "head_caps": 15.376,
+            "head_mixed": 12.981,
+            "german": 17.919,
+            "case_digits": 12.721,
+            "punctuation": 11.47,
+            "combining": 3.7,
+            "greek": 8.327
+          },
+          "axisProbes": []
+        }
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Fat-face high contrast poster/editorial display; no synthetic weights.",
+      "nextGate": "Intended-size design and case/number distinction, Western Latin and Greek coverage, weight-axis and upright/italic role checks; thin-stroke/counter/clipping/raster/export and native/portable parity; no implicit fallback, synthetic faces, case rewriting or runtime admission."
+    }
+  ],
+  "remainingAcquisitions": [
+    {
+      "selector": "display.byzantine",
+      "family": "GFS Nicefore",
+      "status": "HOLD_EXACT_ACQUISITION",
+      "source": "https://packages.fedoraproject.org/pkgs/gfs-nicefore-fonts/gfs-nicefore-fonts/index.html",
+      "upstream": "http://www.greekfontsociety-gfs.gr/typefaces/majuscule",
+      "finding": "Fedora lists OFL-1.1 and original GFSNicefore.otf plus OFL.txt, OFL-FAQ.txt. Not in pinned Google Fonts dirs. Exact source archive not acquired. Greek majuscule historical display role, not broad Greek text fallback. No substitution."
+    }
+  ],
+  "measurement": {
+    "fontToolsVersion": "4.60.2",
+    "pythonUnicodeVersion": "13.0.0",
+    "harfBuzzVersion": "hb-shape (HarfBuzz) 15.2.0",
+    "cmap": "Best Unicode cmap; .notdef excluded. Raw codepoint slots, not proof of semantic correctness.",
+    "display": "Exact-face LTR OpenType shaping, sample uppercase/lowercase mappings and ink heights, em-normalized advance, variable axis extrema; no visual semantic proof, native/export or runtime admission."
+  },
+  "policy": "Preserve semantic Unicode including case and intentional styling. Explicit specialist role and actual native face weights/styles only; no implicit fallback/admission."
+}

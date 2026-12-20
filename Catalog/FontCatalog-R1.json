@@ -2301,14 +2301,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
       "designRationale": "OFL-1.1; baseline, general heavy headline / poster sans",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W11_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/display/archivoblack",
+        "lock": "Catalog/FontVendor-W11-display.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W11_SOURCE_VERIFIED_Q11_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size design and case/number distinction, Western Latin and Greek coverage, weight-axis and upright/italic role checks; thin-stroke/counter/clipping/raster/export and native/portable parity; no implicit fallback, synthetic faces, case rewriting or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q11-display-intake.json"
       }
     },
     {
@@ -2320,14 +2328,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
       "designRationale": "OFL-1.1; W2, concentrated heavy headlines, distinguish from functional Condensed",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W11_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/display/anton",
+        "lock": "Catalog/FontVendor-W11-display.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W11_SOURCE_VERIFIED_Q11_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size design and case/number distinction, Western Latin and Greek coverage, weight-axis and upright/italic role checks; thin-stroke/counter/clipping/raster/export and native/portable parity; no implicit fallback, synthetic faces, case rewriting or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q11-display-intake.json"
       }
     },
     {
@@ -2339,14 +2355,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
       "designRationale": "OFL-1.1 (open edition, not commercial Pro); baseline sans.condensed-caps moved here, tall all-cap headline language",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W11_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/display/bebasneue",
+        "lock": "Catalog/FontVendor-W11-display.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W11_SOURCE_VERIFIED_Q11_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size design and case/number distinction, Western Latin and Greek coverage, weight-axis and upright/italic role checks; thin-stroke/counter/clipping/raster/export and native/portable parity; no implicit fallback, synthetic faces, case rewriting or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q11-display-intake.json"
       }
     },
     {
@@ -2358,14 +2382,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
       "designRationale": "OFL-1.1; baseline architectural block signage, horizontal as well as native vertical setting",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W11_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/display/bungee",
+        "lock": "Catalog/FontVendor-W11-display.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W11_SOURCE_VERIFIED_Q11_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size design and case/number distinction, Western Latin and Greek coverage, weight-axis and upright/italic role checks; thin-stroke/counter/clipping/raster/export and native/portable parity; no implicit fallback, synthetic faces, case rewriting or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q11-display-intake.json"
       }
     },
     {
@@ -2377,14 +2409,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
       "designRationale": "Apache-2.0; baseline, rounded/bracketed vintage wood-type-influenced poster slab",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W11_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/display/ultra",
+        "lock": "Catalog/FontVendor-W11-display.lock.json",
+        "files": 1,
+        "license": "Apache-2.0",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W11_SOURCE_VERIFIED_Q11_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size design and case/number distinction, Western Latin and Greek coverage, weight-axis and upright/italic role checks; thin-stroke/counter/clipping/raster/export and native/portable parity; no implicit fallback, synthetic faces, case rewriting or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q11-display-intake.json"
       }
     },
     {
@@ -2396,14 +2436,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
       "designRationale": "OFL-1.1; W2, dense, heavy Egyptian slab; compare against Ultra in side-by-side specimens",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W11_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/display/alfaslabone",
+        "lock": "Catalog/FontVendor-W11-display.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W11_SOURCE_VERIFIED_Q11_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size design and case/number distinction, Western Latin and Greek coverage, weight-axis and upright/italic role checks; thin-stroke/counter/clipping/raster/export and native/portable parity; no implicit fallback, synthetic faces, case rewriting or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q11-display-intake.json"
       }
     },
     {
@@ -2415,14 +2463,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
       "designRationale": "Apache-2.0; baseline sans.wide-caps moved here, expansive low-profile caps for geometric titles",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W11_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/display/syncopate",
+        "lock": "Catalog/FontVendor-W11-display.lock.json",
+        "files": 2,
+        "license": "Apache-2.0",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W11_SOURCE_VERIFIED_Q11_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size design and case/number distinction, Western Latin and Greek coverage, weight-axis and upright/italic role checks; thin-stroke/counter/clipping/raster/export and native/portable parity; no implicit fallback, synthetic faces, case rewriting or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q11-display-intake.json"
       }
     },
     {
@@ -2434,14 +2490,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
       "designRationale": "OFL-1.1; from serif.display; refined high-contrast large editorial titles, not the separate Playfair family",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W11_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/display/playfairdisplay",
+        "lock": "Catalog/FontVendor-W11-display.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W11_SOURCE_VERIFIED_Q11_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size design and case/number distinction, Western Latin and Greek coverage, weight-axis and upright/italic role checks; thin-stroke/counter/clipping/raster/export and native/portable parity; no implicit fallback, synthetic faces, case rewriting or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q11-display-intake.json"
       }
     },
     {
@@ -2453,14 +2517,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
       "designRationale": "OFL-1.1; from serif.inscriptional; classical Roman inscriptional display, distinguish from ordinary serif",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W11_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/display/cinzel",
+        "lock": "Catalog/FontVendor-W11-display.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W11_SOURCE_VERIFIED_Q11_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size design and case/number distinction, Western Latin and Greek coverage, weight-axis and upright/italic role checks; thin-stroke/counter/clipping/raster/export and native/portable parity; no implicit fallback, synthetic faces, case rewriting or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q11-display-intake.json"
       }
     },
     {
@@ -2472,14 +2544,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
       "designRationale": "OFL-1.1; accepted superfamily slot, purpose-made large-size derivative of Libertinus Serif",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W11_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/display/libertinusserifdisplay",
+        "lock": "Catalog/FontVendor-W11-display.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W11_SOURCE_VERIFIED_Q11_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size design and case/number distinction, Western Latin and Greek coverage, weight-axis and upright/italic role checks; thin-stroke/counter/clipping/raster/export and native/portable parity; no implicit fallback, synthetic faces, case rewriting or runtime admission.",
+        "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+        "qcEvidence": "Catalog/FontQA-Q11-display-intake.json"
       }
     },
     {
@@ -2491,14 +2571,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
       "designRationale": "OFL-1.1; newly identified fine, narrow sophisticated display serif with italic; not functional condensed text",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W11_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/display/instrumentserif",
+        "lock": "Catalog/FontVendor-W11-display.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W11_SOURCE_VERIFIED_Q11_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size design and case/number distinction, Western Latin and Greek coverage, weight-axis and upright/italic role checks; thin-stroke/counter/clipping/raster/export and native/portable parity; no implicit fallback, synthetic faces, case rewriting or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q11-display-intake.json"
       }
     },
     {
@@ -2510,14 +2598,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
       "designRationale": "OFL-1.1 standalone family, contrast and typographic mass; do not extrapolate to commercial Abril siblings",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W11_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/display/abrilfatface",
+        "lock": "Catalog/FontVendor-W11-display.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W11_SOURCE_VERIFIED_Q11_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size design and case/number distinction, Western Latin and Greek coverage, weight-axis and upright/italic role checks; thin-stroke/counter/clipping/raster/export and native/portable parity; no implicit fallback, synthetic faces, case rewriting or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q11-display-intake.json"
       }
     },
     {
@@ -3687,7 +3783,7 @@
     "acceptedDesignOrAsset": 146,
     "proposals": 3,
     "registeredRuntime": 5,
-    "vendoredSourceFamilies": 75,
+    "vendoredSourceFamilies": 87,
     "categoryCounts": {
       "sans": 11,
       "serif": 10,

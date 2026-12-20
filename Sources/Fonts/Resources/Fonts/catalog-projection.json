@@ -3,7 +3,7 @@
   "catalogRevision": "R1-VENDOR-R0",
   "catalogSource": {
     "path": "Catalog/FontCatalog-R1.json",
-    "commit": "6d96a3b469caa506ffcbc41188710e6172b652b0"
+    "commit": "2c59b951a2b29870a573bd828e5ab6e9f0383f6d"
   },
   "aliases": {},
   "families": [
@@ -115,7 +115,65 @@
       "category": "sans",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "sourceOnly"
+      "state": "runtime",
+      "runtime": {
+        "admission": "candidate",
+        "version": "3.201",
+        "license": "OFL-1.1",
+        "scope": "broad-probe",
+        "faces": [
+          {
+            "faceID": "ibm-plex-sans/regular",
+            "path": "IBMPlexSans/IBMPlexSans[wdth,wght].ttf",
+            "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+            "faceIndex": 0,
+            "postScriptName": "IBMPlexSans-Regular",
+            "weight": 400,
+            "style": "upright",
+            "unitsPerEm": 1000,
+            "glyphCount": 1025,
+            "variationAxes": [
+              {
+                "tag": "wght",
+                "minimum": 100.0,
+                "default": 400.0,
+                "maximum": 700.0
+              },
+              {
+                "tag": "wdth",
+                "minimum": 75.0,
+                "default": 100.0,
+                "maximum": 100.0
+              }
+            ]
+          },
+          {
+            "faceID": "ibm-plex-sans/italic",
+            "path": "IBMPlexSans/IBMPlexSans-Italic[wdth,wght].ttf",
+            "sha256": "0b94c5e981993764db32bf9c610ecc60cbd34ad77ec2f10ba03c64ab75124d8e",
+            "faceIndex": 0,
+            "postScriptName": "IBMPlexSans-Italic",
+            "weight": 400,
+            "style": "italic",
+            "unitsPerEm": 1000,
+            "glyphCount": 1017,
+            "variationAxes": [
+              {
+                "tag": "wght",
+                "minimum": 100.0,
+                "default": 400.0,
+                "maximum": 700.0
+              },
+              {
+                "tag": "wdth",
+                "minimum": 75.0,
+                "default": 100.0,
+                "maximum": 100.0
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "familyID": "libertinus-sans",

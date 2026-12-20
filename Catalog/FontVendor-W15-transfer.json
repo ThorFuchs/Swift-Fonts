@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 2,
+  "status": "VERIFIED_SOURCE_BYTES",
+  "sources": [
+    {
+      "type": "gitTree",
+      "repository": "https://github.com/google/fonts",
+      "commit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+    }
+  ],
+  "counts": {
+    "families": 4,
+    "files": 21,
+    "fontFiles": 4,
+    "bytes": 1750496,
+    "fontBytes": 1714056
+  },
+  "files": [
+    {
+      "path": "Vendor/Fonts/grunge/frijole/DESCRIPTION.en_us.html",
+      "sha": "f1b40c1067b0a854bd735f522dad00259af8ea27",
+      "sha256": "783eb42f061121acfb55ebdada734a3ba4efcf291a4f2a78f79a59dea02f8ccd",
+      "bytes": 292,
+      "family": "frijole",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "f1b40c1067b0a854bd735f522dad00259af8ea27"
+    },
+    {
+      "path": "Vendor/Fonts/grunge/frijole/FONTLOG.txt",
+      "sha": "aca648726807dfd70eae0f80c812ea9e05dc8765",
+      "sha256": "10d1465be5a6ab0aff368803311edbb8a74243520c492988c7cdb4ffe6ba4ca5",
+      "bytes": 1351,
+      "family": "frijole",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "aca648726807dfd70eae0f80c812ea9e05dc8765"
+    },
+    {
+      "path": "Vendor/Fonts/grunge/frijole/Frijole-Regular.ttf",
+      "sha": "ff8d15057202506f3991f8301525691a9022ceab",
+      "sha256": "e182bbad0e1ba7eb06d93edb1c97a71f5b7d56e27433fb375f5f7138399ab72c",
+      "bytes": 227860,
+      "family": "frijole",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "ff8d15057202506f3991f8301525691a9022ceab"
+    },
+    {
+      "path": "Vendor/Fonts/grunge/frijole/METADATA.pb",
+      "sha": "2759f9408e82fb513030fabe3edb1fb2f3e1cdbf",
+      "sha256": "8125172567f385f39fb8917117773395e158443c624f3d8cdc71e554e0fd054c",
+      "bytes": 523,
+      "family": "frijole",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "2759f9408e82fb513030fabe3edb1fb2f3e1cdbf"
+    },
+    {
+      "path": "Vendor/Fonts/grunge/frijole/OFL.txt",
+      "sha": "23481b303e4d8701968f0087866c165fecb878ed",
+      "sha256": "c2368518f12463a93cfed44e1460f36085dc60df06f415ee9b0319809987ccce",
+      "bytes": 4415,
+      "family": "frijole",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "23481b303e4d8701968f0087866c165fecb878ed"
+    },
+    {
+      "path": "Vendor/Fonts/grunge/frijole/upstream_info.md",
+      "sha": "e016ff109ed79423696ee6da2881dbf0d76bdb5b",
+      "sha256": "1c74e1882a20d4069c93c32b33533645c6ad55ed3ede68d012861c0115f3f03f",
+      "bytes": 3768,
+      "family": "frijole",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "e016ff109ed79423696ee6da2881dbf0d76bdb5b"
+    },
+    {
+      "path": "Vendor/Fonts/grunge/roadrage/DESCRIPTION.en_us.html",
+      "sha": "aff4d5d4c1c1747041560d894f875221dcda7a7a",
+      "sha256": "40c74d4f83c30778bb1032ad635283bd173be1f8789715fae8a874905fa6bd52",
+      "bytes": 292,
+      "family": "roadrage",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "aff4d5d4c1c1747041560d894f875221dcda7a7a"
+    },
+    {
+      "path": "Vendor/Fonts/grunge/roadrage/METADATA.pb",
+      "sha": "2d3027163294c98ef3c07090da7ef7581b9d46c1",
+      "sha256": "0e9f6d7605f892ea040f8736bfd0f914f8d3147da872552666e7117d1e800067",
+      "bytes": 946,
+      "family": "roadrage",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "2d3027163294c98ef3c07090da7ef7581b9d46c1"
+    },
+    {
+      "path": "Vendor/Fonts/grunge/roadrage/OFL.txt",
+      "sha": "367a94c2ec355e1943ff992aa5326dfff368624d",
+      "sha256": "b926569d7ff2c695dab9d771f3d9c3ded162f7a5bbac4aaf390d89f1ce0e1a5c",
+      "bytes": 4392,
+      "family": "roadrage",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "367a94c2ec355e1943ff992aa5326dfff368624d"
+    },
+    {
+      "path": "Vendor/Fonts/grunge/roadrage/RoadRage-Regular.ttf",
+      "sha": "9c5a566fa1c7675319c37b68a60780fef88eeb93",
+      "sha256": "b25b8113340bd83520f92a32a13d8d2e39c46fcc595cf39e8ae9e9a4b6332eb8",
+      "bytes": 427472,
+      "family": "roadrage",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "9c5a566fa1c7675319c37b68a60780fef88eeb93"
+    },
+    {
+      "path": "Vendor/Fonts/grunge/roadrage/upstream_info.md",
+      "sha": "dc482c0b7bea43b4bb57033335c9b24247631e60",
+      "sha256": "40718f7ffad460aa8dd187c6cc747537580a10c9a2a513bbde70005ff1f9a579",
+      "bytes": 628,
+      "family": "roadrage",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "dc482c0b7bea43b4bb57033335c9b24247631e60"
+    },
+    {
+      "path": "Vendor/Fonts/grunge/rubikdistressed/DESCRIPTION.en_us.html",
+      "sha": "7f352ff3a444bf58ae10c34447aea416367d0b6f",
+      "sha256": "b08600da74a15e9e2c4619483daf5464d1f5fb22168a66d8a57155ddc67efb01",
+      "bytes": 616,
+      "family": "rubikdistressed",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "7f352ff3a444bf58ae10c34447aea416367d0b6f"
+    },
+    {
+      "path": "Vendor/Fonts/grunge/rubikdistressed/METADATA.pb",
+      "sha": "ee42990bb05d296ec7353a23cf2f424666979445",
+      "sha256": "16404dc1975954ac0eba2bd409345cb7ca0707d5d0baac3d6739c639b5cefdb6",
+      "bytes": 1034,
+      "family": "rubikdistressed",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "ee42990bb05d296ec7353a23cf2f424666979445"
+    },
+    {
+      "path": "Vendor/Fonts/grunge/rubikdistressed/OFL.txt",
+      "sha": "1e2235d7815818ef7bddbb86da9727aa22c3b40f",
+      "sha256": "f9e2d4498ea80d38bac7b8841d68af68c132fa67e1552e7c05717e6987de1d74",
+      "bytes": 4406,
+      "family": "rubikdistressed",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "1e2235d7815818ef7bddbb86da9727aa22c3b40f"
+    },
+    {
+      "path": "Vendor/Fonts/grunge/rubikdistressed/RubikDistressed-Regular.ttf",
+      "sha": "55f00caf35963698eaaafa583fb5509213c52c5d",
+      "sha256": "64a9962c862451507b5d8dbc1c4bf023ddbcad701bc73d277eae46723718327a",
+      "bytes": 892544,
+      "family": "rubikdistressed",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "55f00caf35963698eaaafa583fb5509213c52c5d"
+    },
+    {
+      "path": "Vendor/Fonts/grunge/rubikdistressed/upstream_info.md",
+      "sha": "9b7645add0af50966955c0b93c18777bf08fb9dd",
+      "sha256": "6e41889f368c3ea31920f36ca91891e2f4fff8d87945939f9a887590401cfcf8",
+      "bytes": 757,
+      "family": "rubikdistressed",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "9b7645add0af50966955c0b93c18777bf08fb9dd"
+    },
+    {
+      "path": "Vendor/Fonts/grunge/specialelite/DESCRIPTION.en_us.html",
+      "sha": "40ce721d0356b3e11573102e38c4fd5649d8d9f1",
+      "sha256": "2f3c60590adfad4637ef58abf46c2b466830f1920e4832647909ae55b261e1c6",
+      "bytes": 285,
+      "family": "specialelite",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "40ce721d0356b3e11573102e38c4fd5649d8d9f1"
+    },
+    {
+      "path": "Vendor/Fonts/grunge/specialelite/LICENSE.txt",
+      "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358,
+      "family": "specialelite",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+    },
+    {
+      "path": "Vendor/Fonts/grunge/specialelite/METADATA.pb",
+      "sha": "a4abbb3273d58278219eaef5ccd0438cec2bfd42",
+      "sha256": "f6802c52053ce7b51dcbc117924292871aa119f20e538337191fd6b48cfa26ba",
+      "bytes": 656,
+      "family": "specialelite",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "a4abbb3273d58278219eaef5ccd0438cec2bfd42"
+    },
+    {
+      "path": "Vendor/Fonts/grunge/specialelite/SpecialElite-Regular.ttf",
+      "sha": "6654876f95f11cb2b55c7c4254727ef68dbea74c",
+      "sha256": "a776fcb4ceb8bdf03e2967688ebdad42680de5b91a7e62c17e718ae212d14bc4",
+      "bytes": 166180,
+      "family": "specialelite",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "6654876f95f11cb2b55c7c4254727ef68dbea74c"
+    },
+    {
+      "path": "Vendor/Fonts/grunge/specialelite/upstream_info.md",
+      "sha": "b5c88811b41392a2cda09036640000044db0c9d9",
+      "sha256": "c6d970fa43477f8d5f28e1ef2a959f66a009a418f689ac47ef766aec4f497039",
+      "bytes": 721,
+      "family": "specialelite",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "b5c88811b41392a2cda09036640000044db0c9d9"
+    }
+  ]
+}

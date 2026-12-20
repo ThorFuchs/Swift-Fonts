@@ -3,7 +3,7 @@
   "catalogRevision": "R1-VENDOR-R0",
   "catalogSource": {
     "path": "Catalog/FontCatalog-R1.json",
-    "commit": "fa8a449fa9985a85a62ae0bd4b45785b36c2c22c"
+    "commit": "35649b502b03eaeb5b86908dbb092aa29316e9d9"
   },
   "aliases": {},
   "families": [
@@ -1089,7 +1089,7 @@
       "category": "grunge",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "special-elite",
@@ -1098,7 +1098,7 @@
       "category": "grunge",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "frijole",
@@ -1107,7 +1107,7 @@
       "category": "grunge",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "road-rage",
@@ -1116,7 +1116,7 @@
       "category": "grunge",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "oxanium",

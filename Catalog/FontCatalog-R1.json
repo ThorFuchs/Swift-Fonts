@@ -4056,14 +4056,21 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B07.md",
       "designRationale": "Arabic supplementary scope; contextual shaping and Bidi.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W21_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/language/ibm-plex-sans-arabic",
+        "lock": "Catalog/FontVendor-W21-language.lock.json",
+        "files": 8,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/IBM/plex",
+        "upstreamCommit": "ba3013d72a8419a22c758cc51c44e04ac7ea565b"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W21_SOURCE_VERIFIED_Q21_LANGUAGE_NATIVE_HOLD",
+        "nextGate": "Native Apple/CoreText and Linux shaping, bidi base direction/isolation, caret and selection, combining clusters, fallback boundaries, roundtrip semantic Unicode in SVG/PDF/HTML/EPUB and final OFL distribution/embedding. Explicit opt-in; regular/bold runtime candidates only; no runtime admission.",
+        "qcEvidence": "Catalog/FontQA-Q21-language-intake.json"
       }
     },
     {
@@ -4075,14 +4082,21 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B07.md",
       "designRationale": "Hebrew supplementary scope; mixed directional text and marks.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W21_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/language/ibm-plex-sans-hebrew",
+        "lock": "Catalog/FontVendor-W21-language.lock.json",
+        "files": 8,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/IBM/plex",
+        "upstreamCommit": "ba3013d72a8419a22c758cc51c44e04ac7ea565b"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W21_SOURCE_VERIFIED_Q21_LANGUAGE_NATIVE_HOLD",
+        "nextGate": "Native Apple/CoreText and Linux shaping, bidi base direction/isolation, caret and selection, combining clusters, fallback boundaries, roundtrip semantic Unicode in SVG/PDF/HTML/EPUB and final OFL distribution/embedding. Explicit opt-in; regular/bold runtime candidates only; no runtime admission.",
+        "qcEvidence": "Catalog/FontQA-Q21-language-intake.json"
       }
     },
     {
@@ -4100,8 +4114,9 @@
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "Q21_SOURCE_ACQUISITION_HOLD",
+        "nextGate": "Acquire and verify pinned author 2.005R Regular/Bold OTCs, enumerate exact faces/indices, run region-tagged shaping and size checks; native/export and final distribution HOLD.",
+        "qcEvidence": "Catalog/FontQA-Q21-language-intake.json"
       }
     },
     {
@@ -4188,7 +4203,7 @@
     "acceptedDesignOrAsset": 146,
     "proposals": 3,
     "registeredRuntime": 5,
-    "vendoredSourceFamilies": 136,
+    "vendoredSourceFamilies": 138,
     "categoryCounts": {
       "sans": 11,
       "serif": 10,

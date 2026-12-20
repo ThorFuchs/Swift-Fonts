@@ -3926,14 +3926,21 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Fonts/blob/d7ea8b18820b9f7ec47a8f9b4ada144568e5847a/README.md",
       "designRationale": "Latest user decision: default classic; exact font build and license required.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W20_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/emoji/twemoji",
+        "lock": "Catalog/FontVendor-W20-emoji.lock.json",
+        "files": 1,
+        "license": "CC-BY-4.0 artwork; Apache-2.0 build code (publisher LICENSE.md)",
+        "upstreamRepository": "https://github.com/poppingmoon/twemoji-colr",
+        "upstreamCommit": "556bfbaa231f184618357c5c29c803d2a5a87c98"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W20_SOURCE_VERIFIED_Q20_COLOR_NATIVE_HOLD",
+        "qcEvidence": "Catalog/FontQA-Q20-emoji-intake.json",
+        "nextGate": "Native CoreText/Swift Typography and Linux renderer parity for color paints/layers and grapheme runs, explicit VS15 text-font routing, missing sequence policy, no system fallback during diagnostic, PDF/EPUB/HTML fidelity and license/size review. COLRv0, exact release digest and art submodule license. Emoji 18 cracked-face absent; VS15 and potential missing space inside isolated-font mixed text require explicit routing. CC BY attribution and font-build notice; default design remains conditional."
       }
     },
     {
@@ -3945,14 +3952,21 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Fonts/blob/d7ea8b18820b9f7ec47a8f9b4ada144568e5847a/README.md",
       "designRationale": "Optional 3D; size and color format gate; not general Noto 2D.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W20_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/emoji/noto-3d-emoji",
+        "lock": "Catalog/FontVendor-W20-emoji.lock.json",
+        "files": 1,
+        "license": "OFL-1.1 font (3D/fonts/LICENSE)",
+        "upstreamRepository": "https://github.com/googlefonts/noto-emoji",
+        "upstreamCommit": "e20cbc2bbec1926686be9f9bee7d1d2cfa1fea0e"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W20_SOURCE_VERIFIED_Q20_COLOR_NATIVE_HOLD",
+        "qcEvidence": "Catalog/FontQA-Q20-emoji-intake.json",
+        "nextGate": "Native CoreText/Swift Typography and Linux renderer parity for color paints/layers and grapheme runs, explicit VS15 text-font routing, missing sequence policy, no system fallback during diagnostic, PDF/EPUB/HTML fidelity and license/size review. Actual sbix watch strikes 34 and 55 ppem; render at larger display sizes separately and assess optical fidelity. 35.6 MB opt-in data. Inherited NotoColorEmoji PS name collides with Blobmoji; no global installation or name-only resolution. Larger 128px candidate separate distribution decision."
       }
     },
     {
@@ -3964,14 +3978,21 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Fonts/blob/d7ea8b18820b9f7ec47a8f9b4ada144568e5847a/README.md",
       "designRationale": "Flat style only; distinguish from Microsoft dimensional color assets.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W20_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/emoji/fluent-flat",
+        "lock": "Catalog/FontVendor-W20-emoji.lock.json",
+        "files": 1,
+        "license": "MIT (both conversion project and Microsoft artwork); preserve both notices",
+        "upstreamRepository": "https://github.com/tetunori/fluent-emoji-webfont",
+        "upstreamCommit": "b7fc5ad4ceb3c7d665087040073d4b64490af96f"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W20_SOURCE_VERIFIED_Q20_COLOR_NATIVE_HOLD",
+        "qcEvidence": "Catalog/FontQA-Q20-emoji-intake.json",
+        "nextGate": "Native CoreText/Swift Typography and Linux renderer parity for color paints/layers and grapheme runs, explicit VS15 text-font routing, missing sequence policy, no system fallback during diagnostic, PDF/EPUB/HTML fidelity and license/size review. COLRv1 plus single 109-ppem CBDT strike and 522 SVG documents. 21/28 single-color sequences; family/mixed-tone handshake split, two country flags and three recent faces absent. Explicit fallback on complete grapheme; no forced synthetic join; compare color-table precedence across platforms. fsType=4 preview-and-print flag; separate embedding/distribution review of both MIT notices."
       }
     },
     {
@@ -3983,14 +4004,21 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Fonts/blob/d7ea8b18820b9f7ec47a8f9b4ada144568e5847a/README.md",
       "designRationale": "Outlined editorial; license/attribution for actual font and artwork.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W20_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/emoji/openmoji-color",
+        "lock": "Catalog/FontVendor-W20-emoji.lock.json",
+        "files": 1,
+        "license": "CC-BY-SA-4.0",
+        "upstreamRepository": "https://github.com/hfg-gmuend/openmoji",
+        "upstreamCommit": "f9fc506a3f913be9897ab0181d611d4c910a4104"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W20_SOURCE_VERIFIED_Q20_COLOR_NATIVE_HOLD",
+        "qcEvidence": "Catalog/FontQA-Q20-emoji-intake.json",
+        "nextGate": "Native CoreText/Swift Typography and Linux renderer parity for color paints/layers and grapheme runs, explicit VS15 text-font routing, missing sequence policy, no system fallback during diagnostic, PDF/EPUB/HTML fidelity and license/size review. CC BY-SA attribution/share-alike and fsType=4 preview-and-print flag; separate editable embedding, app distribution and export review. Emoji 18 cracked-face absent (17.0 source)."
       }
     },
     {
@@ -4002,14 +4030,21 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Fonts/blob/d7ea8b18820b9f7ec47a8f9b4ada144568e5847a/README.md",
       "designRationale": "Playful; exact current build and artifact rights required.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W20_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/emoji/blobmoji-2",
+        "lock": "Catalog/FontVendor-W20-emoji.lock.json",
+        "files": 1,
+        "license": "OFL-1.1 font; flag notice retained",
+        "upstreamRepository": "https://github.com/DavidBerdik/blobmoji2",
+        "upstreamCommit": "9b35516ab1abc240887b1879b7e4facef16de0cd"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W20_SOURCE_VERIFIED_Q20_COLOR_NATIVE_HOLD",
+        "qcEvidence": "Catalog/FontQA-Q20-emoji-intake.json",
+        "nextGate": "Native CoreText/Swift Typography and Linux renderer parity for color paints/layers and grapheme runs, explicit VS15 text-font routing, missing sequence policy, no system fallback during diagnostic, PDF/EPUB/HTML fidelity and license/size review. COLRv1 gradients; PostScript NotoColorEmoji and family Noto Color Emoji collide with Noto 3D Watch; do not rename, install globally, or use name-only resolution. Explicit family selector/resource identity and co-registration collision tests."
       }
     },
     {
@@ -4153,7 +4188,7 @@
     "acceptedDesignOrAsset": 146,
     "proposals": 3,
     "registeredRuntime": 5,
-    "vendoredSourceFamilies": 131,
+    "vendoredSourceFamilies": 136,
     "categoryCounts": {
       "sans": 11,
       "serif": 10,

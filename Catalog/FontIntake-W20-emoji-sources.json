@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "wave": "W20",
+  "status": "ALL_FIVE_SOURCE_BYTES_VERIFIED_RUNTIME_HOLD",
+  "families": [
+    {
+      "id": "twemoji",
+      "selector": "emoji.classic",
+      "role": "Default classic",
+      "repo": "poppingmoon/twemoji-colr",
+      "ref": "556bfbaa231f184618357c5c29c803d2a5a87c98",
+      "release": "v0.7.0+2026.12.03",
+      "origin": "githubReleaseAsset",
+      "artifact": "TwemojiMozilla.ttf",
+      "downloadURL": "https://github.com/poppingmoon/twemoji-colr/releases/download/v0.7.0%2B2026.12.03/TwemojiMozilla.ttf",
+      "bytes": 2678572,
+      "sha256": "e74a3527fede4cb21948db5c36f4faabf98b2102cffe934e7d2b21e5f3b53807",
+      "artwork": {
+        "repo": "jdecked/twemoji",
+        "ref": "b6b55fef1e8636b540a6d016a4729ca8cdf2e60b"
+      },
+      "license": "CC-BY-4.0 artwork; Apache-2.0 build code (publisher LICENSE.md)",
+      "status": "BYTE_VERIFIED",
+      "note": "Exact maintained downstream Twemoji Mozilla release bytes; SHA-256 matched publisher release; artwork submodule CC-BY-4.0 original license and attribution preserved. Emoji 18 cracked-face absent (declared source sample gap).",
+      "notices": [
+        {
+          "id": "twemoji",
+          "repo": "poppingmoon/twemoji-colr",
+          "ref": "556bfbaa231f184618357c5c29c803d2a5a87c98",
+          "sourcePath": "LICENSE.md",
+          "filename": "LICENSE.md",
+          "kind": "license",
+          "sha": "3f76af84efe1c4103ebfd81d18259a6c5affe89b",
+          "size": 2170
+        },
+        {
+          "id": "twemoji",
+          "repo": "poppingmoon/twemoji-colr",
+          "ref": "556bfbaa231f184618357c5c29c803d2a5a87c98",
+          "sourcePath": "README.md",
+          "filename": "README.md",
+          "kind": "metadata",
+          "sha": "7d95f2da5aebefb53e74d4351a0393b4a02999b6",
+          "size": 1707
+        },
+        {
+          "id": "twemoji",
+          "repo": "jdecked/twemoji",
+          "ref": "b6b55fef1e8636b540a6d016a4729ca8cdf2e60b",
+          "sourcePath": "LICENSE-GRAPHICS",
+          "filename": "ARTWORK-LICENSE",
+          "kind": "license",
+          "sha": "dc8853a70cfa9d7e8933c080caa147815c659fab",
+          "size": 18524
+        },
+        {
+          "id": "twemoji",
+          "repo": "jdecked/twemoji",
+          "ref": "b6b55fef1e8636b540a6d016a4729ca8cdf2e60b",
+          "sourcePath": "README.md",
+          "filename": "ARTWORK-README.md",
+          "kind": "metadata",
+          "sha": "75ce2c9bdb30ab9e301fbae08aac0bb0f243948c",
+          "size": 11932
+        }
+      ],
+      "localGitBlobSha": "c8c324cee9477960977a6d89241eeba1ec79693c",
+      "sourcePath": "TwemojiMozilla.ttf",
+      "releaseReceipt": "Catalog/Provenance/W20-Twemoji-release-receipt.json"
+    },
+    {
+      "id": "fluent-flat",
+      "selector": "emoji.flat",
+      "role": "Flat",
+      "repo": "tetunori/fluent-emoji-webfont",
+      "ref": "b7fc5ad4ceb3c7d665087040073d4b64490af96f",
+      "release": "0.8.5 (README)",
+      "origin": "gitTree",
+      "artifact": "FluentEmojiFlat.ttf",
+      "sourcePath": "dist/FluentEmojiFlat.ttf",
+      "downloadURL": "https://github.com/tetunori/fluent-emoji-webfont/raw/b7fc5ad4ceb3c7d665087040073d4b64490af96f/dist/FluentEmojiFlat.ttf",
+      "bytes": 26888932,
+      "gitBlobSha": "0813b82a34b1e586937d6e6eb203c9c5372d1469",
+      "artwork": {
+        "repo": "microsoft/fluentui-emoji",
+        "ref": "62ecdc0d7ca5c6df32148c169556bc8d3782fca4"
+      },
+      "license": "MIT (both conversion project and Microsoft artwork); preserve both notices",
+      "status": "BYTE_VERIFIED",
+      "note": "Exact original independent Fluent Flat MIT conversion; both conversion and original Microsoft MIT notices at pinned revisions. COLRv1/CBDT/SVG in one TTF; seven of 28 emoji sequence probes not single color glyph. No substitute or synthetic fix.",
+      "notices": [
+        {
+          "id": "fluent-flat",
+          "repo": "tetunori/fluent-emoji-webfont",
+          "ref": "b7fc5ad4ceb3c7d665087040073d4b64490af96f",
+          "sourcePath": "LICENSE",
+          "filename": "LICENSE",
+          "kind": "license",
+          "sha": "c830816967a7437c6913389026c190a2005489c0",
+          "size": 1075
+        },
+        {
+          "id": "fluent-flat",
+          "repo": "tetunori/fluent-emoji-webfont",
+          "ref": "b7fc5ad4ceb3c7d665087040073d4b64490af96f",
+          "sourcePath": "README.md",
+          "filename": "README.md",
+          "kind": "metadata",
+          "sha": "e207ce5ad07b2bc6df85a255cc0fcf1d1f273327",
+          "size": 8318
+        },
+        {
+          "id": "fluent-flat",
+          "repo": "microsoft/fluentui-emoji",
+          "ref": "62ecdc0d7ca5c6df32148c169556bc8d3782fca4",
+          "sourcePath": "LICENSE",
+          "filename": "MICROSOFT-LICENSE",
+          "kind": "license",
+          "sha": "9e841e7a26e4eb057b24511e7b92d42b257a80e5",
+          "size": 1141
+        }
+      ],
+      "sha256": "951da552e63bd9e6b4ee375fe711a0cf523553568dd9c203888a43f872ab0dbb",
+      "localGitBlobSha": "0813b82a34b1e586937d6e6eb203c9c5372d1469"
+    },
+    {
+      "id": "openmoji-color",
+      "selector": "emoji.editorial",
+      "role": "Editorial",
+      "repo": "hfg-gmuend/openmoji",
+      "ref": "f9fc506a3f913be9897ab0181d611d4c910a4104",
+      "release": "17.0.0",
+      "origin": "gitTree",
+      "artifact": "OpenMoji-color-glyf_colr_0.ttf",
+      "sourcePath": "font/OpenMoji-color-glyf_colr_0/OpenMoji-color-glyf_colr_0.ttf",
+      "downloadURL": "https://github.com/hfg-gmuend/openmoji/raw/f9fc506a3f913be9897ab0181d611d4c910a4104/font/OpenMoji-color-glyf_colr_0/OpenMoji-color-glyf_colr_0.ttf",
+      "bytes": 2681320,
+      "gitBlobSha": "3d20c04b77ca9763fc7eabbb6dad8403755f887e",
+      "sha256": "8376fee074649ece235faba0d157d851f3d93632f0540ad1165feba1aba9ba37",
+      "license": "CC-BY-SA-4.0",
+      "status": "BYTE_VERIFIED",
+      "note": "Official COLRv0 TTF. No alternate formats or monochrome. Preserve root LICENSE, attribution/citation and format README; fsType=4 requires explicit review before embedding.",
+      "notices": [
+        {
+          "id": "openmoji-color",
+          "repo": "hfg-gmuend/openmoji",
+          "ref": "f9fc506a3f913be9897ab0181d611d4c910a4104",
+          "sourcePath": "LICENSE.txt",
+          "filename": "LICENSE.txt",
+          "kind": "license",
+          "sha": "cc3e2459dc5c46f1936b6e3b54137099063818e0",
+          "size": 20137
+        },
+        {
+          "id": "openmoji-color",
+          "repo": "hfg-gmuend/openmoji",
+          "ref": "f9fc506a3f913be9897ab0181d611d4c910a4104",
+          "sourcePath": "README.md",
+          "filename": "README.md",
+          "kind": "metadata",
+          "sha": "94656abd3aeafadf5812f3b93117c7ddcdb690ad",
+          "size": 6128
+        },
+        {
+          "id": "openmoji-color",
+          "repo": "hfg-gmuend/openmoji",
+          "ref": "f9fc506a3f913be9897ab0181d611d4c910a4104",
+          "sourcePath": "font/README.md",
+          "filename": "FONT-README.md",
+          "kind": "metadata",
+          "sha": "4e53fd0b871de9b3600d2ecae7174f5327619aa7",
+          "size": 7945
+        },
+        {
+          "id": "openmoji-color",
+          "repo": "hfg-gmuend/openmoji",
+          "ref": "f9fc506a3f913be9897ab0181d611d4c910a4104",
+          "sourcePath": "CITATION.cff",
+          "filename": "CITATION.cff",
+          "kind": "notice",
+          "sha": "3c845683bbb9b3ef659ce7946f69c31b6a017ab7",
+          "size": 1034
+        }
+      ],
+      "localGitBlobSha": "3d20c04b77ca9763fc7eabbb6dad8403755f887e"
+    },
+    {
+      "id": "noto-3d-emoji",
+      "selector": "emoji.3d",
+      "role": "Optional dimensional",
+      "repo": "googlefonts/noto-emoji",
+      "ref": "e20cbc2bbec1926686be9f9bee7d1d2cfa1fea0e",
+      "release": "v2026-09-24-unicode18_0 (3D v3.054)",
+      "origin": "gitLFS",
+      "artifact": "Noto-3D-watch.ttf",
+      "sourcePath": "3D/fonts/Noto-3D-watch.ttf",
+      "downloadURL": "https://github.com/googlefonts/noto-emoji/raw/e20cbc2bbec1926686be9f9bee7d1d2cfa1fea0e/3D/fonts/Noto-3D-watch.ttf",
+      "bytes": 35598452,
+      "sha256": "d5934469c144a951d26be9ae7173a702a6231418e18bfb395fbda3683891838c",
+      "pointerGitBlobSha": "eae2a7699061c87f96e94d63fa72b839e702e259",
+      "license": "OFL-1.1 font (3D/fonts/LICENSE)",
+      "status": "BYTE_VERIFIED",
+      "note": "Official Watch bitmap sbix binary with 34 and 55 ppem source strikes. Exact SHA-256 and length match pinned upstream LFS object; pointer separately preserved, not treated as font. Native optical fidelity at desktop sizes and distribution remain HOLD; larger 128px candidate separate.",
+      "largerCandidate": {
+        "path": "3D/fonts/Noto-3D-128.ttf",
+        "bytes": 147882884,
+        "sha256": "6f4312a7c02d0c9de88095ee65e320ffe9316d2d8d56e4c515e7181fca5ed439",
+        "pointerGitBlobSha": "800c881422bd262dbd13d2100883cc95f3568632"
+      },
+      "notices": [
+        {
+          "id": "noto-3d-emoji",
+          "repo": "googlefonts/noto-emoji",
+          "ref": "e20cbc2bbec1926686be9f9bee7d1d2cfa1fea0e",
+          "sourcePath": "3D/fonts/LICENSE",
+          "filename": "LICENSE",
+          "kind": "license",
+          "sha": "d952d62c065f3f35fb83a173496e90b21525aef3",
+          "size": 4301
+        },
+        {
+          "id": "noto-3d-emoji",
+          "repo": "googlefonts/noto-emoji",
+          "ref": "e20cbc2bbec1926686be9f9bee7d1d2cfa1fea0e",
+          "sourcePath": "README.md",
+          "filename": "README.md",
+          "kind": "metadata",
+          "sha": "3eb01a84fac777db9afb8359af53a32fe9b3151c",
+          "size": 2495
+        }
+      ],
+      "localGitBlobSha": "1b32392fe3db9306624fb5e378b2fae2a648e0fd",
+      "lfsPointer": "Catalog/Provenance/W20-Noto-3D-watch.lfs-pointer"
+    },
+    {
+      "id": "blobmoji-2",
+      "selector": "emoji.playful",
+      "role": "Playful",
+      "repo": "DavidBerdik/blobmoji2",
+      "ref": "9b35516ab1abc240887b1879b7e4facef16de0cd",
+      "release": "blobmoji-18r2",
+      "origin": "gitTree",
+      "artifact": "Noto-COLRv1.ttf",
+      "sourcePath": "fonts/Noto-COLRv1.ttf",
+      "downloadURL": "https://github.com/DavidBerdik/blobmoji2/releases/download/blobmoji-18r2/Noto-COLRv1.ttf",
+      "bytes": 4280152,
+      "gitBlobSha": "32d3af8b82905076694541b3fcb4146b200c10de",
+      "sha256": "16566e4ae79de86a6001ac7aaf90baeb9c7b9c2bb6fecd5ea17c5e103c364718",
+      "license": "OFL-1.1 font; flag notice retained",
+      "status": "BYTE_VERIFIED",
+      "note": "Full flags COLRv1 build preserves gradients; no noflags, emojicompat, template or renamed font. Internal names Noto Color Emoji / NotoColorEmoji conflict with Noto; use catalog/resource identity not PS names; native co-registration HOLD.",
+      "notices": [
+        {
+          "id": "blobmoji-2",
+          "repo": "DavidBerdik/blobmoji2",
+          "ref": "9b35516ab1abc240887b1879b7e4facef16de0cd",
+          "sourcePath": "fonts/LICENSE",
+          "filename": "LICENSE",
+          "kind": "license",
+          "sha": "d952d62c065f3f35fb83a173496e90b21525aef3",
+          "size": 4301
+        },
+        {
+          "id": "blobmoji-2",
+          "repo": "DavidBerdik/blobmoji2",
+          "ref": "9b35516ab1abc240887b1879b7e4facef16de0cd",
+          "sourcePath": "AUTHORS",
+          "filename": "AUTHORS",
+          "kind": "notice",
+          "sha": "020900cc4ee762b82c3e9ac1cf709d4869d0e3dd",
+          "size": 364
+        },
+        {
+          "id": "blobmoji-2",
+          "repo": "DavidBerdik/blobmoji2",
+          "ref": "9b35516ab1abc240887b1879b7e4facef16de0cd",
+          "sourcePath": "CONTRIBUTORS",
+          "filename": "CONTRIBUTORS",
+          "kind": "notice",
+          "sha": "cf15415fe3055a2d080c22e9455eea33e353ce44",
+          "size": 624
+        },
+        {
+          "id": "blobmoji-2",
+          "repo": "DavidBerdik/blobmoji2",
+          "ref": "9b35516ab1abc240887b1879b7e4facef16de0cd",
+          "sourcePath": "README.md",
+          "filename": "README.md",
+          "kind": "metadata",
+          "sha": "9988a8352c8a0448148dc0a503b7cb0f9631e3f7",
+          "size": 2076
+        },
+        {
+          "id": "blobmoji-2",
+          "repo": "DavidBerdik/blobmoji2",
+          "ref": "9b35516ab1abc240887b1879b7e4facef16de0cd",
+          "sourcePath": "third_party/region-flags/LICENSE",
+          "filename": "FLAG-LICENSE",
+          "kind": "notice",
+          "sha": "7f3d24e2e1849dae90bdb3d296d2192541790fe4",
+          "size": 3479
+        }
+      ],
+      "localGitBlobSha": "32d3af8b82905076694541b3fcb4146b200c10de"
+    }
+  ]
+}

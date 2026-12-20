@@ -51,7 +51,7 @@ private func runtime(_ query: FontCatalogQuery) throws -> (FontRuntimeFamily, Fo
 @Test func everyRuntimeFaceVerifiesAgainstItsBytes() throws {
     let catalog = try catalog()
     let faces = catalog.runtimeFamilies.flatMap(\.faces)
-    #expect(faces.count == 11)
+    #expect(faces.count == 13)
     for face in faces {
         let data = try catalog.verify(face)
         #expect(try catalog.url(of: face).path.hasPrefix(FontLibrary.directory.path))
@@ -82,11 +82,27 @@ private func runtime(_ query: FontCatalogQuery) throws -> (FontRuntimeFamily, Fo
 // MARK: Negative: distinct outcomes, no paths
 
 @Test func knownSourceOnlyFamilyHasNoFaces() throws {
-    guard case .sourceOnly(let entry, .canonicalSelector) = try catalog().lookup(.selector("sans.plex")) else {
-        Issue.record("sans.plex must be source-only")
+    guard case .sourceOnly(let entry, .canonicalSelector) = try catalog().lookup(.selector("sans.geometric")) else {
+        Issue.record("sans.geometric must be source-only")
         return
     }
-    #expect(entry.familyID == "ibm-plex-sans" && entry.resourceKind == .text)
+    #expect(entry.familyID == "montserrat" && entry.resourceKind == .text)
+}
+
+/// Candidate route (b): IBM Plex Sans ships its custodied variable cut unchanged, one
+/// descriptor per file; named instances are the engine's concern, not extra faces.
+@Test func plexIsRuntimePresentAsTwoVariableFaces() throws {
+    let (plex, match) = try runtime(.selector("sans.plex"))
+    #expect(match == .canonicalSelector && plex.entry.familyID == "ibm-plex-sans" && plex.version == "3.201")
+    #expect(plex.faces.map(\.faceID.rawValue) == ["ibm-plex-sans/regular", "ibm-plex-sans/italic"])
+    for face in plex.faces {
+        let axes = face.variationAxes.map { "\($0.tag) \($0.minimum) \($0.default) \($0.maximum)" }
+        #expect(face.isVariable && axes == ["wght 100.0 400.0 700.0", "wdth 75.0 100.0 100.0"])
+        #expect(face.weight == 400 && face.unitsPerEm == 1000)
+    }
+    #expect(plex.faces[0].sha256 == "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3")
+    #expect(plex.faces[1].sha256 == "0b94c5e981993764db32bf9c610ecc60cbd34ad77ec2f10ba03c64ab75124d8e")
+    #expect(plex.faces[1].style == .italic && plex.faces[1].postScriptName == "IBMPlexSans-Italic")
 }
 
 @Test func knownW08AndW09SourcesHaveNoRuntimeFaces() throws {

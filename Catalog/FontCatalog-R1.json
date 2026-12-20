@@ -3077,14 +3077,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
       "designRationale": "OFL-1.1; Default candidate. Deliberately fractured/worn solid sans ink, broad distressed-graphic voice. Distinct from fine granular Rubik Dirt only by degree; keep one default, not two near-duplicates.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W15_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/grunge/rubikdistressed",
+        "lock": "Catalog/FontVendor-W15-grunge.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W15_SOURCE_VERIFIED_Q15_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size texture and legibility, case/digit distinction, Western Latin and Greek coverage, role separation, glyph bounds, optical review of counter erosion and native/portable export parity; no implicit fallback, synthetic faces, source case rewriting or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q15-grunge-intake.json"
       }
     },
     {
@@ -3096,14 +3104,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
       "designRationale": "Apache-2.0; Previously approved B02 transfer; slightly uneven typewriter ink/ribbon, proportional advances, not mono. Apache-2.0.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W15_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/grunge/specialelite",
+        "lock": "Catalog/FontVendor-W15-grunge.lock.json",
+        "files": 1,
+        "license": "Apache-2.0",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W15_SOURCE_VERIFIED_Q15_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size texture and legibility, case/digit distinction, Western Latin and Greek coverage, role separation, glyph bounds, optical review of counter erosion and native/portable export parity; no implicit fallback, synthetic faces, source case rewriting or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q15-grunge-intake.json"
       }
     },
     {
@@ -3115,14 +3131,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
       "designRationale": "OFL-1.1; Heavy slab, irregular double/imperfect printed edges suggest worn rubber-stamp/block print; visual analogy, not documented literal rubber-stamp origin. Distinct from sans distress.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W15_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/grunge/frijole",
+        "lock": "Catalog/FontVendor-W15-grunge.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W15_SOURCE_VERIFIED_Q15_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size texture and legibility, case/digit distinction, Western Latin and Greek coverage, role separation, glyph bounds, optical review of counter erosion and native/portable export parity; no implicit fallback, synthetic faces, source case rewriting or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q15-grunge-intake.json"
       }
     },
     {
@@ -3134,14 +3158,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
       "designRationale": "OFL-1.1; Tall, energetic rough brush lettering with eroded edges; upstream explicitly calls it grunge. Not a second spray/graffiti slot.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W15_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/grunge/roadrage",
+        "lock": "Catalog/FontVendor-W15-grunge.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W15_SOURCE_VERIFIED_Q15_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size texture and legibility, case/digit distinction, Western Latin and Greek coverage, role separation, glyph bounds, optical review of counter erosion and native/portable export parity; no implicit fallback, synthetic faces, source case rewriting or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q15-grunge-intake.json"
       }
     },
     {
@@ -3893,7 +3925,7 @@
     "acceptedDesignOrAsset": 146,
     "proposals": 3,
     "registeredRuntime": 5,
-    "vendoredSourceFamilies": 100,
+    "vendoredSourceFamilies": 104,
     "categoryCounts": {
       "sans": 11,
       "serif": 10,

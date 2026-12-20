@@ -1,0 +1,465 @@
+{
+  "schemaVersion": 2,
+  "status": "VERIFIED_SOURCE_BYTES",
+  "sources": [
+    {
+      "type": "gitTree",
+      "repository": "https://github.com/Gissio/font_tiny5",
+      "commit": "1f124caa614d2d384b1fa1d86693619edb09918a"
+    },
+    {
+      "type": "gitTree",
+      "repository": "https://github.com/google/fonts",
+      "commit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+    }
+  ],
+  "counts": {
+    "families": 7,
+    "files": 40,
+    "fontFiles": 8,
+    "bytes": 1762148,
+    "fontBytes": 1697912
+  },
+  "files": [
+    {
+      "path": "Vendor/Fonts/techno/audiowide/Audiowide-Regular.ttf",
+      "sha": "8b50bedc0f99bcfcb5686a3dbeb5b51d1c0190d5",
+      "sha256": "c7c0f2b0f6fad8c623e31772ce79f94a4edb9321ffce9fce978ea892d20ae730",
+      "bytes": 69916,
+      "family": "audiowide",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "8b50bedc0f99bcfcb5686a3dbeb5b51d1c0190d5"
+    },
+    {
+      "path": "Vendor/Fonts/techno/audiowide/DESCRIPTION.en_us.html",
+      "sha": "6491910096b20176c9a6c7ff03ed8c884b70bb98",
+      "sha256": "9998c388542a4892d594e418196370f4e0b09aca1de3f19e5432572ef31b1c0d",
+      "bytes": 626,
+      "family": "audiowide",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "6491910096b20176c9a6c7ff03ed8c884b70bb98"
+    },
+    {
+      "path": "Vendor/Fonts/techno/audiowide/FONTLOG.txt",
+      "sha": "df7dcaff1fa5ef58844a72dd43f5264a62f9b09f",
+      "sha256": "743cf618375921c5366b88105fdf218a7738ddc85c50732658ad3ca70591f0c3",
+      "bytes": 1688,
+      "family": "audiowide",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "df7dcaff1fa5ef58844a72dd43f5264a62f9b09f"
+    },
+    {
+      "path": "Vendor/Fonts/techno/audiowide/METADATA.pb",
+      "sha": "5ee52dd8a4b85fdd4bb6ccb8f77fc2a2090ca0ec",
+      "sha256": "f950819fd383d1db40392808d24c994a5073c5d2e2c2b1a896fe9392c9624154",
+      "bytes": 644,
+      "family": "audiowide",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "5ee52dd8a4b85fdd4bb6ccb8f77fc2a2090ca0ec"
+    },
+    {
+      "path": "Vendor/Fonts/techno/audiowide/OFL.txt",
+      "sha": "19bb4adffab57778a892f98e9552441208896226",
+      "sha256": "4fe01b13ffb41faa8f030d84843a95dab32792dfeeca7c072abbfd3f4d6896ad",
+      "bytes": 4430,
+      "family": "audiowide",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "19bb4adffab57778a892f98e9552441208896226"
+    },
+    {
+      "path": "Vendor/Fonts/techno/audiowide/upstream_info.md",
+      "sha": "f9b0c069a06ffd45c0238005b5aa8b9507623a17",
+      "sha256": "27e65f6749a0c05ac59dc3679eec9666161187af1f4e618a7fce1f8773cc8f16",
+      "bytes": 3249,
+      "family": "audiowide",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "f9b0c069a06ffd45c0238005b5aa8b9507623a17"
+    },
+    {
+      "path": "Vendor/Fonts/techno/orbitron/DESCRIPTION.en_us.html",
+      "sha": "b30a40305f492c1952344ccc2ad0c63c9d3f9e52",
+      "sha256": "cc54854cf017858f9124fa63fbfa606323ea3350c2d3b92f1cd7d012c9648f4c",
+      "bytes": 1114,
+      "family": "orbitron",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "b30a40305f492c1952344ccc2ad0c63c9d3f9e52"
+    },
+    {
+      "path": "Vendor/Fonts/techno/orbitron/METADATA.pb",
+      "sha": "bc491e70186b9c36a081c6bb25b95b10d6b4f9ad",
+      "sha256": "6e897c83b8fcdeccb78accb132efd7b279267b684484aa0735b78aba711d0b36",
+      "bytes": 679,
+      "family": "orbitron",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "bc491e70186b9c36a081c6bb25b95b10d6b4f9ad"
+    },
+    {
+      "path": "Vendor/Fonts/techno/orbitron/OFL.txt",
+      "sha": "91ede459e18c22d3f2ba7c27d925b49cc945abe4",
+      "sha256": "ab609b0e110d622435ff337cdf233288556e011bbf9bd0550be98846c0630819",
+      "bytes": 4426,
+      "family": "orbitron",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "91ede459e18c22d3f2ba7c27d925b49cc945abe4"
+    },
+    {
+      "path": "Vendor/Fonts/techno/orbitron/Orbitron[wght].ttf",
+      "sha": "1fc54ce7116a6ec549f37358466bcc92f9a72c33",
+      "sha256": "f42db2dd16e642258e35782916eceb1dcdbea06fb958d77ad71dc5963587e8fd",
+      "bytes": 38576,
+      "family": "orbitron",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "1fc54ce7116a6ec549f37358466bcc92f9a72c33"
+    },
+    {
+      "path": "Vendor/Fonts/techno/orbitron/upstream_info.md",
+      "sha": "b59928af8084870b989ac29406c062267f3a9580",
+      "sha256": "a127e7a9f93eed677eeab41b31dc29e10eb4e0b7522056a8aec7f1181f8855cb",
+      "bytes": 2267,
+      "family": "orbitron",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "b59928af8084870b989ac29406c062267f3a9580"
+    },
+    {
+      "path": "Vendor/Fonts/techno/oxanium/DESCRIPTION.en_us.html",
+      "sha": "13614d6039be3f6cf7eb67463b34e4aafd3a89cb",
+      "sha256": "6973a6ada413b78457a755d74a08b9ccac7c7364e2ea78a660f4be2e06370f1c",
+      "bytes": 380,
+      "family": "oxanium",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "13614d6039be3f6cf7eb67463b34e4aafd3a89cb"
+    },
+    {
+      "path": "Vendor/Fonts/techno/oxanium/METADATA.pb",
+      "sha": "9d711ccfff2031eac628ba57aa772c4bfde9f6c8",
+      "sha256": "adf6faeb4238003d1d5eb8d15f59c940e145672e3f78bcf82b1802afe9f7c4d2",
+      "bytes": 1583,
+      "family": "oxanium",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "9d711ccfff2031eac628ba57aa772c4bfde9f6c8"
+    },
+    {
+      "path": "Vendor/Fonts/techno/oxanium/OFL.txt",
+      "sha": "38913c09407f12006ade3c8391bc3ad48fadc4ee",
+      "sha256": "fe17c0f2581d71b4e1ea7e636e7f4877c29223e11bb1dd1a871e8c3f2a86336b",
+      "bytes": 4384,
+      "family": "oxanium",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "38913c09407f12006ade3c8391bc3ad48fadc4ee"
+    },
+    {
+      "path": "Vendor/Fonts/techno/oxanium/Oxanium[wght].ttf",
+      "sha": "ead485c7bf517197db91ef657614ac37d8007775",
+      "sha256": "2ce01d946e1e1ffc8d7eecfffbda8623bedd63eaf811a20488c4b69af45babb0",
+      "bytes": 43536,
+      "family": "oxanium",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "ead485c7bf517197db91ef657614ac37d8007775"
+    },
+    {
+      "path": "Vendor/Fonts/techno/oxanium/config.yaml",
+      "sha": "5471e1f2f184313522e4fd7784c277deec111dd9",
+      "sha256": "7c987e8b16a62bd5a22918c471c78f6a1778b7f3865cbe9282b9a8b695bb6a31",
+      "bytes": 61,
+      "family": "oxanium",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "5471e1f2f184313522e4fd7784c277deec111dd9"
+    },
+    {
+      "path": "Vendor/Fonts/techno/oxanium/upstream_info.md",
+      "sha": "1693aa467283e6e2d556a166796653083b21b200",
+      "sha256": "f11b0bda7efccbcea0f7eab0aa45465b6ffd6be6e5875ac8eba9c443e897b27b",
+      "bytes": 1684,
+      "family": "oxanium",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "1693aa467283e6e2d556a166796653083b21b200"
+    },
+    {
+      "path": "Vendor/Fonts/techno/pressstart2p/DESCRIPTION.en_us.html",
+      "sha": "b330e13bb8a5c4436b3056ff5b9bd550f3632065",
+      "sha256": "ba525b57956414880a0c2f2f23915c557557075939a77cf4327da88397d72489",
+      "bytes": 807,
+      "family": "pressstart2p",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "b330e13bb8a5c4436b3056ff5b9bd550f3632065"
+    },
+    {
+      "path": "Vendor/Fonts/techno/pressstart2p/FONTLOG.txt",
+      "sha": "2665987697bf467bc6df4146466ba31ec5df8537",
+      "sha256": "0dadb567c03f885bf44fbd2d71102021afce9490dc4a921c42c6d3b3734c858d",
+      "bytes": 3091,
+      "family": "pressstart2p",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "2665987697bf467bc6df4146466ba31ec5df8537"
+    },
+    {
+      "path": "Vendor/Fonts/techno/pressstart2p/METADATA.pb",
+      "sha": "db04c0c55ab7434e7da5297634680f30c7f62af5",
+      "sha256": "a8bd7db72790187aaabca90e81d8cd4549d9dce9058b5725d007f1a08bc2b12c",
+      "bytes": 672,
+      "family": "pressstart2p",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "db04c0c55ab7434e7da5297634680f30c7f62af5"
+    },
+    {
+      "path": "Vendor/Fonts/techno/pressstart2p/OFL.txt",
+      "sha": "22796dfe6e3784d69d255b0bf253e2b16f3281de",
+      "sha256": "705960c3281a5765ecc0b59bd4ed7ca59eed165748076bc2fc3e8fdbfeb944b0",
+      "bytes": 4413,
+      "family": "pressstart2p",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "22796dfe6e3784d69d255b0bf253e2b16f3281de"
+    },
+    {
+      "path": "Vendor/Fonts/techno/pressstart2p/PressStart2P-Regular.ttf",
+      "sha": "39adf42efa597906e53be689474ac82214112124",
+      "sha256": "034c77f1f05ec89421e4a63f0e3a4ca1ecf852cc6d2bf611f126f275728e017d",
+      "bytes": 118204,
+      "family": "pressstart2p",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "39adf42efa597906e53be689474ac82214112124"
+    },
+    {
+      "path": "Vendor/Fonts/techno/pressstart2p/upstream_info.md",
+      "sha": "92be1ae470e556658ffbe226a0fad272dc32c294",
+      "sha256": "2445c7271bda54de870f46eeb5ae180d15344aabceec1fe287b4d3d1c6d1b947",
+      "bytes": 1270,
+      "family": "pressstart2p",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "92be1ae470e556658ffbe226a0fad272dc32c294"
+    },
+    {
+      "path": "Vendor/Fonts/techno/rubikglitch/DESCRIPTION.en_us.html",
+      "sha": "033a15acfb966d187b5edf4a670d88c7fe4319a2",
+      "sha256": "afe0b3f43d386ba63d9004ffb5bdafe903c116d5686451869a71677f6a587370",
+      "bytes": 617,
+      "family": "rubikglitch",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "033a15acfb966d187b5edf4a670d88c7fe4319a2"
+    },
+    {
+      "path": "Vendor/Fonts/techno/rubikglitch/METADATA.pb",
+      "sha": "aa19a6ba9956327e57635d412b09de193febc481",
+      "sha256": "3878aec67d50c1865473d03527850d9c30725051a1e343afbe7e13195b013046",
+      "bytes": 994,
+      "family": "rubikglitch",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "aa19a6ba9956327e57635d412b09de193febc481"
+    },
+    {
+      "path": "Vendor/Fonts/techno/rubikglitch/OFL.txt",
+      "sha": "1e2235d7815818ef7bddbb86da9727aa22c3b40f",
+      "sha256": "f9e2d4498ea80d38bac7b8841d68af68c132fa67e1552e7c05717e6987de1d74",
+      "bytes": 4406,
+      "family": "rubikglitch",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "1e2235d7815818ef7bddbb86da9727aa22c3b40f"
+    },
+    {
+      "path": "Vendor/Fonts/techno/rubikglitch/RubikGlitch-Regular.ttf",
+      "sha": "01399b166924f94c2ccf42d781835962c324aac1",
+      "sha256": "260245012483d56956269100ebece747aa95b4b67e5a9411a81a36e91f55e653",
+      "bytes": 407304,
+      "family": "rubikglitch",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "01399b166924f94c2ccf42d781835962c324aac1"
+    },
+    {
+      "path": "Vendor/Fonts/techno/rubikglitch/upstream_info.md",
+      "sha": "4d299031f1bdfdf7ffa85926f15191c5b351dfb7",
+      "sha256": "652b30adaab83da04112e8f105b57fba9368942a94357ae6b7c39292d9b671c4",
+      "bytes": 796,
+      "family": "rubikglitch",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "4d299031f1bdfdf7ffa85926f15191c5b351dfb7"
+    },
+    {
+      "path": "Vendor/Fonts/techno/tiny5/AUTHORS.txt",
+      "sha": "186fd764c2dad77e6e32274eda9e19a4cd4cdb25",
+      "sha256": "569876c0e727325072905b0b5a6eea8ad21bbf7c70c82ef26d0586937c642376",
+      "bytes": 439,
+      "family": "tiny5",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "186fd764c2dad77e6e32274eda9e19a4cd4cdb25"
+    },
+    {
+      "path": "Vendor/Fonts/techno/tiny5/CONTRIBUTORS.txt",
+      "sha": "0a5ea571f6e074a76750a233fae205e6491af7d6",
+      "sha256": "4b8a69ba82411868dbfb176caa789616ec261e2f630d47f154d078c5d0c041bf",
+      "bytes": 510,
+      "family": "tiny5",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "0a5ea571f6e074a76750a233fae205e6491af7d6"
+    },
+    {
+      "path": "Vendor/Fonts/techno/tiny5/OFL.txt",
+      "sha": "df38291f41bd0e79c71f2cf4006a9a76fa950f95",
+      "sha256": "6e24408062bb54fdc755e7701306f4e8bdc115d472c0e8b2f789e063038fa836",
+      "bytes": 4384,
+      "family": "tiny5",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "df38291f41bd0e79c71f2cf4006a9a76fa950f95"
+    },
+    {
+      "path": "Vendor/Fonts/techno/tiny5/README.md",
+      "sha": "1576c81952ff1036e025d9be32bd26305a5226a5",
+      "sha256": "7d6a5df865ed1e3e361057ac2d13d1611f608b0c18b5a98ca8e6adabaaad4314",
+      "bytes": 6423,
+      "family": "tiny5",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "1576c81952ff1036e025d9be32bd26305a5226a5"
+    },
+    {
+      "path": "Vendor/Fonts/techno/tiny5/Tiny5-Italic[BLED,JITT,ROND,wdth,wght].ttf",
+      "sha": "cead803f670bb175fd5594270fd2668c3bbab330",
+      "sha256": "00eb68099a020e38e33bbea65f4c0e31abdbbafc1d67e1135f995641773e5078",
+      "bytes": 433828,
+      "family": "tiny5",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "cead803f670bb175fd5594270fd2668c3bbab330"
+    },
+    {
+      "path": "Vendor/Fonts/techno/tiny5/Tiny5[BLED,JITT,ROND,wdth,wght].ttf",
+      "sha": "fe4435a9d7037b49cef3430ee8c29a4e43fa36ae",
+      "sha256": "9d9197719a91de46bdb45a352e9fe82931e1709411a6a2062d6dba7cb9f4c544",
+      "bytes": 433432,
+      "family": "tiny5",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "fe4435a9d7037b49cef3430ee8c29a4e43fa36ae"
+    },
+    {
+      "path": "Vendor/Fonts/techno/vt323/DESCRIPTION.en_us.html",
+      "sha": "6b8883558de1b48c8946ada9bed12c9fdc0017ea",
+      "sha256": "d5f5510c6a8d3f09f65c70ac58f65b98b2030c1ba93037c0e59ff8bb470db3c0",
+      "bytes": 1238,
+      "family": "vt323",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "6b8883558de1b48c8946ada9bed12c9fdc0017ea"
+    },
+    {
+      "path": "Vendor/Fonts/techno/vt323/METADATA.pb",
+      "sha": "5a847a77aa217a2d59a5c7faecb2e186eff4ea39",
+      "sha256": "b95724531d6f8e4016d1fed331fee469b2d404e46c2938f08628982208ee493d",
+      "bytes": 527,
+      "family": "vt323",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "5a847a77aa217a2d59a5c7faecb2e186eff4ea39"
+    },
+    {
+      "path": "Vendor/Fonts/techno/vt323/OFL.txt",
+      "sha": "bcb092f7e62f6e0455177e95e75cf8a6b822911f",
+      "sha256": "27d9af34210253e7ca1251fbace86c6f65b40031d6ce1a75493a1b2093631298",
+      "bytes": 4367,
+      "family": "vt323",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "bcb092f7e62f6e0455177e95e75cf8a6b822911f"
+    },
+    {
+      "path": "Vendor/Fonts/techno/vt323/VT323-Regular.ttf",
+      "sha": "afa69098f15bf64849d397f133d9467486904053",
+      "sha256": "cf4de751ada78ceac033dbe16a687742939995b77bc2a052ae17a4957958594d",
+      "bytes": 153116,
+      "family": "vt323",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "afa69098f15bf64849d397f133d9467486904053"
+    },
+    {
+      "path": "Vendor/Fonts/techno/vt323/config.yaml",
+      "sha": "330d9f29c3323eaf280ada1b8da04887c0869154",
+      "sha256": "4661675219580038e1b6ddb2821ebc1dacd4269e87efce672ea05dee58bdd80b",
+      "bytes": 52,
+      "family": "vt323",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "330d9f29c3323eaf280ada1b8da04887c0869154"
+    },
+    {
+      "path": "Vendor/Fonts/techno/vt323/upstream_info.md",
+      "sha": "a0d52432a310469470761f3f5e2fa6c3be48c1b3",
+      "sha256": "b4110d2ce7d3083b3ca6fabcf280e37078a7c5c5a28c00da88dc9a6898908cd7",
+      "bytes": 2015,
+      "family": "vt323",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "a0d52432a310469470761f3f5e2fa6c3be48c1b3"
+    }
+  ]
+}

@@ -3185,14 +3185,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
       "designRationale": "OFL-1.1; Default candidate. Angular HUD/game-interface geometry, suitable as a broad contemporary technology voice; variable wght 200–800; tested German witness complete.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W16_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/techno/oxanium",
+        "lock": "Catalog/FontVendor-W16-techno.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W16_SOURCE_VERIFIED_Q16_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size display and optical case/digit distinction, Western Latin and Greek coverage, role separation, explicit grid/axis settings, native/portable export parity; no implicit fallback, synthetic faces, source rewriting or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q16-techno-intake.json"
       }
     },
     {
@@ -3204,14 +3212,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
       "designRationale": "OFL-1.1; Canonical speculative-future display signage; squared, spacious forms; variable wght 400–900. Scoped use: missing ASCII caret and German opening double quote/ẞ.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W16_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/techno/orbitron",
+        "lock": "Catalog/FontVendor-W16-techno.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W16_SOURCE_VERIFIED_Q16_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size display and optical case/digit distinction, Western Latin and Greek coverage, role separation, explicit grid/axis settings, native/portable export parity; no implicit fallback, synthetic faces, source rewriting or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q16-techno-intake.json"
       }
     },
     {
@@ -3223,14 +3239,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
       "designRationale": "OFL-1.1; Rounded tubular construction for sleek modern electronic/future signage; contrasts with angular candidates.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W16_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/techno/audiowide",
+        "lock": "Catalog/FontVendor-W16-techno.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W16_SOURCE_VERIFIED_Q16_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size display and optical case/digit distinction, Western Latin and Greek coverage, role separation, explicit grid/axis settings, native/portable export parity; no implicit fallback, synthetic faces, source rewriting or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q16-techno-intake.json"
       }
     },
     {
@@ -3242,14 +3266,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
       "designRationale": "OFL-1.1; Prior W2 choice, classic 8-bit arcade pixel grid; use at appropriate pixel-grid scale rather than arbitrary anti-aliased resizing.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W16_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/techno/pressstart2p",
+        "lock": "Catalog/FontVendor-W16-techno.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W16_SOURCE_VERIFIED_Q16_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size display and optical case/digit distinction, Western Latin and Greek coverage, role separation, explicit grid/axis settings, native/portable export parity; no implicit fallback, synthetic faces, source rewriting or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q16-techno-intake.json"
       }
     },
     {
@@ -3261,14 +3293,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
       "designRationale": "OFL-1.1; Compact 5-pixel variable pixel matrix; powerful for miniature data display and intentionally low-res graphics. Current binary supports wght, wdth, ROND, BLED, JITT. Compare tuned instances at integral grid multiples.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W16_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/techno/tiny5",
+        "lock": "Catalog/FontVendor-W16-techno.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/Gissio/font_tiny5",
+        "upstreamCommit": "1f124caa614d2d384b1fa1d86693619edb09918a"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W16_SOURCE_VERIFIED_Q16_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size display and optical case/digit distinction, Western Latin and Greek coverage, role separation, explicit grid/axis settings, native/portable export parity; no implicit fallback, synthetic faces, source rewriting or runtime admission.",
+        "cmapScope": "CORE_CMAP_PROBES_COMPLETE",
+        "qcEvidence": "Catalog/FontQA-Q16-techno-intake.json"
       }
     },
     {
@@ -3280,14 +3320,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
       "designRationale": "OFL-1.1; Narrow CRT text-terminal aesthetic derived from DEC VT320 glyph shapes; intentionally classed by terminal/pixel aesthetic, no claim of general coding/monospace suitability.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W16_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/techno/vt323",
+        "lock": "Catalog/FontVendor-W16-techno.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W16_SOURCE_VERIFIED_Q16_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size display and optical case/digit distinction, Western Latin and Greek coverage, role separation, explicit grid/axis settings, native/portable export parity; no implicit fallback, synthetic faces, source rewriting or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q16-techno-intake.json"
       }
     },
     {
@@ -3305,8 +3353,9 @@
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "Q16_SOURCE_ACQUISITION_HOLD",
+        "qcEvidence": "Catalog/FontQA-Q16-techno-intake.json",
+        "nextGate": "Acquire exact author release v0.46 fonts-DSEG_v046.zip with original notices; verify Classic family members, semantic cmap and numeric/dot/degree/underscore advances; no held binary or substitution."
       }
     },
     {
@@ -3318,14 +3367,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
       "designRationale": "OFL-1.1; Digital horizontal displacement / signal-error visual idiom. Primary technology aesthetic rather than physical ink wear. Rubik Broken Fax is a comparison reserve.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W16_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/techno/rubikglitch",
+        "lock": "Catalog/FontVendor-W16-techno.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W16_SOURCE_VERIFIED_Q16_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size display and optical case/digit distinction, Western Latin and Greek coverage, role separation, explicit grid/axis settings, native/portable export parity; no implicit fallback, synthetic faces, source rewriting or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q16-techno-intake.json"
       }
     },
     {
@@ -3925,7 +3982,7 @@
     "acceptedDesignOrAsset": 146,
     "proposals": 3,
     "registeredRuntime": 5,
-    "vendoredSourceFamilies": 104,
+    "vendoredSourceFamilies": 111,
     "categoryCounts": {
       "sans": 11,
       "serif": 10,

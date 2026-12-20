@@ -1,0 +1,36 @@
+name: W21 immutable source hydration
+on:
+  push:
+    branches: [work/font-catalog-r1-w21-hydrate]
+permissions:
+  contents: write
+jobs:
+  hydrate:
+    if: github.ref == 'refs/heads/work/font-catalog-r1-w21-hydrate'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: true
+      - name: Fetch and verify precisely the two public Adobe artifacts
+        shell: bash
+        run: |
+          set -euo pipefail
+          acquire() {
+            local url="$1" path="$2" size="$3" digest="$4" blob="$5"
+            mkdir -p "$(dirname "$path")"
+            curl --fail --show-error --silent --location --proto '=https' --proto-redir '=https' --max-time 180 --max-filesize "$size" --output "$path" "$url"
+            test "$(wc -c < "$path" | tr -d '[:space:]')" = "$size"
+            printf '%s  %s\n' "$digest" "$path" | sha256sum --check
+            test "$(git hash-object "$path")" = "$blob"
+            git add -- "$path"
+          }
+          acquire 'https://github.com/adobe-fonts/source-han-sans/raw/6c709ca72d3d7c46ab42ebecc1a26e7d69595a37/OTC/SourceHanSans-Regular.ttc' 'Vendor/Fonts/language/adobe-source-han-sans/SourceHanSans-Regular.ttc' '19573856' 'a6c02f75f3b56f36938bcc662eff728d6808d852db4d65835a47b489f042c5f7' '0200187f0cb0ed9b539b12dbc4d91bb7debe5482'
+          acquire 'https://github.com/adobe-fonts/source-han-sans/raw/6c709ca72d3d7c46ab42ebecc1a26e7d69595a37/OTC/SourceHanSans-Bold.ttc' 'Vendor/Fonts/language/adobe-source-han-sans/SourceHanSans-Bold.ttc' '20008104' 'a5ac8e8f4508e8a1e453946595c804249d37d4ce9919f03b8beee1ca9f951092' '5576342d62b2258b9edc5f5e451a6efe190a2117'
+          git diff --cached --stat
+          test "$(git diff --cached --name-only | wc -l | tr -d '[:space:]')" = 2
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Hydrate two pinned W21 Adobe source collections; verify exact local digests'
+          git push origin HEAD:refs/heads/work/font-catalog-r1-w21-hydrate

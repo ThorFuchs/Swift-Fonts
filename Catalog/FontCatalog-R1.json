@@ -3403,14 +3403,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
       "designRationale": "OFL-1.1; Default candidate. Multiple clean parallel lines, contemporary reinterpretation of metalpress display lettering; not Tuscan, not generic retro.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W17_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/effects/monoton",
+        "lock": "Catalog/FontVendor-W17-effects.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W17_SOURCE_VERIFIED_Q17_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size intrinsic effects, small-size ink/topology, uppercase and coverage constraints, explicit axis controls, native/portable export parity; no implicit recasing, fallback, synthetic effects, font editing or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q17-effects-intake.json"
       }
     },
     {
@@ -3422,14 +3430,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
       "designRationale": "OFL-1.1; Bold condensed display with deliberately inset fine line; standalone related family. Intended for large size, not compact functional labeling.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W17_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/effects/alumnisansinlineone",
+        "lock": "Catalog/FontVendor-W17-effects.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W17_SOURCE_VERIFIED_Q17_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size intrinsic effects, small-size ink/topology, uppercase and coverage constraints, explicit axis controls, native/portable export parity; no implicit recasing, fallback, synthetic effects, font editing or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q17-effects-intake.json"
       }
     },
     {
@@ -3441,14 +3457,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
       "designRationale": "OFL-1.1; Open hollow letter silhouette, organic poster skeleton. Related Londrina Solid/Shadow/Sketch are not added as extra families.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W17_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/effects/londrinaoutline",
+        "lock": "Catalog/FontVendor-W17-effects.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W17_SOURCE_VERIFIED_Q17_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size intrinsic effects, small-size ink/topology, uppercase and coverage constraints, explicit axis controls, native/portable export parity; no implicit recasing, fallback, synthetic effects, font editing or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q17-effects-intake.json"
       }
     },
     {
@@ -3460,14 +3484,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
       "designRationale": "OFL-1.1; Outlined and shadowed 3D block letter geometry; strong spatial depth. Static font, not a 3D geometry model; full font ~3.72 MB, subset strategy/rights/render profiling pending.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W17_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/effects/rampartone",
+        "lock": "Catalog/FontVendor-W17-effects.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W17_SOURCE_VERIFIED_Q17_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size intrinsic effects, small-size ink/topology, uppercase and coverage constraints, explicit axis controls, native/portable export parity; no implicit recasing, fallback, synthetic effects, font editing or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q17-effects-intake.json"
       }
     },
     {
@@ -3479,14 +3511,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
       "designRationale": "OFL-1.1; Variable wireframe prismatic storefront sign style. XROT and YROT each −45 to +45 degrees (default 0); static variable-font instances simulate perspective, not engine meshes.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W17_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/effects/tiltprism",
+        "lock": "Catalog/FontVendor-W17-effects.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W17_SOURCE_VERIFIED_Q17_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size intrinsic effects, small-size ink/topology, uppercase and coverage constraints, explicit axis controls, native/portable export parity; no implicit recasing, fallback, synthetic effects, font editing or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q17-effects-intake.json"
       }
     },
     {
@@ -3498,14 +3538,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
       "designRationale": "OFL-1.1; Letter bodies formed from individual dots (Light/Regular); decorative light/signage aesthetic, not fixed-segment numeric display.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W17_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/effects/codystar",
+        "lock": "Catalog/FontVendor-W17-effects.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W17_SOURCE_VERIFIED_Q17_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size intrinsic effects, small-size ink/topology, uppercase and coverage constraints, explicit axis controls, native/portable export parity; no implicit recasing, fallback, synthetic effects, font editing or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q17-effects-intake.json"
       }
     },
     {
@@ -3517,14 +3565,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
       "designRationale": "OFL-1.1; Original cross-stitch letter shapes by Rasmus Andersson. Source UFO + exact original OTF and OFL. Uppercase-focused: 69/95 ASCII, all lowercase a–z absent; explicit caps-only usage, no silent text recasing or fake stitch output.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W17_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/effects/hovdenstitch",
+        "lock": "Catalog/FontVendor-W17-effects.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/rsms/hovden-stitch",
+        "upstreamCommit": "cadfbf97cc1e28b4515ea1e377ff9eda779ff9d2"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W17_SOURCE_VERIFIED_Q17_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size intrinsic effects, small-size ink/topology, uppercase and coverage constraints, explicit axis controls, native/portable export parity; no implicit recasing, fallback, synthetic effects, font editing or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q17-effects-intake.json"
       }
     },
     {
@@ -3536,14 +3592,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
       "designRationale": "OFL-1.1; Horizontal streaks express movement/speed inside outlines; font-defined, not motion blur applied to arbitrary text.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W17_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/effects/fasterone",
+        "lock": "Catalog/FontVendor-W17-effects.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W17_SOURCE_VERIFIED_Q17_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size intrinsic effects, small-size ink/topology, uppercase and coverage constraints, explicit axis controls, native/portable export parity; no implicit recasing, fallback, synthetic effects, font editing or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q17-effects-intake.json"
       }
     },
     {
@@ -3555,14 +3619,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
       "designRationale": "OFL-1.1; Pencil-hatched drawn letter bodies with traditional serif skeleton; the designed interior drawing is primary, not actual personal handwriting.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W17_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/effects/frederickathegreat",
+        "lock": "Catalog/FontVendor-W17-effects.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W17_SOURCE_VERIFIED_Q17_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size intrinsic effects, small-size ink/topology, uppercase and coverage constraints, explicit axis controls, native/portable export parity; no implicit recasing, fallback, synthetic effects, font editing or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q17-effects-intake.json"
       }
     },
     {
@@ -3726,14 +3798,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06-Seal-Spike.md",
       "designRationale": "B06 seal spike proposal; tile enclosure effects.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W17_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/effects/monofett",
+        "lock": "Catalog/FontVendor-W17-effects.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W17_SOURCE_VERIFIED_Q17_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size intrinsic effects, small-size ink/topology, uppercase and coverage constraints, explicit axis controls, native/portable export parity; no implicit recasing, fallback, synthetic effects, font editing or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q17-effects-intake.json"
       }
     },
     {
@@ -3745,14 +3825,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06-Seal-Spike.md",
       "designRationale": "B06 seal spike proposal; highlight band.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W17_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/effects/zillaslabhighlight",
+        "lock": "Catalog/FontVendor-W17-effects.lock.json",
+        "files": 2,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W17_SOURCE_VERIFIED_Q17_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size intrinsic effects, small-size ink/topology, uppercase and coverage constraints, explicit axis controls, native/portable export parity; no implicit recasing, fallback, synthetic effects, font editing or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q17-effects-intake.json"
       }
     },
     {
@@ -3991,7 +4079,7 @@
     "acceptedDesignOrAsset": 146,
     "proposals": 3,
     "registeredRuntime": 5,
-    "vendoredSourceFamilies": 112,
+    "vendoredSourceFamilies": 123,
     "categoryCounts": {
       "sans": 11,
       "serif": 10,

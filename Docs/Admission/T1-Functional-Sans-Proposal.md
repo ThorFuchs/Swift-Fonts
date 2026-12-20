@@ -203,7 +203,7 @@ applies to `ibm-plex-sans/regular` **and** `ibm-plex-sans/italic` unless noted.
 | G2 | Source custody verified | PASS | PASS | SHA-256 and git blob recomputed from custodied bytes equal `FontVendor-W01-sans.lock.json`; upstream google/fonts `9710da1…`, googlefonts/plex `3e31289…`; identical on `main` and W24 | – |
 | G3 | License / RFN / embedding | PASS | PASS | OFL-1.1, `OFL.txt` SHA-256 `7e6b2818…07da`, copyright "© 2017 IBM Corp. with Reserved Font Name \"Plex\""; name ID 0 "Copyright 2019 IBM Corp."; `fsType` 0 (installable). Ship unmodified bytes plus `OFL.txt`. RFN: any instancing, subsetting-for-package or rebuild is a Modified Version that may not carry "Plex"; so no self-generated static instances | document-export subsetting disposition is part of G12/G13 |
 | G4 | Exact identity recorded | PASS | PASS | §2.1: path, SHA-256, `faceIndex` 0, PS name, weight, style, UPM, glyph count, axes; tool-derived descriptors in §5.2 | – |
-| G5 | Static cut vs variable decision | **FAIL** (as custodied, for the current engine) | **FAIL** | Custody holds only variable files. Swift-Typography's `StaticFaceSelector` matches only faces with empty `variationAxes` and `FaceRequest` cannot express axes, so admitting these files would create a runtime-present family that never resolves (`unavailableStyle` for every request). | owner decision between (a) custody of IBM's official **static** release cut of IBM Plex Sans (new custody wave: exact release, archive digest, per-file SHA-256/PS name; not self-instanced, see G3), or (b) qualified variable-instance support in Swift-Typography (named-instance selection by `wght`, pinned `wdth=100`, cache key including the effective axis values) |
+| G5 | Static cut vs variable decision | HOLD | HOLD | **Owner decision 2026-12-20: route (b)**, qualify the custodied variable cut through its `fvar` named instances; no static cut is custodied. Swift-Typography's `StaticFaceSelector` still matches only faces with empty `variationAxes`, so the files cannot resolve yet. | Swift-Typography variable-instance support: named-instance selection by `wght` (100–700), `wdth` pinned at 100, any other axis or value a typed failure, resolved identity and cache key carry the effective axis values; then G6, G10, G11 |
 | G6 | Style/weight coverage for T1 roles (regular, italic, semibold, bold) | HOLD | HOLD | Upright + true italic present; 600/700 exist only as named instances (§2.2); reachable only after G5 | G5 resolved; then per-role exact-face tests (§5.3) |
 | G7 | Unicode/language scope defined, no ASCII substitution | PASS | PASS | Scope `broad-probe` defined from cmap (§2.3); PUA U+ECE0/U+EFCC and U+0E3F explicitly out of scope; no remapping | – (engine enforcement is G9) |
 | G8 | Features, direction, language explicit | PASS | PASS | Feature, script and language-system lists recorded (§2.4); LTR only; `liga` default changes clusters and must be explicit in requests that disable it | – (engine-side feature check already validates requested tags against the face's GSUB/GPOS lists) |
@@ -214,11 +214,11 @@ applies to `ibm-plex-sans/regular` **and** `ibm-plex-sans/italic` unless noted.
 | G13 | Accessibility / export semantics | HOLD | HOLD | none | export task evidence: text extractable/searchable, ToUnicode correct for `fi` ligature and composed `eacute`, language tagging; strict export stops on missing glyph before writing |
 | G14 | Package size | PASS | PASS | +537,244 / +599,624 bytes; with `OFL.txt` +1,141,324 bytes total, i.e. +45 % on the current 2,511,244 bytes of runtime font files (11 files) | route (a) size must be re-measured on the custodied static files |
 
-Gate counts per face: **PASS 6 (G2, G3, G4, G7, G8, G14) · HOLD 7 (G1, G6, G9–G13) ·
-FAIL 1 (G5)**. Across both faces: PASS 12, HOLD 14, FAIL 2.
+Gate counts per face: **PASS 6 (G2, G3, G4, G7, G8, G14) · HOLD 8 (G1, G5, G6, G9–G13) ·
+FAIL 0**. Across both faces: PASS 12, HOLD 16, FAIL 0 (G5 moved from FAIL to HOLD by the route (b) decision).
 
-T1 is therefore **not admissible as custodied today**. The FAIL is a cut/engine fit,
-not a rights or custody problem.
+T1 is therefore **not admissible today**. G5 is decided (route (b)); what remains is
+engine work and evidence, not a rights or custody problem.
 
 ## 4. Open items carried from the handoff
 
@@ -289,9 +289,11 @@ Computed with the projection tool's `describe_face` on the custodied bytes:
 ]
 ```
 
-Schema 1 has one descriptor per file, so named instances are not separate faces. Route
-(b) needs a CT-F01/CT-T01 schema decision on how instances are named (`faceID`, PS name
-per instance) before freeze; route (a) maps one static file to one face.
+Schema 1 has one descriptor per file, so named instances are not separate faces. For
+route (b) the proposal keeps schema 1 unchanged: the engine derives each instance from
+the face's own `fvar` (coordinates and instance PostScript name) and reports the
+effective axis values with the resolved face, so `faceID` + coordinates is the instance
+identity and the cache key.
 
 ### 5.3 What Swift-Typography must test before the state flips
 

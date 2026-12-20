@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 2,
+  "status": "VERIFIED_SOURCE_BYTES",
+  "sources": [
+    {
+      "type": "gitTree",
+      "repository": "https://github.com/hfg-gmuend/openmoji",
+      "commit": "f9fc506a3f913be9897ab0181d611d4c910a4104"
+    },
+    {
+      "type": "gitTree",
+      "repository": "https://github.com/DavidBerdik/blobmoji2",
+      "commit": "9b35516ab1abc240887b1879b7e4facef16de0cd"
+    }
+  ],
+  "counts": {
+    "families": 2,
+    "files": 11,
+    "fontFiles": 2,
+    "bytes": 7007560,
+    "fontBytes": 6961472
+  },
+  "files": [
+    {
+      "path": "Vendor/Fonts/emoji/blobmoji-2/AUTHORS",
+      "sha": "020900cc4ee762b82c3e9ac1cf709d4869d0e3dd",
+      "sha256": "451de3fcfd07574e43cb5131f7a6cc688372fa8b1d4f52c26d1a3f7ce03aff32",
+      "bytes": 364,
+      "family": "blobmoji-2",
+      "kind": "notice",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "020900cc4ee762b82c3e9ac1cf709d4869d0e3dd"
+    },
+    {
+      "path": "Vendor/Fonts/emoji/blobmoji-2/CONTRIBUTORS",
+      "sha": "cf15415fe3055a2d080c22e9455eea33e353ce44",
+      "sha256": "21e0f3b1a83662018b1a8929d5e91c1b4dbc0e2864d94b9df6d68fe0ba8dffa1",
+      "bytes": 624,
+      "family": "blobmoji-2",
+      "kind": "notice",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "cf15415fe3055a2d080c22e9455eea33e353ce44"
+    },
+    {
+      "path": "Vendor/Fonts/emoji/blobmoji-2/FLAG-LICENSE",
+      "sha": "7f3d24e2e1849dae90bdb3d296d2192541790fe4",
+      "sha256": "73af5be6e2ea006b75bebfd2f463f252c5ce8c94024c639dbdd97f0456272a5a",
+      "bytes": 3479,
+      "family": "blobmoji-2",
+      "kind": "notice",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "7f3d24e2e1849dae90bdb3d296d2192541790fe4"
+    },
+    {
+      "path": "Vendor/Fonts/emoji/blobmoji-2/LICENSE",
+      "sha": "d952d62c065f3f35fb83a173496e90b21525aef3",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "bytes": 4301,
+      "family": "blobmoji-2",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "d952d62c065f3f35fb83a173496e90b21525aef3"
+    },
+    {
+      "path": "Vendor/Fonts/emoji/blobmoji-2/Noto-COLRv1.ttf",
+      "sha": "32d3af8b82905076694541b3fcb4146b200c10de",
+      "sha256": "16566e4ae79de86a6001ac7aaf90baeb9c7b9c2bb6fecd5ea17c5e103c364718",
+      "bytes": 4280152,
+      "family": "blobmoji-2",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "32d3af8b82905076694541b3fcb4146b200c10de"
+    },
+    {
+      "path": "Vendor/Fonts/emoji/blobmoji-2/README.md",
+      "sha": "9988a8352c8a0448148dc0a503b7cb0f9631e3f7",
+      "sha256": "47af0a727ad8c9d198a393901ee2fd26700f7b3712054ebcde3c5865ee2f28b6",
+      "bytes": 2076,
+      "family": "blobmoji-2",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "9988a8352c8a0448148dc0a503b7cb0f9631e3f7"
+    },
+    {
+      "path": "Vendor/Fonts/emoji/openmoji-color/CITATION.cff",
+      "sha": "3c845683bbb9b3ef659ce7946f69c31b6a017ab7",
+      "sha256": "452869ec80113f34741d4f7d0ba450c16f95ce604bfd1fa39d236520860321bb",
+      "bytes": 1034,
+      "family": "openmoji-color",
+      "kind": "notice",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "3c845683bbb9b3ef659ce7946f69c31b6a017ab7"
+    },
+    {
+      "path": "Vendor/Fonts/emoji/openmoji-color/FONT-README.md",
+      "sha": "4e53fd0b871de9b3600d2ecae7174f5327619aa7",
+      "sha256": "b77464e6e252032e189af14f8427bea909b72b705f29aac82d34e893f818af06",
+      "bytes": 7945,
+      "family": "openmoji-color",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "4e53fd0b871de9b3600d2ecae7174f5327619aa7"
+    },
+    {
+      "path": "Vendor/Fonts/emoji/openmoji-color/LICENSE.txt",
+      "sha": "cc3e2459dc5c46f1936b6e3b54137099063818e0",
+      "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39",
+      "bytes": 20137,
+      "family": "openmoji-color",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "cc3e2459dc5c46f1936b6e3b54137099063818e0"
+    },
+    {
+      "path": "Vendor/Fonts/emoji/openmoji-color/OpenMoji-color-glyf_colr_0.ttf",
+      "sha": "3d20c04b77ca9763fc7eabbb6dad8403755f887e",
+      "sha256": "8376fee074649ece235faba0d157d851f3d93632f0540ad1165feba1aba9ba37",
+      "bytes": 2681320,
+      "family": "openmoji-color",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "3d20c04b77ca9763fc7eabbb6dad8403755f887e"
+    },
+    {
+      "path": "Vendor/Fonts/emoji/openmoji-color/README.md",
+      "sha": "94656abd3aeafadf5812f3b93117c7ddcdb690ad",
+      "sha256": "20ad1969e2dcf0a7ce0a7b6147927efa70126aced212fbb082d7236c2ce3fe7c",
+      "bytes": 6128,
+      "family": "openmoji-color",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "94656abd3aeafadf5812f3b93117c7ddcdb690ad"
+    }
+  ]
+}

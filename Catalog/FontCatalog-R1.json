@@ -3932,8 +3932,9 @@
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "Q20_SOURCE_ACQUISITION_HOLD",
+        "qcEvidence": "Catalog/FontQA-Q20-emoji-intake.json",
+        "nextGate": "Current maintained downstream Twemoji Mozilla build, not an official jdecked font. Need exact release SHA-256; no substitution with outdated Mozilla release. Acquire exact pinned artifact and verify against FontIntake-W20-emoji-sources.json."
       }
     },
     {
@@ -3951,8 +3952,9 @@
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "Q20_SOURCE_ACQUISITION_HOLD",
+        "qcEvidence": "Catalog/FontQA-Q20-emoji-intake.json",
+        "nextGate": "Compact official Watch font first for visual/size comparison; no assumption of acceptable desktop resolution. 128 px official file is 147882884 bytes and exceeds normal Git 100 MiB limit; full release ZIP >820 MB, do not vendor whole archive. Keep larger candidate on separate distribution decision. Acquire exact pinned artifact and verify against FontIntake-W20-emoji-sources.json."
       }
     },
     {
@@ -3970,8 +3972,9 @@
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "Q20_SOURCE_ACQUISITION_HOLD",
+        "qcEvidence": "Catalog/FontQA-Q20-emoji-intake.json",
+        "nextGate": "Unofficial conversion from Microsoft sources; upstream README documents Safari/iOS limitations. No desktop binary verified yet. Keep flat only. Acquire exact pinned artifact and verify against FontIntake-W20-emoji-sources.json."
       }
     },
     {
@@ -3983,14 +3986,21 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Fonts/blob/d7ea8b18820b9f7ec47a8f9b4ada144568e5847a/README.md",
       "designRationale": "Outlined editorial; license/attribution for actual font and artwork.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W20_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/emoji/openmoji-color",
+        "lock": "Catalog/FontVendor-W20-emoji.lock.json",
+        "files": 1,
+        "license": "CC-BY-SA-4.0",
+        "upstreamRepository": "https://github.com/hfg-gmuend/openmoji",
+        "upstreamCommit": "f9fc506a3f913be9897ab0181d611d4c910a4104"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W20_SOURCE_VERIFIED_Q20_COLOR_NATIVE_HOLD",
+        "qcEvidence": "Catalog/FontQA-Q20-emoji-intake.json",
+        "nextGate": "Native CoreText/Swift Typography and Linux renderer parity for color paints/layers and grapheme runs, explicit VS15 text-font routing, missing sequence policy, no system fallback during diagnostic, PDF/EPUB/HTML fidelity and license/size review. fsType=4 preview-and-print flag and CC BY-SA attribution/share-alike requirements: separate editable embedding, app distribution and export review; source bytes must not be modified. Emoji 18 cracked-face absent (expected 17.0 scope)."
       }
     },
     {
@@ -4002,14 +4012,21 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Fonts/blob/d7ea8b18820b9f7ec47a8f9b4ada144568e5847a/README.md",
       "designRationale": "Playful; exact current build and artifact rights required.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W20_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/emoji/blobmoji-2",
+        "lock": "Catalog/FontVendor-W20-emoji.lock.json",
+        "files": 1,
+        "license": "OFL-1.1 font; flag notice retained",
+        "upstreamRepository": "https://github.com/DavidBerdik/blobmoji2",
+        "upstreamCommit": "9b35516ab1abc240887b1879b7e4facef16de0cd"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W20_SOURCE_VERIFIED_Q20_COLOR_NATIVE_HOLD",
+        "qcEvidence": "Catalog/FontQA-Q20-emoji-intake.json",
+        "nextGate": "Native CoreText/Swift Typography and Linux renderer parity for color paints/layers and grapheme runs, explicit VS15 text-font routing, missing sequence policy, no system fallback during diagnostic, PDF/EPUB/HTML fidelity and license/size review. COLRv1 gradients; PostScript NotoColorEmoji and family Noto Color Emoji are inherited and can collide; do not rename, install globally, or use name-only resolution. Explicit family selector/resource identity and co-registration collision tests."
       }
     },
     {
@@ -4153,7 +4170,7 @@
     "acceptedDesignOrAsset": 146,
     "proposals": 3,
     "registeredRuntime": 5,
-    "vendoredSourceFamilies": 131,
+    "vendoredSourceFamilies": 133,
     "categoryCounts": {
       "sans": 11,
       "serif": 10,

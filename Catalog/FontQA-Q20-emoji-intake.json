@@ -1,0 +1,1587 @@
+{
+  "schemaVersion": 1,
+  "wave": "Q20",
+  "status": "PARTIAL_SOURCE_CUSTODY_2_OF_5_RUNTIME_HOLD",
+  "sourceLock": "Catalog/FontVendor-W20-emoji.lock.json",
+  "acquisitionPlan": "Catalog/FontIntake-W20-emoji-sources.json",
+  "families": [
+    {
+      "selector": "emoji.classic",
+      "family": "Twemoji",
+      "sourceCustody": "ACQUISITION_HOLD",
+      "fontFiles": 0,
+      "nextGate": "Current maintained downstream Twemoji Mozilla build, not an official jdecked font. Need exact release SHA-256; no substitution with outdated Mozilla release. Acquire exact pinned artifact and verify against FontIntake-W20-emoji-sources.json.",
+      "sourcePlan": "Catalog/FontIntake-W20-emoji-sources.json"
+    },
+    {
+      "selector": "emoji.flat",
+      "family": "Fluent Flat",
+      "sourceCustody": "ACQUISITION_HOLD",
+      "fontFiles": 0,
+      "nextGate": "Unofficial conversion from Microsoft sources; upstream README documents Safari/iOS limitations. No desktop binary verified yet. Keep flat only. Acquire exact pinned artifact and verify against FontIntake-W20-emoji-sources.json.",
+      "sourcePlan": "Catalog/FontIntake-W20-emoji-sources.json"
+    },
+    {
+      "selector": "emoji.editorial",
+      "family": "OpenMoji Color",
+      "fontFiles": 1,
+      "license": "CC-BY-SA-4.0",
+      "sourceCustody": "PASS",
+      "colorStructure": "INSPECTED",
+      "sequenceWitness": {
+        "formats": {
+          "COLR": {
+            "version": 0,
+            "baseGlyphs": 4495,
+            "palettes": 1
+          }
+        },
+        "distinctColorGlyphs": 4495,
+        "singleScalarColorCmapEntries": 1860,
+        "variationSelectorMappings": {},
+        "samples": [
+          {
+            "id": "grinning",
+            "sequence": "😀",
+            "codepoints": [
+              "U+1F600"
+            ],
+            "kind": "single",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 2222,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1320,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              2222
+            ]
+          },
+          {
+            "id": "joy",
+            "sequence": "😂",
+            "codepoints": [
+              "U+1F602"
+            ],
+            "kind": "single",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 2224,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1320,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              2224
+            ]
+          },
+          {
+            "id": "fox",
+            "sequence": "🦊",
+            "codepoints": [
+              "U+1F98A"
+            ],
+            "kind": "single",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 2979,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1320,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              2979
+            ]
+          },
+          {
+            "id": "apple",
+            "sequence": "🍎",
+            "codepoints": [
+              "U+1F34E"
+            ],
+            "kind": "single",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 462,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1320,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              462
+            ]
+          },
+          {
+            "id": "monarch",
+            "sequence": "🦋",
+            "codepoints": [
+              "U+1F98B"
+            ],
+            "kind": "single",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 2980,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1320,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              2980
+            ]
+          },
+          {
+            "id": "party",
+            "sequence": "🎉",
+            "codepoints": [
+              "U+1F389"
+            ],
+            "kind": "single",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 526,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1320,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              526
+            ]
+          },
+          {
+            "id": "heart-emoji",
+            "sequence": "❤️",
+            "codepoints": [
+              "U+2764",
+              "U+FE0F"
+            ],
+            "kind": "vs16",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 4120,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1320,
+                "ay": 0
+              },
+              {
+                "g": 1,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 0,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              4120
+            ]
+          },
+          {
+            "id": "heart-text",
+            "sequence": "❤︎",
+            "codepoints": [
+              "U+2764",
+              "U+FE0E"
+            ],
+            "kind": "vs15",
+            "result": "TEXT_PRESENTATION_PROBE_ONLY",
+            "run": [
+              {
+                "g": 4120,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1320,
+                "ay": 0
+              },
+              {
+                "g": 1,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 0,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              4120
+            ]
+          },
+          {
+            "id": "sun-emoji",
+            "sequence": "☀️",
+            "codepoints": [
+              "U+2600",
+              "U+FE0F"
+            ],
+            "kind": "vs16",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 3954,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1320,
+                "ay": 0
+              },
+              {
+                "g": 1,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 0,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              3954
+            ]
+          },
+          {
+            "id": "sun-text",
+            "sequence": "☀︎",
+            "codepoints": [
+              "U+2600",
+              "U+FE0E"
+            ],
+            "kind": "vs15",
+            "result": "TEXT_PRESENTATION_PROBE_ONLY",
+            "run": [
+              {
+                "g": 3954,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1320,
+                "ay": 0
+              },
+              {
+                "g": 1,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 0,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              3954
+            ]
+          },
+          {
+            "id": "thumb-medium",
+            "sequence": "👍🏽",
+            "codepoints": [
+              "U+1F44D",
+              "U+1F3FD"
+            ],
+            "kind": "modifier",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 941,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1320,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              941
+            ]
+          },
+          {
+            "id": "wave-dark",
+            "sequence": "👋🏿",
+            "codepoints": [
+              "U+1F44B",
+              "U+1F3FF"
+            ],
+            "kind": "modifier",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 931,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1320,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              931
+            ]
+          },
+          {
+            "id": "woman-technologist",
+            "sequence": "👩‍💻",
+            "codepoints": [
+              "U+1F469",
+              "U+200D",
+              "U+1F4BB"
+            ],
+            "kind": "zwj",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 1630,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1320,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              1630
+            ]
+          },
+          {
+            "id": "woman-technologist-medium",
+            "sequence": "👩🏽‍💻",
+            "codepoints": [
+              "U+1F469",
+              "U+1F3FD",
+              "U+200D",
+              "U+1F4BB"
+            ],
+            "kind": "zwj-modifier",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 1432,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1320,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              1432
+            ]
+          },
+          {
+            "id": "man-health-worker",
+            "sequence": "👨‍⚕️",
+            "codepoints": [
+              "U+1F468",
+              "U+200D",
+              "U+2695",
+              "U+FE0F"
+            ],
+            "kind": "zwj",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 1286,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1320,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              1286
+            ]
+          },
+          {
+            "id": "family",
+            "sequence": "👨‍👩‍👧‍👦",
+            "codepoints": [
+              "U+1F468",
+              "U+200D",
+              "U+1F469",
+              "U+200D",
+              "U+1F467",
+              "U+200D",
+              "U+1F466"
+            ],
+            "kind": "zwj",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 1266,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1320,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              1266
+            ]
+          },
+          {
+            "id": "rainbow-flag",
+            "sequence": "🏳️‍🌈",
+            "codepoints": [
+              "U+1F3F3",
+              "U+FE0F",
+              "U+200D",
+              "U+1F308"
+            ],
+            "kind": "zwj",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 739,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1320,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              739
+            ]
+          },
+          {
+            "id": "transgender-flag",
+            "sequence": "🏳️‍⚧️",
+            "codepoints": [
+              "U+1F3F3",
+              "U+FE0F",
+              "U+200D",
+              "U+26A7",
+              "U+FE0F"
+            ],
+            "kind": "zwj",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 751,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1320,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              751
+            ]
+          },
+          {
+            "id": "black-cat",
+            "sequence": "🐈‍⬛",
+            "codepoints": [
+              "U+1F408",
+              "U+200D",
+              "U+2B1B"
+            ],
+            "kind": "zwj",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 818,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1320,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              818
+            ]
+          },
+          {
+            "id": "polar-bear",
+            "sequence": "🐻‍❄️",
+            "codepoints": [
+              "U+1F43B",
+              "U+200D",
+              "U+2744",
+              "U+FE0F"
+            ],
+            "kind": "zwj",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 874,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1320,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              874
+            ]
+          },
+          {
+            "id": "shaking-head-horizontal",
+            "sequence": "🙂‍↔️",
+            "codepoints": [
+              "U+1F642",
+              "U+200D",
+              "U+2194",
+              "U+FE0F"
+            ],
+            "kind": "zwj",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 2291,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1320,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              2291
+            ]
+          },
+          {
+            "id": "handshake-mixed",
+            "sequence": "🫱🏻‍🫲🏿",
+            "codepoints": [
+              "U+1FAF1",
+              "U+1F3FB",
+              "U+200D",
+              "U+1FAF2",
+              "U+1F3FF"
+            ],
+            "kind": "zwj-modifier",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 3819,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1320,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              3819
+            ]
+          },
+          {
+            "id": "germany",
+            "sequence": "🇩🇪",
+            "codepoints": [
+              "U+1F1E9",
+              "U+1F1EA"
+            ],
+            "kind": "regional-flag",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 140,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1320,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              140
+            ]
+          },
+          {
+            "id": "japan",
+            "sequence": "🇯🇵",
+            "codepoints": [
+              "U+1F1EF",
+              "U+1F1F5"
+            ],
+            "kind": "regional-flag",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 207,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1320,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              207
+            ]
+          },
+          {
+            "id": "england",
+            "sequence": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+            "codepoints": [
+              "U+1F3F4",
+              "U+E0067",
+              "U+E0062",
+              "U+E0065",
+              "U+E006E",
+              "U+E0067",
+              "U+E007F"
+            ],
+            "kind": "tag-flag",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 779,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1320,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              779
+            ]
+          },
+          {
+            "id": "keycap-one",
+            "sequence": "1️⃣",
+            "codepoints": [
+              "U+0031",
+              "U+FE0F",
+              "U+20E3"
+            ],
+            "kind": "keycap",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 43,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1320,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              43
+            ]
+          },
+          {
+            "id": "keycap-hash",
+            "sequence": "#️⃣",
+            "codepoints": [
+              "U+0023",
+              "U+FE0F",
+              "U+20E3"
+            ],
+            "kind": "keycap",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 39,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1320,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              39
+            ]
+          },
+          {
+            "id": "face-with-bags-under-eyes",
+            "sequence": "🫩",
+            "codepoints": [
+              "U+1FAE9"
+            ],
+            "kind": "recent",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 3807,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1320,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              3807
+            ]
+          },
+          {
+            "id": "distorted-face",
+            "sequence": "🫪",
+            "codepoints": [
+              "U+1FAEA"
+            ],
+            "kind": "recent",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 3808,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1320,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              3808
+            ]
+          },
+          {
+            "id": "cracked-face",
+            "sequence": "🫫",
+            "codepoints": [
+              "U+1FAEB"
+            ],
+            "kind": "recent",
+            "result": "MISSING_GLYPH",
+            "run": [
+              {
+                "g": 0,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": []
+          }
+        ],
+        "singleColorSampleCount": 27,
+        "nonTextSampleCount": 28
+      },
+      "identity": {
+        "family": "OpenMoji Color",
+        "postScriptName": "OpenMojiColor",
+        "version": "17.0",
+        "fsType": 4
+      },
+      "referenceRender": "PASS_SAMPLED_HARFBUZZ_CAIRO_ONLY",
+      "nativeExport": "HOLD",
+      "designDecision": "ACCEPTED_CONDITIONAL_NOT_RUNTIME",
+      "nextGate": "Native CoreText/Swift Typography and Linux renderer parity for color paints/layers and grapheme runs, explicit VS15 text-font routing, missing sequence policy, no system fallback during diagnostic, PDF/EPUB/HTML fidelity and license/size review. fsType=4 preview-and-print flag and CC BY-SA attribution/share-alike requirements: separate editable embedding, app distribution and export review; source bytes must not be modified. Emoji 18 cracked-face absent (expected 17.0 scope)."
+    },
+    {
+      "selector": "emoji.3d",
+      "family": "Noto 3D Emoji",
+      "sourceCustody": "ACQUISITION_HOLD",
+      "fontFiles": 0,
+      "nextGate": "Compact official Watch font first for visual/size comparison; no assumption of acceptable desktop resolution. 128 px official file is 147882884 bytes and exceeds normal Git 100 MiB limit; full release ZIP >820 MB, do not vendor whole archive. Keep larger candidate on separate distribution decision. Acquire exact pinned artifact and verify against FontIntake-W20-emoji-sources.json.",
+      "sourcePlan": "Catalog/FontIntake-W20-emoji-sources.json"
+    },
+    {
+      "selector": "emoji.playful",
+      "family": "Blobmoji 2",
+      "fontFiles": 1,
+      "license": "OFL-1.1 font; flag notice retained",
+      "sourceCustody": "PASS",
+      "colorStructure": "INSPECTED",
+      "sequenceWitness": {
+        "formats": {
+          "COLR": {
+            "version": 1,
+            "baseGlyphs": 4291,
+            "palettes": 1
+          }
+        },
+        "distinctColorGlyphs": 4291,
+        "singleScalarColorCmapEntries": 1469,
+        "variationSelectorMappings": {
+          "0xfe0f": 371
+        },
+        "samples": [
+          {
+            "id": "grinning",
+            "sequence": "😀",
+            "codepoints": [
+              "U+1F600"
+            ],
+            "kind": "single",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 2028,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              2028
+            ]
+          },
+          {
+            "id": "joy",
+            "sequence": "😂",
+            "codepoints": [
+              "U+1F602"
+            ],
+            "kind": "single",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 2030,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              2030
+            ]
+          },
+          {
+            "id": "fox",
+            "sequence": "🦊",
+            "codepoints": [
+              "U+1F98A"
+            ],
+            "kind": "single",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 2862,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              2862
+            ]
+          },
+          {
+            "id": "apple",
+            "sequence": "🍎",
+            "codepoints": [
+              "U+1F34E"
+            ],
+            "kind": "single",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 175,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              175
+            ]
+          },
+          {
+            "id": "monarch",
+            "sequence": "🦋",
+            "codepoints": [
+              "U+1F98B"
+            ],
+            "kind": "single",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 2863,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              2863
+            ]
+          },
+          {
+            "id": "party",
+            "sequence": "🎉",
+            "codepoints": [
+              "U+1F389"
+            ],
+            "kind": "single",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 239,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              239
+            ]
+          },
+          {
+            "id": "heart-emoji",
+            "sequence": "❤️",
+            "codepoints": [
+              "U+2764",
+              "U+FE0F"
+            ],
+            "kind": "vs16",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 4019,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              4019
+            ]
+          },
+          {
+            "id": "heart-text",
+            "sequence": "❤︎",
+            "codepoints": [
+              "U+2764",
+              "U+FE0E"
+            ],
+            "kind": "vs15",
+            "result": "TEXT_PRESENTATION_PROBE_ONLY",
+            "run": [
+              {
+                "g": 4019,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              },
+              {
+                "g": 1,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 0,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              4019
+            ]
+          },
+          {
+            "id": "sun-emoji",
+            "sequence": "☀️",
+            "codepoints": [
+              "U+2600",
+              "U+FE0F"
+            ],
+            "kind": "vs16",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 3862,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              3862
+            ]
+          },
+          {
+            "id": "sun-text",
+            "sequence": "☀︎",
+            "codepoints": [
+              "U+2600",
+              "U+FE0E"
+            ],
+            "kind": "vs15",
+            "result": "TEXT_PRESENTATION_PROBE_ONLY",
+            "run": [
+              {
+                "g": 3862,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              },
+              {
+                "g": 1,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 0,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              3862
+            ]
+          },
+          {
+            "id": "thumb-medium",
+            "sequence": "👍🏽",
+            "codepoints": [
+              "U+1F44D",
+              "U+1F3FD"
+            ],
+            "kind": "modifier",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 620,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              620
+            ]
+          },
+          {
+            "id": "wave-dark",
+            "sequence": "👋🏿",
+            "codepoints": [
+              "U+1F44B",
+              "U+1F3FF"
+            ],
+            "kind": "modifier",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 610,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              610
+            ]
+          },
+          {
+            "id": "woman-technologist",
+            "sequence": "👩‍💻",
+            "codepoints": [
+              "U+1F469",
+              "U+200D",
+              "U+1F4BB"
+            ],
+            "kind": "zwj",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 1386,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              1386
+            ]
+          },
+          {
+            "id": "woman-technologist-medium",
+            "sequence": "👩🏽‍💻",
+            "codepoints": [
+              "U+1F469",
+              "U+1F3FD",
+              "U+200D",
+              "U+1F4BB"
+            ],
+            "kind": "zwj-modifier",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 1151,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              1151
+            ]
+          },
+          {
+            "id": "man-health-worker",
+            "sequence": "👨‍⚕️",
+            "codepoints": [
+              "U+1F468",
+              "U+200D",
+              "U+2695",
+              "U+FE0F"
+            ],
+            "kind": "zwj",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 1004,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              1004
+            ]
+          },
+          {
+            "id": "family",
+            "sequence": "👨‍👩‍👧‍👦",
+            "codepoints": [
+              "U+1F468",
+              "U+200D",
+              "U+1F469",
+              "U+200D",
+              "U+1F467",
+              "U+200D",
+              "U+1F466"
+            ],
+            "kind": "zwj",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 986,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              986
+            ]
+          },
+          {
+            "id": "rainbow-flag",
+            "sequence": "🏳️‍🌈",
+            "codepoints": [
+              "U+1F3F3",
+              "U+FE0F",
+              "U+200D",
+              "U+1F308"
+            ],
+            "kind": "zwj",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 470,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              470
+            ]
+          },
+          {
+            "id": "transgender-flag",
+            "sequence": "🏳️‍⚧️",
+            "codepoints": [
+              "U+1F3F3",
+              "U+FE0F",
+              "U+200D",
+              "U+26A7",
+              "U+FE0F"
+            ],
+            "kind": "zwj",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 471,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              471
+            ]
+          },
+          {
+            "id": "black-cat",
+            "sequence": "🐈‍⬛",
+            "codepoints": [
+              "U+1F408",
+              "U+200D",
+              "U+2B1B"
+            ],
+            "kind": "zwj",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 493,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              493
+            ]
+          },
+          {
+            "id": "polar-bear",
+            "sequence": "🐻‍❄️",
+            "codepoints": [
+              "U+1F43B",
+              "U+200D",
+              "U+2744",
+              "U+FE0F"
+            ],
+            "kind": "zwj",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 553,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              553
+            ]
+          },
+          {
+            "id": "shaking-head-horizontal",
+            "sequence": "🙂‍↔️",
+            "codepoints": [
+              "U+1F642",
+              "U+200D",
+              "U+2194",
+              "U+FE0F"
+            ],
+            "kind": "zwj",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 2098,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              2098
+            ]
+          },
+          {
+            "id": "handshake-mixed",
+            "sequence": "🫱🏻‍🫲🏿",
+            "codepoints": [
+              "U+1FAF1",
+              "U+1F3FB",
+              "U+200D",
+              "U+1FAF2",
+              "U+1F3FF"
+            ],
+            "kind": "zwj-modifier",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 3747,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              3747
+            ]
+          },
+          {
+            "id": "germany",
+            "sequence": "🇩🇪",
+            "codepoints": [
+              "U+1F1E9",
+              "U+1F1EA"
+            ],
+            "kind": "regional-flag",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 4101,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              4101
+            ]
+          },
+          {
+            "id": "japan",
+            "sequence": "🇯🇵",
+            "codepoints": [
+              "U+1F1EF",
+              "U+1F1F5"
+            ],
+            "kind": "regional-flag",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 4162,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              4162
+            ]
+          },
+          {
+            "id": "england",
+            "sequence": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+            "codepoints": [
+              "U+1F3F4",
+              "U+E0067",
+              "U+E0062",
+              "U+E0065",
+              "U+E006E",
+              "U+E0067",
+              "U+E007F"
+            ],
+            "kind": "tag-flag",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 4301,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              4301
+            ]
+          },
+          {
+            "id": "keycap-one",
+            "sequence": "1️⃣",
+            "codepoints": [
+              "U+0031",
+              "U+FE0F",
+              "U+20E3"
+            ],
+            "kind": "keycap",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 20,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              20
+            ]
+          },
+          {
+            "id": "keycap-hash",
+            "sequence": "#️⃣",
+            "codepoints": [
+              "U+0023",
+              "U+FE0F",
+              "U+20E3"
+            ],
+            "kind": "keycap",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 14,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              14
+            ]
+          },
+          {
+            "id": "face-with-bags-under-eyes",
+            "sequence": "🫩",
+            "codepoints": [
+              "U+1FAE9"
+            ],
+            "kind": "recent",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 3732,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              3732
+            ]
+          },
+          {
+            "id": "distorted-face",
+            "sequence": "🫪",
+            "codepoints": [
+              "U+1FAEA"
+            ],
+            "kind": "recent",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 3733,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              3733
+            ]
+          },
+          {
+            "id": "cracked-face",
+            "sequence": "🫫",
+            "codepoints": [
+              "U+1FAEB"
+            ],
+            "kind": "recent",
+            "result": "SINGLE_COLOR_GLYPH",
+            "run": [
+              {
+                "g": 3734,
+                "cl": 0,
+                "dx": 0,
+                "dy": 0,
+                "ax": 1275,
+                "ay": 0
+              }
+            ],
+            "colorGlyphs": [
+              3734
+            ]
+          }
+        ],
+        "singleColorSampleCount": 28,
+        "nonTextSampleCount": 28
+      },
+      "identity": {
+        "family": "Noto Color Emoji",
+        "postScriptName": "NotoColorEmoji",
+        "version": "Version 2.052;GOOG;noto-emoji:20261123:f2d048a386c971b461437278fbd73d83313e5383",
+        "fsType": 0
+      },
+      "referenceRender": "PASS_SAMPLED_HARFBUZZ_CAIRO_ONLY",
+      "nativeExport": "HOLD",
+      "designDecision": "ACCEPTED_CONDITIONAL_NOT_RUNTIME",
+      "nextGate": "Native CoreText/Swift Typography and Linux renderer parity for color paints/layers and grapheme runs, explicit VS15 text-font routing, missing sequence policy, no system fallback during diagnostic, PDF/EPUB/HTML fidelity and license/size review. COLRv1 gradients; PostScript NotoColorEmoji and family Noto Color Emoji are inherited and can collide; do not rename, install globally, or use name-only resolution. Explicit family selector/resource identity and co-registration collision tests."
+    }
+  ],
+  "remainingAcquisitions": [
+    "emoji.classic",
+    "emoji.flat",
+    "emoji.3d"
+  ],
+  "measurement": {
+    "fontToolsVersion": "4.60.2",
+    "pythonUnicodeVersion": "13.0.0",
+    "harfBuzzVersion": "hb-shape (HarfBuzz) 15.2.0",
+    "cmap": "Best Unicode cmap except .notdef; not semantic/sequence coverage.",
+    "sequence": "28 emoji presentation samples and two VS15 text requests; direct hb-shape on exact font with no fallback. Single advancing and single color-table base glyph, no .notdef; not Unicode-wide coverage. VS15 separately recorded; no claim that text presentation passes.",
+    "color": "Enumerated COLR/CPAL base glyphs, versions and palettes; CBDT/CBLC or sbix or SVG if present. Sampled glyph runs, not a complete paint-graph/rasterizer validation.",
+    "reference": "Actual hb-view HarfBuzz/Cairo output of 10 representative samples per acquired font; visually inspected, not native Swift/export validation."
+  },
+  "referenceSpecimen": "Catalog/Specimens/Q20-emoji-source.png",
+  "policy": "Exact original full-color binaries only. No font transformation, no global PUA fallback, no silent use of system emoji, no runtime admission. Preserve attribution and separate export licensing."
+}

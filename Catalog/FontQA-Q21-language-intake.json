@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "wave": "Q21",
-  "status": "PARTIAL_SOURCE_CUSTODY_PASS_CJK_ACQUISITION_HOLD",
+  "status": "SOURCE_CUSTODY_PASS_NATIVE_HOLD",
   "sourceLock": "Catalog/FontVendor-W21-language.lock.json",
   "families": [
     {
@@ -19293,34 +19293,328 @@
       "nativeExport": "HOLD",
       "distributionReview": "HOLD",
       "nextGate": "Native Apple/CoreText and Linux shaping, bidi base direction/isolation, caret and selection, combining clusters, fallback boundaries, roundtrip semantic Unicode in SVG/PDF/HTML/EPUB and final OFL distribution/embedding. Explicit opt-in; regular/bold runtime candidates only; no runtime admission."
-    }
-  ],
-  "remainingAcquisitions": [
-    {
-      "id": "adobe-source-han-sans",
-      "repo": "adobe-fonts/source-han-sans",
-      "ref": "6c709ca72d3d7c46ab42ebecc1a26e7d69595a37",
-      "sourcePath": "OTC/SourceHanSans-Regular.ttc",
-      "filename": "SourceHanSans-Regular.ttc",
-      "kind": "font",
-      "sha": "0200187f0cb0ed9b539b12dbc4d91bb7debe5482",
-      "size": 19573856,
-      "url": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/6c709ca72d3d7c46ab42ebecc1a26e7d69595a37/OTC/SourceHanSans-Regular.ttc",
-      "status": "ACQUISITION_HOLD"
     },
     {
-      "id": "adobe-source-han-sans",
-      "repo": "adobe-fonts/source-han-sans",
-      "ref": "6c709ca72d3d7c46ab42ebecc1a26e7d69595a37",
-      "sourcePath": "OTC/SourceHanSans-Bold.ttc",
-      "filename": "SourceHanSans-Bold.ttc",
-      "kind": "font",
-      "sha": "5576342d62b2258b9edc5f5e451a6efe190a2117",
-      "size": 20008104,
-      "url": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/6c709ca72d3d7c46ab42ebecc1a26e7d69595a37/OTC/SourceHanSans-Bold.ttc",
-      "status": "ACQUISITION_HOLD"
+      "selector": "language.cjk",
+      "family": "Adobe Source Han Sans",
+      "fontFiles": 2,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "referenceShaping": "PASS_SAMPLED_REGIONAL_AND_HALFWIDTH_NO_FALLBACK",
+      "perBinary": [
+        {
+          "filename": "SourceHanSans-Bold.ttc",
+          "sha256": "a5ac8e8f4508e8a1e453946595c804249d37d4ce9919f03b8beee1ca9f951092",
+          "witness": {
+            "container": "TTC/OTC",
+            "faceCount": 10,
+            "targetLocales": [
+              "ja",
+              "ko",
+              "zh-Hans",
+              "zh-Hant-HK",
+              "zh-Hant-TW"
+            ],
+            "halfwidthFacesRetainedOnly": 5,
+            "logicalProbe": "骨直令辺返海門曜",
+            "sharedCffOffset": 2972,
+            "identicalGlyphOrderWithinCollection": true,
+            "regionalDefaultGlyphIDs": {
+              "ja": [
+                45128,
+                27880,
+                9833,
+                40038,
+                40107,
+                23494,
+                42838,
+                20616
+              ],
+              "ko": [
+                45128,
+                27880,
+                9833,
+                40038,
+                62863,
+                58941,
+                42838,
+                62391
+              ],
+              "zh-Hans": [
+                45129,
+                27881,
+                9834,
+                40039,
+                40108,
+                23495,
+                42838,
+                20617
+              ],
+              "zh-Hant-TW": [
+                45130,
+                27881,
+                9835,
+                40040,
+                40109,
+                23495,
+                42838,
+                20618
+              ],
+              "zh-Hant-HK": [
+                45128,
+                27882,
+                9835,
+                40040,
+                40110,
+                23495,
+                42838,
+                20618
+              ]
+            },
+            "differingHanPositions": [
+              {
+                "scalar": "U+9AA8",
+                "character": "骨",
+                "localeGlyphIDs": {
+                  "ja": 45128,
+                  "ko": 45128,
+                  "zh-Hans": 45129,
+                  "zh-Hant-TW": 45130,
+                  "zh-Hant-HK": 45128
+                }
+              },
+              {
+                "scalar": "U+76F4",
+                "character": "直",
+                "localeGlyphIDs": {
+                  "ja": 27880,
+                  "ko": 27880,
+                  "zh-Hans": 27881,
+                  "zh-Hant-TW": 27881,
+                  "zh-Hant-HK": 27882
+                }
+              },
+              {
+                "scalar": "U+4EE4",
+                "character": "令",
+                "localeGlyphIDs": {
+                  "ja": 9833,
+                  "ko": 9833,
+                  "zh-Hans": 9834,
+                  "zh-Hant-TW": 9835,
+                  "zh-Hant-HK": 9835
+                }
+              },
+              {
+                "scalar": "U+8FBA",
+                "character": "辺",
+                "localeGlyphIDs": {
+                  "ja": 40038,
+                  "ko": 40038,
+                  "zh-Hans": 40039,
+                  "zh-Hant-TW": 40040,
+                  "zh-Hant-HK": 40040
+                }
+              },
+              {
+                "scalar": "U+8FD4",
+                "character": "返",
+                "localeGlyphIDs": {
+                  "ja": 40107,
+                  "ko": 62863,
+                  "zh-Hans": 40108,
+                  "zh-Hant-TW": 40109,
+                  "zh-Hant-HK": 40110
+                }
+              },
+              {
+                "scalar": "U+6D77",
+                "character": "海",
+                "localeGlyphIDs": {
+                  "ja": 23494,
+                  "ko": 58941,
+                  "zh-Hans": 23495,
+                  "zh-Hant-TW": 23495,
+                  "zh-Hant-HK": 23495
+                }
+              },
+              {
+                "scalar": "U+66DC",
+                "character": "曜",
+                "localeGlyphIDs": {
+                  "ja": 20616,
+                  "ko": 62391,
+                  "zh-Hans": 20617,
+                  "zh-Hant-TW": 20618,
+                  "zh-Hant-HK": 20618
+                }
+              }
+            ],
+            "passedNoNotdefSamples": 40,
+            "passedNoNotdefLoclProbes": 50
+          },
+          "regionalFaceWitness": "Catalog/FontQA-Q21-cjk-regional-reference.json"
+        },
+        {
+          "filename": "SourceHanSans-Regular.ttc",
+          "sha256": "a6c02f75f3b56f36938bcc662eff728d6808d852db4d65835a47b489f042c5f7",
+          "witness": {
+            "container": "TTC/OTC",
+            "faceCount": 10,
+            "targetLocales": [
+              "ja",
+              "ko",
+              "zh-Hans",
+              "zh-Hant-HK",
+              "zh-Hant-TW"
+            ],
+            "halfwidthFacesRetainedOnly": 5,
+            "logicalProbe": "骨直令辺返海門曜",
+            "sharedCffOffset": 2972,
+            "identicalGlyphOrderWithinCollection": true,
+            "regionalDefaultGlyphIDs": {
+              "ja": [
+                45128,
+                27880,
+                9833,
+                40038,
+                40107,
+                23494,
+                42838,
+                20616
+              ],
+              "ko": [
+                45128,
+                27880,
+                9833,
+                40038,
+                62863,
+                58941,
+                42838,
+                62391
+              ],
+              "zh-Hans": [
+                45129,
+                27881,
+                9834,
+                40039,
+                40108,
+                23495,
+                42838,
+                20617
+              ],
+              "zh-Hant-TW": [
+                45130,
+                27881,
+                9835,
+                40040,
+                40109,
+                23495,
+                42838,
+                20618
+              ],
+              "zh-Hant-HK": [
+                45128,
+                27882,
+                9835,
+                40040,
+                40110,
+                23495,
+                42838,
+                20618
+              ]
+            },
+            "differingHanPositions": [
+              {
+                "scalar": "U+9AA8",
+                "character": "骨",
+                "localeGlyphIDs": {
+                  "ja": 45128,
+                  "ko": 45128,
+                  "zh-Hans": 45129,
+                  "zh-Hant-TW": 45130,
+                  "zh-Hant-HK": 45128
+                }
+              },
+              {
+                "scalar": "U+76F4",
+                "character": "直",
+                "localeGlyphIDs": {
+                  "ja": 27880,
+                  "ko": 27880,
+                  "zh-Hans": 27881,
+                  "zh-Hant-TW": 27881,
+                  "zh-Hant-HK": 27882
+                }
+              },
+              {
+                "scalar": "U+4EE4",
+                "character": "令",
+                "localeGlyphIDs": {
+                  "ja": 9833,
+                  "ko": 9833,
+                  "zh-Hans": 9834,
+                  "zh-Hant-TW": 9835,
+                  "zh-Hant-HK": 9835
+                }
+              },
+              {
+                "scalar": "U+8FBA",
+                "character": "辺",
+                "localeGlyphIDs": {
+                  "ja": 40038,
+                  "ko": 40038,
+                  "zh-Hans": 40039,
+                  "zh-Hant-TW": 40040,
+                  "zh-Hant-HK": 40040
+                }
+              },
+              {
+                "scalar": "U+8FD4",
+                "character": "返",
+                "localeGlyphIDs": {
+                  "ja": 40107,
+                  "ko": 62863,
+                  "zh-Hans": 40108,
+                  "zh-Hant-TW": 40109,
+                  "zh-Hant-HK": 40110
+                }
+              },
+              {
+                "scalar": "U+6D77",
+                "character": "海",
+                "localeGlyphIDs": {
+                  "ja": 23494,
+                  "ko": 58941,
+                  "zh-Hans": 23495,
+                  "zh-Hant-TW": 23495,
+                  "zh-Hant-HK": 23495
+                }
+              },
+              {
+                "scalar": "U+66DC",
+                "character": "曜",
+                "localeGlyphIDs": {
+                  "ja": 20616,
+                  "ko": 62391,
+                  "zh-Hans": 20617,
+                  "zh-Hant-TW": 20618,
+                  "zh-Hant-HK": 20618
+                }
+              }
+            ],
+            "passedNoNotdefSamples": 40,
+            "passedNoNotdefLoclProbes": 50
+          },
+          "regionalFaceWitness": "Catalog/FontQA-Q21-cjk-regional-reference.json"
+        }
+      ],
+      "nativeExport": "HOLD",
+      "distributionReview": "HOLD",
+      "nextGate": "Native Apple/CoreText and Linux shaping, bidi base direction/isolation, caret and selection, combining clusters, fallback boundaries, roundtrip semantic Unicode in SVG/PDF/HTML/EPUB and final OFL distribution/embedding. Explicit opt-in; regular/bold runtime candidates only; no runtime admission. Preserve exact TTC collection index plus PS name, locale-sensitive glyph identity and payload size gate; no unqualified Han default."
     }
   ],
+  "remainingAcquisitions": [],
   "measurement": {
     "fontToolsVersion": "4.60.2",
     "pythonUnicodeVersion": "13.0.0",

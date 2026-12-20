@@ -36,15 +36,25 @@ def main():
                 assert all(r['font']['checksum']==sha for r in runs),(kind,i,runs)
                 mixed_evidence.append({'family':family,'logicalText':txt,'direction':direction,'unknownGlyphs':output['unknown-glyphs'],'sourceSha256':sha,'runs':[{'text':r['text'],'bidiLevel':r['bidi-level'],'font':r['font'],'glyphs':r['glyphs']} for r in runs]})
                 sections.append(('sample','mixed '+direction+(' / isolate' if i==2 else ''),Image.open(target).convert('RGB')))
-        cjkpath=vendor/'adobe-source-han-sans/SourceHanSans-Regular.ttc'
-        if cjkpath.exists():
-            sections.append(('section','Adobe Source Han Sans — locale selection',None))
-            evidence=cjk(cjkpath)
-            for loc,spec in CJK.items():
-                face=next(f for f in evidence['faces'] if f['targetLocale']==loc)
-                target=tmp/(loc+'.png')
-                subprocess.run(['hb-view','--font-size=40','--margin=8','--background=ffffff','--foreground=202d37','--direction=ltr','--script='+spec['script'],'--language='+loc,'--face-index='+str(face['faceIndex']),'--output-file='+str(target),str(cjkpath),spec['label']+'  '+HAN_PROBE],check=True)
-                sections.append(('sample',loc+' / face '+str(face['faceIndex']),Image.open(target).convert('RGB')))
+        cjkdir=vendor/'adobe-source-han-sans'
+        if (cjkdir/'SourceHanSans-Regular.ttc').exists():
+            for weight in ('Regular','Bold'):
+                cjkpath=cjkdir/('SourceHanSans-'+weight+'.ttc')
+                sections.append(('section','Adobe Source Han Sans — '+weight+' / locale selection',None))
+                evidence=cjk(cjkpath)
+                for loc,spec in CJK.items():
+                    face=next(f for f in evidence['faces'] if f['targetLocale']==loc)
+                    # Label and Han comparison use separate explicitly itemized
+                    # script runs: especially Hangul vs Han for ko.
+                    images=[]
+                    for key,txt,script in [('label',spec['label'],spec['script']),('han',HAN_PROBE,'hani')]:
+                        target=tmp/(weight+'-'+loc+'-'+key+'.png')
+                        subprocess.run(['hb-view','--font-size=40','--margin=8','--background=ffffff','--foreground=202d37','--direction=ltr','--script='+script,'--language='+loc,'--face-index='+str(face['faceIndex']),'--output-file='+str(target),str(cjkpath),txt],check=True)
+                        images.append(Image.open(target).convert('RGB'))
+                    im=Image.new('RGB',(sum(i.width for i in images)+28,max(i.height for i in images)),'white')
+                    im.paste(images[0],(0,(im.height-images[0].height)//2));im.paste(images[1],(images[0].width+28,(im.height-images[1].height)//2))
+                    sections.append(('sample',loc+' / face '+str(face['faceIndex']),im))
+            sections.append(('section','Halfwidth faces 5–9 per collection retained as source, not selected',None))
         else:sections.append(('section','Adobe Source Han Sans — source acquisition HOLD',None))
         width=1360; labelwidth=225; font=ImageFont.truetype(args.label_font,22); title=ImageFont.truetype(args.label_font,35); small=ImageFont.truetype(args.label_font,19); sectionfont=ImageFont.truetype(args.label_font,27)
         blocks=[]

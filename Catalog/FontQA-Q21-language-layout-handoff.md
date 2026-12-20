@@ -21,12 +21,24 @@ backend was not using the selected files; forcing the Fontconfig backend and
 verifying each run resolved that issue. This establishes sampled reference
 behavior, not native Swift correctness.
 
-Adobe Source Han Sans: author 2.005R pinned exact Regular/Bold OTC files,
-one optional family with explicit ja, ko, zh-Hans, zh-Hant-TW and zh-Hant-HK
-selection. Original license/README identified; binary acquisition HOLD
-until both collections match pinned size and upstream Git blob. No substitute,
-unverified TTC or partial face registration. Count physical container files
-and catalog identities separately from actual indexed faces.
+Adobe Source Han Sans: exact author 2.005R Regular/Bold OTC files and
+root LICENSE/README now source-verified against upstream Git blob identity
+and SHA-256. Two collections, 39,581,960 font bytes, 20 actual indexed CFF
+faces. Each weight has standard indices 0–4 for ja, ko, zh-Hans, zh-Hant-TW,
+zh-Hant-HK, with exact corresponding PostScript names from source; 5–9 are
+halfwidth companions (same regional ordering), preserved but not selected
+for runtime candidates. All 20 faces have 44,853 nominal cmap scalars and
+fsType=0. Sampled exact-face HarfBuzz: 80/80 script probes and 100/100
+locale-sensitive Han probes without gid0. All 20 faces give five distinct
+locl runs over the same eight-character Han sequence, with seven positions
+differing between regional standard defaults per weight. Glyph ID comparisons
+are within each shared CFF table with identical glyph order only. Halfwidth
+A/1 advances are 500 units (1000 em units), sampled Han is 1000; standard
+Latin advances differ by weight. Verified both weights visually without
+fallback. [Regional evidence](FontQA-Q21-cjk-regional-reference.json)
+includes physical container, index, PS name, locale, metrics and glyph runs.
+No runtime registration yet; no arbitrary default Han variant, substitute
+or edited/subset original. Compact opt-in distribution remains a size gate.
 
 ## Required native / export fixtures (all HOLD)
 
@@ -40,8 +52,8 @@ and catalog identities separately from actual indexed faces.
   English tokens in both paragraph directions; selection/caret/hit testing
   follows logical ranges and shaped cluster boundaries.
 - CJK: persist explicit BCP 47 locale, exact container identity, face index
-  and PostScript name. Enumerate actual OTC faces and compare common Han
-  scalars with region-specific forms and locl. Inspect kana and Hangul labels,
+  and PostScript name. Use the source-verified OTC face map and reference Han
+  glyph runs to test region-specific forms and locl natively. Inspect kana and Hangul labels,
   punctuation, mixed Western text, line breaking and small label size.
   Do not default an unspecified Han locale or select five unrelated families.
 - Reconcile CoreText/Apple and HarfBuzz/Linux output by shaping/layout

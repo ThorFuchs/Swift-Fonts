@@ -6,16 +6,65 @@
       "type": "gitTree",
       "repository": "https://github.com/IBM/plex",
       "commit": "ba3013d72a8419a22c758cc51c44e04ac7ea565b"
+    },
+    {
+      "type": "gitTree",
+      "repository": "https://github.com/adobe-fonts/source-han-sans",
+      "commit": "6c709ca72d3d7c46ab42ebecc1a26e7d69595a37"
     }
   ],
   "counts": {
-    "families": 2,
-    "files": 24,
-    "fontFiles": 16,
-    "bytes": 1934491,
-    "fontBytes": 1905080
+    "families": 3,
+    "files": 28,
+    "fontFiles": 18,
+    "bytes": 41536524,
+    "fontBytes": 41487040
   },
   "files": [
+    {
+      "path": "Vendor/Fonts/language/adobe-source-han-sans/LICENSE.txt",
+      "sha": "3ff0ccaba06857bf292ade9a50f16a0f02b3b8d4",
+      "sha256": "fcac737e761ec63dbfbdce11030a1780161920d80315edba9c8beff1c2bac5a2",
+      "bytes": 4463,
+      "family": "adobe-source-han-sans",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "3ff0ccaba06857bf292ade9a50f16a0f02b3b8d4"
+    },
+    {
+      "path": "Vendor/Fonts/language/adobe-source-han-sans/README.md",
+      "sha": "ed4eed6648358b8ab63221357d352c0dd68b53bf",
+      "sha256": "922f92018f523e7a1c15f936889875c16a34ddc5065b11c49b6e0bcad70b7f7d",
+      "bytes": 15610,
+      "family": "adobe-source-han-sans",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "ed4eed6648358b8ab63221357d352c0dd68b53bf"
+    },
+    {
+      "path": "Vendor/Fonts/language/adobe-source-han-sans/SourceHanSans-Bold.ttc",
+      "sha": "5576342d62b2258b9edc5f5e451a6efe190a2117",
+      "sha256": "a5ac8e8f4508e8a1e453946595c804249d37d4ce9919f03b8beee1ca9f951092",
+      "bytes": 20008104,
+      "family": "adobe-source-han-sans",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "5576342d62b2258b9edc5f5e451a6efe190a2117"
+    },
+    {
+      "path": "Vendor/Fonts/language/adobe-source-han-sans/SourceHanSans-Regular.ttc",
+      "sha": "0200187f0cb0ed9b539b12dbc4d91bb7debe5482",
+      "sha256": "a6c02f75f3b56f36938bcc662eff728d6808d852db4d65835a47b489f042c5f7",
+      "bytes": 19573856,
+      "family": "adobe-source-han-sans",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "0200187f0cb0ed9b539b12dbc4d91bb7debe5482"
+    },
     {
       "path": "Vendor/Fonts/language/ibm-plex-sans-arabic/IBMPlexSansArabic-Bold.otf",
       "sha": "0194c3dcf74e0f17e67f63f7963601c65c1c5d1e",

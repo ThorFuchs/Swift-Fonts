@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "wave": "W21",
-  "status": "PARTIAL_SOURCE_ACQUISITION_HOLD",
+  "status": "COMPLETE",
   "policy": "B07 supplementary scope only, no automatic fallback or runtime admission. Plex 8 original OTFs per family; initial runtime regular/bold candidate only. Adobe one family two static OTCs, five explicit regional implementations per weight, not five catalog families; no subset, synthetic or arbitrary Han default.",
   "plexSourceMembers": [
     {
@@ -259,7 +259,7 @@
         "sha": "0200187f0cb0ed9b539b12dbc4d91bb7debe5482",
         "size": 19573856,
         "url": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/6c709ca72d3d7c46ab42ebecc1a26e7d69595a37/OTC/SourceHanSans-Regular.ttc",
-        "status": "ACQUISITION_HOLD"
+        "status": "SOURCE_VERIFIED"
       },
       {
         "id": "adobe-source-han-sans",
@@ -271,7 +271,7 @@
         "sha": "5576342d62b2258b9edc5f5e451a6efe190a2117",
         "size": 20008104,
         "url": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/6c709ca72d3d7c46ab42ebecc1a26e7d69595a37/OTC/SourceHanSans-Bold.ttc",
-        "status": "ACQUISITION_HOLD"
+        "status": "SOURCE_VERIFIED"
       },
       {
         "id": "adobe-source-han-sans",
@@ -283,7 +283,7 @@
         "sha": "3ff0ccaba06857bf292ade9a50f16a0f02b3b8d4",
         "size": 4463,
         "url": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/6c709ca72d3d7c46ab42ebecc1a26e7d69595a37/LICENSE.txt",
-        "status": "NOTICE_VERIFIED_NOT_VENDORED"
+        "status": "SOURCE_VERIFIED"
       },
       {
         "id": "adobe-source-han-sans",
@@ -295,7 +295,7 @@
         "sha": "ed4eed6648358b8ab63221357d352c0dd68b53bf",
         "size": 15610,
         "url": "https://raw.githubusercontent.com/adobe-fonts/source-han-sans/6c709ca72d3d7c46ab42ebecc1a26e7d69595a37/README.md",
-        "status": "NOTICE_VERIFIED_NOT_VENDORED"
+        "status": "SOURCE_VERIFIED"
       }
     ],
     "supportedTargetLocales": [

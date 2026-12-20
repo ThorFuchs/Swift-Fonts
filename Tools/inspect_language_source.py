@@ -89,31 +89,48 @@ def rtl(path,kind):
     return result
 
 def region(ps):
-    # Source Han Sans official names contain K, SC, TC, HC before
-    # the hyphen weight suffix; unsuffixed Japanese is canonical.
     stem=ps.rsplit("-",1)[0]
-    return {"SourceHanSans":"ja","SourceHanSansK":"ko","SourceHanSansSC":"zh-Hans","SourceHanSansTC":"zh-Hant-TW","SourceHanSansHC":"zh-Hant-HK"}.get(stem)
+    standard={"SourceHanSans":"ja","SourceHanSansK":"ko","SourceHanSansSC":"zh-Hans","SourceHanSansTC":"zh-Hant-TW","SourceHanSansHC":"zh-Hant-HK"}
+    halfwidth={"SourceHanSansHW":"ja","SourceHanSansHWK":"ko","SourceHanSansHWSC":"zh-Hans","SourceHanSansHWTC":"zh-Hant-TW","SourceHanSansHWHC":"zh-Hant-HK"}
+    if stem in standard:return standard[stem],"standard"
+    if stem in halfwidth:return halfwidth[stem],"halfwidth"
+    raise AssertionError("Unexpected Source Han Sans face: "+ps)
 
 def cjk(path):
     faces=[]
     with TTCollection(path,lazy=True) as coll:
+        # Regional glyph IDs are comparable only within this collection's
+        # shared CFF table and identical glyph order, never across weights.
+        cff_offsets=[ft.reader.tables["CFF "].offset for ft in coll.fonts]
+        assert len(set(cff_offsets))==1
+        glyph_order=coll.fonts[0].getGlyphOrder()
+        assert all(ft.getGlyphOrder()==glyph_order for ft in coll.fonts)
         for i,ft in enumerate(coll.fonts):
-            d=meta(ft); lang=region(d["postScriptName"])
-            if lang is None:
-                # Record any additional half-width face without treating it
-                # as the target regional implementation.
-                faces.append({"faceIndex":i,"metadata":d,"targetLocale":None})
-                continue
+            d=meta(ft); lang,role=region(d["postScriptName"])
+            assert d["fsType"]==0 and d["unitsPerEm"]==1000
             spec=CJK[lang];samples=[]
             for key,txt,script in [("airport",spec["label"],spec["script"]),("script-label",spec["kana"],"kana" if lang=="ja" else spec["script"]),("same-han-default",HAN_PROBE,"hani"),("ascii-digits","A12 2026","latn")]:
                 q=shape(path,txt,"ltr",script,lang,index=i); q["id"]=key;samples.append(q)
-            # Same face, different language tag: record locl behaviour rather
-            # than assuming every Han scalar must differ.
-            localizations={l:shape(path,HAN_PROBE,"ltr","hani",l,index=i)["glyphRun"] for l in CJK}
-            faces.append({"faceIndex":i,"metadata":d,"targetLocale":lang,"samples":samples,"loclProbe":localizations})
+            assert all(q["missingGlyphs"]==0 for q in samples),(i,lang,role)
+            localizations={l:shape(path,HAN_PROBE,"ltr","hani",l,index=i) for l in CJK}
+            assert all(q["missingGlyphs"]==0 for q in localizations.values())
+            assert len({tuple(g["g"] for g in q["glyphRun"]) for q in localizations.values()})==5
+            widths={c:ft["hmtx"][ft.getBestCmap()[ord(c)]][0] for c in "A1骨"}
+            if role=="halfwidth":assert widths=={"A":500,"1":500,"骨":1000},widths
+            else:assert widths["A"]!=500 and widths["1"]!=500 and widths["骨"]==1000
+            faces.append({"faceIndex":i,"metadata":d,"targetLocale":lang if role=="standard" else None,"regionalLocale":lang,"role":role,
+                          "nominalAdvanceUnits":widths,"samples":samples,"loclProbe":localizations})
+        assert len(faces)==10 and len({f["metadata"]["postScriptName"] for f in faces})==10
         found={f["targetLocale"] for f in faces if f["targetLocale"]}
-        assert found==set(CJK),found
+        assert found==set(CJK) and {f["regionalLocale"] for f in faces if f["role"]=="halfwidth"}==set(CJK)
+        regional_witness={f["targetLocale"]:[g["g"] for g in next(s for s in f["samples"] if s["id"]=="same-han-default")["glyphRun"]] for f in faces if f["targetLocale"]}
+        assert len({tuple(v) for v in regional_witness.values()})==5
+        differing_positions=[{"scalar":"U+%04X"%ord(c),"character":c,"localeGlyphIDs":{l:v[i] for l,v in regional_witness.items()}} for i,c in enumerate(HAN_PROBE) if len({v[i] for v in regional_witness.values()})>1]
     return {"container":"TTC/OTC","faceCount":len(faces),"faces":faces,
-            "targetLocales":sorted(found),"logicalProbe":HAN_PROBE}
+            "targetLocales":sorted(found),"halfwidthFacesRetainedOnly":5,"logicalProbe":HAN_PROBE,
+            "sharedCffOffset":cff_offsets[0],"identicalGlyphOrderWithinCollection":True,
+            "regionalDefaultGlyphIDs":regional_witness,"differingHanPositions":differing_positions,
+            "passedNoNotdefSamples":sum(q["missingGlyphs"]==0 for f in faces for q in f["samples"]),
+            "passedNoNotdefLoclProbes":sum(q["missingGlyphs"]==0 for f in faces for q in f["loclProbe"].values())}
 if __name__=="__main__":
     path=Path(sys.argv[1]);kind=sys.argv[2];print(json.dumps(cjk(path) if kind=="cjk" else rtl(path,kind),ensure_ascii=False,indent=2))

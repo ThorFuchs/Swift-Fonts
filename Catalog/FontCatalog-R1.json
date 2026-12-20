@@ -2154,14 +2154,20 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
       "designRationale": "Peter Wiegel's historical revival; author/profile distribution lists OFL; conditional original archive, license, mapping and shaping",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W24_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/blackletter/offenbacher-schwabacher-cat",
+        "lock": "Catalog/FontSpecialists-W24.lock.json",
+        "files": 1,
+        "license": "OFL (embedded author grant; version unspecified)",
+        "originType": "authorArchive"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "Q24_SPECIALIST_SOURCE_VERIFIED_NATIVE_EXPORT_HOLD",
+        "qcEvidence": "Catalog/FontQA-Q24-specialists-intake.json",
+        "nextGate": "Explicit specialist selection only; no automatic fallback or runtime admission. Native consumer rendering, semantic mapping, export/accessibility and final license disposition HOLD. Embedded OFL/GPL grant does not state OFL version; original archive has no separate notice. Preserve embedded declaration and labeled canonical OFL-1.1 reference; exact final version/release rights review. All PUA slots excluded from text fallback."
       }
     },
     {
@@ -2282,14 +2288,20 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
       "designRationale": "OFL per CTAN font package; historical late-medieval Textura, liturgical manuscript/book aesthetic; limited modern repertoire; exact package/binary qualification pending; supplement",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W24_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/blackletter/missaali",
+        "lock": "Catalog/FontSpecialists-W24.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "originType": "texLiveInstalledReceipt"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "Q24_SPECIALIST_SOURCE_VERIFIED_NATIVE_EXPORT_HOLD",
+        "qcEvidence": "Catalog/FontQA-Q24-specialists-intake.json",
+        "nextGate": "Explicit specialist selection only; no automatic fallback or runtime admission. Native consumer rendering, semantic mapping, export/accessibility and final license disposition HOLD. Medieval display/manuscript only, not modern general text. Explicit historic abbreviation and PUA treatment, original embedding fsType=8; no implicit substitutions."
       }
     },
     {
@@ -2625,14 +2637,20 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B04.md",
       "designRationale": "Greek Byzantine majuscule design, OFL-1.1 per Fedora; explicit Greek display setting, not a language default; exact original archive and shaping qualification pending; supplement",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W24_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/display/gfs-nicefore",
+        "lock": "Catalog/FontSpecialists-W24.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "originType": "authorExpandedDownload"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "Q24_SPECIALIST_SOURCE_VERIFIED_NATIVE_EXPORT_HOLD",
+        "qcEvidence": "Catalog/FontQA-Q24-specialists-intake.json",
+        "nextGate": "Explicit specialist selection only; no automatic fallback or runtime admission. Native consumer rendering, semantic mapping, export/accessibility and final license disposition HOLD. Greek/Latin majuscule display, no modern-language claim. Preserve final OFL-1.1 external notice; older embedded license text is 1.1-review1, so reconcile in final distribution review."
       }
     },
     {
@@ -2779,15 +2797,20 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
       "designRationale": "OFL-1.1 upstream; prior approved superfamily slot; outlined capital variants for restrained classical book initials",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W24_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/ornamental/libertinus-serif-initials",
+        "lock": "Catalog/FontSpecialists-W24.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "originType": "texLiveInstalledReceipt"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "Q13_SOURCE_ACQUISITION_HOLD",
-        "qcEvidence": "Catalog/FontQA-Q13-ornamental-intake.json",
-        "nextGate": "Homebrew cask records ZIP SHA256 250677c929d3775a30913643594379af264ac2ef2801035aa1dcbe30b9be23a6; archive not acquired. Installed OFL.txt git blob e85f1f4c4170ac4844ba066c87a714fa58224430 coincides with upstream author notice."
+        "status": "Q24_SPECIALIST_SOURCE_VERIFIED_NATIVE_EXPORT_HOLD",
+        "qcEvidence": "Catalog/FontQA-Q24-specialists-intake.json",
+        "nextGate": "Explicit specialist selection only; no automatic fallback or runtime admission. Native consumer rendering, semantic mapping, export/accessibility and final license disposition HOLD. Initials/explicit mapped uppercase only; never use as a body face. No silent lowercase recasing."
       }
     },
     {
@@ -2799,15 +2822,20 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
       "designRationale": "OFL-1.1 upstream source; Renaissance French Bible-inspired woodcut-like decorated initials, foreground and background layers (one family identity); obtain release/artifacts and verify compatibility of layers",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W24_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/ornamental/eb-garamond-initials",
+        "lock": "Catalog/FontSpecialists-W24.lock.json",
+        "files": 6,
+        "license": "OFL-1.1",
+        "originType": "authorExpandedDownload"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "Q13_SOURCE_ACQUISITION_HOLD",
-        "qcEvidence": "Catalog/FontQA-Q13-ornamental-intake.json",
-        "nextGate": "Georg Duffner 0.016 release ZIP Homebrew cask SHA256 a0b77b405f55c10cff078787ef9d2389a9638e7604d53aa80207fe62e104c378; not acquired. Installed composite only, F1/F2 missing. Separate nightly release is available but not acquired; no layer compatibility asserted."
+        "status": "Q24_SPECIALIST_SOURCE_VERIFIED_NATIVE_EXPORT_HOLD",
+        "qcEvidence": "Catalog/FontQA-Q24-specialists-intake.json",
+        "nextGate": "One catalog family with three original composite/background/foreground cuts in OTF and TTF; same cmap scalars and UPM 1000, but F2 advances differ for G (1000 vs 980) and T (1006 vs 1000), so only explicit same-origin overlays with composite advance, not independently shaped text layers. No automatic fallback; actual layer rendering, native consumer runtime, export/accessibility and final license disposition HOLD."
       }
     },
     {
@@ -2819,15 +2847,20 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
       "designRationale": "OFL-1.1 per Fedora; selected in principle during B04; Greek Byzantine woodcut-initial tradition; exact author archive and glyph subset still pending",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W24_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/ornamental/gfs-eustace",
+        "lock": "Catalog/FontSpecialists-W24.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "originType": "authorExpandedDownload"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "Q13_SOURCE_ACQUISITION_HOLD",
-        "qcEvidence": "Catalog/FontQA-Q13-ornamental-intake.json",
-        "nextGate": "Exact reference copy pinned at https://github.com/DrJohnMelville/Pdf/blob/bd669955208b137f5ae1281ccaeaba171063a46e/Src/Melville.Pdf.ReferenceDocuments/Text/GFSEustace.otf; co-located OFL text GfsEustaceLicednse.txt blob f4e9e03493824ce9bd84f4ffae475655b1b254ff, embedded author notice also present. Primary archive not acquired."
+        "status": "Q24_SPECIALIST_SOURCE_VERIFIED_NATIVE_EXPORT_HOLD",
+        "qcEvidence": "Catalog/FontQA-Q24-specialists-intake.json",
+        "nextGate": "Explicit specialist selection only; no automatic fallback or runtime admission. Native consumer rendering, semantic mapping, export/accessibility and final license disposition HOLD. Greek/Latin decorated initial selection, not body fallback."
       }
     },
     {
@@ -2866,15 +2899,20 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
       "designRationale": "Designer Typo-Graf states public domain; William Morris / Kelmscott Press initials, floral/botanical Arts-and-Crafts book art. Conditional on exact download/archive and author declaration, source-scan provenance and codepoint mapping (lowercase/other keys may select decorative variants rather than lowercase letters)",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W24_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/ornamental/morris-jenson-initialen",
+        "lock": "Catalog/FontSpecialists-W24.lock.json",
+        "files": 1,
+        "license": "Public Domain (author declaration)",
+        "originType": "authorExpandedDownload"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "Q13_SOURCE_ACQUISITION_HOLD",
-        "qcEvidence": "Catalog/FontQA-Q13-ornamental-intake.json",
-        "nextGate": "Typo-Graf author description declares public domain and confirms different uppercase and lowercase-key initials and additional ornaments assigned to other keys. Exact archive, glyph-to-scalar inspection and scan provenance pending. Do not treat other ASCII keys as punctuation or permit fallback. No binary inspected or vendored."
+        "status": "Q24_SPECIALIST_SOURCE_VERIFIED_NATIVE_EXPORT_HOLD",
+        "qcEvidence": "Catalog/FontQA-Q24-specialists-intake.json",
+        "nextGate": "Explicit specialist selection only; no automatic fallback or runtime admission. Native consumer rendering, semantic mapping, export/accessibility and final license disposition HOLD. Never treat lowercase-key capital variants as semantic lowercase or other key ornaments as punctuation/digits. Stable explicit variant/ornament selection; no ASCII glyph substitution in semantic text. Scan provenance and exact variant mapping final review."
       }
     },
     {
@@ -4215,7 +4253,7 @@
     "acceptedDesignOrAsset": 146,
     "proposals": 3,
     "registeredRuntime": 5,
-    "vendoredSourceFamilies": 139,
+    "vendoredSourceFamilies": 146,
     "categoryCounts": {
       "sans": 11,
       "serif": 10,

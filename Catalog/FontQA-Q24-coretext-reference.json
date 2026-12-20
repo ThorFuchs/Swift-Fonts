@@ -1,0 +1,80 @@
+{
+  "faces" : [
+    {
+      "explicitGlyphRuns" : 26,
+      "noFallback" : true,
+      "path" : "Vendor\/Fonts\/blackletter\/offenbacher-schwabacher-cat\/OfenbacherSchwabCAT.ttf",
+      "postScriptName" : "OffenbacherSchwabacherCAT"
+    },
+    {
+      "explicitGlyphRuns" : 26,
+      "noFallback" : true,
+      "path" : "Vendor\/Fonts\/blackletter\/missaali\/Missaali-Regular.otf",
+      "postScriptName" : "Missaali-Regular"
+    },
+    {
+      "explicitGlyphRuns" : 50,
+      "noFallback" : true,
+      "path" : "Vendor\/Fonts\/display\/gfs-nicefore\/GFSNicefore.otf",
+      "postScriptName" : "GFSNicefore"
+    },
+    {
+      "explicitGlyphRuns" : 26,
+      "noFallback" : true,
+      "path" : "Vendor\/Fonts\/ornamental\/libertinus-serif-initials\/LibertinusSerifInitials-Regular.otf",
+      "postScriptName" : "LibertinusSerifInitials-Regular"
+    },
+    {
+      "explicitGlyphRuns" : 26,
+      "noFallback" : true,
+      "path" : "Vendor\/Fonts\/ornamental\/eb-garamond-initials\/EBGaramond-Initials.otf",
+      "postScriptName" : "EBGaramondInitials"
+    },
+    {
+      "explicitGlyphRuns" : 26,
+      "noFallback" : true,
+      "path" : "Vendor\/Fonts\/ornamental\/eb-garamond-initials\/EBGaramond-Initials.ttf",
+      "postScriptName" : "EBGaramondInitials"
+    },
+    {
+      "explicitGlyphRuns" : 26,
+      "noFallback" : true,
+      "path" : "Vendor\/Fonts\/ornamental\/eb-garamond-initials\/EBGaramond-InitialsF1.otf",
+      "postScriptName" : "EBGaramondInitialsF1"
+    },
+    {
+      "explicitGlyphRuns" : 26,
+      "noFallback" : true,
+      "path" : "Vendor\/Fonts\/ornamental\/eb-garamond-initials\/EBGaramond-InitialsF1.ttf",
+      "postScriptName" : "EBGaramondInitialsF1"
+    },
+    {
+      "explicitGlyphRuns" : 26,
+      "noFallback" : true,
+      "path" : "Vendor\/Fonts\/ornamental\/eb-garamond-initials\/EBGaramond-InitialsF2.otf",
+      "postScriptName" : "EBGaramondInitialsF2"
+    },
+    {
+      "explicitGlyphRuns" : 26,
+      "noFallback" : true,
+      "path" : "Vendor\/Fonts\/ornamental\/eb-garamond-initials\/EBGaramond-InitialsF2.ttf",
+      "postScriptName" : "EBGaramondInitialsF2"
+    },
+    {
+      "explicitGlyphRuns" : 50,
+      "noFallback" : true,
+      "path" : "Vendor\/Fonts\/ornamental\/gfs-eustace\/GFSEustace.otf",
+      "postScriptName" : "GFSEustace-Regular"
+    },
+    {
+      "explicitGlyphRuns" : 26,
+      "noFallback" : true,
+      "path" : "Vendor\/Fonts\/ornamental\/morris-jenson-initialen\/Morris Jenson Initialen.ttf",
+      "postScriptName" : "MorrisJensonInitialen-Regular"
+    }
+  ],
+  "os" : "Version 27.3 (Build 26C5035r)",
+  "passed" : true,
+  "scope" : "Local macOS CoreText exact CGFont\/CTFont source-reference isolated uppercase characters; no global registration; not downstream engine\/export.",
+  "totalExplicitGlyphRuns" : 360
+}

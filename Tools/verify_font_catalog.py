@@ -187,7 +187,7 @@ def verify_emoji_pinned_origin(origin, source, sources, family, selector):
         require(pointer==expected and "upstreamGitBlobSha" not in art and art["pointerGitBlobSha"]!=art["gitBlobSha"],f"Emoji LFS object identity mismatch {selector}")
     else:require(False,f"Unknown emoji source type {selector}")
 
-def verify_wave(lock_path, custody):
+def verify_wave(lock_path, custody, supplemental_paths=frozenset()):
     lock = read(lock_path)
     wave = lock["wave"]
     require(re.fullmatch(r"FV-W\d\d",wave),f"Invalid wave {wave}")
@@ -265,7 +265,8 @@ def verify_wave(lock_path, custody):
                 font_bytes+=len(data)
         require(family_fonts>0 and source["files"]==family_fonts,f"Source file count mismatch {selector}")
     actual={p.relative_to(ROOT).as_posix() for p in contained(lock["root"]).rglob("*") if p.is_file()}
-    require(set(expected)==actual,f"Unlisted/missing {wave} source file")
+    require(not set(expected)&supplemental_paths,f"Duplicate supplemental source {wave}")
+    require(set(expected)==actual-set(supplemental_paths),f"Unlisted/missing {wave} source file")
     evidence={e["path"]:e for e in transfer["files"]}
     require(len(evidence)==len(transfer["files"]) and set(evidence)==set(expected),f"Transfer evidence incomplete {wave}")
     for path,f in expected.items():
@@ -339,8 +340,12 @@ def main():
         for path in entry["files"]:
             require(contained("Sources/Fonts/Resources/Fonts/"+path).is_file(),f"Runtime file missing {path}")
     custody={x["selector"]:x for x in rows if re.fullmatch(r"W\d\d_SOURCE_VERIFIED",x["sourceCustody"]["status"])}
-    seen=set()
-    totals=[0]*5
+    from verify_specialist_catalog import verify_specialists
+    supplemental={k:v for k,v in custody.items() if v["sourceCustody"]["status"]=="W24_SOURCE_VERIFIED"}
+    supplemental_paths,supplemental_counts=verify_specialists(ROOT, rows, supplemental)
+    custody={k:v for k,v in custody.items() if k not in supplemental}
+    seen=set(supplemental)
+    totals=list(supplemental_counts)
     declared_locks={x["sourceCustody"]["lock"] for x in custody.values()}
     observed_locks={p.relative_to(ROOT).as_posix() for p in (ROOT/"Catalog").glob("FontVendor-W*-*.lock.json")}
     require(declared_locks==observed_locks,"Declared/observed wave lock mismatch")
@@ -349,15 +354,15 @@ def main():
         wave_archives={f["origin"]["archivePath"] for f in read(lock_path)["families"] if f.get("origin",{}).get("type")=="publisherArchive"}
         require(not publisher_archives&wave_archives,"Duplicate publisher archive across wave locks")
         publisher_archives|=wave_archives
-        selected,counts=verify_wave(lock_path,custody)
+        selected,counts=verify_wave(lock_path,custody,supplemental_paths)
         require(not seen&selected,f"Selector appears in multiple source waves: {seen&selected}")
         seen|=selected
         totals=[a+b for a,b in zip(totals,counts)]
         print(f"WAVE_PASS {lock_path}: {counts[0]} families, {counts[2]} fonts, {counts[1]} exact files")
-    require(seen==set(custody),"Source selector mismatch")
+    require(seen==set(custody)|set(supplemental),"Source selector mismatch")
     stored_archives={p.relative_to(ROOT).as_posix() for p in (ROOT/"Vendor/Archives").rglob("*") if p.is_file()}
     require(stored_archives==publisher_archives,"Untracked publisher archive")
-    require(cat["counts"]["registeredRuntime"]==len(registered) and cat["counts"]["vendoredSourceFamilies"]==len(custody)==totals[0],"Registry count mismatch")
+    require(cat["counts"]["registeredRuntime"]==len(registered) and cat["counts"]["vendoredSourceFamilies"]==len(custody)+len(supplemental)==totals[0],"Registry count mismatch")
     require(cat["counts"]["proposals"]==len(proposals) and cat["counts"]["acceptedDesignOrAsset"]==len(rows)-len(proposals),"Design counts mismatch")
     verify_alternatives(rows)
     classic=next((x for x in rows if x["selector"]=="ornaments.classic"),None)
@@ -374,7 +379,7 @@ def main():
         require(all(x["sourceCustody"]["status"]=="RUNTIME_FILES_PRESENT" and x["runtime"]["status"]=="REGISTERED_ASSET" for x in pua),"Unexpected W23 runtime/source role")
         from verify_pua_ornaments import verify_pua
         verify_pua(ROOT)
-    print(f"FONT_CATALOG_PASS: {len(rows)} identities; {len(registered)} registered runtime; {len(custody)} source families; {totals[2]} font binaries; {totals[1]} exact files; {totals[3]} bytes")
+    print(f"FONT_CATALOG_PASS: {len(rows)} identities; {len(registered)} registered runtime; {len(custody)+len(supplemental)} source families; {totals[2]} font binaries; {totals[1]} exact files; {totals[3]} bytes")
 
 if __name__=="__main__":
     try: main()

@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 2,
+  "status": "VERIFIED_SOURCE_BYTES",
+  "sources": [
+    {
+      "type": "gitTree",
+      "repository": "https://github.com/google/fonts",
+      "commit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+    }
+  ],
+  "counts": {
+    "families": 4,
+    "files": 23,
+    "fontFiles": 4,
+    "bytes": 462044,
+    "fontBytes": 428212
+  },
+  "files": [
+    {
+      "path": "Vendor/Fonts/tuscan/arbutus/Arbutus-Regular.ttf",
+      "sha": "b93ca7142461cafa076ad8a407bb32a7a0c7d145",
+      "sha256": "6c86e8b86c9eebcdb963f83b382e5ba92764b34c53cd9dd96a00ec5d3c5acfdb",
+      "bytes": 80964,
+      "family": "arbutus",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "b93ca7142461cafa076ad8a407bb32a7a0c7d145"
+    },
+    {
+      "path": "Vendor/Fonts/tuscan/arbutus/DESCRIPTION.en_us.html",
+      "sha": "16b3d39415016ccc8c115f675859bb1aa7526e64",
+      "sha256": "9286f8bf722e49ef9b370f6119f5135baf43779f4f78ed8adb4f8485ba8ed99b",
+      "bytes": 261,
+      "family": "arbutus",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "16b3d39415016ccc8c115f675859bb1aa7526e64"
+    },
+    {
+      "path": "Vendor/Fonts/tuscan/arbutus/FONTLOG.txt",
+      "sha": "dce6b7e8d9f9cbb669b3abe40cbe74ba54d5fadc",
+      "sha256": "25806178b2b4a985656a8056cfe721467c7b695a9f317c9fa29241aa8f5be14d",
+      "bytes": 1073,
+      "family": "arbutus",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "dce6b7e8d9f9cbb669b3abe40cbe74ba54d5fadc"
+    },
+    {
+      "path": "Vendor/Fonts/tuscan/arbutus/METADATA.pb",
+      "sha": "dabd22e201e115251311ea8a654136c037db4c43",
+      "sha256": "30a9562c22e5a96c0029b570d64cff9e04f12963ef6ab6d70e9d74b09ce2a56e",
+      "bytes": 965,
+      "family": "arbutus",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "dabd22e201e115251311ea8a654136c037db4c43"
+    },
+    {
+      "path": "Vendor/Fonts/tuscan/arbutus/OFL.txt",
+      "sha": "a528482866d305c6fe07285384536fcea509e8b1",
+      "sha256": "980c2b058d331f3c5ca4a1223e549511b71630e4f4a5533879d436d583cb5665",
+      "bytes": 4397,
+      "family": "arbutus",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "a528482866d305c6fe07285384536fcea509e8b1"
+    },
+    {
+      "path": "Vendor/Fonts/tuscan/arbutus/upstream_info.md",
+      "sha": "4d4a4765eb3eba458db505ef31fe742b1b2550d5",
+      "sha256": "6b1db2e4b7cfc9e48a994a79b97dee5f1473e330c5f9e50ece95a61212c70434",
+      "bytes": 2418,
+      "family": "arbutus",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "4d4a4765eb3eba458db505ef31fe742b1b2550d5"
+    },
+    {
+      "path": "Vendor/Fonts/tuscan/ewert/DESCRIPTION.en_us.html",
+      "sha": "06ccb9ed0a237c0c8c1bb1e9d9ad69e6c6fd3dd1",
+      "sha256": "695978e727a94d76e72c5f928f1898d5c8d046073b6bd7d1d78f8f4213b763eb",
+      "bytes": 336,
+      "family": "ewert",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "06ccb9ed0a237c0c8c1bb1e9d9ad69e6c6fd3dd1"
+    },
+    {
+      "path": "Vendor/Fonts/tuscan/ewert/Ewert-Regular.ttf",
+      "sha": "a55d5c3d2261985392f8c4673f58abab88fb86e3",
+      "sha256": "8a7eb23adce5193b61bc1843d752f37c208c163dd6db2fc1b64791791969f4ab",
+      "bytes": 70752,
+      "family": "ewert",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "a55d5c3d2261985392f8c4673f58abab88fb86e3"
+    },
+    {
+      "path": "Vendor/Fonts/tuscan/ewert/FONTLOG.txt",
+      "sha": "2e07db093c49e4d6e1d164004e248ad378812887",
+      "sha256": "ae2885e2b653904a72c9841547813cbdd9f47f124723c69e3b8fe4c48c5f11eb",
+      "bytes": 1224,
+      "family": "ewert",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "2e07db093c49e4d6e1d164004e248ad378812887"
+    },
+    {
+      "path": "Vendor/Fonts/tuscan/ewert/METADATA.pb",
+      "sha": "be92757eff927cf53e9e7fd8391cb9580e60dd4d",
+      "sha256": "d694e71dff2838ea5a23d0a0ee27be129bac6a20d5b7433341476820498374d2",
+      "bytes": 859,
+      "family": "ewert",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "be92757eff927cf53e9e7fd8391cb9580e60dd4d"
+    },
+    {
+      "path": "Vendor/Fonts/tuscan/ewert/OFL.txt",
+      "sha": "da1e41d20d53af3f241f70b987a3b2b11ed5f504",
+      "sha256": "9bc1eb1c679510b32d2e3f5f4f3b47726b1657aa121494aa68ba0b124a3c3a53",
+      "bytes": 4452,
+      "family": "ewert",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "da1e41d20d53af3f241f70b987a3b2b11ed5f504"
+    },
+    {
+      "path": "Vendor/Fonts/tuscan/ewert/upstream_info.md",
+      "sha": "07f6ac41da79e629e0ef82370b973a7a9f9d50bb",
+      "sha256": "a112f05bbd22d3209dfdf300b9596c1f81910bd323603b90bdb74fa79e2f997c",
+      "bytes": 2118,
+      "family": "ewert",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "07f6ac41da79e629e0ef82370b973a7a9f9d50bb"
+    },
+    {
+      "path": "Vendor/Fonts/tuscan/rye/DESCRIPTION.en_us.html",
+      "sha": "3bd6654eb62e51cf67f81194a68f6b68f6641f41",
+      "sha256": "c751a3038fc5b6dcbbef4461eb4745d6150471cbe686b4a2a3437a491f31d14f",
+      "bytes": 595,
+      "family": "rye",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "3bd6654eb62e51cf67f81194a68f6b68f6641f41"
+    },
+    {
+      "path": "Vendor/Fonts/tuscan/rye/FONTLOG.txt",
+      "sha": "d65cdb7e4f7102dbbc9ee545550daf655f41d903",
+      "sha256": "97c597dab046b95d1dad4fbfe325b1e967d1f156534c6e79ef635fa62b939ab1",
+      "bytes": 1655,
+      "family": "rye",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "d65cdb7e4f7102dbbc9ee545550daf655f41d903"
+    },
+    {
+      "path": "Vendor/Fonts/tuscan/rye/METADATA.pb",
+      "sha": "1adf376cfe498eddb3a81e9d969fd9f5130fa3eb",
+      "sha256": "5516575bb396063c076af009964a1e7407ad530ad95b9b4b8d380d8810c55c42",
+      "bytes": 581,
+      "family": "rye",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "1adf376cfe498eddb3a81e9d969fd9f5130fa3eb"
+    },
+    {
+      "path": "Vendor/Fonts/tuscan/rye/OFL.txt",
+      "sha": "e9c1c5aa564f5a3bfbcf898acc7f857afcc2658c",
+      "sha256": "399b33eb38cdfc76b8665defa5f81d52e8193d630ad5858c893db6bc20031bc9",
+      "bytes": 4393,
+      "family": "rye",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "e9c1c5aa564f5a3bfbcf898acc7f857afcc2658c"
+    },
+    {
+      "path": "Vendor/Fonts/tuscan/rye/Rye-Regular.ttf",
+      "sha": "f539f0960133f00d4ad13d06bd58891130ca555a",
+      "sha256": "b7edee5e615ae1b6b07e9d030c1309152bf3672a0e8a2a46293e273730f5adba",
+      "bytes": 183244,
+      "family": "rye",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "f539f0960133f00d4ad13d06bd58891130ca555a"
+    },
+    {
+      "path": "Vendor/Fonts/tuscan/rye/upstream_info.md",
+      "sha": "029ab64de281373aa6e3eab33ac7e4e22706641b",
+      "sha256": "d8696d1d2cc894ba5ad68eaf05bb2728c40d81e44837970e4b11fe904b90bbeb",
+      "bytes": 2020,
+      "family": "rye",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "029ab64de281373aa6e3eab33ac7e4e22706641b"
+    },
+    {
+      "path": "Vendor/Fonts/tuscan/sancreek/DESCRIPTION.en_us.html",
+      "sha": "f21c56eeacc3cb46a117b8d09dc01a1f47ca5775",
+      "sha256": "a66b30b1b45d009485b8f2f4306617e4e3fff8c54e1c591a43703fca94ef4735",
+      "bytes": 561,
+      "family": "sancreek",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "f21c56eeacc3cb46a117b8d09dc01a1f47ca5775"
+    },
+    {
+      "path": "Vendor/Fonts/tuscan/sancreek/METADATA.pb",
+      "sha": "04b7bdee62fa6291fc11fddde4ebff024ce459d3",
+      "sha256": "93be019e18f97bac78d85d5db4e9981b1cbf275ef8d7edce31f3ef602ac70786",
+      "bytes": 848,
+      "family": "sancreek",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "04b7bdee62fa6291fc11fddde4ebff024ce459d3"
+    },
+    {
+      "path": "Vendor/Fonts/tuscan/sancreek/OFL.txt",
+      "sha": "f63470e31ef3782e6788ddf7192a2836bc3d61cc",
+      "sha256": "69f01b79c1be37a734736a94a12c55cb28d09ee93e4febc9db109cec608f9ae7",
+      "bytes": 4390,
+      "family": "sancreek",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "f63470e31ef3782e6788ddf7192a2836bc3d61cc"
+    },
+    {
+      "path": "Vendor/Fonts/tuscan/sancreek/Sancreek-Regular.ttf",
+      "sha": "99bee9f58edfb49c48bedf25268356af1e2cfdcb",
+      "sha256": "8f87c42f6e6ba97125cd975c3d7d48902fc227d805948e678d5293a300e3fe55",
+      "bytes": 93252,
+      "family": "sancreek",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "99bee9f58edfb49c48bedf25268356af1e2cfdcb"
+    },
+    {
+      "path": "Vendor/Fonts/tuscan/sancreek/upstream_info.md",
+      "sha": "9767b8377ecedc3cf86e8b0ce4aaf003dc381c4c",
+      "sha256": "15aa79dcd52cfb93500e5a3afee0ed721f8223296a57b56f7cfb13d0e2e032fe",
+      "bytes": 686,
+      "family": "sancreek",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "9767b8377ecedc3cf86e8b0ce4aaf003dc381c4c"
+    }
+  ]
+}

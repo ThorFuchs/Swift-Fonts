@@ -3646,14 +3646,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
       "designRationale": "OFL-1.1; Default candidate. Detailed internal negative line plus active terminal/spur contours. Transfer from B05 deferred effects.inline comparison; never double count.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W18_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/tuscan/rye",
+        "lock": "Catalog/FontVendor-W18-tuscan.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W18_SOURCE_VERIFIED_Q18_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size display anatomy, optical case/digit distinction, Unicode and punctuation coverage, terminal/inline/counter visibility, spacing and native/portable export parity; no implicit recasing, fallback, synthetic effects, font editing or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q18-tuscan-intake.json"
       }
     },
     {
@@ -3665,14 +3673,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
       "designRationale": "OFL-1.1; Pronounced split/scalloped terminals and medial spurs, solid silhouettes without requiring inlines. Contemporary nineteenth-century poster wood type; primarily display capitals.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W18_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/tuscan/sancreek",
+        "lock": "Catalog/FontVendor-W18-tuscan.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W18_SOURCE_VERIFIED_Q18_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size display anatomy, optical case/digit distinction, Unicode and punctuation coverage, terminal/inline/counter visibility, spacing and native/portable export parity; no implicit recasing, fallback, synthetic effects, font editing or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q18-tuscan-intake.json"
       }
     },
     {
@@ -3684,14 +3700,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
       "designRationale": "OFL-1.1; Decorated leg/foot, contour/shade structure, markedly distinct relief-like construction. Based on Estonian graphic artist Olev Soans's cultural infographic maps; strong evidence this class is not restricted to Western Americana. Missing € and ẞ in tested file.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W18_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/tuscan/ewert",
+        "lock": "Catalog/FontVendor-W18-tuscan.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W18_SOURCE_VERIFIED_Q18_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size display anatomy, optical case/digit distinction, Unicode and punctuation coverage, terminal/inline/counter visibility, spacing and native/portable export parity; no implicit recasing, fallback, synthetic effects, font editing or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q18-tuscan-intake.json"
       }
     },
     {
@@ -3703,14 +3727,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
       "designRationale": "OFL-1.1; Solid spiked/faceted medium-contrast slab forms, angular contour and terminals; a less elaborate and relatively compact Tuscan-inspired design. Source confirms American wood-type influence; a project-specific family placement based on anatomy, not universal taxonomic consensus.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W18_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/tuscan/arbutus",
+        "lock": "Catalog/FontVendor-W18-tuscan.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W18_SOURCE_VERIFIED_Q18_VISUAL_NATIVE_HOLD",
+        "nextGate": "Intended-size display anatomy, optical case/digit distinction, Unicode and punctuation coverage, terminal/inline/counter visibility, spacing and native/portable export parity; no implicit recasing, fallback, synthetic effects, font editing or runtime admission.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q18-tuscan-intake.json"
       }
     },
     {
@@ -4079,7 +4111,7 @@
     "acceptedDesignOrAsset": 146,
     "proposals": 3,
     "registeredRuntime": 5,
-    "vendoredSourceFamilies": 123,
+    "vendoredSourceFamilies": 127,
     "categoryCounts": {
       "sans": 11,
       "serif": 10,

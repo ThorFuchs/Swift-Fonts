@@ -3,7 +3,7 @@
   "catalogRevision": "R1-VENDOR-R0",
   "catalogSource": {
     "path": "Catalog/FontCatalog-R1.json",
-    "commit": "4c91cd58e0bff6dec17d942c5ae834de3029f7a1"
+    "commit": "a675d0088bd6e436dcd05b409909f30ae937fff5"
   },
   "aliases": {},
   "families": [
@@ -1413,7 +1413,7 @@
       "category": "language",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "ibm-plex-sans-hebrew",
@@ -1422,7 +1422,7 @@
       "category": "language",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "adobe-source-han-sans",

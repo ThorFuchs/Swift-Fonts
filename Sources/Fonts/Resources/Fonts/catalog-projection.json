@@ -3,7 +3,7 @@
   "catalogRevision": "R1-VENDOR-R0",
   "catalogSource": {
     "path": "Catalog/FontCatalog-R1.json",
-    "commit": "1370aedf30605cf28c02c78dbdf4f8e633b481e5"
+    "commit": "4c91cd58e0bff6dec17d942c5ae834de3029f7a1"
   },
   "aliases": {},
   "families": [
@@ -1368,7 +1368,7 @@
       "category": "emoji",
       "resourceKind": "emoji",
       "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "noto-3d-emoji",
@@ -1377,7 +1377,7 @@
       "category": "emoji",
       "resourceKind": "emoji",
       "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "fluent-flat",
@@ -1386,7 +1386,7 @@
       "category": "emoji",
       "resourceKind": "emoji",
       "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "openmoji-color",

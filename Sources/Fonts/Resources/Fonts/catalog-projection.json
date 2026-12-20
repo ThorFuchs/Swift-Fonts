@@ -3,7 +3,7 @@
   "catalogRevision": "R1-VENDOR-R0",
   "catalogSource": {
     "path": "Catalog/FontCatalog-R1.json",
-    "commit": "4a9ac61ecca68dd3b3a1697f359b5c5b0d6f76f0"
+    "commit": "a4f741a3428c8ba9ad45f51a83100c1390039a62"
   },
   "aliases": {},
   "families": [
@@ -1278,7 +1278,7 @@
       "category": "tuscan",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "sancreek",
@@ -1287,7 +1287,7 @@
       "category": "tuscan",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "ewert",
@@ -1296,7 +1296,7 @@
       "category": "tuscan",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "arbutus",
@@ -1305,7 +1305,7 @@
       "category": "tuscan",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "stix-two-math",

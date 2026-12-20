@@ -3,7 +3,7 @@
   "catalogRevision": "R1-VENDOR-R0",
   "catalogSource": {
     "path": "Catalog/FontCatalog-R1.json",
-    "commit": "e94d042aea0e8b9ac4c168468d6cb01cbc649183"
+    "commit": "277c0d19d5940339b43d616ef9ea46c62fbf2ebf"
   },
   "aliases": {},
   "families": [
@@ -1179,7 +1179,7 @@
       "category": "techno",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "rubik-glitch",

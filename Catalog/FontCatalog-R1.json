@@ -3347,15 +3347,24 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B06.md",
       "designRationale": "OFL-1.1; OFL-1.1 upstream tagged v0.46; authentic seven-segment LCD/LED-like numeral display, clock/instrument/readout only. Release ZIP exact binary not yet inspected. Fourteen-segment DSEG14 Classic is a separate comparison candidate, not an automatic fallback or second count.",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W16_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/techno/dseg7classic",
+        "lock": "Catalog/FontVendor-W16-techno.lock.json",
+        "files": 6,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/keshikan/DSEG",
+        "upstreamRelease": "v0.46",
+        "archiveSha256": "a6c2f43520971ca8067262e78d49025e605f749bf716ec5394bad9a0ee1c238c",
+        "upstreamArchiveURL": "https://github.com/keshikan/DSEG/releases/download/v0.46/fonts-DSEG_v046.zip"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "Q16_SOURCE_ACQUISITION_HOLD",
-        "qcEvidence": "Catalog/FontQA-Q16-techno-intake.json",
-        "nextGate": "Acquire exact author release v0.46 fonts-DSEG_v046.zip with original notices; verify Classic family members, semantic cmap and numeric/dot/degree/underscore advances; no held binary or substitution."
+        "status": "W16_SOURCE_VERIFIED_Q16_VISUAL_NATIVE_HOLD",
+        "nextGate": "Instrument and clock display only. Preserve zero-advance period, empty digit-width exclamation cell, case-shaped aliases and narrow cmap; verify native/export handling of ink overhang, no general text fallback, runtime admission or final embedding review.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q16-techno-intake.json"
       }
     },
     {
@@ -3982,7 +3991,7 @@
     "acceptedDesignOrAsset": 146,
     "proposals": 3,
     "registeredRuntime": 5,
-    "vendoredSourceFamilies": 111,
+    "vendoredSourceFamilies": 112,
     "categoryCounts": {
       "sans": 11,
       "serif": 10,

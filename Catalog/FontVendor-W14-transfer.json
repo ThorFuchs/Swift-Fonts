@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 2,
+  "status": "VERIFIED_SOURCE_BYTES",
+  "sources": [
+    {
+      "type": "gitTree",
+      "repository": "https://github.com/google/fonts",
+      "commit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+    }
+  ],
+  "counts": {
+    "families": 6,
+    "files": 33,
+    "fontFiles": 6,
+    "bytes": 527566,
+    "fontBytes": 456668
+  },
+  "files": [
+    {
+      "path": "Vendor/Fonts/retro/atomicage/AtomicAge-Regular.ttf",
+      "sha": "aec0347691e8b1234b69934ea42bbeee04925e02",
+      "sha256": "5ea6111180af882b0799a1e1c04b7acc557807ff76e0cc24258b259a06f67ed2",
+      "bytes": 62592,
+      "family": "atomicage",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "aec0347691e8b1234b69934ea42bbeee04925e02"
+    },
+    {
+      "path": "Vendor/Fonts/retro/atomicage/DESCRIPTION.en_us.html",
+      "sha": "d9d8887929c4b4c32406bc22ffc3738bc94fd715",
+      "sha256": "e77cd6db6ec4d9ec26de6224a29604d4454f16991953223d140c18fe2ef7b49c",
+      "bytes": 733,
+      "family": "atomicage",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "d9d8887929c4b4c32406bc22ffc3738bc94fd715"
+    },
+    {
+      "path": "Vendor/Fonts/retro/atomicage/FONTLOG.txt",
+      "sha": "b9cd4265877968030cae33176508e833b2ba3ce6",
+      "sha256": "66312badb45d40ee4bfa468ae92ff642393e7b888b285e91b85e7b70d220d998",
+      "bytes": 2084,
+      "family": "atomicage",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "b9cd4265877968030cae33176508e833b2ba3ce6"
+    },
+    {
+      "path": "Vendor/Fonts/retro/atomicage/METADATA.pb",
+      "sha": "43572f79aca8bf2bf6bc895c3797f89ee63fa47f",
+      "sha256": "a5677ca63b86228fc180b43a2ea5d8363588a822f06020115c071c3811678b92",
+      "bytes": 557,
+      "family": "atomicage",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "43572f79aca8bf2bf6bc895c3797f89ee63fa47f"
+    },
+    {
+      "path": "Vendor/Fonts/retro/atomicage/OFL.txt",
+      "sha": "b0c2f04ebed88fc419dddd8d16f35612be39546f",
+      "sha256": "96d82a96abc02fb457ddde0227833dbde9d1d02876c91f0a4e27845ca0d692fa",
+      "bytes": 4404,
+      "family": "atomicage",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "b0c2f04ebed88fc419dddd8d16f35612be39546f"
+    },
+    {
+      "path": "Vendor/Fonts/retro/atomicage/upstream_info.md",
+      "sha": "48bc9acdaa4d69ede7e13baab06c0e45d5d53735",
+      "sha256": "5af13d58490d5003fd7ae0bcdd506d5d2d12b2055b98af0a64e195815fb6e513",
+      "bytes": 3116,
+      "family": "atomicage",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "48bc9acdaa4d69ede7e13baab06c0e45d5d53735"
+    },
+    {
+      "path": "Vendor/Fonts/retro/carterone/CarterOne.ttf",
+      "sha": "1f3c9270f95797e65c593c118f8c9c7938c92d23",
+      "sha256": "9267b32e571924b5977a3bfb068726603a1eecf2af8dadbc4262e943b53959c8",
+      "bytes": 66532,
+      "family": "carterone",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "1f3c9270f95797e65c593c118f8c9c7938c92d23"
+    },
+    {
+      "path": "Vendor/Fonts/retro/carterone/DESCRIPTION.en_us.html",
+      "sha": "11d6cd9ba1e238098878318f53db52e75af05c70",
+      "sha256": "795c8dc4410955249168927d19f4b64da9062d38872bc453e3368aa3cc89f88d",
+      "bytes": 377,
+      "family": "carterone",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "11d6cd9ba1e238098878318f53db52e75af05c70"
+    },
+    {
+      "path": "Vendor/Fonts/retro/carterone/METADATA.pb",
+      "sha": "8bc687515089c23d3f22fc49c1a0e7aab3df0cc9",
+      "sha256": "f8c3b90a2bb0c775e05954a302cf1a6b6a81e621170de40af126201b0f559e64",
+      "bytes": 766,
+      "family": "carterone",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "8bc687515089c23d3f22fc49c1a0e7aab3df0cc9"
+    },
+    {
+      "path": "Vendor/Fonts/retro/carterone/OFL.txt",
+      "sha": "8a562c6ca215661b0cfcb35e11548f6a3e2fb543",
+      "sha256": "c4afe82f49c05689c40dd4e262803b29c6e611e7b4efd3a0418f574b2be79d9a",
+      "bytes": 4415,
+      "family": "carterone",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "8a562c6ca215661b0cfcb35e11548f6a3e2fb543"
+    },
+    {
+      "path": "Vendor/Fonts/retro/carterone/upstream_info.md",
+      "sha": "af70c54862a0015a1124c8cbd9c573256240c092",
+      "sha256": "2c95b931d4faca16373112231ef9e84990595578a8176829cd29e3a9d5b8af87",
+      "bytes": 2361,
+      "family": "carterone",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "af70c54862a0015a1124c8cbd9c573256240c092"
+    },
+    {
+      "path": "Vendor/Fonts/retro/cherrycreamsoda/CherryCreamSoda-Regular.ttf",
+      "sha": "83aacbc2bfc2adb7b502d4195c051631f14ecbd8",
+      "sha256": "158577b383ce9798384580bd41c35cd0fb4ed550a32fe4a2e41f4f2594337385",
+      "bytes": 50256,
+      "family": "cherrycreamsoda",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "83aacbc2bfc2adb7b502d4195c051631f14ecbd8"
+    },
+    {
+      "path": "Vendor/Fonts/retro/cherrycreamsoda/DESCRIPTION.en_us.html",
+      "sha": "b8d3c53d9a43296fa9265bfd3627fb5068eb5777",
+      "sha256": "0fb40aa60ca2b5585920531cfaeda4c1ac2bdae4f59f2103d2b912af4e197f0b",
+      "bytes": 266,
+      "family": "cherrycreamsoda",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "b8d3c53d9a43296fa9265bfd3627fb5068eb5777"
+    },
+    {
+      "path": "Vendor/Fonts/retro/cherrycreamsoda/LICENSE.txt",
+      "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358,
+      "family": "cherrycreamsoda",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+    },
+    {
+      "path": "Vendor/Fonts/retro/cherrycreamsoda/METADATA.pb",
+      "sha": "34a1a2120c989a5b84f729906db3f8b39c92d3d6",
+      "sha256": "a6d4f44ed90ca6665ff420134b7859b6c65d616f025370203846ae70d5caf2a6",
+      "bytes": 550,
+      "family": "cherrycreamsoda",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "34a1a2120c989a5b84f729906db3f8b39c92d3d6"
+    },
+    {
+      "path": "Vendor/Fonts/retro/cherrycreamsoda/upstream_info.md",
+      "sha": "d23608d336524cb067bee4cff23dd96276e52bf0",
+      "sha256": "6a1fc79e1479a9ee791a67a472b56533792835e85264475892e4a0c901de04d8",
+      "bytes": 4407,
+      "family": "cherrycreamsoda",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "d23608d336524cb067bee4cff23dd96276e52bf0"
+    },
+    {
+      "path": "Vendor/Fonts/retro/fontdinerswanky/DESCRIPTION.en_us.html",
+      "sha": "02377c1621afc46ae52745652c5d488347a1b562",
+      "sha256": "b3d8bfb060ebca3203cb2232f7c27b866b00ce2c91939ebc9caa32c9a6c92648",
+      "bytes": 301,
+      "family": "fontdinerswanky",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "02377c1621afc46ae52745652c5d488347a1b562"
+    },
+    {
+      "path": "Vendor/Fonts/retro/fontdinerswanky/FontdinerSwanky-Regular.ttf",
+      "sha": "244941ac8598fa91ac149464e6c3c994dafe7a02",
+      "sha256": "847229fbf58c7f7479f93fd7cf9fc269b54c0c9f6465abcb65a206fb261be41b",
+      "bytes": 45524,
+      "family": "fontdinerswanky",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "244941ac8598fa91ac149464e6c3c994dafe7a02"
+    },
+    {
+      "path": "Vendor/Fonts/retro/fontdinerswanky/LICENSE.txt",
+      "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358,
+      "family": "fontdinerswanky",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+    },
+    {
+      "path": "Vendor/Fonts/retro/fontdinerswanky/METADATA.pb",
+      "sha": "7f8c889fe0d68cf5fcb0a80c6421c09dfd59a3eb",
+      "sha256": "f5924b75b4172abf4552f3a84857b7b553067d31c4d3d69b881912a7269d80a8",
+      "bytes": 590,
+      "family": "fontdinerswanky",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "7f8c889fe0d68cf5fcb0a80c6421c09dfd59a3eb"
+    },
+    {
+      "path": "Vendor/Fonts/retro/fontdinerswanky/upstream_info.md",
+      "sha": "cc35c7747a799c88bb1d4335865dc79103bd3ea7",
+      "sha256": "36676172dcf2d17ba605e17c7f3223fa1cf40d0b44d6dd852f6e7dedca6ad402",
+      "bytes": 4223,
+      "family": "fontdinerswanky",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "cc35c7747a799c88bb1d4335865dc79103bd3ea7"
+    },
+    {
+      "path": "Vendor/Fonts/retro/michroma/DESCRIPTION.en_us.html",
+      "sha": "938600e86d1dc8c5546e423ef4089dcd28ae1ab7",
+      "sha256": "1e1037d5892d9ff5849dbc329ac201edc9c850811f4992720a1dd5bc905ac9a9",
+      "bytes": 831,
+      "family": "michroma",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "938600e86d1dc8c5546e423ef4089dcd28ae1ab7"
+    },
+    {
+      "path": "Vendor/Fonts/retro/michroma/METADATA.pb",
+      "sha": "ee472972e6cd22279e83613fe15d4791c0ab7281",
+      "sha256": "be476631b50b6b77bc57c038642b8e8abe7b5b1dcb57b2e6cc4aeb20dd5b31f2",
+      "bytes": 796,
+      "family": "michroma",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "ee472972e6cd22279e83613fe15d4791c0ab7281"
+    },
+    {
+      "path": "Vendor/Fonts/retro/michroma/Michroma-Regular.ttf",
+      "sha": "59e8c534349962143f45b48152f80524fe9045bc",
+      "sha256": "b62301163788bc5b7f8fcac0b74b184e34e1827e577b499ecb724da065098f87",
+      "bytes": 64344,
+      "family": "michroma",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "59e8c534349962143f45b48152f80524fe9045bc"
+    },
+    {
+      "path": "Vendor/Fonts/retro/michroma/OFL.txt",
+      "sha": "2d0610cd97822b7b638c99f6e089ce664954de00",
+      "sha256": "33c39ce59a45bfb0dae3280e98bdb46be59d6d68efc62d4dc5fae90a26d2f393",
+      "bytes": 4395,
+      "family": "michroma",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "2d0610cd97822b7b638c99f6e089ce664954de00"
+    },
+    {
+      "path": "Vendor/Fonts/retro/michroma/config.yaml",
+      "sha": "8c9cca5e8fe30e76990e2bbf7059c0f99d05298f",
+      "sha256": "c47796075eb998f25fb9627a76039151b4b96757aa69dfd377ea33e5328ef7e0",
+      "bytes": 58,
+      "family": "michroma",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "8c9cca5e8fe30e76990e2bbf7059c0f99d05298f"
+    },
+    {
+      "path": "Vendor/Fonts/retro/michroma/upstream_info.md",
+      "sha": "9c0ad16bcbe587f7ff6e1c41ed6ca2d936aa9cec",
+      "sha256": "22b224a694c214d01e6bce4835f1ceed6798a273981da35489ae79fde85d6474",
+      "bytes": 3315,
+      "family": "michroma",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "9c0ad16bcbe587f7ff6e1c41ed6ca2d936aa9cec"
+    },
+    {
+      "path": "Vendor/Fonts/retro/ranchers/DESCRIPTION.en_us.html",
+      "sha": "8e0fa02ca1f36a6b92f33093a1b899b32286ebac",
+      "sha256": "e6c516fac65e5f27efdbdef5c9661c3c324540c2af9ee175597f23d34d696fbc",
+      "bytes": 214,
+      "family": "ranchers",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "8e0fa02ca1f36a6b92f33093a1b899b32286ebac"
+    },
+    {
+      "path": "Vendor/Fonts/retro/ranchers/FONTLOG.txt",
+      "sha": "4183405c7f8322249681442eb519fab68cb27907",
+      "sha256": "dfa598a1f35fbb7a81043f4f7503ab67ef67984a592fbe87ec12ee7445939d22",
+      "bytes": 2566,
+      "family": "ranchers",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "4183405c7f8322249681442eb519fab68cb27907"
+    },
+    {
+      "path": "Vendor/Fonts/retro/ranchers/METADATA.pb",
+      "sha": "fbd22452d3893d607194e8753e3bae225e01df03",
+      "sha256": "e4b1ee3b1a81b8a3961c2f66c4a617be29f0afaec737381332d2e600074a2723",
+      "bytes": 668,
+      "family": "ranchers",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "fbd22452d3893d607194e8753e3bae225e01df03"
+    },
+    {
+      "path": "Vendor/Fonts/retro/ranchers/OFL.txt",
+      "sha": "35ec91bc7cb5608afb0f1f3df81e89f0c9c18ccf",
+      "sha256": "0fc8e6675568c02aac6b41dd3cccaf2264fc5969601effe68e09b26635879b2c",
+      "bytes": 4566,
+      "family": "ranchers",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "35ec91bc7cb5608afb0f1f3df81e89f0c9c18ccf"
+    },
+    {
+      "path": "Vendor/Fonts/retro/ranchers/Ranchers-Regular.ttf",
+      "sha": "476f8a115aad4c4238b9281242485afd9991003d",
+      "sha256": "19568aba8965664d1bc6f5a48c24d269c97501eed87af26b912f42b6e6f22adc",
+      "bytes": 167420,
+      "family": "ranchers",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "476f8a115aad4c4238b9281242485afd9991003d"
+    },
+    {
+      "path": "Vendor/Fonts/retro/ranchers/upstream_info.md",
+      "sha": "7ae294e5114856d6edfe66030b60065997d4012a",
+      "sha256": "b475196858b496fd19160b3f4778bd7e69ceed2bb978a91102f8c010f81d9a4e",
+      "bytes": 1623,
+      "family": "ranchers",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "7ae294e5114856d6edfe66030b60065997d4012a"
+    }
+  ]
+}

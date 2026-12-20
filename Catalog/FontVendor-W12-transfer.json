@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 2,
+  "status": "VERIFIED_SOURCE_BYTES",
+  "sources": [
+    {
+      "type": "gitTree",
+      "repository": "https://github.com/google/fonts",
+      "commit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+    }
+  ],
+  "counts": {
+    "families": 5,
+    "files": 28,
+    "fontFiles": 6,
+    "bytes": 743224,
+    "fontBytes": 702320
+  },
+  "files": [
+    {
+      "path": "Vendor/Fonts/stencil/allertastencil/AllertaStencil-Regular.ttf",
+      "sha": "59b5c6dd0dc9107541ae530c4e76b296d7c8b34c",
+      "sha256": "8c504d1be20768941ab04251a389ad82d5782d647fa1c4029c811dc5bc2abd59",
+      "bytes": 20260,
+      "family": "allertastencil",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "59b5c6dd0dc9107541ae530c4e76b296d7c8b34c"
+    },
+    {
+      "path": "Vendor/Fonts/stencil/allertastencil/DESCRIPTION.en_us.html",
+      "sha": "4ad2aec11812910fabe01630893a50854436cda1",
+      "sha256": "4fb7a805eec96ca4349a12e384a9953ee1610ad1fbe6eacc9dbe50881f516397",
+      "bytes": 354,
+      "family": "allertastencil",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "4ad2aec11812910fabe01630893a50854436cda1"
+    },
+    {
+      "path": "Vendor/Fonts/stencil/allertastencil/METADATA.pb",
+      "sha": "558e1a66c603ef3261e8efba032059ee78a6b99b",
+      "sha256": "b5029ff43b2e04b292fdb7b072352023aff6daaaad1d40d58db7afbd5a416308",
+      "bytes": 617,
+      "family": "allertastencil",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "558e1a66c603ef3261e8efba032059ee78a6b99b"
+    },
+    {
+      "path": "Vendor/Fonts/stencil/allertastencil/OFL.txt",
+      "sha": "b57986f290fd9661ec4d69c61b0565d478200880",
+      "sha256": "08fba9df5c9890f3ab00ee63f63e005ad93a23746f7484f5fe9501a1ad32730e",
+      "bytes": 4395,
+      "family": "allertastencil",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "b57986f290fd9661ec4d69c61b0565d478200880"
+    },
+    {
+      "path": "Vendor/Fonts/stencil/allertastencil/upstream_info.md",
+      "sha": "2899e864dfffb592e1501fd3cc4a2815656598d3",
+      "sha256": "861c7fbb92a42f2a19db244d9c2ae1f91d5fc5f23326dde206f762777d3dd3b0",
+      "bytes": 1265,
+      "family": "allertastencil",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "2899e864dfffb592e1501fd3cc4a2815656598d3"
+    },
+    {
+      "path": "Vendor/Fonts/stencil/bigshouldersstencil/BigShouldersStencil[opsz,wght].ttf",
+      "sha": "c79185b2a7672aa0fdaceb00a31d1a45aecb437a",
+      "sha256": "758ec880296a8bdaf736a31fc57e90fa16673d8c357efc3c36bdb6582d625f0a",
+      "bytes": 329916,
+      "family": "bigshouldersstencil",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "c79185b2a7672aa0fdaceb00a31d1a45aecb437a"
+    },
+    {
+      "path": "Vendor/Fonts/stencil/bigshouldersstencil/DESCRIPTION.en_us.html",
+      "sha": "95b4ec3f7ccd124f68a18bc134ebb6304a105160",
+      "sha256": "745a1b1103ee881e99a8ee85a1e64672b801cc0877411a1d9654920b3f7a6cb8",
+      "bytes": 1005,
+      "family": "bigshouldersstencil",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "95b4ec3f7ccd124f68a18bc134ebb6304a105160"
+    },
+    {
+      "path": "Vendor/Fonts/stencil/bigshouldersstencil/METADATA.pb",
+      "sha": "3fad152df6dd6360a9fbe8e214826d5ce20513d5",
+      "sha256": "b41f957330d86af4fe6315a455a56c482460f7ade58e4f77017cdbbc9c9af9d9",
+      "bytes": 1214,
+      "family": "bigshouldersstencil",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "3fad152df6dd6360a9fbe8e214826d5ce20513d5"
+    },
+    {
+      "path": "Vendor/Fonts/stencil/bigshouldersstencil/OFL.txt",
+      "sha": "b220280e780d0b52a1efb259f44f332cfa9dcab4",
+      "sha256": "fbc746aabf0eb1847dfd92e2efc4596d79fa897d60b8e64062a22f585508fb3f",
+      "bytes": 4397,
+      "family": "bigshouldersstencil",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "b220280e780d0b52a1efb259f44f332cfa9dcab4"
+    },
+    {
+      "path": "Vendor/Fonts/stencil/bigshouldersstencil/upstream_info.md",
+      "sha": "2500fbcf4f698182eba532fa3871b2579e509d9e",
+      "sha256": "7172f99efc58d1555e5e88ed7c95c54ffa15a0f9fa9a48f390bb41f21f57770d",
+      "bytes": 3654,
+      "family": "bigshouldersstencil",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "2500fbcf4f698182eba532fa3871b2579e509d9e"
+    },
+    {
+      "path": "Vendor/Fonts/stencil/blackopsone/BlackOpsOne-Regular.ttf",
+      "sha": "672d8e285231ab0ff58fac66ec21ef3f5a005a48",
+      "sha256": "282a825b5f294377387e3969f765408157dbea8da0f5d0aae68c6bc704b145b3",
+      "bytes": 166532,
+      "family": "blackopsone",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "672d8e285231ab0ff58fac66ec21ef3f5a005a48"
+    },
+    {
+      "path": "Vendor/Fonts/stencil/blackopsone/DESCRIPTION.en_us.html",
+      "sha": "30fe7a5111b9534278922e1b32f8326ef5182230",
+      "sha256": "08faf6169b38805ef9208a6d636b195cd6d3a76e0a90d426072abe0b2fa39344",
+      "bytes": 419,
+      "family": "blackopsone",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "30fe7a5111b9534278922e1b32f8326ef5182230"
+    },
+    {
+      "path": "Vendor/Fonts/stencil/blackopsone/FONTLOG.txt",
+      "sha": "b053a06f01bd780f575be40799781d5481cc42b0",
+      "sha256": "67c8d65ac380e80470a10f12435c102c59a86baf352ba68d75f1c1c854006e90",
+      "bytes": 2009,
+      "family": "blackopsone",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "b053a06f01bd780f575be40799781d5481cc42b0"
+    },
+    {
+      "path": "Vendor/Fonts/stencil/blackopsone/METADATA.pb",
+      "sha": "eccc953f13fac6248fe0d91da2a1d711da647653",
+      "sha256": "6cde1dc35680e6c97102e84b18a5ae87c0970a0d96371246bdc1d58602117395",
+      "bytes": 827,
+      "family": "blackopsone",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "eccc953f13fac6248fe0d91da2a1d711da647653"
+    },
+    {
+      "path": "Vendor/Fonts/stencil/blackopsone/OFL.txt",
+      "sha": "525b8ec8568ac67c6f0f4076e6c791d4ff69c2d6",
+      "sha256": "f67ca4a200424868ee8fcd5464d7b35ac1cbf7723f6bfdbd19a8524689fab9a8",
+      "bytes": 4411,
+      "family": "blackopsone",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "525b8ec8568ac67c6f0f4076e6c791d4ff69c2d6"
+    },
+    {
+      "path": "Vendor/Fonts/stencil/blackopsone/config.yaml",
+      "sha": "9b4fdda31421781f813c450041bf4218bfa76307",
+      "sha256": "ca0224543837edd3e29af7d52eaa7d8fe09006ee44e190f23f3878cefe34e187",
+      "bytes": 100,
+      "family": "blackopsone",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "9b4fdda31421781f813c450041bf4218bfa76307"
+    },
+    {
+      "path": "Vendor/Fonts/stencil/blackopsone/upstream_info.md",
+      "sha": "d405df0a9eb00f6e4f345797c33becd03a38add6",
+      "sha256": "94681e538718a6e578fd8ddf3893151a40b83451219afa3ea48725c06bf5c4f4",
+      "bytes": 2350,
+      "family": "blackopsone",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "d405df0a9eb00f6e4f345797c33becd03a38add6"
+    },
+    {
+      "path": "Vendor/Fonts/stencil/sairastencilone/DESCRIPTION.en_us.html",
+      "sha": "8986fe92cc12902a2f63892a05060a24e6ccf578",
+      "sha256": "295dfa90f4a8873f105c0a6a7e888f217ba2e117d30de3e08cfba9888141f35e",
+      "bytes": 336,
+      "family": "sairastencilone",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "8986fe92cc12902a2f63892a05060a24e6ccf578"
+    },
+    {
+      "path": "Vendor/Fonts/stencil/sairastencilone/METADATA.pb",
+      "sha": "70fb3902b6cc9649c94bc8e0461341ee1f8522e2",
+      "sha256": "eb7bb1a255ce30220460623291e01448a53accaa3bf20af3c0ca0dd973f75cf9",
+      "bytes": 674,
+      "family": "sairastencilone",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "70fb3902b6cc9649c94bc8e0461341ee1f8522e2"
+    },
+    {
+      "path": "Vendor/Fonts/stencil/sairastencilone/OFL.txt",
+      "sha": "073d4bd248574b6bda346d30aa77d5637ba9e6e0",
+      "sha256": "fc7c16a0d286a351a7de245a0bd661275e9d393de8955c7fa37ef3c8b85b7e3e",
+      "bytes": 4405,
+      "family": "sairastencilone",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "073d4bd248574b6bda346d30aa77d5637ba9e6e0"
+    },
+    {
+      "path": "Vendor/Fonts/stencil/sairastencilone/SairaStencilOne-Regular.ttf",
+      "sha": "f8382fea0af9e5ae18224286bdae123433c4f41d",
+      "sha256": "781496fdaf8e04cf6741b31025f6b4ba84f66021b097a8e0d85cbea2180cf223",
+      "bytes": 109944,
+      "family": "sairastencilone",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "f8382fea0af9e5ae18224286bdae123433c4f41d"
+    },
+    {
+      "path": "Vendor/Fonts/stencil/sairastencilone/upstream_info.md",
+      "sha": "814ce41374c1433d3eedfbcd5adedffa8873620f",
+      "sha256": "1576eb3a35e9935bb5b1cdad9b4db0c26ac0d6a85c9ff5bb6fc46c1109443826",
+      "bytes": 1071,
+      "family": "sairastencilone",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "814ce41374c1433d3eedfbcd5adedffa8873620f"
+    },
+    {
+      "path": "Vendor/Fonts/stencil/stardosstencil/DESCRIPTION.en_us.html",
+      "sha": "d452bd62876f0405f4f4491a61e17f46aebc84a6",
+      "sha256": "2397a21c580ec71428862def6ebc8f45979023387c052a236ca9354e2f6a3de4",
+      "bytes": 487,
+      "family": "stardosstencil",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "d452bd62876f0405f4f4491a61e17f46aebc84a6"
+    },
+    {
+      "path": "Vendor/Fonts/stencil/stardosstencil/METADATA.pb",
+      "sha": "6a4cd9dd18586004ca11fb3119814a5ce485572f",
+      "sha256": "09a6f577bb12201c086f94ed6260b0ec14d82c49f58c16fb7ec75ed112beea72",
+      "bytes": 925,
+      "family": "stardosstencil",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "6a4cd9dd18586004ca11fb3119814a5ce485572f"
+    },
+    {
+      "path": "Vendor/Fonts/stencil/stardosstencil/OFL.txt",
+      "sha": "fc6f2d6135b6388be368cb5e90953ebbd6e09544",
+      "sha256": "88d3abd47414e7912d0d2eb44ca89e0b1bd7c43cc2ebe58a8a75281ad75a0f60",
+      "bytes": 4424,
+      "family": "stardosstencil",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "fc6f2d6135b6388be368cb5e90953ebbd6e09544"
+    },
+    {
+      "path": "Vendor/Fonts/stencil/stardosstencil/StardosStencil-Bold.ttf",
+      "sha": "1605f8f25a64d7811c89b92b0e69d536f84cd418",
+      "sha256": "6b15f50b1b358512d922b5f11937af17e90704587e1d7fb009f1715d2d5dfa74",
+      "bytes": 33044,
+      "family": "stardosstencil",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "1605f8f25a64d7811c89b92b0e69d536f84cd418"
+    },
+    {
+      "path": "Vendor/Fonts/stencil/stardosstencil/StardosStencil-Regular.ttf",
+      "sha": "3b7676ba77565142494a193229f0dd568c97674b",
+      "sha256": "208b13d15387c282a1c0c439a8e4c38809243d15c361b31da440b25a7e4f39ae",
+      "bytes": 42624,
+      "family": "stardosstencil",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "3b7676ba77565142494a193229f0dd568c97674b"
+    },
+    {
+      "path": "Vendor/Fonts/stencil/stardosstencil/upstream_info.md",
+      "sha": "aa165a98c4126adc7332f2015e02b4a3a05ddc7e",
+      "sha256": "9a4c13aab96d44e634502c8dc3025c31e65f8e43ad019c33a4a840acd8565dad",
+      "bytes": 1565,
+      "family": "stardosstencil",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "aa165a98c4126adc7332f2015e02b4a3a05ddc7e"
+    }
+  ]
+}

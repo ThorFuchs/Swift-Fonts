@@ -3,7 +3,7 @@
   "catalogRevision": "R1-VENDOR-R0",
   "catalogSource": {
     "path": "Catalog/FontCatalog-R1.json",
-    "commit": "277c0d19d5940339b43d616ef9ea46c62fbf2ebf"
+    "commit": "4a9ac61ecca68dd3b3a1697f359b5c5b0d6f76f0"
   },
   "aliases": {},
   "families": [
@@ -1197,7 +1197,7 @@
       "category": "effects",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "alumni-sans-inline-one",
@@ -1206,7 +1206,7 @@
       "category": "effects",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "londrina-outline",
@@ -1215,7 +1215,7 @@
       "category": "effects",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "rampart-one",
@@ -1224,7 +1224,7 @@
       "category": "effects",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "tilt-prism",
@@ -1233,7 +1233,7 @@
       "category": "effects",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "codystar",
@@ -1242,7 +1242,7 @@
       "category": "effects",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "hovden-stitch",
@@ -1251,7 +1251,7 @@
       "category": "effects",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "faster-one",
@@ -1260,7 +1260,7 @@
       "category": "effects",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "fredericka-the-great",
@@ -1269,7 +1269,7 @@
       "category": "effects",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "rye",
@@ -1350,7 +1350,7 @@
       "category": "effects",
       "resourceKind": "text",
       "designStatus": "PROPOSED_REVIEW_REQUIRED",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "zilla-slab-highlight",
@@ -1359,7 +1359,7 @@
       "category": "effects",
       "resourceKind": "text",
       "designStatus": "PROPOSED_REVIEW_REQUIRED",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "twemoji",

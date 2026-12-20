@@ -1,0 +1,37 @@
+name: W20 immutable source hydration
+on:
+  push:
+    branches: [work/font-catalog-r1-w20-hydrate]
+permissions:
+  contents: write
+jobs:
+  hydrate:
+    if: github.ref == 'refs/heads/work/font-catalog-r1-w20-hydrate'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: true
+      - name: Fetch and verify precisely the three public publisher artifacts
+        shell: bash
+        run: |
+          set -euo pipefail
+          acquire() {
+            local url="$1" path="$2" size="$3" digest="$4" blob="$5"
+            mkdir -p "$(dirname "$path")"
+            curl --fail --show-error --silent --location --proto '=https' --proto-redir '=https' --max-time 180 --max-filesize "$size" --output "$path" "$url"
+            test "$(wc -c < "$path" | tr -d '[:space:]')" = "$size"
+            printf '%s  %s\n' "$digest" "$path" | sha256sum --check
+            test "$(git hash-object "$path")" = "$blob"
+            git add -- "$path"
+          }
+          acquire 'https://github.com/poppingmoon/twemoji-colr/releases/download/v0.7.0%2B2026.12.03/TwemojiMozilla.ttf' 'Vendor/Fonts/emoji/twemoji/TwemojiMozilla.ttf' '2678572' 'e74a3527fede4cb21948db5c36f4faabf98b2102cffe934e7d2b21e5f3b53807' 'c8c324cee9477960977a6d89241eeba1ec79693c'
+          acquire 'https://github.com/tetunori/fluent-emoji-webfont/raw/b7fc5ad4ceb3c7d665087040073d4b64490af96f/dist/FluentEmojiFlat.ttf' 'Vendor/Fonts/emoji/fluent-flat/FluentEmojiFlat.ttf' '26888932' '951da552e63bd9e6b4ee375fe711a0cf523553568dd9c203888a43f872ab0dbb' '0813b82a34b1e586937d6e6eb203c9c5372d1469'
+          acquire 'https://github.com/googlefonts/noto-emoji/raw/e20cbc2bbec1926686be9f9bee7d1d2cfa1fea0e/3D/fonts/Noto-3D-watch.ttf' 'Vendor/Fonts/emoji/noto-3d-emoji/Noto-3D-watch.ttf' '35598452' 'd5934469c144a951d26be9ae7173a702a6231418e18bfb395fbda3683891838c' '1b32392fe3db9306624fb5e378b2fae2a648e0fd'
+          git diff --cached --stat
+          test "$(git diff --cached --name-only | wc -l | tr -d '[:space:]')" = 3
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Hydrate three pinned W20 source fonts; verify exact local digests'
+          git push origin HEAD:refs/heads/work/font-catalog-r1-w20-hydrate

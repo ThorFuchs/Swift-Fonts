@@ -2785,8 +2785,9 @@
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "Q13_SOURCE_ACQUISITION_HOLD",
+        "qcEvidence": "Catalog/FontQA-Q13-ornamental-intake.json",
+        "nextGate": "Homebrew cask records ZIP SHA256 250677c929d3775a30913643594379af264ac2ef2801035aa1dcbe30b9be23a6; archive not acquired. Installed OFL.txt git blob e85f1f4c4170ac4844ba066c87a714fa58224430 coincides with upstream author notice."
       }
     },
     {
@@ -2804,8 +2805,9 @@
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "Q13_SOURCE_ACQUISITION_HOLD",
+        "qcEvidence": "Catalog/FontQA-Q13-ornamental-intake.json",
+        "nextGate": "Georg Duffner 0.016 release ZIP Homebrew cask SHA256 a0b77b405f55c10cff078787ef9d2389a9638e7604d53aa80207fe62e104c378; not acquired. Installed composite only, F1/F2 missing. Separate nightly release is available but not acquired; no layer compatibility asserted."
       }
     },
     {
@@ -2823,8 +2825,9 @@
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "Q13_SOURCE_ACQUISITION_HOLD",
+        "qcEvidence": "Catalog/FontQA-Q13-ornamental-intake.json",
+        "nextGate": "Exact reference copy pinned at https://github.com/DrJohnMelville/Pdf/blob/bd669955208b137f5ae1281ccaeaba171063a46e/Src/Melville.Pdf.ReferenceDocuments/Text/GFSEustace.otf; co-located OFL text GfsEustaceLicednse.txt blob f4e9e03493824ce9bd84f4ffae475655b1b254ff, embedded author notice also present. Primary archive not acquired."
       }
     },
     {
@@ -2836,14 +2839,22 @@
       "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
       "designRationale": "OFL-1.1 exact Google package; separate decorated initial/title face from Cinzel, not a duplicate assignment of display.inscriptional; inspect distinct outlines/case behavior",
       "sourceCustody": {
-        "status": "NOT_VENDORED"
+        "status": "W13_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/ornamental/cinzeldecorative",
+        "lock": "Catalog/FontVendor-W13-ornamental.lock.json",
+        "files": 3,
+        "license": "OFL-1.1",
+        "upstreamRepository": "https://github.com/google/fonts",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "W13_SOURCE_VERIFIED_Q13_VISUAL_NATIVE_HOLD",
+        "nextGate": "Require exact alphabetic semantics, explicit coverage, no source case rewriting, no ASCII-to-unrelated-ornament mapping, no implicit PUA or fallback. Review glyph bounds, drop-cap placement, compositing where applicable, native/portable export parity and final distribution.",
+        "cmapScope": "COVERAGE_GAPS_REVIEW",
+        "qcEvidence": "Catalog/FontQA-Q13-ornamental-intake.json"
       }
     },
     {
@@ -2861,8 +2872,9 @@
         "status": "HOLD_NOT_ADMITTED"
       },
       "qualification": {
-        "status": "NOT_STARTED",
-        "nextGate": "Pin exact upstream source and license, verify all binary faces"
+        "status": "Q13_SOURCE_ACQUISITION_HOLD",
+        "qcEvidence": "Catalog/FontQA-Q13-ornamental-intake.json",
+        "nextGate": "Typo-Graf author description declares public domain and confirms different uppercase and lowercase-key initials and additional ornaments assigned to other keys. Exact archive, glyph-to-scalar inspection and scan provenance pending. Do not treat other ASCII keys as punctuation or permit fallback. No binary inspected or vendored."
       }
     },
     {
@@ -3823,7 +3835,7 @@
     "acceptedDesignOrAsset": 146,
     "proposals": 3,
     "registeredRuntime": 5,
-    "vendoredSourceFamilies": 92,
+    "vendoredSourceFamilies": 93,
     "categoryCounts": {
       "sans": 11,
       "serif": 10,

@@ -1,0 +1,1876 @@
+{
+  "schemaVersion": 1,
+  "wave": "Q13",
+  "status": "PARTIAL_SOURCE_CUSTODY_PASS_CMAP_AND_ORNAMENTAL_SHAPING_PROBED_DESIGN_NATIVE_HOLD",
+  "sourceLock": "Catalog/FontVendor-W13-ornamental.lock.json",
+  "families": [
+    {
+      "selector": "ornamental.inscriptional",
+      "family": "Cinzel Decorative",
+      "fontFiles": 3,
+      "license": "OFL-1.1",
+      "sourceCustody": "PASS",
+      "cmapScope": "COVERAGE_GAPS_REVIEW",
+      "missingInAnyFace": {
+        "latin_basic": "",
+        "latin_western": "ẞ",
+        "greek": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋς",
+        "punctuation": "",
+        "ascii_printable": "",
+        "latin1_letters": "",
+        "greek_modern_extended": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨαβγδεζηθικλνξορστυφχψωάέήίόύώϊϋςΆΈΉΊΌΎΏΪΫΐΰ·;",
+        "combining_common": "̧̨̣̀́̂̃̄̆̇̈̊̋̌"
+      },
+      "versions": [
+        "Version 1.002;PS 001.002;hotconv 1.0.56;makeotf.lib2.0.21325"
+      ],
+      "embeddingFsTypes": [
+        0
+      ],
+      "sampledShaping": {
+        "latinInitials": {
+          "facesWithoutGid0": 3,
+          "maxGid0": 0
+        },
+        "lowercase": {
+          "facesWithoutGid0": 3,
+          "maxGid0": 0
+        },
+        "westernInitials": {
+          "facesWithoutGid0": 0,
+          "maxGid0": 1
+        },
+        "greekInitials": {
+          "facesWithoutGid0": 0,
+          "maxGid0": 22
+        },
+        "title": {
+          "facesWithoutGid0": 3,
+          "maxGid0": 0
+        },
+        "german": {
+          "facesWithoutGid0": 3,
+          "maxGid0": 0
+        },
+        "combining": {
+          "facesWithoutGid0": 3,
+          "maxGid0": 0
+        }
+      },
+      "ornamentalByFace": [
+        {
+          "filename": "CinzelDecorative-Black.ttf",
+          "postScriptName": "CinzelDecorative-Black",
+          "puaMappedScalars": 0,
+          "groups": {
+            "latinUpper": {
+              "mapped": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+              "missing": "",
+              "mappedCount": 26
+            },
+            "latinLower": {
+              "mapped": "abcdefghijklmnopqrstuvwxyz",
+              "missing": "",
+              "mappedCount": 26
+            },
+            "digits": {
+              "mapped": "0123456789",
+              "missing": "",
+              "mappedCount": 10
+            },
+            "greekUpper": {
+              "mapped": "ΔΩ",
+              "missing": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨ",
+              "mappedCount": 2
+            },
+            "greekLower": {
+              "mapped": "μπ",
+              "missing": "αβγδεζηθικλνξορστυφχψω",
+              "mappedCount": 2
+            },
+            "westernInitials": {
+              "mapped": "ÄÖÜÀÉÈÊËÎÏÔÙÛÇÑÅÆŒ",
+              "missing": "ẞ",
+              "mappedCount": 18
+            },
+            "punctuation": {
+              "mapped": "!?\"'&()[]{}.,:;#@%+-=*/",
+              "missing": "",
+              "mappedCount": 23
+            }
+          },
+          "sameOutlineASCIIGroups": [
+            {
+              "scalars": [
+                "U+002D",
+                "U+00AD"
+              ],
+              "chars": "-­"
+            },
+            {
+              "scalars": [
+                "U+0069",
+                "U+0131"
+              ],
+              "chars": "iı"
+            },
+            {
+              "scalars": [
+                "U+006D",
+                "U+03BC"
+              ],
+              "chars": "mμ"
+            }
+          ],
+          "sameOutlineLatinGreekGroups": [
+            {
+              "scalars": [
+                "U+006D",
+                "U+03BC"
+              ],
+              "chars": "mμ"
+            }
+          ],
+          "casePairs": [
+            {
+              "upper": "A",
+              "lower": "a",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "B",
+              "lower": "b",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "C",
+              "lower": "c",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "D",
+              "lower": "d",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "E",
+              "lower": "e",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "F",
+              "lower": "f",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "G",
+              "lower": "g",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "H",
+              "lower": "h",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "I",
+              "lower": "i",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "J",
+              "lower": "j",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "K",
+              "lower": "k",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "L",
+              "lower": "l",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "M",
+              "lower": "m",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "N",
+              "lower": "n",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "O",
+              "lower": "o",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "P",
+              "lower": "p",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "Q",
+              "lower": "q",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "R",
+              "lower": "r",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "S",
+              "lower": "s",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "T",
+              "lower": "t",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "U",
+              "lower": "u",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "V",
+              "lower": "v",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "W",
+              "lower": "w",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "X",
+              "lower": "x",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "Y",
+              "lower": "y",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "Z",
+              "lower": "z",
+              "sameGlyph": false,
+              "sameOutline": false
+            }
+          ],
+          "ornamentBlockScalars": []
+        },
+        {
+          "filename": "CinzelDecorative-Bold.ttf",
+          "postScriptName": "CinzelDecorative-Bold",
+          "puaMappedScalars": 0,
+          "groups": {
+            "latinUpper": {
+              "mapped": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+              "missing": "",
+              "mappedCount": 26
+            },
+            "latinLower": {
+              "mapped": "abcdefghijklmnopqrstuvwxyz",
+              "missing": "",
+              "mappedCount": 26
+            },
+            "digits": {
+              "mapped": "0123456789",
+              "missing": "",
+              "mappedCount": 10
+            },
+            "greekUpper": {
+              "mapped": "ΔΩ",
+              "missing": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨ",
+              "mappedCount": 2
+            },
+            "greekLower": {
+              "mapped": "μπ",
+              "missing": "αβγδεζηθικλνξορστυφχψω",
+              "mappedCount": 2
+            },
+            "westernInitials": {
+              "mapped": "ÄÖÜÀÉÈÊËÎÏÔÙÛÇÑÅÆŒ",
+              "missing": "ẞ",
+              "mappedCount": 18
+            },
+            "punctuation": {
+              "mapped": "!?\"'&()[]{}.,:;#@%+-=*/",
+              "missing": "",
+              "mappedCount": 23
+            }
+          },
+          "sameOutlineASCIIGroups": [
+            {
+              "scalars": [
+                "U+002D",
+                "U+00AD"
+              ],
+              "chars": "-­"
+            },
+            {
+              "scalars": [
+                "U+0069",
+                "U+0131"
+              ],
+              "chars": "iı"
+            },
+            {
+              "scalars": [
+                "U+006D",
+                "U+03BC"
+              ],
+              "chars": "mμ"
+            }
+          ],
+          "sameOutlineLatinGreekGroups": [
+            {
+              "scalars": [
+                "U+006D",
+                "U+03BC"
+              ],
+              "chars": "mμ"
+            }
+          ],
+          "casePairs": [
+            {
+              "upper": "A",
+              "lower": "a",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "B",
+              "lower": "b",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "C",
+              "lower": "c",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "D",
+              "lower": "d",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "E",
+              "lower": "e",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "F",
+              "lower": "f",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "G",
+              "lower": "g",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "H",
+              "lower": "h",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "I",
+              "lower": "i",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "J",
+              "lower": "j",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "K",
+              "lower": "k",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "L",
+              "lower": "l",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "M",
+              "lower": "m",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "N",
+              "lower": "n",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "O",
+              "lower": "o",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "P",
+              "lower": "p",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "Q",
+              "lower": "q",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "R",
+              "lower": "r",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "S",
+              "lower": "s",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "T",
+              "lower": "t",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "U",
+              "lower": "u",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "V",
+              "lower": "v",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "W",
+              "lower": "w",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "X",
+              "lower": "x",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "Y",
+              "lower": "y",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "Z",
+              "lower": "z",
+              "sameGlyph": false,
+              "sameOutline": false
+            }
+          ],
+          "ornamentBlockScalars": []
+        },
+        {
+          "filename": "CinzelDecorative-Regular.ttf",
+          "postScriptName": "CinzelDecorative-Regular",
+          "puaMappedScalars": 0,
+          "groups": {
+            "latinUpper": {
+              "mapped": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+              "missing": "",
+              "mappedCount": 26
+            },
+            "latinLower": {
+              "mapped": "abcdefghijklmnopqrstuvwxyz",
+              "missing": "",
+              "mappedCount": 26
+            },
+            "digits": {
+              "mapped": "0123456789",
+              "missing": "",
+              "mappedCount": 10
+            },
+            "greekUpper": {
+              "mapped": "ΔΩ",
+              "missing": "ΑΒΓΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨ",
+              "mappedCount": 2
+            },
+            "greekLower": {
+              "mapped": "μπ",
+              "missing": "αβγδεζηθικλνξορστυφχψω",
+              "mappedCount": 2
+            },
+            "westernInitials": {
+              "mapped": "ÄÖÜÀÉÈÊËÎÏÔÙÛÇÑÅÆŒ",
+              "missing": "ẞ",
+              "mappedCount": 18
+            },
+            "punctuation": {
+              "mapped": "!?\"'&()[]{}.,:;#@%+-=*/",
+              "missing": "",
+              "mappedCount": 23
+            }
+          },
+          "sameOutlineASCIIGroups": [
+            {
+              "scalars": [
+                "U+002D",
+                "U+00AD"
+              ],
+              "chars": "-­"
+            },
+            {
+              "scalars": [
+                "U+0069",
+                "U+0131"
+              ],
+              "chars": "iı"
+            },
+            {
+              "scalars": [
+                "U+006D",
+                "U+03BC"
+              ],
+              "chars": "mμ"
+            }
+          ],
+          "sameOutlineLatinGreekGroups": [
+            {
+              "scalars": [
+                "U+006D",
+                "U+03BC"
+              ],
+              "chars": "mμ"
+            }
+          ],
+          "casePairs": [
+            {
+              "upper": "A",
+              "lower": "a",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "B",
+              "lower": "b",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "C",
+              "lower": "c",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "D",
+              "lower": "d",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "E",
+              "lower": "e",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "F",
+              "lower": "f",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "G",
+              "lower": "g",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "H",
+              "lower": "h",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "I",
+              "lower": "i",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "J",
+              "lower": "j",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "K",
+              "lower": "k",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "L",
+              "lower": "l",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "M",
+              "lower": "m",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "N",
+              "lower": "n",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "O",
+              "lower": "o",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "P",
+              "lower": "p",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "Q",
+              "lower": "q",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "R",
+              "lower": "r",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "S",
+              "lower": "s",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "T",
+              "lower": "t",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "U",
+              "lower": "u",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "V",
+              "lower": "v",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "W",
+              "lower": "w",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "X",
+              "lower": "x",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "Y",
+              "lower": "y",
+              "sameGlyph": false,
+              "sameOutline": false
+            },
+            {
+              "upper": "Z",
+              "lower": "z",
+              "sameGlyph": false,
+              "sameOutline": false
+            }
+          ],
+          "ornamentBlockScalars": []
+        }
+      ],
+      "mappingSemantics": "HOLD_VISUAL_AND_SHAPING",
+      "designDecision": "HOLD_USER_CATEGORY_REVIEW",
+      "nativeQualification": "HOLD",
+      "licenseReview": "HOLD_FINAL_DISTRIBUTION_REVIEW",
+      "reviewRecommendation": "Roman inscriptional ornament: compare all three native weights, preserve source Unicode; not a substitute for Cinzel Display or body text.",
+      "nextGate": "Require exact alphabetic semantics, explicit coverage, no source case rewriting, no ASCII-to-unrelated-ornament mapping, no implicit PUA or fallback. Review glyph bounds, drop-cap placement, compositing where applicable, native/portable export parity and final distribution.",
+      "visualReview": {
+        "status": "SAMPLED_SOURCE_SPECIMEN_INSPECTED",
+        "specimen": "Catalog/Specimens/Q13-ornamental.png",
+        "finding": "All 26 sampled Latin uppercase and lowercase forms are recognizable Roman letters; lowercase inputs use less ornamented capital-shaped forms, not lowercase-looking glyphs. Never rewrite case. No full semantic proof, baseline/drop-cap layout or native/export proof."
+      }
+    }
+  ],
+  "measurement": {
+    "fontToolsVersion": "4.60.2",
+    "pythonUnicodeVersion": "13.0.0",
+    "harfBuzzVersion": "hb-shape (HarfBuzz) 15.2.0",
+    "pillowVersion": "11.3.0",
+    "cmap": "Best Unicode cmap; .notdef excluded. Raw codepoint slots, not proof of semantic correctness.",
+    "ornamental": "Exact-face LTR OpenType shaping, per-slot metrics and decomposed outline command hashes, case and cross-script aliases, PUA/ornament inventories. Full visual semantic, native/export and layer/compositing qualification remains HOLD."
+  },
+  "policy": "Preserve Unicode identity, no ASCII remapping to unrelated ornaments, no implicit PUA/fallback or admission. Source proof separate from design, semantic and runtime qualification.",
+  "referenceOnly": [
+    {
+      "selector": "ornamental.libertinus",
+      "status": "SOURCE_HOLD",
+      "referenceKind": "TEXLIVE_2025_INSTALLED_REFERENCE_NOT_RELEASE_CORROBORATED",
+      "source": "https://github.com/alerque/libertinus/releases/tag/v7.051",
+      "distribution": "https://github.com/alerque/libertinus/releases/download/v7.051/Libertinus-7.051.zip",
+      "notes": "Homebrew cask records ZIP SHA256 250677c929d3775a30913643594379af264ac2ef2801035aa1dcbe30b9be23a6; archive not acquired. Installed OFL.txt git blob e85f1f4c4170ac4844ba066c87a714fa58224430 coincides with upstream author notice.",
+      "file": "LibertinusSerifInitials-Regular.otf",
+      "bytes": 125540,
+      "sha256": "6267da60210292d152dbe21a47ee2ef8c3dc0d368116543d15e99daa975ae7dd",
+      "gitBlobSha": "789b3110647db4fdf108d192d571b74a8e30c8d2",
+      "family": "Libertinus Serif Initials",
+      "version": "Version 7.051;RELEASE",
+      "postScriptName": "LibertinusSerifInitials-Regular",
+      "fsType": 0,
+      "glyphCount": 258,
+      "mappedScalars": 77,
+      "groups": {
+        "latinUpper": {
+          "mapped": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "missing": "",
+          "mappedCount": 26
+        },
+        "latinLower": {
+          "mapped": "",
+          "missing": "abcdefghijklmnopqrstuvwxyz",
+          "mappedCount": 0
+        },
+        "digits": {
+          "mapped": "0123456789",
+          "missing": "",
+          "mappedCount": 10
+        },
+        "greekUpper": {
+          "mapped": "",
+          "missing": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩ",
+          "mappedCount": 0
+        },
+        "greekLower": {
+          "mapped": "",
+          "missing": "αβγδεζηθικλμνξοπρστυφχψω",
+          "mappedCount": 0
+        },
+        "westernInitials": {
+          "mapped": "ÄÖÜÇÅÆŒẞ",
+          "missing": "ÀÉÈÊËÎÏÔÙÛÑ",
+          "mappedCount": 8
+        },
+        "punctuation": {
+          "mapped": "",
+          "missing": "!?\"'&()[]{}.,:;#@%+-=*/",
+          "mappedCount": 0
+        }
+      },
+      "casePairs": [],
+      "sameOutlineASCIIGroups": [],
+      "sameOutlineLatinGreekGroups": [],
+      "puaScalars": [],
+      "ornamentBlockScalars": [],
+      "sampledShaping": {
+        "latinInitials": {
+          "gid0Count": 0,
+          "nominalMissingScalars": []
+        },
+        "lowercase": {
+          "gid0Count": 26,
+          "nominalMissingScalars": [
+            "U+0061",
+            "U+0062",
+            "U+0063",
+            "U+0064",
+            "U+0065",
+            "U+0066",
+            "U+0067",
+            "U+0068",
+            "U+0069",
+            "U+006A",
+            "U+006B",
+            "U+006C",
+            "U+006D",
+            "U+006E",
+            "U+006F",
+            "U+0070",
+            "U+0071",
+            "U+0072",
+            "U+0073",
+            "U+0074",
+            "U+0075",
+            "U+0076",
+            "U+0077",
+            "U+0078",
+            "U+0079",
+            "U+007A"
+          ]
+        },
+        "westernInitials": {
+          "gid0Count": 11,
+          "nominalMissingScalars": [
+            "U+00C0",
+            "U+00C9",
+            "U+00C8",
+            "U+00CA",
+            "U+00CB",
+            "U+00CE",
+            "U+00CF",
+            "U+00D4",
+            "U+00D9",
+            "U+00DB",
+            "U+00D1"
+          ]
+        },
+        "greekInitials": {
+          "gid0Count": 24,
+          "nominalMissingScalars": [
+            "U+0391",
+            "U+0392",
+            "U+0393",
+            "U+0394",
+            "U+0395",
+            "U+0396",
+            "U+0397",
+            "U+0398",
+            "U+0399",
+            "U+039A",
+            "U+039B",
+            "U+039C",
+            "U+039D",
+            "U+039E",
+            "U+039F",
+            "U+03A0",
+            "U+03A1",
+            "U+03A3",
+            "U+03A4",
+            "U+03A5",
+            "U+03A6",
+            "U+03A7",
+            "U+03A8",
+            "U+03A9"
+          ]
+        },
+        "title": {
+          "gid0Count": 15,
+          "nominalMissingScalars": [
+            "U+0068",
+            "U+0065",
+            "U+0072",
+            "U+0074",
+            "U+006F",
+            "U+0066",
+            "U+0079",
+            "U+0070",
+            "U+0067",
+            "U+0061"
+          ]
+        },
+        "german": {
+          "gid0Count": 21,
+          "nominalMissingScalars": [
+            "U+00FC",
+            "U+006E",
+            "U+0063",
+            "U+0068",
+            "U+0065",
+            "U+2013",
+            "U+0074",
+            "U+0072",
+            "U+0061",
+            "U+00DF",
+            "U+002C",
+            "U+0026",
+            "U+00F6",
+            "U+0021"
+          ]
+        },
+        "combining": {
+          "gid0Count": 1,
+          "nominalMissingScalars": [
+            "U+0308",
+            "U+0301"
+          ]
+        }
+      },
+      "visualReferenceOnly": true
+    },
+    {
+      "selector": "ornamental.renaissance",
+      "status": "SOURCE_HOLD",
+      "referenceKind": "TEXLIVE_2025_COMPOSITE_ONLY_NOT_RELEASE_CORROBORATED",
+      "source": "https://github.com/georgd/EB-Garamond-Initials",
+      "distribution": "https://bitbucket.org/georgd/eb-garamond/downloads/EBGaramond-0.016.zip",
+      "notes": "Georg Duffner 0.016 release ZIP Homebrew cask SHA256 a0b77b405f55c10cff078787ef9d2389a9638e7604d53aa80207fe62e104c378; not acquired. Installed composite only, F1/F2 missing. Separate nightly release is available but not acquired; no layer compatibility asserted.",
+      "file": "EBGaramond-Initials.otf",
+      "bytes": 78512,
+      "sha256": "1e9551053aeb040d1562565ae0d0c47b2f1410b517626ccd3bde0efbd7bae6a8",
+      "gitBlobSha": "220684e4d990e06429aecc8778f13e449bfaa99f",
+      "family": "EB Garamond Initials",
+      "version": "Version 0.016 ",
+      "postScriptName": "EBGaramondInitials",
+      "fsType": 0,
+      "glyphCount": 13,
+      "mappedScalars": 11,
+      "groups": {
+        "latinUpper": {
+          "mapped": "ADFGLNOQTX",
+          "missing": "BCEHIJKMPRSUVWYZ",
+          "mappedCount": 10
+        },
+        "latinLower": {
+          "mapped": "o",
+          "missing": "abcdefghijklmnpqrstuvwxyz",
+          "mappedCount": 1
+        },
+        "digits": {
+          "mapped": "",
+          "missing": "0123456789",
+          "mappedCount": 0
+        },
+        "greekUpper": {
+          "mapped": "",
+          "missing": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩ",
+          "mappedCount": 0
+        },
+        "greekLower": {
+          "mapped": "",
+          "missing": "αβγδεζηθικλμνξοπρστυφχψω",
+          "mappedCount": 0
+        },
+        "westernInitials": {
+          "mapped": "",
+          "missing": "ÄÖÜÀÉÈÊËÎÏÔÙÛÇÑÅÆŒẞ",
+          "mappedCount": 0
+        },
+        "punctuation": {
+          "mapped": "",
+          "missing": "!?\"'&()[]{}.,:;#@%+-=*/",
+          "mappedCount": 0
+        }
+      },
+      "casePairs": [
+        {
+          "upper": "O",
+          "lower": "o",
+          "sameGlyph": false,
+          "sameOutline": false
+        }
+      ],
+      "sameOutlineASCIIGroups": [],
+      "sameOutlineLatinGreekGroups": [],
+      "puaScalars": [],
+      "ornamentBlockScalars": [],
+      "sampledShaping": {
+        "latinInitials": {
+          "gid0Count": 16,
+          "nominalMissingScalars": [
+            "U+0042",
+            "U+0043",
+            "U+0045",
+            "U+0048",
+            "U+0049",
+            "U+004A",
+            "U+004B",
+            "U+004D",
+            "U+0050",
+            "U+0052",
+            "U+0053",
+            "U+0055",
+            "U+0056",
+            "U+0057",
+            "U+0059",
+            "U+005A"
+          ]
+        },
+        "lowercase": {
+          "gid0Count": 25,
+          "nominalMissingScalars": [
+            "U+0061",
+            "U+0062",
+            "U+0063",
+            "U+0064",
+            "U+0065",
+            "U+0066",
+            "U+0067",
+            "U+0068",
+            "U+0069",
+            "U+006A",
+            "U+006B",
+            "U+006C",
+            "U+006D",
+            "U+006E",
+            "U+0070",
+            "U+0071",
+            "U+0072",
+            "U+0073",
+            "U+0074",
+            "U+0075",
+            "U+0076",
+            "U+0077",
+            "U+0078",
+            "U+0079",
+            "U+007A"
+          ]
+        },
+        "westernInitials": {
+          "gid0Count": 19,
+          "nominalMissingScalars": [
+            "U+00C4",
+            "U+00D6",
+            "U+00DC",
+            "U+00C0",
+            "U+00C9",
+            "U+00C8",
+            "U+00CA",
+            "U+00CB",
+            "U+00CE",
+            "U+00CF",
+            "U+00D4",
+            "U+00D9",
+            "U+00DB",
+            "U+00C7",
+            "U+00D1",
+            "U+00C5",
+            "U+00C6",
+            "U+0152",
+            "U+1E9E"
+          ]
+        },
+        "greekInitials": {
+          "gid0Count": 24,
+          "nominalMissingScalars": [
+            "U+0391",
+            "U+0392",
+            "U+0393",
+            "U+0394",
+            "U+0395",
+            "U+0396",
+            "U+0397",
+            "U+0398",
+            "U+0399",
+            "U+039A",
+            "U+039B",
+            "U+039C",
+            "U+039D",
+            "U+039E",
+            "U+039F",
+            "U+03A0",
+            "U+03A1",
+            "U+03A3",
+            "U+03A4",
+            "U+03A5",
+            "U+03A6",
+            "U+03A7",
+            "U+03A8",
+            "U+03A9"
+          ]
+        },
+        "title": {
+          "gid0Count": 16,
+          "nominalMissingScalars": [
+            "U+0068",
+            "U+0065",
+            "U+0020",
+            "U+0072",
+            "U+0074",
+            "U+0066",
+            "U+0079",
+            "U+0070",
+            "U+0067",
+            "U+0061"
+          ]
+        },
+        "german": {
+          "gid0Count": 29,
+          "nominalMissingScalars": [
+            "U+004D",
+            "U+00FC",
+            "U+006E",
+            "U+0063",
+            "U+0068",
+            "U+0065",
+            "U+0020",
+            "U+2013",
+            "U+0053",
+            "U+0074",
+            "U+0072",
+            "U+0061",
+            "U+00DF",
+            "U+002C",
+            "U+0026",
+            "U+00F6",
+            "U+0021"
+          ]
+        },
+        "combining": {
+          "gid0Count": 4,
+          "nominalMissingScalars": [
+            "U+0308",
+            "U+0020",
+            "U+0045",
+            "U+0301"
+          ]
+        }
+      },
+      "visualReferenceOnly": true
+    },
+    {
+      "selector": "ornamental.byzantine",
+      "status": "SOURCE_HOLD",
+      "referenceKind": "SECONDARY_REFERENCE_NOT_AUTHOR_ARCHIVE_CORROBORATED",
+      "source": "https://www.greekfontsociety-gfs.gr/typefaces/majuscule",
+      "distribution": "https://packages.fedoraproject.org/pkgs/gfs-eustace-fonts/gfs-eustace-fonts/",
+      "notes": "Exact reference copy pinned at https://github.com/DrJohnMelville/Pdf/blob/bd669955208b137f5ae1281ccaeaba171063a46e/Src/Melville.Pdf.ReferenceDocuments/Text/GFSEustace.otf; co-located OFL text GfsEustaceLicednse.txt blob f4e9e03493824ce9bd84f4ffae475655b1b254ff, embedded author notice also present. Primary archive not acquired.",
+      "file": "GFSEustace.otf",
+      "bytes": 52112,
+      "sha256": "139e2b8724e93fb6a335647b1667596b05c2ac26b48ed6664033fd0d28ea123c",
+      "gitBlobSha": "5a4808d3b37157d0bc13bc7682baaa3ca973ad47",
+      "family": "GFS Eustace",
+      "version": "Version 1.0 ",
+      "postScriptName": "GFSEustace-Regular",
+      "fsType": 0,
+      "glyphCount": 119,
+      "mappedScalars": 118,
+      "groups": {
+        "latinUpper": {
+          "mapped": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "missing": "",
+          "mappedCount": 26
+        },
+        "latinLower": {
+          "mapped": "abcdefghijklmnopqrstuvwxyz",
+          "missing": "",
+          "mappedCount": 26
+        },
+        "digits": {
+          "mapped": "",
+          "missing": "0123456789",
+          "mappedCount": 0
+        },
+        "greekUpper": {
+          "mapped": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩ",
+          "missing": "",
+          "mappedCount": 24
+        },
+        "greekLower": {
+          "mapped": "αβγδεζηθικλμνξοπρστυφχψω",
+          "missing": "",
+          "mappedCount": 24
+        },
+        "westernInitials": {
+          "mapped": "",
+          "missing": "ÄÖÜÀÉÈÊËÎÏÔÙÛÇÑÅÆŒẞ",
+          "mappedCount": 0
+        },
+        "punctuation": {
+          "mapped": "",
+          "missing": "!?\"'&()[]{}.,:;#@%+-=*/",
+          "mappedCount": 0
+        }
+      },
+      "casePairs": [
+        {
+          "upper": "A",
+          "lower": "a",
+          "sameGlyph": false,
+          "sameOutline": true
+        },
+        {
+          "upper": "B",
+          "lower": "b",
+          "sameGlyph": false,
+          "sameOutline": true
+        },
+        {
+          "upper": "C",
+          "lower": "c",
+          "sameGlyph": false,
+          "sameOutline": true
+        },
+        {
+          "upper": "D",
+          "lower": "d",
+          "sameGlyph": false,
+          "sameOutline": true
+        },
+        {
+          "upper": "E",
+          "lower": "e",
+          "sameGlyph": false,
+          "sameOutline": true
+        },
+        {
+          "upper": "F",
+          "lower": "f",
+          "sameGlyph": false,
+          "sameOutline": true
+        },
+        {
+          "upper": "G",
+          "lower": "g",
+          "sameGlyph": false,
+          "sameOutline": true
+        },
+        {
+          "upper": "H",
+          "lower": "h",
+          "sameGlyph": false,
+          "sameOutline": true
+        },
+        {
+          "upper": "I",
+          "lower": "i",
+          "sameGlyph": false,
+          "sameOutline": true
+        },
+        {
+          "upper": "J",
+          "lower": "j",
+          "sameGlyph": false,
+          "sameOutline": true
+        },
+        {
+          "upper": "K",
+          "lower": "k",
+          "sameGlyph": false,
+          "sameOutline": true
+        },
+        {
+          "upper": "L",
+          "lower": "l",
+          "sameGlyph": false,
+          "sameOutline": true
+        },
+        {
+          "upper": "M",
+          "lower": "m",
+          "sameGlyph": false,
+          "sameOutline": true
+        },
+        {
+          "upper": "N",
+          "lower": "n",
+          "sameGlyph": false,
+          "sameOutline": true
+        },
+        {
+          "upper": "O",
+          "lower": "o",
+          "sameGlyph": false,
+          "sameOutline": true
+        },
+        {
+          "upper": "P",
+          "lower": "p",
+          "sameGlyph": false,
+          "sameOutline": true
+        },
+        {
+          "upper": "Q",
+          "lower": "q",
+          "sameGlyph": false,
+          "sameOutline": true
+        },
+        {
+          "upper": "R",
+          "lower": "r",
+          "sameGlyph": false,
+          "sameOutline": true
+        },
+        {
+          "upper": "S",
+          "lower": "s",
+          "sameGlyph": false,
+          "sameOutline": true
+        },
+        {
+          "upper": "T",
+          "lower": "t",
+          "sameGlyph": false,
+          "sameOutline": true
+        },
+        {
+          "upper": "U",
+          "lower": "u",
+          "sameGlyph": false,
+          "sameOutline": true
+        },
+        {
+          "upper": "V",
+          "lower": "v",
+          "sameGlyph": false,
+          "sameOutline": true
+        },
+        {
+          "upper": "W",
+          "lower": "w",
+          "sameGlyph": false,
+          "sameOutline": true
+        },
+        {
+          "upper": "X",
+          "lower": "x",
+          "sameGlyph": false,
+          "sameOutline": true
+        },
+        {
+          "upper": "Y",
+          "lower": "y",
+          "sameGlyph": false,
+          "sameOutline": true
+        },
+        {
+          "upper": "Z",
+          "lower": "z",
+          "sameGlyph": false,
+          "sameOutline": true
+        }
+      ],
+      "sameOutlineASCIIGroups": [
+        {
+          "scalars": [
+            "U+0041",
+            "U+0061",
+            "U+0386",
+            "U+0391",
+            "U+03B1"
+          ],
+          "chars": "AaΆΑα"
+        },
+        {
+          "scalars": [
+            "U+0042",
+            "U+0062",
+            "U+0392",
+            "U+03B2"
+          ],
+          "chars": "BbΒβ"
+        },
+        {
+          "scalars": [
+            "U+0043",
+            "U+0063",
+            "U+03A3",
+            "U+03C3"
+          ],
+          "chars": "CcΣσ"
+        },
+        {
+          "scalars": [
+            "U+0044",
+            "U+0064"
+          ],
+          "chars": "Dd"
+        },
+        {
+          "scalars": [
+            "U+0045",
+            "U+0065",
+            "U+0388",
+            "U+0395",
+            "U+03B5"
+          ],
+          "chars": "EeΈΕε"
+        },
+        {
+          "scalars": [
+            "U+0046",
+            "U+0066"
+          ],
+          "chars": "Ff"
+        },
+        {
+          "scalars": [
+            "U+0047",
+            "U+0067"
+          ],
+          "chars": "Gg"
+        },
+        {
+          "scalars": [
+            "U+0048",
+            "U+0068",
+            "U+0389",
+            "U+0397",
+            "U+03B7"
+          ],
+          "chars": "HhΉΗη"
+        },
+        {
+          "scalars": [
+            "U+0049",
+            "U+0069",
+            "U+038A",
+            "U+0399",
+            "U+03B9"
+          ],
+          "chars": "IiΊΙι"
+        },
+        {
+          "scalars": [
+            "U+004A",
+            "U+006A"
+          ],
+          "chars": "Jj"
+        },
+        {
+          "scalars": [
+            "U+004B",
+            "U+006B",
+            "U+039A",
+            "U+03BA"
+          ],
+          "chars": "KkΚκ"
+        },
+        {
+          "scalars": [
+            "U+004C",
+            "U+006C"
+          ],
+          "chars": "Ll"
+        },
+        {
+          "scalars": [
+            "U+004D",
+            "U+006D",
+            "U+00B5",
+            "U+039C",
+            "U+03BC"
+          ],
+          "chars": "MmµΜμ"
+        },
+        {
+          "scalars": [
+            "U+004E",
+            "U+006E",
+            "U+039D",
+            "U+03BD"
+          ],
+          "chars": "NnΝν"
+        },
+        {
+          "scalars": [
+            "U+004F",
+            "U+006F",
+            "U+038C",
+            "U+039F",
+            "U+03BF",
+            "U+03CC"
+          ],
+          "chars": "OoΌΟοό"
+        },
+        {
+          "scalars": [
+            "U+0050",
+            "U+0070",
+            "U+03A1",
+            "U+03C1"
+          ],
+          "chars": "PpΡρ"
+        },
+        {
+          "scalars": [
+            "U+0051",
+            "U+0071"
+          ],
+          "chars": "Qq"
+        },
+        {
+          "scalars": [
+            "U+0052",
+            "U+0072"
+          ],
+          "chars": "Rr"
+        },
+        {
+          "scalars": [
+            "U+0053",
+            "U+0073"
+          ],
+          "chars": "Ss"
+        },
+        {
+          "scalars": [
+            "U+0054",
+            "U+0074",
+            "U+03A4",
+            "U+03C4"
+          ],
+          "chars": "TtΤτ"
+        },
+        {
+          "scalars": [
+            "U+0055",
+            "U+0075"
+          ],
+          "chars": "Uu"
+        },
+        {
+          "scalars": [
+            "U+0056",
+            "U+0076",
+            "U+03B3"
+          ],
+          "chars": "Vvγ"
+        },
+        {
+          "scalars": [
+            "U+0057",
+            "U+0077"
+          ],
+          "chars": "Ww"
+        },
+        {
+          "scalars": [
+            "U+0058",
+            "U+0078",
+            "U+03A7",
+            "U+03C7"
+          ],
+          "chars": "XxΧχ"
+        },
+        {
+          "scalars": [
+            "U+0059",
+            "U+0079",
+            "U+038E",
+            "U+03A5",
+            "U+03C5",
+            "U+03CD"
+          ],
+          "chars": "YyΎΥυύ"
+        },
+        {
+          "scalars": [
+            "U+005A",
+            "U+007A",
+            "U+0396",
+            "U+03B6"
+          ],
+          "chars": "ZzΖζ"
+        }
+      ],
+      "sameOutlineLatinGreekGroups": [
+        {
+          "scalars": [
+            "U+0041",
+            "U+0061",
+            "U+0386",
+            "U+0391",
+            "U+03B1"
+          ],
+          "chars": "AaΆΑα"
+        },
+        {
+          "scalars": [
+            "U+0042",
+            "U+0062",
+            "U+0392",
+            "U+03B2"
+          ],
+          "chars": "BbΒβ"
+        },
+        {
+          "scalars": [
+            "U+0043",
+            "U+0063",
+            "U+03A3",
+            "U+03C3"
+          ],
+          "chars": "CcΣσ"
+        },
+        {
+          "scalars": [
+            "U+0045",
+            "U+0065",
+            "U+0388",
+            "U+0395",
+            "U+03B5"
+          ],
+          "chars": "EeΈΕε"
+        },
+        {
+          "scalars": [
+            "U+0048",
+            "U+0068",
+            "U+0389",
+            "U+0397",
+            "U+03B7"
+          ],
+          "chars": "HhΉΗη"
+        },
+        {
+          "scalars": [
+            "U+0049",
+            "U+0069",
+            "U+038A",
+            "U+0399",
+            "U+03B9"
+          ],
+          "chars": "IiΊΙι"
+        },
+        {
+          "scalars": [
+            "U+004B",
+            "U+006B",
+            "U+039A",
+            "U+03BA"
+          ],
+          "chars": "KkΚκ"
+        },
+        {
+          "scalars": [
+            "U+004D",
+            "U+006D",
+            "U+00B5",
+            "U+039C",
+            "U+03BC"
+          ],
+          "chars": "MmµΜμ"
+        },
+        {
+          "scalars": [
+            "U+004E",
+            "U+006E",
+            "U+039D",
+            "U+03BD"
+          ],
+          "chars": "NnΝν"
+        },
+        {
+          "scalars": [
+            "U+004F",
+            "U+006F",
+            "U+038C",
+            "U+039F",
+            "U+03BF",
+            "U+03CC"
+          ],
+          "chars": "OoΌΟοό"
+        },
+        {
+          "scalars": [
+            "U+0050",
+            "U+0070",
+            "U+03A1",
+            "U+03C1"
+          ],
+          "chars": "PpΡρ"
+        },
+        {
+          "scalars": [
+            "U+0054",
+            "U+0074",
+            "U+03A4",
+            "U+03C4"
+          ],
+          "chars": "TtΤτ"
+        },
+        {
+          "scalars": [
+            "U+0056",
+            "U+0076",
+            "U+03B3"
+          ],
+          "chars": "Vvγ"
+        },
+        {
+          "scalars": [
+            "U+0058",
+            "U+0078",
+            "U+03A7",
+            "U+03C7"
+          ],
+          "chars": "XxΧχ"
+        },
+        {
+          "scalars": [
+            "U+0059",
+            "U+0079",
+            "U+038E",
+            "U+03A5",
+            "U+03C5",
+            "U+03CD"
+          ],
+          "chars": "YyΎΥυύ"
+        },
+        {
+          "scalars": [
+            "U+005A",
+            "U+007A",
+            "U+0396",
+            "U+03B6"
+          ],
+          "chars": "ZzΖζ"
+        }
+      ],
+      "puaScalars": [],
+      "ornamentBlockScalars": [],
+      "sampledShaping": {
+        "latinInitials": {
+          "gid0Count": 0,
+          "nominalMissingScalars": []
+        },
+        "lowercase": {
+          "gid0Count": 0,
+          "nominalMissingScalars": []
+        },
+        "westernInitials": {
+          "gid0Count": 19,
+          "nominalMissingScalars": [
+            "U+00C4",
+            "U+00D6",
+            "U+00DC",
+            "U+00C0",
+            "U+00C9",
+            "U+00C8",
+            "U+00CA",
+            "U+00CB",
+            "U+00CE",
+            "U+00CF",
+            "U+00D4",
+            "U+00D9",
+            "U+00DB",
+            "U+00C7",
+            "U+00D1",
+            "U+00C5",
+            "U+00C6",
+            "U+0152",
+            "U+1E9E"
+          ]
+        },
+        "greekInitials": {
+          "gid0Count": 0,
+          "nominalMissingScalars": []
+        },
+        "title": {
+          "gid0Count": 0,
+          "nominalMissingScalars": []
+        },
+        "german": {
+          "gid0Count": 9,
+          "nominalMissingScalars": [
+            "U+00FC",
+            "U+2013",
+            "U+00DF",
+            "U+002C",
+            "U+0026",
+            "U+00F6",
+            "U+0021"
+          ]
+        },
+        "combining": {
+          "gid0Count": 2,
+          "nominalMissingScalars": [
+            "U+0308",
+            "U+0301"
+          ]
+        }
+      },
+      "visualReferenceOnly": true
+    },
+    {
+      "selector": "ornamental.floral",
+      "status": "SOURCE_HOLD",
+      "source": "https://www.dafont.com/morris-jenson-initialen.font",
+      "notes": "Typo-Graf author description declares public domain and confirms different uppercase and lowercase-key initials and additional ornaments assigned to other keys. Exact archive, glyph-to-scalar inspection and scan provenance pending. Do not treat other ASCII keys as punctuation or permit fallback. No binary inspected or vendored."
+    }
+  ],
+  "remainingAcquisitions": [
+    {
+      "selector": "ornamental.libertinus",
+      "status": "HOLD",
+      "source": "https://github.com/alerque/libertinus/releases/tag/v7.051",
+      "nextGate": "Homebrew cask records ZIP SHA256 250677c929d3775a30913643594379af264ac2ef2801035aa1dcbe30b9be23a6; archive not acquired. Installed OFL.txt git blob e85f1f4c4170ac4844ba066c87a714fa58224430 coincides with upstream author notice."
+    },
+    {
+      "selector": "ornamental.renaissance",
+      "status": "HOLD",
+      "source": "https://github.com/georgd/EB-Garamond-Initials",
+      "nextGate": "Georg Duffner 0.016 release ZIP Homebrew cask SHA256 a0b77b405f55c10cff078787ef9d2389a9638e7604d53aa80207fe62e104c378; not acquired. Installed composite only, F1/F2 missing. Separate nightly release is available but not acquired; no layer compatibility asserted."
+    },
+    {
+      "selector": "ornamental.byzantine",
+      "status": "HOLD",
+      "source": "https://www.greekfontsociety-gfs.gr/typefaces/majuscule",
+      "nextGate": "Exact reference copy pinned at https://github.com/DrJohnMelville/Pdf/blob/bd669955208b137f5ae1281ccaeaba171063a46e/Src/Melville.Pdf.ReferenceDocuments/Text/GFSEustace.otf; co-located OFL text GfsEustaceLicednse.txt blob f4e9e03493824ce9bd84f4ffae475655b1b254ff, embedded author notice also present. Primary archive not acquired."
+    },
+    {
+      "selector": "ornamental.floral",
+      "status": "HOLD",
+      "source": "https://www.dafont.com/morris-jenson-initialen.font",
+      "nextGate": "Typo-Graf author description declares public domain and confirms different uppercase and lowercase-key initials and additional ornaments assigned to other keys. Exact archive, glyph-to-scalar inspection and scan provenance pending. Do not treat other ASCII keys as punctuation or permit fallback. No binary inspected or vendored."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 2,
+  "status": "VERIFIED_SOURCE_BYTES",
+  "sources": [
+    {
+      "type": "gitTree",
+      "repository": "https://github.com/google/fonts",
+      "commit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+    }
+  ],
+  "counts": {
+    "families": 1,
+    "files": 9,
+    "fontFiles": 3,
+    "bytes": 196607,
+    "fontBytes": 185400
+  },
+  "files": [
+    {
+      "path": "Vendor/Fonts/ornamental/cinzeldecorative/CinzelDecorative-Black.ttf",
+      "sha": "e5294b9ec9c5914fc9b775dc401e6a737d059272",
+      "sha256": "a6c1eb3e228f639a98aafd8a8e8a035582dd50ad5f8a84e9dcbc8664e7457114",
+      "bytes": 62692,
+      "family": "cinzeldecorative",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "e5294b9ec9c5914fc9b775dc401e6a737d059272"
+    },
+    {
+      "path": "Vendor/Fonts/ornamental/cinzeldecorative/CinzelDecorative-Bold.ttf",
+      "sha": "7bb0f359939a39da4e0857a3c15a321d780d04e6",
+      "sha256": "e854e68a388aa50d742a4415c1ae5c17a617ef7956c95a70021d0a4a44f20518",
+      "bytes": 62300,
+      "family": "cinzeldecorative",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "7bb0f359939a39da4e0857a3c15a321d780d04e6"
+    },
+    {
+      "path": "Vendor/Fonts/ornamental/cinzeldecorative/CinzelDecorative-Regular.ttf",
+      "sha": "2308d3465b2363164b4a7ee58b1a107fa7a90ff2",
+      "sha256": "5b862be329103ad287a10f0a53e27a40e8cc519999253f1a0223e2dc330b10b8",
+      "bytes": 60408,
+      "family": "cinzeldecorative",
+      "kind": "font",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "2308d3465b2363164b4a7ee58b1a107fa7a90ff2"
+    },
+    {
+      "path": "Vendor/Fonts/ornamental/cinzeldecorative/DESCRIPTION.en_us.html",
+      "sha": "e04286c8d428d8d748bb87d1e7f6e3c296693c4e",
+      "sha256": "b1675a9eca8a56d225967217293dd280b39a72c2b7b1980b69fa8fd54365b735",
+      "bytes": 257,
+      "family": "cinzeldecorative",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "e04286c8d428d8d748bb87d1e7f6e3c296693c4e"
+    },
+    {
+      "path": "Vendor/Fonts/ornamental/cinzeldecorative/FONTLOG.txt",
+      "sha": "7eaf68eb0fdf8d33395719b15e2b6966cadbfed6",
+      "sha256": "e3c9bf26f9133b7565dbfcd93cdcb92e1d67661d1e829778060eb82ea8c6fb30",
+      "bytes": 1794,
+      "family": "cinzeldecorative",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "7eaf68eb0fdf8d33395719b15e2b6966cadbfed6"
+    },
+    {
+      "path": "Vendor/Fonts/ornamental/cinzeldecorative/METADATA.pb",
+      "sha": "f1e236f083dbe6793c238ab25be0904b73b04e21",
+      "sha256": "bafa57b7e50fb8bc805420297f9f3a86731ad72298bd302bed7acdb8ee18a08e",
+      "bytes": 1208,
+      "family": "cinzeldecorative",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "f1e236f083dbe6793c238ab25be0904b73b04e21"
+    },
+    {
+      "path": "Vendor/Fonts/ornamental/cinzeldecorative/OFL.txt",
+      "sha": "efe1168f1c8de9d560f84355f9b8d699536118d5",
+      "sha256": "1e5d6660366ddcfca4f2fc10e2acfba9fa4d97d40aec80d7dbfd41d730a420ae",
+      "bytes": 4393,
+      "family": "cinzeldecorative",
+      "kind": "license",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "efe1168f1c8de9d560f84355f9b8d699536118d5"
+    },
+    {
+      "path": "Vendor/Fonts/ornamental/cinzeldecorative/config.yaml",
+      "sha": "4c9f33a61eab03d941ea49a83e87f17e13fe6ac5",
+      "sha256": "7ad51993e498db81ddcb3345a6a422569fc8fafd1f740d7b17a71e6999b1a3c7",
+      "bytes": 111,
+      "family": "cinzeldecorative",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "4c9f33a61eab03d941ea49a83e87f17e13fe6ac5"
+    },
+    {
+      "path": "Vendor/Fonts/ornamental/cinzeldecorative/upstream_info.md",
+      "sha": "31de97923d2ae57f7dff0b16614be0e6f1c29912",
+      "sha256": "4edc5cd7426b9483d222495987a9d74e06a58bae4648f445ef11b3f73b487655",
+      "bytes": 3444,
+      "family": "cinzeldecorative",
+      "kind": "metadata",
+      "ok": true,
+      "originType": "gitTree",
+      "upstreamGitBlobSha": "31de97923d2ae57f7dff0b16614be0e6f1c29912"
+    }
+  ]
+}

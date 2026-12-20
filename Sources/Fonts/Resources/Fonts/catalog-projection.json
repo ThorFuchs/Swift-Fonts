@@ -3,7 +3,7 @@
   "catalogRevision": "R1-VENDOR-R0",
   "catalogSource": {
     "path": "Catalog/FontCatalog-R1.json",
-    "commit": "a4f741a3428c8ba9ad45f51a83100c1390039a62"
+    "commit": "49a17f4f2601bcc36b8e88850b3eb9649c833251"
   },
   "aliases": {},
   "families": [
@@ -1314,7 +1314,7 @@
       "category": "math",
       "resourceKind": "math",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "ibm-plex-math",
@@ -1323,7 +1323,7 @@
       "category": "math",
       "resourceKind": "math",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "libertinus-math",
@@ -1332,7 +1332,7 @@
       "category": "math",
       "resourceKind": "math",
       "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "lete-sans-math",
@@ -1341,7 +1341,7 @@
       "category": "math",
       "resourceKind": "math",
       "designStatus": "PROPOSED_REVIEW_REQUIRED",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "monofett",

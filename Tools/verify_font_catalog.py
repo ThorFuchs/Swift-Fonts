@@ -148,6 +148,45 @@ def verify_texlive_installed_package(origin, source, sources, family, selector):
         else:
             require(f["sourcePath"]=="texmf-dist/doc/fonts/libertinus-fonts/"+f["filename"] and f["authorSourcePath"]==m["authorSourcePath"]==f["filename"] and f["gitBlobSha"]==f["authorGitBlobSha"]==m["authorGitBlobSha"],f"Author notice mismatch {f['filename']}")
 
+def verify_emoji_pinned_origin(origin, source, sources, family, selector):
+    """W20: one original font (Git blob, GitHub release or LFS object),
+    plus exact notices from explicitly pinned Git trees. Never treat a
+    release asset digest as a publisher Git blob or an LFS pointer as a font."""
+    art=origin["artifact"]
+    require(art in sources and all(n in sources for n in origin["notices"]),f"Undeclared emoji source {selector}")
+    require(source["upstreamRepository"]==art["repository"] and source["upstreamCommit"]==art["commit"],f"Emoji origin mismatch {selector}")
+    require(hashformat(art["commit"],40) and hashformat(art["sha256"],64) and hashformat(art["gitBlobSha"],40),f"Invalid emoji artifact pin {selector}")
+    require(art["repository"].startswith("https://github.com/") and art["bytes"]>0 and art["filename"].endswith(".ttf"),f"Invalid emoji artifact scope {selector}")
+    witnesses=[art]+origin["notices"]
+    by_name={w["filename"]:w for w in witnesses}
+    require(len(by_name)==len(witnesses)==len(family["files"]),f"Duplicate or missing emoji witness {selector}")
+    require(set(by_name)=={f["filename"] for f in family["files"]},f"Emoji exact member set mismatch {selector}")
+    for f in family["files"]:
+        w=by_name[f["filename"]]
+        require(f["sourceWitness"]==w and f["originType"]==w["type"] and f["url"]==w["url"] and all(f[k]==w[k] for k in ("kind","filename","sourcePath","bytes","sha256","gitBlobSha")),f"Emoji file witness mismatch {selector}/{f['filename']}")
+        require(hashformat(w["commit"],40) and hashformat(w["gitBlobSha"],40) and hashformat(w["sha256"],64),f"Emoji pin invalid {f['filename']}")
+        if w["type"]=="gitTree":
+            require(w["upstreamGitBlobSha"]==w["gitBlobSha"] and w["url"]=="https://raw.githubusercontent.com/"+w["repository"].removeprefix("https://github.com/")+"/"+w["commit"]+"/"+w["sourcePath"],f"Emoji tree origin mismatch {f['filename']}")
+        else:
+            require(w==art and f["kind"]=="font",f"Non-Git emoji notice {f['filename']}")
+    require(art["kind"]=="font" and sum(f["kind"]=="font" for f in family["files"])==1 and all(n["type"]=="gitTree" and n["kind"] in ("license","metadata","notice") for n in origin["notices"]),f"Emoji notice scope mismatch {selector}")
+    if art["type"]=="gitTree":
+        require(art["upstreamGitBlobSha"]==art["gitBlobSha"],f"Emoji original blob mismatch {selector}")
+    elif art["type"]=="githubReleaseAsset":
+        require(selector=="emoji.classic" and art["repository"]=="https://github.com/poppingmoon/twemoji-colr",f"Unexpected emoji release origin {selector}")
+        receipt=contained(art["receiptPath"]).read_bytes()
+        require(hashlib.sha256(receipt).hexdigest()==art["receiptSha256"],f"Emoji release receipt mismatch {selector}")
+        r=json.loads(receipt);a=r["asset"]
+        require(r["repository"]==art["repository"] and r["commit"]==art["commit"] and r["tag"]==art["releaseTag"] and r["releaseID"]==art["releaseID"] and a["id"]==art["assetID"] and a["name"]==art["filename"] and a["size"]==art["bytes"] and a["digest"]=="sha256:"+art["sha256"] and a["browser_download_url"]==art["url"],f"Emoji release asset identity mismatch {selector}")
+        require("upstreamGitBlobSha" not in art,f"Release asset must not claim Git-tree identity {selector}")
+    elif art["type"]=="gitLFS":
+        require(selector=="emoji.3d" and art["repository"]=="https://github.com/googlefonts/noto-emoji" and art["sourcePath"]=="3D/fonts/Noto-3D-watch.ttf",f"Unexpected emoji LFS origin {selector}")
+        pointer=contained(art["pointerPath"]).read_bytes()
+        require(hashlib.sha1(f"blob {len(pointer)}\0".encode()+pointer).hexdigest()==art["pointerGitBlobSha"],f"Emoji LFS pointer Git identity mismatch {selector}")
+        expected=f"version https://git-lfs.github.com/spec/v1\noid sha256:{art['sha256']}\nsize {art['bytes']}\n".encode()
+        require(pointer==expected and "upstreamGitBlobSha" not in art and art["pointerGitBlobSha"]!=art["gitBlobSha"],f"Emoji LFS object identity mismatch {selector}")
+    else:require(False,f"Unknown emoji source type {selector}")
+
 def verify_wave(lock_path, custody):
     lock = read(lock_path)
     wave = lock["wave"]
@@ -178,7 +217,10 @@ def verify_wave(lock_path, custody):
         require(any(f["kind"]=="license" for f in family["files"]), f"No original license: {fid}")
         if lock["version"]==2:
             origin=family["origin"]
-            if origin["type"]=="publisherArchive":
+            if origin["type"]=="emojiPinned":
+                require(wave=="FV-W20" and category=="emoji",f"Emoji source outside W20 {selector}")
+                verify_emoji_pinned_origin(origin,source,lock["sources"],family,selector)
+            elif origin["type"]=="publisherArchive":
                 verify_publisher_archive(origin,source,lock["sources"],category,fid,family,selector)
             elif origin["type"]=="texLiveInstalledPackage":
                 verify_texlive_installed_package(origin,source,lock["sources"],family,selector)
@@ -200,7 +242,7 @@ def verify_wave(lock_path, custody):
             require(len(data)==f["bytes"],f"Size mismatch {relative}")
             require(hashlib.sha256(data).hexdigest()==f["sha256"],f"SHA256 mismatch {relative}")
             require(hashlib.sha1(git_header+data).hexdigest()==f["gitBlobSha"],f"Git blob mismatch {relative}")
-            if lock["version"]==2:
+            if lock["version"]==2 and origin["type"]!="emojiPinned":
                 notice_origin=origin.get("noticeSource")
                 if f["originType"]=="gitTree" and origin["type"]=="releaseArchive":
                     require(f["kind"] in ("license","metadata","notice") and notice_origin is not None, f"Unexpected tree-origin file in archive {relative}")
@@ -231,7 +273,9 @@ def verify_wave(lock_path, custody):
         require(el["sha256"]==f["sha256"] and el["sha"]==f["gitBlobSha"] and el["bytes"]==f["bytes"] and el["ok"],f"Transfer evidence mismatch {path}")
         if lock["version"]==2:
             require(el["originType"]==f["originType"],f"Transfer origin mismatch {path}")
-            if f["originType"] in ("releaseArchive","gitArchive","publisherArchive"):
+            if "sourceWitness" in f:
+                require(wave=="FV-W20" and el["sourceWitness"]==f["sourceWitness"],f"Emoji transfer source witness mismatch {path}")
+            elif f["originType"] in ("releaseArchive","gitArchive","publisherArchive"):
                 require(el["archiveSha256"]==f["archiveSha256"],f"Transfer archive mismatch {path}")
                 if f["originType"]=="publisherArchive":
                     require(el["archiveMember"]==f["archiveMember"],f"Transfer publisher member mismatch {path}")

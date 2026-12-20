@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "source": "GitHub release API",
+  "apiURL": "https://api.github.com/repos/poppingmoon/twemoji-colr/releases/tags/v0.7.0%2B2026.12.03",
+  "repository": "https://github.com/poppingmoon/twemoji-colr",
+  "tag": "v0.7.0+2026.12.03",
+  "commit": "556bfbaa231f184618357c5c29c803d2a5a87c98",
+  "releaseID": 467619716,
+  "asset": {
+    "id": 826811162,
+    "name": "TwemojiMozilla.ttf",
+    "size": 2678572,
+    "digest": "sha256:e74a3527fede4cb21948db5c36f4faabf98b2102cffe934e7d2b21e5f3b53807",
+    "browser_download_url": "https://github.com/poppingmoon/twemoji-colr/releases/download/v0.7.0%2B2026.12.03/TwemojiMozilla.ttf"
+  }
+}

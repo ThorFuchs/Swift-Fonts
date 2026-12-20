@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "wave": "W20",
-  "status": "PARTIAL_SOURCE_CUSTODY_2_OF_5",
+  "status": "ALL_FIVE_SOURCE_BYTES_VERIFIED_RUNTIME_HOLD",
   "families": [
     {
       "id": "twemoji",
@@ -20,8 +20,8 @@
         "ref": "b6b55fef1e8636b540a6d016a4729ca8cdf2e60b"
       },
       "license": "CC-BY-4.0 artwork; Apache-2.0 build code (publisher LICENSE.md)",
-      "status": "ACQUISITION_HOLD",
-      "note": "Current maintained downstream Twemoji Mozilla build, not an official jdecked font. Need exact release SHA-256; no substitution with outdated Mozilla release.",
+      "status": "BYTE_VERIFIED",
+      "note": "Exact maintained downstream Twemoji Mozilla release bytes; SHA-256 matched publisher release; artwork submodule CC-BY-4.0 original license and attribution preserved. Emoji 18 cracked-face absent (declared source sample gap).",
       "notices": [
         {
           "id": "twemoji",
@@ -42,8 +42,31 @@
           "kind": "metadata",
           "sha": "7d95f2da5aebefb53e74d4351a0393b4a02999b6",
           "size": 1707
+        },
+        {
+          "id": "twemoji",
+          "repo": "jdecked/twemoji",
+          "ref": "b6b55fef1e8636b540a6d016a4729ca8cdf2e60b",
+          "sourcePath": "LICENSE-GRAPHICS",
+          "filename": "ARTWORK-LICENSE",
+          "kind": "license",
+          "sha": "dc8853a70cfa9d7e8933c080caa147815c659fab",
+          "size": 18524
+        },
+        {
+          "id": "twemoji",
+          "repo": "jdecked/twemoji",
+          "ref": "b6b55fef1e8636b540a6d016a4729ca8cdf2e60b",
+          "sourcePath": "README.md",
+          "filename": "ARTWORK-README.md",
+          "kind": "metadata",
+          "sha": "75ce2c9bdb30ab9e301fbae08aac0bb0f243948c",
+          "size": 11932
         }
-      ]
+      ],
+      "localGitBlobSha": "c8c324cee9477960977a6d89241eeba1ec79693c",
+      "sourcePath": "TwemojiMozilla.ttf",
+      "releaseReceipt": "Catalog/Provenance/W20-Twemoji-release-receipt.json"
     },
     {
       "id": "fluent-flat",
@@ -63,8 +86,8 @@
         "ref": "62ecdc0d7ca5c6df32148c169556bc8d3782fca4"
       },
       "license": "MIT (both conversion project and Microsoft artwork); preserve both notices",
-      "status": "ACQUISITION_HOLD",
-      "note": "Unofficial conversion from Microsoft sources; upstream README documents Safari/iOS limitations. No desktop binary verified yet. Keep flat only.",
+      "status": "BYTE_VERIFIED",
+      "note": "Exact original independent Fluent Flat MIT conversion; both conversion and original Microsoft MIT notices at pinned revisions. COLRv1/CBDT/SVG in one TTF; seven of 28 emoji sequence probes not single color glyph. No substitute or synthetic fix.",
       "notices": [
         {
           "id": "fluent-flat",
@@ -96,7 +119,9 @@
           "sha": "9e841e7a26e4eb057b24511e7b92d42b257a80e5",
           "size": 1141
         }
-      ]
+      ],
+      "sha256": "951da552e63bd9e6b4ee375fe711a0cf523553568dd9c203888a43f872ab0dbb",
+      "localGitBlobSha": "0813b82a34b1e586937d6e6eb203c9c5372d1469"
     },
     {
       "id": "openmoji-color",
@@ -156,7 +181,8 @@
           "sha": "3c845683bbb9b3ef659ce7946f69c31b6a017ab7",
           "size": 1034
         }
-      ]
+      ],
+      "localGitBlobSha": "3d20c04b77ca9763fc7eabbb6dad8403755f887e"
     },
     {
       "id": "noto-3d-emoji",
@@ -173,8 +199,8 @@
       "sha256": "d5934469c144a951d26be9ae7173a702a6231418e18bfb395fbda3683891838c",
       "pointerGitBlobSha": "eae2a7699061c87f96e94d63fa72b839e702e259",
       "license": "OFL-1.1 font (3D/fonts/LICENSE)",
-      "status": "ACQUISITION_HOLD",
-      "note": "Compact official Watch font first for visual/size comparison; no assumption of acceptable desktop resolution. 128 px official file is 147882884 bytes and exceeds normal Git 100 MiB limit; full release ZIP >820 MB, do not vendor whole archive. Keep larger candidate on separate distribution decision.",
+      "status": "BYTE_VERIFIED",
+      "note": "Official Watch bitmap sbix binary with 34 and 55 ppem source strikes. Exact SHA-256 and length match pinned upstream LFS object; pointer separately preserved, not treated as font. Native optical fidelity at desktop sizes and distribution remain HOLD; larger 128px candidate separate.",
       "largerCandidate": {
         "path": "3D/fonts/Noto-3D-128.ttf",
         "bytes": 147882884,
@@ -202,7 +228,9 @@
           "sha": "3eb01a84fac777db9afb8359af53a32fe9b3151c",
           "size": 2495
         }
-      ]
+      ],
+      "localGitBlobSha": "1b32392fe3db9306624fb5e378b2fae2a648e0fd",
+      "lfsPointer": "Catalog/Provenance/W20-Noto-3D-watch.lfs-pointer"
     },
     {
       "id": "blobmoji-2",
@@ -272,7 +300,8 @@
           "sha": "7f3d24e2e1849dae90bdb3d296d2192541790fe4",
           "size": 3479
         }
-      ]
+      ],
+      "localGitBlobSha": "32d3af8b82905076694541b3fcb4146b200c10de"
     }
   ]
 }

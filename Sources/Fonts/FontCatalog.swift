@@ -129,6 +129,9 @@ public struct FontRuntimeFamily: Hashable, Sendable {
     public let license: String
     /// Supported scope from the catalog qualification, when stated.
     public let scope: String?
+    /// The opt-in runtime pack that ships the files (its catalogue category, for
+    /// example `serif`), or `nil` when the files are in the core `Fonts` bundle.
+    public let pack: String?
     public let faces: [FontFaceDescriptor]
 
     public func face(_ id: FontFaceID) -> FontFaceDescriptor? { faces.first { $0.faceID == id } }
@@ -150,14 +153,17 @@ public enum FontCatalogLookup: Hashable, Sendable {
     case catalogOnly(FontCatalogEntry, match: FontCatalogMatch)
     /// Source custodied in this repository but not in the runtime projection.
     case sourceOnly(FontCatalogEntry, match: FontCatalogMatch)
-    /// Files ship in this package.
+    /// Files ship in this package and are linked into this process.
     case runtime(FontRuntimeFamily, match: FontCatalogMatch)
+    /// Files ship in the opt-in pack `family.pack`, which this process does not link.
+    /// Link the `FontPack…` product of that category; nothing is substituted.
+    case packNotLinked(FontRuntimeFamily, match: FontCatalogMatch)
 
     public var entry: FontCatalogEntry? {
         switch self {
         case .unknown: nil
         case .catalogOnly(let e, _), .sourceOnly(let e, _): e
-        case .runtime(let f, _): f.entry
+        case .runtime(let f, _), .packNotLinked(let f, _): f.entry
         }
     }
 }
@@ -170,6 +176,8 @@ public enum FontCatalogError: Error, Hashable, Sendable {
     case unreadableFace(FontFaceID)
     case hashMismatch(FontFaceID)
     case descriptorMismatch(FontFaceID, field: String)
+    /// The face's opt-in pack is not linked into this process.
+    case packNotLinked(FontFaceID, pack: String)
 }
 
 /// The validated runtime catalog projection.
@@ -187,6 +195,8 @@ public struct FontCatalog: Sendable {
     private let rows: [FontFamilyID: Row]
     private let bySelector: [FontSelector: FontFamilyID]
     private let root: URL
+    /// `Fonts` folders of the opt-in packs linked into this process, by pack name.
+    private let packRoots: [String: URL]
 
     enum Row: Hashable, Sendable {
         case catalogOnly(FontCatalogEntry), sourceOnly(FontCatalogEntry), runtime(FontRuntimeFamily)
@@ -196,12 +206,17 @@ public struct FontCatalog: Sendable {
     public static func bundled() throws -> FontCatalog { try bundledResult.get() }
     private static let bundledResult: Result<FontCatalog, any Error> = Result {
         try FontCatalog(projection: Data(contentsOf: FontLibrary.directory.appendingPathComponent("catalog-projection.json")),
-                        root: FontLibrary.directory)
+                        root: FontLibrary.directory, packRoots: FontPackDiscovery.linkedPacks())
     }
 
-    /// Decode and validate a projection whose face paths are relative to `root`.
-    /// Structural checks only; byte checks are `verify(_:)`.
-    public init(projection data: Data, root: URL) throws {
+    /// The opt-in packs this catalogue can resolve, sorted.
+    public var linkedPacks: [String] { packRoots.keys.sorted() }
+
+    /// Decode and validate a projection whose core face paths are relative to `root` and
+    /// whose pack face paths are relative to `packRoots[pack]`. A runtime family of a pack
+    /// missing from `packRoots` answers `.packNotLinked`. Structural checks only; byte
+    /// checks are `verify(_:)`.
+    public init(projection data: Data, root: URL, packRoots: [String: URL] = [:]) throws {
         struct Version: Decodable { var schemaVersion: Int }
         guard let version = try? JSONDecoder().decode(Version.self, from: data) else {
             throw FontCatalogError.invalidProjection("no schemaVersion")
@@ -227,8 +242,12 @@ public struct FontCatalog: Sendable {
             case (.sourceOnly, nil): row = .sourceOnly(entry)
             case (.runtime, let runtime?):
                 try Self.validate(runtime.faces, of: entry.familyID)
+                if let pack = runtime.pack, pack != entry.category {
+                    throw FontCatalogError.invalidProjection("\(entry.familyID): pack \(pack) is not its category")
+                }
                 row = .runtime(FontRuntimeFamily(entry: entry, admission: runtime.admission, version: runtime.version,
-                                                 license: runtime.license, scope: runtime.scope, faces: runtime.faces))
+                                                 license: runtime.license, scope: runtime.scope, pack: runtime.pack,
+                                                 faces: runtime.faces))
             default:
                 throw FontCatalogError.invalidProjection("\(entry.familyID): state \(family.state) does not match runtime data")
             }
@@ -251,6 +270,7 @@ public struct FontCatalog: Sendable {
         self.rows = rows
         self.bySelector = bySelector
         self.root = root
+        self.packRoots = packRoots
     }
 
     /// Resolve a query. Pure and deterministic: no file access, no fallback.
@@ -275,19 +295,28 @@ public struct FontCatalog: Sendable {
         case nil: return .unknown(query)
         case .catalogOnly(let entry): return .catalogOnly(entry, match: match)
         case .sourceOnly(let entry): return .sourceOnly(entry, match: match)
-        case .runtime(let family): return .runtime(family, match: match)
+        case .runtime(let family):
+            if let pack = family.pack, packRoots[pack] == nil { return .packNotLinked(family, match: match) }
+            return .runtime(family, match: match)
         }
     }
 
-    /// Every runtime-present family, in catalog order.
+    /// Every runtime-present family whose files this process can read, in catalog order.
     public var runtimeFamilies: [FontRuntimeFamily] {
+        allRuntimeFamilies.filter { $0.pack.map { packRoots[$0] != nil } ?? true }
+    }
+
+    /// Every runtime-present family, linked or not, in catalog order.
+    public var allRuntimeFamilies: [FontRuntimeFamily] {
         entries.compactMap { if case .runtime(let f)? = rows[$0.familyID] { f } else { nil } }
     }
 
     /// The file URL of a runtime face, derived from the validated relative path.
     public func url(of face: FontFaceDescriptor) throws -> URL {
-        guard isRuntimeFace(face) else { throw FontCatalogError.faceNotInCatalog(face.faceID) }
-        return root.appendingPathComponent(face.path)
+        guard let family = runtimeFamily(of: face) else { throw FontCatalogError.faceNotInCatalog(face.faceID) }
+        guard let pack = family.pack else { return root.appendingPathComponent(face.path) }
+        guard let packRoot = packRoots[pack] else { throw FontCatalogError.packNotLinked(face.faceID, pack: pack) }
+        return packRoot.appendingPathComponent(face.path)
     }
 
     /// Read the face's bytes and check SHA-256, unitsPerEm, glyph count, weight,
@@ -310,10 +339,10 @@ public struct FontCatalog: Sendable {
         return data
     }
 
-    private func isRuntimeFace(_ face: FontFaceDescriptor) -> Bool {
+    private func runtimeFamily(of face: FontFaceDescriptor) -> FontRuntimeFamily? {
         let familyID = FontFamilyID(String(face.faceID.rawValue.prefix { $0 != "/" }))
-        guard case .runtime(let family)? = rows[familyID] else { return false }
-        return family.faces.contains(face)
+        guard case .runtime(let family)? = rows[familyID], family.faces.contains(face) else { return nil }
+        return family
     }
 
     private static func validate(_ faces: [FontFaceDescriptor], of familyID: FontFamilyID) throws {
@@ -354,6 +383,7 @@ struct ProjectionFile: Decodable {
         var version: String
         var license: String
         var scope: String?
+        var pack: String?
         var faces: [FontFaceDescriptor]
     }
     struct Family: Decodable {

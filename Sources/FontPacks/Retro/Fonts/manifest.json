@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "pack": "retro",
+  "families": [
+    {
+      "id": "fontdiner-swanky",
+      "displayName": "Fontdiner Swanky",
+      "version": "1.001",
+      "license": "Apache-2.0",
+      "source": "Vendor/Fonts/retro/fontdinerswanky",
+      "files": [
+        "fontdiner-swanky/FontdinerSwanky-Regular.ttf"
+      ],
+      "notices": [
+        "fontdiner-swanky/LICENSE.txt"
+      ]
+    },
+    {
+      "id": "atomic-age",
+      "displayName": "Atomic Age",
+      "version": "1.008",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/retro/atomicage",
+      "files": [
+        "atomic-age/AtomicAge-Regular.ttf"
+      ],
+      "notices": [
+        "atomic-age/FONTLOG.txt",
+        "atomic-age/OFL.txt"
+      ]
+    },
+    {
+      "id": "cherry-cream-soda",
+      "displayName": "Cherry Cream Soda",
+      "version": "1.001",
+      "license": "Apache-2.0",
+      "source": "Vendor/Fonts/retro/cherrycreamsoda",
+      "files": [
+        "cherry-cream-soda/CherryCreamSoda-Regular.ttf"
+      ],
+      "notices": [
+        "cherry-cream-soda/LICENSE.txt"
+      ]
+    },
+    {
+      "id": "ranchers",
+      "displayName": "Ranchers",
+      "version": "1.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/retro/ranchers",
+      "files": [
+        "ranchers/Ranchers-Regular.ttf"
+      ],
+      "notices": [
+        "ranchers/FONTLOG.txt",
+        "ranchers/OFL.txt"
+      ]
+    },
+    {
+      "id": "carter-one",
+      "displayName": "Carter One",
+      "version": "1.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/retro/carterone",
+      "files": [
+        "carter-one/CarterOne.ttf"
+      ],
+      "notices": [
+        "carter-one/OFL.txt"
+      ]
+    },
+    {
+      "id": "michroma",
+      "displayName": "Michroma",
+      "version": "1.100",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/retro/michroma",
+      "files": [
+        "michroma/Michroma-Regular.ttf"
+      ],
+      "notices": [
+        "michroma/OFL.txt"
+      ]
+    },
+    {
+      "id": "deftone-stylus",
+      "displayName": "Deftone Stylus",
+      "version": "4.001",
+      "license": "CC0-1.0",
+      "source": "Vendor/Fonts/retro/deftonestylus",
+      "files": [
+        "deftone-stylus/Deftone Stylus.otf"
+      ],
+      "notices": [
+        "deftone-stylus/read-this.html"
+      ]
+    }
+  ],
+  "holds": []
+}

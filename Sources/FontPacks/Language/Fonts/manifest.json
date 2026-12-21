@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "pack": "language",
+  "families": [
+    {
+      "id": "ibm-plex-sans-arabic",
+      "displayName": "IBM Plex Sans Arabic",
+      "version": "1.005",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/language/ibm-plex-sans-arabic",
+      "files": [
+        "ibm-plex-sans-arabic/IBMPlexSansArabic-Bold.otf",
+        "ibm-plex-sans-arabic/IBMPlexSansArabic-ExtraLight.otf",
+        "ibm-plex-sans-arabic/IBMPlexSansArabic-Light.otf",
+        "ibm-plex-sans-arabic/IBMPlexSansArabic-Medium.otf",
+        "ibm-plex-sans-arabic/IBMPlexSansArabic-Regular.otf",
+        "ibm-plex-sans-arabic/IBMPlexSansArabic-SemiBold.otf",
+        "ibm-plex-sans-arabic/IBMPlexSansArabic-Text.otf",
+        "ibm-plex-sans-arabic/IBMPlexSansArabic-Thin.otf"
+      ],
+      "notices": [
+        "ibm-plex-sans-arabic/PACKAGE-LICENSE.txt",
+        "ibm-plex-sans-arabic/README.md",
+        "ibm-plex-sans-arabic/license.txt"
+      ]
+    },
+    {
+      "id": "ibm-plex-sans-hebrew",
+      "displayName": "IBM Plex Sans Hebrew",
+      "version": "1.003",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/language/ibm-plex-sans-hebrew",
+      "files": [
+        "ibm-plex-sans-hebrew/IBMPlexSansHebrew-Bold.otf",
+        "ibm-plex-sans-hebrew/IBMPlexSansHebrew-ExtraLight.otf",
+        "ibm-plex-sans-hebrew/IBMPlexSansHebrew-Light.otf",
+        "ibm-plex-sans-hebrew/IBMPlexSansHebrew-Medium.otf",
+        "ibm-plex-sans-hebrew/IBMPlexSansHebrew-Regular.otf",
+        "ibm-plex-sans-hebrew/IBMPlexSansHebrew-SemiBold.otf",
+        "ibm-plex-sans-hebrew/IBMPlexSansHebrew-Text.otf",
+        "ibm-plex-sans-hebrew/IBMPlexSansHebrew-Thin.otf"
+      ],
+      "notices": [
+        "ibm-plex-sans-hebrew/PACKAGE-LICENSE.txt",
+        "ibm-plex-sans-hebrew/README.md",
+        "ibm-plex-sans-hebrew/license.txt"
+      ]
+    },
+    {
+      "id": "adobe-source-han-sans",
+      "displayName": "Adobe Source Han Sans",
+      "version": "2.005",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/language/adobe-source-han-sans",
+      "files": [
+        "adobe-source-han-sans/SourceHanSans-Bold.ttc",
+        "adobe-source-han-sans/SourceHanSans-Regular.ttc"
+      ],
+      "notices": [
+        "adobe-source-han-sans/LICENSE.txt",
+        "adobe-source-han-sans/README.md"
+      ]
+    }
+  ],
+  "holds": []
+}

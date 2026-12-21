@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "pack": "emoji",
+  "families": [
+    {
+      "id": "twemoji",
+      "displayName": "Twemoji",
+      "version": "0.700",
+      "license": "CC-BY-4.0 artwork; Apache-2.0 build code (publisher LICENSE.md)",
+      "source": "Vendor/Fonts/emoji/twemoji",
+      "files": [
+        "twemoji/TwemojiMozilla.ttf"
+      ],
+      "notices": [
+        "twemoji/ARTWORK-LICENSE",
+        "twemoji/ARTWORK-README.md",
+        "twemoji/LICENSE.md",
+        "twemoji/README.md"
+      ]
+    },
+    {
+      "id": "noto-3d-emoji",
+      "displayName": "Noto 3D Emoji",
+      "version": "3.054",
+      "license": "OFL-1.1 font (3D/fonts/LICENSE)",
+      "source": "Vendor/Fonts/emoji/noto-3d-emoji",
+      "files": [
+        "noto-3d-emoji/Noto-3D-watch.ttf"
+      ],
+      "notices": [
+        "noto-3d-emoji/LICENSE",
+        "noto-3d-emoji/README.md"
+      ]
+    },
+    {
+      "id": "fluent-flat",
+      "displayName": "Fluent Flat",
+      "version": "1.000",
+      "license": "MIT (both conversion project and Microsoft artwork); preserve both notices",
+      "source": "Vendor/Fonts/emoji/fluent-flat",
+      "files": [
+        "fluent-flat/FluentEmojiFlat.ttf"
+      ],
+      "notices": [
+        "fluent-flat/LICENSE",
+        "fluent-flat/MICROSOFT-LICENSE",
+        "fluent-flat/README.md"
+      ]
+    },
+    {
+      "id": "openmoji-color",
+      "displayName": "OpenMoji Color",
+      "version": "1.000",
+      "license": "CC-BY-SA-4.0",
+      "source": "Vendor/Fonts/emoji/openmoji-color",
+      "files": [
+        "openmoji-color/OpenMoji-color-glyf_colr_0.ttf"
+      ],
+      "notices": [
+        "openmoji-color/CITATION.cff",
+        "openmoji-color/FONT-README.md",
+        "openmoji-color/LICENSE.txt",
+        "openmoji-color/README.md"
+      ]
+    },
+    {
+      "id": "blobmoji-2",
+      "displayName": "Blobmoji 2",
+      "version": "2.052",
+      "license": "OFL-1.1 font; flag notice retained",
+      "source": "Vendor/Fonts/emoji/blobmoji-2",
+      "files": [
+        "blobmoji-2/Noto-COLRv1.ttf"
+      ],
+      "notices": [
+        "blobmoji-2/AUTHORS",
+        "blobmoji-2/CONTRIBUTORS",
+        "blobmoji-2/FLAG-LICENSE",
+        "blobmoji-2/LICENSE",
+        "blobmoji-2/README.md"
+      ]
+    }
+  ],
+  "holds": []
+}

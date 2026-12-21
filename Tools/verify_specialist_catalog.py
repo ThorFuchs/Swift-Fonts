@@ -75,7 +75,7 @@ def verify_specialists(root, rows, custody):
         expected=f"Vendor/Fonts/{cat}/{fid}"
         require(row["id"]==fid and row["category"]==cat and family["id"]==fid and family["category"]==cat and family["family"]==row["family"],f"W24 identity mismatch {selector}")
         require(source=={"status":"W24_SOURCE_VERIFIED","directory":expected,"lock":LOCK,"files":sum(f["kind"]=="font" for f in family["files"]),"license":family["license"],"originType":family["origin"]["type"]},f"W24 source reference mismatch {selector}")
-        require(row["runtime"]["status"]=="HOLD_NOT_ADMITTED","Specialist runtime admission is out of scope")
+        require(row["runtime"]["status"] in ("HOLD_NOT_ADMITTED","PACK_PRESENT"),"Specialist runtime admission is out of scope")
         require(row["qualification"]["status"]=="Q24_SPECIALIST_SOURCE_VERIFIED_NATIVE_EXPORT_HOLD" and row["qualification"]["qcEvidence"]=="Catalog/FontQA-Q24-specialists-intake.json","W24 qualification mismatch")
         origin=family["origin"]
         require(origin["type"] in ("texLiveInstalledReceipt","authorArchive","authorExpandedDownload"),f"Unexpected W24 origin {selector}")

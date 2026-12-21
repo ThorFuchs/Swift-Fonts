@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "pack": "grunge",
+  "families": [
+    {
+      "id": "rubik-distressed",
+      "displayName": "Rubik Distressed",
+      "version": "2.200",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/grunge/rubikdistressed",
+      "files": [
+        "rubik-distressed/RubikDistressed-Regular.ttf"
+      ],
+      "notices": [
+        "rubik-distressed/OFL.txt"
+      ]
+    },
+    {
+      "id": "special-elite",
+      "displayName": "Special Elite",
+      "version": "1.001",
+      "license": "Apache-2.0",
+      "source": "Vendor/Fonts/grunge/specialelite",
+      "files": [
+        "special-elite/SpecialElite-Regular.ttf"
+      ],
+      "notices": [
+        "special-elite/LICENSE.txt"
+      ]
+    },
+    {
+      "id": "frijole",
+      "displayName": "Frijole",
+      "version": "1.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/grunge/frijole",
+      "files": [
+        "frijole/Frijole-Regular.ttf"
+      ],
+      "notices": [
+        "frijole/FONTLOG.txt",
+        "frijole/OFL.txt"
+      ]
+    },
+    {
+      "id": "road-rage",
+      "displayName": "Road Rage",
+      "version": "1.010",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/grunge/roadrage",
+      "files": [
+        "road-rage/RoadRage-Regular.ttf"
+      ],
+      "notices": [
+        "road-rage/OFL.txt"
+      ]
+    }
+  ],
+  "holds": []
+}

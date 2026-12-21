@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "pack": "techno",
+  "families": [
+    {
+      "id": "oxanium",
+      "displayName": "Oxanium",
+      "version": "2.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/techno/oxanium",
+      "files": [
+        "oxanium/Oxanium[wght].ttf"
+      ],
+      "notices": [
+        "oxanium/OFL.txt"
+      ]
+    },
+    {
+      "id": "orbitron",
+      "displayName": "Orbitron",
+      "version": "2.001",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/techno/orbitron",
+      "files": [
+        "orbitron/Orbitron[wght].ttf"
+      ],
+      "notices": [
+        "orbitron/OFL.txt"
+      ]
+    },
+    {
+      "id": "audiowide",
+      "displayName": "Audiowide",
+      "version": "1.003",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/techno/audiowide",
+      "files": [
+        "audiowide/Audiowide-Regular.ttf"
+      ],
+      "notices": [
+        "audiowide/FONTLOG.txt",
+        "audiowide/OFL.txt"
+      ]
+    },
+    {
+      "id": "press-start-2p",
+      "displayName": "Press Start 2P",
+      "version": "3.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/techno/pressstart2p",
+      "files": [
+        "press-start-2p/PressStart2P-Regular.ttf"
+      ],
+      "notices": [
+        "press-start-2p/FONTLOG.txt",
+        "press-start-2p/OFL.txt"
+      ]
+    },
+    {
+      "id": "tiny5",
+      "displayName": "Tiny5",
+      "version": "2.007",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/techno/tiny5",
+      "files": [
+        "tiny5/Tiny5-Italic[BLED,JITT,ROND,wdth,wght].ttf",
+        "tiny5/Tiny5[BLED,JITT,ROND,wdth,wght].ttf"
+      ],
+      "notices": [
+        "tiny5/AUTHORS.txt",
+        "tiny5/CONTRIBUTORS.txt",
+        "tiny5/OFL.txt",
+        "tiny5/README.md"
+      ]
+    },
+    {
+      "id": "vt323",
+      "displayName": "VT323",
+      "version": "2.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/techno/vt323",
+      "files": [
+        "vt323/VT323-Regular.ttf"
+      ],
+      "notices": [
+        "vt323/OFL.txt"
+      ]
+    },
+    {
+      "id": "dseg7-classic",
+      "displayName": "DSEG7 Classic",
+      "version": "0.460",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/techno/dseg7classic",
+      "files": [
+        "dseg7-classic/DSEG7Classic-Bold.ttf",
+        "dseg7-classic/DSEG7Classic-BoldItalic.ttf",
+        "dseg7-classic/DSEG7Classic-Italic.ttf",
+        "dseg7-classic/DSEG7Classic-Light.ttf",
+        "dseg7-classic/DSEG7Classic-LightItalic.ttf",
+        "dseg7-classic/DSEG7Classic-Regular.ttf"
+      ],
+      "notices": [
+        "dseg7-classic/DSEG-LICENSE.txt",
+        "dseg7-classic/README.md"
+      ]
+    },
+    {
+      "id": "rubik-glitch",
+      "displayName": "Rubik Glitch",
+      "version": "2.200",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/techno/rubikglitch",
+      "files": [
+        "rubik-glitch/RubikGlitch-Regular.ttf"
+      ],
+      "notices": [
+        "rubik-glitch/OFL.txt"
+      ]
+    }
+  ],
+  "holds": []
+}

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "pack": "tuscan",
+  "families": [
+    {
+      "id": "rye",
+      "displayName": "Rye",
+      "version": "1.001",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/tuscan/rye",
+      "files": [
+        "rye/Rye-Regular.ttf"
+      ],
+      "notices": [
+        "rye/FONTLOG.txt",
+        "rye/OFL.txt"
+      ]
+    },
+    {
+      "id": "sancreek",
+      "displayName": "Sancreek",
+      "version": "1.100",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/tuscan/sancreek",
+      "files": [
+        "sancreek/Sancreek-Regular.ttf"
+      ],
+      "notices": [
+        "sancreek/OFL.txt"
+      ]
+    },
+    {
+      "id": "ewert",
+      "displayName": "Ewert",
+      "version": "1.001",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/tuscan/ewert",
+      "files": [
+        "ewert/Ewert-Regular.ttf"
+      ],
+      "notices": [
+        "ewert/FONTLOG.txt",
+        "ewert/OFL.txt"
+      ]
+    },
+    {
+      "id": "arbutus",
+      "displayName": "Arbutus",
+      "version": "1.003",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/tuscan/arbutus",
+      "files": [
+        "arbutus/Arbutus-Regular.ttf"
+      ],
+      "notices": [
+        "arbutus/FONTLOG.txt",
+        "arbutus/OFL.txt"
+      ]
+    }
+  ],
+  "holds": []
+}

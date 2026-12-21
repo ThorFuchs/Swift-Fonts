@@ -1,0 +1,29 @@
+FONTLOG for Balloon Talk
+========================
+
+This file provides detailed information on the Balloon Talk font software.
+This information should be distributed along with the Balloon Talk fonts
+and any derivative works.
+
+
+Basic Font Information
+----------------------
+
+Balloon Talk is a Latin typeface.
+Character set: Google Fonts Latin Core (319 code points, 26 languages).
+Formats: TTF for desktop apps, WOFF2 in the web folder for self-hosting.
+Version: 1.000
+Home page: https://www.casper.tw/free-fonts/balloon-talk/
+License: SIL Open Font License, Version 1.1 (see OFL.txt).
+
+ChangeLog
+---------
+
+2026-11-07 (version 1.000): First public version.
+
+Acknowledgements
+----------------
+
+Stroke skeletons drafted by an AI model; the site owner reviewed a sample, the rest went through AI cross-review.
+
+Maintainer: Casper (https://www.casper.tw/free-fonts/)

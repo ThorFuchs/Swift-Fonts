@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "pack": "mono",
+  "families": [
+    {
+      "id": "ibm-plex-mono",
+      "displayName": "IBM Plex Mono",
+      "version": "2.003",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/mono/ibmplexmono",
+      "files": [
+        "ibm-plex-mono/IBMPlexMono-Bold.ttf",
+        "ibm-plex-mono/IBMPlexMono-BoldItalic.ttf",
+        "ibm-plex-mono/IBMPlexMono-ExtraLight.ttf",
+        "ibm-plex-mono/IBMPlexMono-ExtraLightItalic.ttf",
+        "ibm-plex-mono/IBMPlexMono-Italic.ttf",
+        "ibm-plex-mono/IBMPlexMono-Light.ttf",
+        "ibm-plex-mono/IBMPlexMono-LightItalic.ttf",
+        "ibm-plex-mono/IBMPlexMono-Medium.ttf",
+        "ibm-plex-mono/IBMPlexMono-MediumItalic.ttf",
+        "ibm-plex-mono/IBMPlexMono-Regular.ttf",
+        "ibm-plex-mono/IBMPlexMono-SemiBold.ttf",
+        "ibm-plex-mono/IBMPlexMono-SemiBoldItalic.ttf",
+        "ibm-plex-mono/IBMPlexMono-Thin.ttf",
+        "ibm-plex-mono/IBMPlexMono-ThinItalic.ttf"
+      ],
+      "notices": [
+        "ibm-plex-mono/OFL.txt"
+      ]
+    },
+    {
+      "id": "source-code-pro",
+      "displayName": "Source Code Pro",
+      "version": "1.026",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/mono/sourcecodepro",
+      "files": [
+        "source-code-pro/SourceCodePro-Italic[wght].ttf",
+        "source-code-pro/SourceCodePro[wght].ttf"
+      ],
+      "notices": [
+        "source-code-pro/OFL.txt"
+      ]
+    },
+    {
+      "id": "libertinus-mono",
+      "displayName": "Libertinus Mono",
+      "version": "7.051",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/mono/libertinusmono",
+      "files": [
+        "libertinus-mono/LibertinusMono-Regular.ttf"
+      ],
+      "notices": [
+        "libertinus-mono/OFL.txt"
+      ]
+    },
+    {
+      "id": "roboto-mono",
+      "displayName": "Roboto Mono",
+      "version": "3.001",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/mono/robotomono",
+      "files": [
+        "roboto-mono/RobotoMono-Italic[wght].ttf",
+        "roboto-mono/RobotoMono[wght].ttf"
+      ],
+      "notices": [
+        "roboto-mono/OFL.txt"
+      ]
+    },
+    {
+      "id": "jetbrains-mono",
+      "displayName": "JetBrains Mono",
+      "version": "2.211",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/mono/jetbrainsmono",
+      "files": [
+        "jetbrains-mono/JetBrainsMono-Italic[wght].ttf",
+        "jetbrains-mono/JetBrainsMono[wght].ttf"
+      ],
+      "notices": [
+        "jetbrains-mono/OFL.txt"
+      ]
+    },
+    {
+      "id": "fira-code",
+      "displayName": "Fira Code",
+      "version": "5.002",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/mono/firacode",
+      "files": [
+        "fira-code/FiraCode[wght].ttf"
+      ],
+      "notices": [
+        "fira-code/OFL.txt"
+      ]
+    },
+    {
+      "id": "iosevka-fixed-normal-width",
+      "displayName": "Iosevka Fixed (normal width)",
+      "version": "34.090",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/mono/iosevka-fixed-normal-width",
+      "files": [
+        "iosevka-fixed-normal-width/IosevkaFixed-Bold.ttf",
+        "iosevka-fixed-normal-width/IosevkaFixed-BoldItalic.ttf",
+        "iosevka-fixed-normal-width/IosevkaFixed-Italic.ttf",
+        "iosevka-fixed-normal-width/IosevkaFixed-Regular.ttf"
+      ],
+      "notices": [
+        "iosevka-fixed-normal-width/LICENSE.md",
+        "iosevka-fixed-normal-width/README.md"
+      ]
+    },
+    {
+      "id": "atkinson-hyperlegible-mono",
+      "displayName": "Atkinson Hyperlegible Mono",
+      "version": "2.001",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/mono/atkinsonhyperlegiblemono",
+      "files": [
+        "atkinson-hyperlegible-mono/AtkinsonHyperlegibleMono-Italic[wght].ttf",
+        "atkinson-hyperlegible-mono/AtkinsonHyperlegibleMono[wght].ttf"
+      ],
+      "notices": [
+        "atkinson-hyperlegible-mono/OFL.txt"
+      ]
+    },
+    {
+      "id": "courier-prime",
+      "displayName": "Courier Prime",
+      "version": "3.018",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/mono/courierprime",
+      "files": [
+        "courier-prime/CourierPrime-Bold.ttf",
+        "courier-prime/CourierPrime-BoldItalic.ttf",
+        "courier-prime/CourierPrime-Italic.ttf",
+        "courier-prime/CourierPrime-Regular.ttf"
+      ],
+      "notices": [
+        "courier-prime/OFL.txt"
+      ]
+    },
+    {
+      "id": "compagnon",
+      "displayName": "Compagnon",
+      "version": "1.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/mono/compagnon",
+      "files": [
+        "compagnon/Compagnon-Bold.otf",
+        "compagnon/Compagnon-Light.otf",
+        "compagnon/Compagnon-LightItalic.otf",
+        "compagnon/Compagnon-Medium.otf",
+        "compagnon/Compagnon-Roman.otf"
+      ],
+      "notices": [
+        "compagnon/LICENSE.txt",
+        "compagnon/README.md"
+      ]
+    }
+  ],
+  "holds": []
+}

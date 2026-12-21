@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "pack": "display",
+  "families": [
+    {
+      "id": "archivo-black",
+      "displayName": "Archivo Black",
+      "version": "1.006",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/display/archivoblack",
+      "files": [
+        "archivo-black/ArchivoBlack-Regular.ttf"
+      ],
+      "notices": [
+        "archivo-black/FONTLOG.txt",
+        "archivo-black/OFL.txt"
+      ]
+    },
+    {
+      "id": "anton",
+      "displayName": "Anton",
+      "version": "2.116",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/display/anton",
+      "files": [
+        "anton/Anton-Regular.ttf"
+      ],
+      "notices": [
+        "anton/OFL.txt"
+      ]
+    },
+    {
+      "id": "bebas-neue",
+      "displayName": "Bebas Neue",
+      "version": "2.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/display/bebasneue",
+      "files": [
+        "bebas-neue/BebasNeue-Regular.ttf"
+      ],
+      "notices": [
+        "bebas-neue/OFL.txt"
+      ]
+    },
+    {
+      "id": "bungee",
+      "displayName": "Bungee",
+      "version": "2.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/display/bungee",
+      "files": [
+        "bungee/Bungee-Regular.ttf"
+      ],
+      "notices": [
+        "bungee/OFL.txt"
+      ]
+    },
+    {
+      "id": "ultra",
+      "displayName": "Ultra",
+      "version": "1.001",
+      "license": "Apache-2.0",
+      "source": "Vendor/Fonts/display/ultra",
+      "files": [
+        "ultra/Ultra-Regular.ttf"
+      ],
+      "notices": [
+        "ultra/LICENSE.txt"
+      ]
+    },
+    {
+      "id": "alfa-slab-one",
+      "displayName": "Alfa Slab One",
+      "version": "2.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/display/alfaslabone",
+      "files": [
+        "alfa-slab-one/AlfaSlabOne-Regular.ttf"
+      ],
+      "notices": [
+        "alfa-slab-one/FONTLOG.txt",
+        "alfa-slab-one/OFL.txt"
+      ]
+    },
+    {
+      "id": "syncopate",
+      "displayName": "Syncopate",
+      "version": "1.001",
+      "license": "Apache-2.0",
+      "source": "Vendor/Fonts/display/syncopate",
+      "files": [
+        "syncopate/Syncopate-Bold.ttf",
+        "syncopate/Syncopate-Regular.ttf"
+      ],
+      "notices": [
+        "syncopate/LICENSE.txt"
+      ]
+    },
+    {
+      "id": "playfair-display",
+      "displayName": "Playfair Display",
+      "version": "1.203",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/display/playfairdisplay",
+      "files": [
+        "playfair-display/PlayfairDisplay-Italic[wght].ttf",
+        "playfair-display/PlayfairDisplay[wght].ttf"
+      ],
+      "notices": [
+        "playfair-display/FONTLOG.txt",
+        "playfair-display/OFL.txt"
+      ]
+    },
+    {
+      "id": "cinzel",
+      "displayName": "Cinzel",
+      "version": "2.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/display/cinzel",
+      "files": [
+        "cinzel/Cinzel[wght].ttf"
+      ],
+      "notices": [
+        "cinzel/FONTLOG.txt",
+        "cinzel/OFL.txt"
+      ]
+    },
+    {
+      "id": "libertinus-serif-display",
+      "displayName": "Libertinus Serif Display",
+      "version": "7.051",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/display/libertinusserifdisplay",
+      "files": [
+        "libertinus-serif-display/LibertinusSerifDisplay-Regular.ttf"
+      ],
+      "notices": [
+        "libertinus-serif-display/OFL.txt"
+      ]
+    },
+    {
+      "id": "instrument-serif",
+      "displayName": "Instrument Serif",
+      "version": "1.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/display/instrumentserif",
+      "files": [
+        "instrument-serif/InstrumentSerif-Italic.ttf",
+        "instrument-serif/InstrumentSerif-Regular.ttf"
+      ],
+      "notices": [
+        "instrument-serif/OFL.txt"
+      ]
+    },
+    {
+      "id": "abril-fatface",
+      "displayName": "Abril Fatface",
+      "version": "1.001",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/display/abrilfatface",
+      "files": [
+        "abril-fatface/AbrilFatface-Regular.ttf"
+      ],
+      "notices": [
+        "abril-fatface/OFL.txt"
+      ]
+    },
+    {
+      "id": "gfs-nicefore",
+      "displayName": "GFS Nicefore",
+      "version": "1.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/display/gfs-nicefore",
+      "files": [
+        "gfs-nicefore/GFSNicefore.otf"
+      ],
+      "notices": [
+        "gfs-nicefore/OFL-FAQ.txt",
+        "gfs-nicefore/OFL.txt"
+      ]
+    }
+  ],
+  "holds": []
+}

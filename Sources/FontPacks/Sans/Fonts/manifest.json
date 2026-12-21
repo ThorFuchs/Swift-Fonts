@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "pack": "sans",
+  "families": [
+    {
+      "id": "ibm-plex-sans",
+      "displayName": "IBM Plex Sans",
+      "version": "3.201",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/sans/ibmplexsans",
+      "files": [
+        "ibm-plex-sans/IBMPlexSans-Italic[wdth,wght].ttf",
+        "ibm-plex-sans/IBMPlexSans[wdth,wght].ttf"
+      ],
+      "notices": [
+        "ibm-plex-sans/OFL.txt"
+      ]
+    },
+    {
+      "id": "libertinus-sans",
+      "displayName": "Libertinus Sans",
+      "version": "7.051",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/sans/libertinussans",
+      "files": [
+        "libertinus-sans/LibertinusSans-Bold.ttf",
+        "libertinus-sans/LibertinusSans-Italic.ttf",
+        "libertinus-sans/LibertinusSans-Regular.ttf"
+      ],
+      "notices": [
+        "libertinus-sans/OFL.txt"
+      ]
+    },
+    {
+      "id": "roboto",
+      "displayName": "Roboto",
+      "version": "3.015",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/sans/roboto",
+      "files": [
+        "roboto/Roboto-Italic[wdth,wght].ttf",
+        "roboto/Roboto[wdth,wght].ttf"
+      ],
+      "notices": [
+        "roboto/OFL.txt"
+      ]
+    },
+    {
+      "id": "inter",
+      "displayName": "Inter",
+      "version": "4.001",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/sans/inter",
+      "files": [
+        "inter/Inter-Italic[opsz,wght].ttf",
+        "inter/Inter[opsz,wght].ttf"
+      ],
+      "notices": [
+        "inter/OFL.txt"
+      ]
+    },
+    {
+      "id": "montserrat",
+      "displayName": "Montserrat",
+      "version": "9.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/sans/montserrat",
+      "files": [
+        "montserrat/Montserrat-Italic[wght].ttf",
+        "montserrat/Montserrat[wght].ttf"
+      ],
+      "notices": [
+        "montserrat/OFL.txt"
+      ]
+    },
+    {
+      "id": "space-grotesk",
+      "displayName": "Space Grotesk",
+      "version": "2.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/sans/spacegrotesk",
+      "files": [
+        "space-grotesk/SpaceGrotesk[wght].ttf"
+      ],
+      "notices": [
+        "space-grotesk/OFL.txt"
+      ]
+    },
+    {
+      "id": "fira-sans",
+      "displayName": "Fira Sans",
+      "version": "4.203",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/sans/firasans",
+      "files": [
+        "fira-sans/FiraSans-Black.ttf",
+        "fira-sans/FiraSans-BlackItalic.ttf",
+        "fira-sans/FiraSans-Bold.ttf",
+        "fira-sans/FiraSans-BoldItalic.ttf",
+        "fira-sans/FiraSans-ExtraBold.ttf",
+        "fira-sans/FiraSans-ExtraBoldItalic.ttf",
+        "fira-sans/FiraSans-ExtraLight.ttf",
+        "fira-sans/FiraSans-ExtraLightItalic.ttf",
+        "fira-sans/FiraSans-Italic.ttf",
+        "fira-sans/FiraSans-Light.ttf",
+        "fira-sans/FiraSans-LightItalic.ttf",
+        "fira-sans/FiraSans-Medium.ttf",
+        "fira-sans/FiraSans-MediumItalic.ttf",
+        "fira-sans/FiraSans-Regular.ttf",
+        "fira-sans/FiraSans-SemiBold.ttf",
+        "fira-sans/FiraSans-SemiBoldItalic.ttf",
+        "fira-sans/FiraSans-Thin.ttf",
+        "fira-sans/FiraSans-ThinItalic.ttf"
+      ],
+      "notices": [
+        "fira-sans/OFL.txt"
+      ]
+    },
+    {
+      "id": "quicksand",
+      "displayName": "Quicksand",
+      "version": "3.006",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/sans/quicksand",
+      "files": [
+        "quicksand/Quicksand[wght].ttf"
+      ],
+      "notices": [
+        "quicksand/OFL.txt"
+      ]
+    },
+    {
+      "id": "encode-sans-expanded",
+      "displayName": "Encode Sans Expanded",
+      "version": "2.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/sans/encodesansexpanded",
+      "files": [
+        "encode-sans-expanded/EncodeSansExpanded-Black.ttf",
+        "encode-sans-expanded/EncodeSansExpanded-Bold.ttf",
+        "encode-sans-expanded/EncodeSansExpanded-ExtraBold.ttf",
+        "encode-sans-expanded/EncodeSansExpanded-ExtraLight.ttf",
+        "encode-sans-expanded/EncodeSansExpanded-Light.ttf",
+        "encode-sans-expanded/EncodeSansExpanded-Medium.ttf",
+        "encode-sans-expanded/EncodeSansExpanded-Regular.ttf",
+        "encode-sans-expanded/EncodeSansExpanded-SemiBold.ttf",
+        "encode-sans-expanded/EncodeSansExpanded-Thin.ttf"
+      ],
+      "notices": [
+        "encode-sans-expanded/FONTLOG.txt",
+        "encode-sans-expanded/OFL.txt"
+      ]
+    },
+    {
+      "id": "atkinson-hyperlegible-next",
+      "displayName": "Atkinson Hyperlegible Next",
+      "version": "2.001",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/sans/atkinsonhyperlegiblenext",
+      "files": [
+        "atkinson-hyperlegible-next/AtkinsonHyperlegibleNext-Italic[wght].ttf",
+        "atkinson-hyperlegible-next/AtkinsonHyperlegibleNext[wght].ttf"
+      ],
+      "notices": [
+        "atkinson-hyperlegible-next/OFL.txt"
+      ]
+    }
+  ],
+  "holds": []
+}

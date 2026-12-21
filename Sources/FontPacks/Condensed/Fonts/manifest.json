@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "pack": "condensed",
+  "families": [
+    {
+      "id": "roboto-condensed",
+      "displayName": "Roboto Condensed",
+      "version": "3.008",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/condensed/robotocondensed",
+      "files": [
+        "roboto-condensed/RobotoCondensed-Italic[wght].ttf",
+        "roboto-condensed/RobotoCondensed[wght].ttf"
+      ],
+      "notices": [
+        "roboto-condensed/OFL.txt"
+      ]
+    },
+    {
+      "id": "ibm-plex-sans-condensed",
+      "displayName": "IBM Plex Sans Condensed",
+      "version": "1.003",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/condensed/ibmplexsanscondensed",
+      "files": [
+        "ibm-plex-sans-condensed/IBMPlexSansCondensed-Bold.ttf",
+        "ibm-plex-sans-condensed/IBMPlexSansCondensed-BoldItalic.ttf",
+        "ibm-plex-sans-condensed/IBMPlexSansCondensed-ExtraLight.ttf",
+        "ibm-plex-sans-condensed/IBMPlexSansCondensed-ExtraLightItalic.ttf",
+        "ibm-plex-sans-condensed/IBMPlexSansCondensed-Italic.ttf",
+        "ibm-plex-sans-condensed/IBMPlexSansCondensed-Light.ttf",
+        "ibm-plex-sans-condensed/IBMPlexSansCondensed-LightItalic.ttf",
+        "ibm-plex-sans-condensed/IBMPlexSansCondensed-Medium.ttf",
+        "ibm-plex-sans-condensed/IBMPlexSansCondensed-MediumItalic.ttf",
+        "ibm-plex-sans-condensed/IBMPlexSansCondensed-Regular.ttf",
+        "ibm-plex-sans-condensed/IBMPlexSansCondensed-SemiBold.ttf",
+        "ibm-plex-sans-condensed/IBMPlexSansCondensed-SemiBoldItalic.ttf",
+        "ibm-plex-sans-condensed/IBMPlexSansCondensed-Thin.ttf",
+        "ibm-plex-sans-condensed/IBMPlexSansCondensed-ThinItalic.ttf"
+      ],
+      "notices": [
+        "ibm-plex-sans-condensed/OFL.txt"
+      ]
+    },
+    {
+      "id": "fira-sans-condensed",
+      "displayName": "Fira Sans Condensed",
+      "version": "4.203",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/condensed/firasanscondensed",
+      "files": [
+        "fira-sans-condensed/FiraSansCondensed-Black.ttf",
+        "fira-sans-condensed/FiraSansCondensed-BlackItalic.ttf",
+        "fira-sans-condensed/FiraSansCondensed-Bold.ttf",
+        "fira-sans-condensed/FiraSansCondensed-BoldItalic.ttf",
+        "fira-sans-condensed/FiraSansCondensed-ExtraBold.ttf",
+        "fira-sans-condensed/FiraSansCondensed-ExtraBoldItalic.ttf",
+        "fira-sans-condensed/FiraSansCondensed-ExtraLight.ttf",
+        "fira-sans-condensed/FiraSansCondensed-ExtraLightItalic.ttf",
+        "fira-sans-condensed/FiraSansCondensed-Italic.ttf",
+        "fira-sans-condensed/FiraSansCondensed-Light.ttf",
+        "fira-sans-condensed/FiraSansCondensed-LightItalic.ttf",
+        "fira-sans-condensed/FiraSansCondensed-Medium.ttf",
+        "fira-sans-condensed/FiraSansCondensed-MediumItalic.ttf",
+        "fira-sans-condensed/FiraSansCondensed-Regular.ttf",
+        "fira-sans-condensed/FiraSansCondensed-SemiBold.ttf",
+        "fira-sans-condensed/FiraSansCondensed-SemiBoldItalic.ttf",
+        "fira-sans-condensed/FiraSansCondensed-Thin.ttf",
+        "fira-sans-condensed/FiraSansCondensed-ThinItalic.ttf"
+      ],
+      "notices": [
+        "fira-sans-condensed/OFL.txt"
+      ]
+    },
+    {
+      "id": "oswald",
+      "displayName": "Oswald",
+      "version": "4.103",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/condensed/oswald",
+      "files": [
+        "oswald/Oswald[wght].ttf"
+      ],
+      "notices": [
+        "oswald/FONTLOG.txt",
+        "oswald/OFL.txt"
+      ]
+    },
+    {
+      "id": "barlow-condensed",
+      "displayName": "Barlow Condensed",
+      "version": "1.408",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/condensed/barlowcondensed",
+      "files": [
+        "barlow-condensed/BarlowCondensed-Black.ttf",
+        "barlow-condensed/BarlowCondensed-BlackItalic.ttf",
+        "barlow-condensed/BarlowCondensed-Bold.ttf",
+        "barlow-condensed/BarlowCondensed-BoldItalic.ttf",
+        "barlow-condensed/BarlowCondensed-ExtraBold.ttf",
+        "barlow-condensed/BarlowCondensed-ExtraBoldItalic.ttf",
+        "barlow-condensed/BarlowCondensed-ExtraLight.ttf",
+        "barlow-condensed/BarlowCondensed-ExtraLightItalic.ttf",
+        "barlow-condensed/BarlowCondensed-Italic.ttf",
+        "barlow-condensed/BarlowCondensed-Light.ttf",
+        "barlow-condensed/BarlowCondensed-LightItalic.ttf",
+        "barlow-condensed/BarlowCondensed-Medium.ttf",
+        "barlow-condensed/BarlowCondensed-MediumItalic.ttf",
+        "barlow-condensed/BarlowCondensed-Regular.ttf",
+        "barlow-condensed/BarlowCondensed-SemiBold.ttf",
+        "barlow-condensed/BarlowCondensed-SemiBoldItalic.ttf",
+        "barlow-condensed/BarlowCondensed-Thin.ttf",
+        "barlow-condensed/BarlowCondensed-ThinItalic.ttf"
+      ],
+      "notices": [
+        "barlow-condensed/OFL.txt"
+      ]
+    },
+    {
+      "id": "d-din-condensed",
+      "displayName": "D-DIN Condensed",
+      "version": "1.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/condensed/ddincondensed",
+      "files": [
+        "d-din-condensed/D-DINCondensed.otf",
+        "d-din-condensed/D-DINCondensed-Bold.otf"
+      ],
+      "notices": [
+        "d-din-condensed/CC-BY-SA-4.0.txt",
+        "d-din-condensed/FONTLOG.txt",
+        "d-din-condensed/OFL-1.1.txt",
+        "d-din-condensed/README.md"
+      ]
+    },
+    {
+      "id": "libre-caslon-condensed",
+      "displayName": "Libre Caslon Condensed",
+      "version": "2.000",
+      "license": "OFL-1.1",
+      "source": "Vendor/Fonts/condensed/librecasloncondensed",
+      "files": [
+        "libre-caslon-condensed/LibreCaslonCondensed-Italic[wght].ttf",
+        "libre-caslon-condensed/LibreCaslonCondensed[wght].ttf"
+      ],
+      "notices": [
+        "libre-caslon-condensed/OFL.txt"
+      ]
+    }
+  ],
+  "holds": []
+}

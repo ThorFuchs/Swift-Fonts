@@ -205,7 +205,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "ibm-plex-sans",
+        "pack": "sans",
+        "version": "3.201",
+        "license": "OFL-1.1",
+        "files": [
+          "ibm-plex-sans/IBMPlexSans-Italic[wdth,wght].ttf",
+          "ibm-plex-sans/IBMPlexSans[wdth,wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W01_SOURCE_VERIFIED_Q01_RECOMMENDATION_NATIVE_HOLD",
@@ -236,7 +244,16 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "libertinus-sans",
+        "pack": "sans",
+        "version": "7.051",
+        "license": "OFL-1.1",
+        "files": [
+          "libertinus-sans/LibertinusSans-Bold.ttf",
+          "libertinus-sans/LibertinusSans-Italic.ttf",
+          "libertinus-sans/LibertinusSans-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W01_SOURCE_VERIFIED_Q01_RECOMMENDATION_NATIVE_HOLD",
@@ -267,7 +284,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "roboto",
+        "pack": "sans",
+        "version": "3.015",
+        "license": "OFL-1.1",
+        "files": [
+          "roboto/Roboto-Italic[wdth,wght].ttf",
+          "roboto/Roboto[wdth,wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W01_SOURCE_VERIFIED_Q01_RECOMMENDATION_NATIVE_HOLD",
@@ -298,7 +323,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "inter",
+        "pack": "sans",
+        "version": "4.001",
+        "license": "OFL-1.1",
+        "files": [
+          "inter/Inter-Italic[opsz,wght].ttf",
+          "inter/Inter[opsz,wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W01_SOURCE_VERIFIED_Q01_RECOMMENDATION_NATIVE_HOLD",
@@ -329,7 +362,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "montserrat",
+        "pack": "sans",
+        "version": "9.000",
+        "license": "OFL-1.1",
+        "files": [
+          "montserrat/Montserrat-Italic[wght].ttf",
+          "montserrat/Montserrat[wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W01_SOURCE_VERIFIED_Q01_RECOMMENDATION_NATIVE_HOLD",
@@ -360,7 +401,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "space-grotesk",
+        "pack": "sans",
+        "version": "2.000",
+        "license": "OFL-1.1",
+        "files": [
+          "space-grotesk/SpaceGrotesk[wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W01_SOURCE_VERIFIED_Q01_RECOMMENDATION_NATIVE_HOLD",
@@ -391,7 +439,31 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "fira-sans",
+        "pack": "sans",
+        "version": "4.203",
+        "license": "OFL-1.1",
+        "files": [
+          "fira-sans/FiraSans-Black.ttf",
+          "fira-sans/FiraSans-BlackItalic.ttf",
+          "fira-sans/FiraSans-Bold.ttf",
+          "fira-sans/FiraSans-BoldItalic.ttf",
+          "fira-sans/FiraSans-ExtraBold.ttf",
+          "fira-sans/FiraSans-ExtraBoldItalic.ttf",
+          "fira-sans/FiraSans-ExtraLight.ttf",
+          "fira-sans/FiraSans-ExtraLightItalic.ttf",
+          "fira-sans/FiraSans-Italic.ttf",
+          "fira-sans/FiraSans-Light.ttf",
+          "fira-sans/FiraSans-LightItalic.ttf",
+          "fira-sans/FiraSans-Medium.ttf",
+          "fira-sans/FiraSans-MediumItalic.ttf",
+          "fira-sans/FiraSans-Regular.ttf",
+          "fira-sans/FiraSans-SemiBold.ttf",
+          "fira-sans/FiraSans-SemiBoldItalic.ttf",
+          "fira-sans/FiraSans-Thin.ttf",
+          "fira-sans/FiraSans-ThinItalic.ttf"
+        ]
       },
       "qualification": {
         "status": "W01_SOURCE_VERIFIED_Q01_RECOMMENDATION_NATIVE_HOLD",
@@ -422,7 +494,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "quicksand",
+        "pack": "sans",
+        "version": "3.006",
+        "license": "OFL-1.1",
+        "files": [
+          "quicksand/Quicksand[wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W01_SOURCE_VERIFIED_Q01_RECOMMENDATION_NATIVE_HOLD",
@@ -455,7 +534,22 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "encode-sans-expanded",
+        "pack": "sans",
+        "version": "2.000",
+        "license": "OFL-1.1",
+        "files": [
+          "encode-sans-expanded/EncodeSansExpanded-Black.ttf",
+          "encode-sans-expanded/EncodeSansExpanded-Bold.ttf",
+          "encode-sans-expanded/EncodeSansExpanded-ExtraBold.ttf",
+          "encode-sans-expanded/EncodeSansExpanded-ExtraLight.ttf",
+          "encode-sans-expanded/EncodeSansExpanded-Light.ttf",
+          "encode-sans-expanded/EncodeSansExpanded-Medium.ttf",
+          "encode-sans-expanded/EncodeSansExpanded-Regular.ttf",
+          "encode-sans-expanded/EncodeSansExpanded-SemiBold.ttf",
+          "encode-sans-expanded/EncodeSansExpanded-Thin.ttf"
+        ]
       },
       "qualification": {
         "status": "W01_SOURCE_VERIFIED_Q01_RECOMMENDATION_NATIVE_HOLD",
@@ -486,7 +580,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "atkinson-hyperlegible-next",
+        "pack": "sans",
+        "version": "2.001",
+        "license": "OFL-1.1",
+        "files": [
+          "atkinson-hyperlegible-next/AtkinsonHyperlegibleNext-Italic[wght].ttf",
+          "atkinson-hyperlegible-next/AtkinsonHyperlegibleNext[wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W01_SOURCE_VERIFIED_Q01_RECOMMENDATION_NATIVE_HOLD",
@@ -518,7 +620,27 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "ibm-plex-serif",
+        "pack": "serif",
+        "version": "2.006",
+        "license": "OFL-1.1",
+        "files": [
+          "ibm-plex-serif/IBMPlexSerif-Bold.ttf",
+          "ibm-plex-serif/IBMPlexSerif-BoldItalic.ttf",
+          "ibm-plex-serif/IBMPlexSerif-ExtraLight.ttf",
+          "ibm-plex-serif/IBMPlexSerif-ExtraLightItalic.ttf",
+          "ibm-plex-serif/IBMPlexSerif-Italic.ttf",
+          "ibm-plex-serif/IBMPlexSerif-Light.ttf",
+          "ibm-plex-serif/IBMPlexSerif-LightItalic.ttf",
+          "ibm-plex-serif/IBMPlexSerif-Medium.ttf",
+          "ibm-plex-serif/IBMPlexSerif-MediumItalic.ttf",
+          "ibm-plex-serif/IBMPlexSerif-Regular.ttf",
+          "ibm-plex-serif/IBMPlexSerif-SemiBold.ttf",
+          "ibm-plex-serif/IBMPlexSerif-SemiBoldItalic.ttf",
+          "ibm-plex-serif/IBMPlexSerif-Thin.ttf",
+          "ibm-plex-serif/IBMPlexSerif-ThinItalic.ttf"
+        ]
       },
       "qualification": {
         "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
@@ -545,7 +667,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "source-serif-4",
+        "pack": "serif",
+        "version": "4.004",
+        "license": "OFL-1.1",
+        "files": [
+          "source-serif-4/SourceSerif4-Italic[opsz,wght].ttf",
+          "source-serif-4/SourceSerif4[opsz,wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
@@ -572,7 +702,19 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "libertinus-serif",
+        "pack": "serif",
+        "version": "7.051",
+        "license": "OFL-1.1",
+        "files": [
+          "libertinus-serif/LibertinusSerif-Bold.ttf",
+          "libertinus-serif/LibertinusSerif-BoldItalic.ttf",
+          "libertinus-serif/LibertinusSerif-Italic.ttf",
+          "libertinus-serif/LibertinusSerif-Regular.ttf",
+          "libertinus-serif/LibertinusSerif-SemiBold.ttf",
+          "libertinus-serif/LibertinusSerif-SemiBoldItalic.ttf"
+        ]
       },
       "qualification": {
         "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
@@ -599,7 +741,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "roboto-serif",
+        "pack": "serif",
+        "version": "1.008",
+        "license": "OFL-1.1",
+        "files": [
+          "roboto-serif/RobotoSerif-Italic[GRAD,opsz,wdth,wght].ttf",
+          "roboto-serif/RobotoSerif[GRAD,opsz,wdth,wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
@@ -626,7 +776,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "eb-garamond",
+        "pack": "serif",
+        "version": "1.003",
+        "license": "OFL-1.1",
+        "files": [
+          "eb-garamond/EBGaramond-Italic[wght].ttf",
+          "eb-garamond/EBGaramond[wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
@@ -653,7 +811,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "libre-caslon-text",
+        "pack": "serif",
+        "version": "2.000",
+        "license": "OFL-1.1",
+        "files": [
+          "libre-caslon-text/LibreCaslonText-Italic[wght].ttf",
+          "libre-caslon-text/LibreCaslonText[wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
@@ -680,7 +846,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "libre-baskerville",
+        "pack": "serif",
+        "version": "2.005",
+        "license": "OFL-1.1",
+        "files": [
+          "libre-baskerville/LibreBaskerville-Italic[wght].ttf",
+          "libre-baskerville/LibreBaskerville[wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
@@ -707,7 +881,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "bodoni-moda",
+        "pack": "serif",
+        "version": "2.005",
+        "license": "OFL-1.1",
+        "files": [
+          "bodoni-moda/BodoniModa-Italic[opsz,wght].ttf",
+          "bodoni-moda/BodoniModa[opsz,wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
@@ -734,7 +916,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "alegreya",
+        "pack": "serif",
+        "version": "2.009",
+        "license": "OFL-1.1",
+        "files": [
+          "alegreya/Alegreya-Italic[wght].ttf",
+          "alegreya/Alegreya[wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
@@ -763,7 +953,23 @@
         "archiveSha256": "313e64963ba27851356060a725d36ce01680e5c5c63f46e4b40f15741c043e21"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "gentium",
+        "pack": "serif",
+        "version": "7.000",
+        "license": "OFL-1.1",
+        "files": [
+          "gentium/Gentium-Bold.ttf",
+          "gentium/Gentium-BoldItalic.ttf",
+          "gentium/Gentium-ExtraBold.ttf",
+          "gentium/Gentium-ExtraBoldItalic.ttf",
+          "gentium/Gentium-Italic.ttf",
+          "gentium/Gentium-Medium.ttf",
+          "gentium/Gentium-MediumItalic.ttf",
+          "gentium/Gentium-Regular.ttf",
+          "gentium/Gentium-SemiBold.ttf",
+          "gentium/Gentium-SemiBoldItalic.ttf"
+        ]
       },
       "qualification": {
         "status": "W02_SOURCE_VERIFIED_Q02_VISUAL_NATIVE_HOLD",
@@ -790,7 +996,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "bitter",
+        "pack": "slab",
+        "version": "3.021",
+        "license": "OFL-1.1",
+        "files": [
+          "bitter/Bitter-Italic[wght].ttf",
+          "bitter/Bitter[wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W03_SOURCE_VERIFIED_Q03_VISUAL_NATIVE_HOLD",
@@ -817,7 +1031,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "roboto-slab",
+        "pack": "slab",
+        "version": "2.002",
+        "license": "Apache-2.0",
+        "files": [
+          "roboto-slab/RobotoSlab[wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W03_SOURCE_VERIFIED_Q03_VISUAL_NATIVE_HOLD",
@@ -844,7 +1065,17 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "arvo",
+        "pack": "slab",
+        "version": "1.006",
+        "license": "OFL-1.1",
+        "files": [
+          "arvo/Arvo-Bold.ttf",
+          "arvo/Arvo-BoldItalic.ttf",
+          "arvo/Arvo-Italic.ttf",
+          "arvo/Arvo-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W03_SOURCE_VERIFIED_Q03_VISUAL_NATIVE_HOLD",
@@ -871,7 +1102,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "besley",
+        "pack": "slab",
+        "version": "2.001",
+        "license": "OFL-1.1",
+        "files": [
+          "besley/Besley-Italic[wght].ttf",
+          "besley/Besley[wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W03_SOURCE_VERIFIED_Q03_VISUAL_NATIVE_HOLD",
@@ -898,7 +1137,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "josefin-slab",
+        "pack": "slab",
+        "version": "2.100",
+        "license": "OFL-1.1",
+        "files": [
+          "josefin-slab/JosefinSlab-Italic[wght].ttf",
+          "josefin-slab/JosefinSlab[wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W03_SOURCE_VERIFIED_Q03_VISUAL_NATIVE_HOLD",
@@ -925,7 +1172,18 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "biorhyme-expanded",
+        "pack": "slab",
+        "version": "1.001",
+        "license": "OFL-1.1",
+        "files": [
+          "biorhyme-expanded/BioRhymeExpanded-Bold.ttf",
+          "biorhyme-expanded/BioRhymeExpanded-ExtraBold.ttf",
+          "biorhyme-expanded/BioRhymeExpanded-ExtraLight.ttf",
+          "biorhyme-expanded/BioRhymeExpanded-Light.ttf",
+          "biorhyme-expanded/BioRhymeExpanded-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W03_SOURCE_VERIFIED_Q03_VISUAL_NATIVE_HOLD",
@@ -991,7 +1249,27 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "ibm-plex-mono",
+        "pack": "mono",
+        "version": "2.003",
+        "license": "OFL-1.1",
+        "files": [
+          "ibm-plex-mono/IBMPlexMono-Bold.ttf",
+          "ibm-plex-mono/IBMPlexMono-BoldItalic.ttf",
+          "ibm-plex-mono/IBMPlexMono-ExtraLight.ttf",
+          "ibm-plex-mono/IBMPlexMono-ExtraLightItalic.ttf",
+          "ibm-plex-mono/IBMPlexMono-Italic.ttf",
+          "ibm-plex-mono/IBMPlexMono-Light.ttf",
+          "ibm-plex-mono/IBMPlexMono-LightItalic.ttf",
+          "ibm-plex-mono/IBMPlexMono-Medium.ttf",
+          "ibm-plex-mono/IBMPlexMono-MediumItalic.ttf",
+          "ibm-plex-mono/IBMPlexMono-Regular.ttf",
+          "ibm-plex-mono/IBMPlexMono-SemiBold.ttf",
+          "ibm-plex-mono/IBMPlexMono-SemiBoldItalic.ttf",
+          "ibm-plex-mono/IBMPlexMono-Thin.ttf",
+          "ibm-plex-mono/IBMPlexMono-ThinItalic.ttf"
+        ]
       },
       "qualification": {
         "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
@@ -1018,7 +1296,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "source-code-pro",
+        "pack": "mono",
+        "version": "1.026",
+        "license": "OFL-1.1",
+        "files": [
+          "source-code-pro/SourceCodePro-Italic[wght].ttf",
+          "source-code-pro/SourceCodePro[wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
@@ -1045,7 +1331,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "libertinus-mono",
+        "pack": "mono",
+        "version": "7.051",
+        "license": "OFL-1.1",
+        "files": [
+          "libertinus-mono/LibertinusMono-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
@@ -1072,7 +1365,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "roboto-mono",
+        "pack": "mono",
+        "version": "3.001",
+        "license": "OFL-1.1",
+        "files": [
+          "roboto-mono/RobotoMono-Italic[wght].ttf",
+          "roboto-mono/RobotoMono[wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
@@ -1099,7 +1400,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "jetbrains-mono",
+        "pack": "mono",
+        "version": "2.211",
+        "license": "OFL-1.1",
+        "files": [
+          "jetbrains-mono/JetBrainsMono-Italic[wght].ttf",
+          "jetbrains-mono/JetBrainsMono[wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
@@ -1126,7 +1435,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "fira-code",
+        "pack": "mono",
+        "version": "5.002",
+        "license": "OFL-1.1",
+        "files": [
+          "fira-code/FiraCode[wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
@@ -1155,7 +1471,17 @@
         "archiveSha256": "f49675c7309b3abf235f906698eadba20aac2e3250e9fb3bbeb6ade8683fba02"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "iosevka-fixed-normal-width",
+        "pack": "mono",
+        "version": "34.090",
+        "license": "OFL-1.1",
+        "files": [
+          "iosevka-fixed-normal-width/IosevkaFixed-Bold.ttf",
+          "iosevka-fixed-normal-width/IosevkaFixed-BoldItalic.ttf",
+          "iosevka-fixed-normal-width/IosevkaFixed-Italic.ttf",
+          "iosevka-fixed-normal-width/IosevkaFixed-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
@@ -1182,7 +1508,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "atkinson-hyperlegible-mono",
+        "pack": "mono",
+        "version": "2.001",
+        "license": "OFL-1.1",
+        "files": [
+          "atkinson-hyperlegible-mono/AtkinsonHyperlegibleMono-Italic[wght].ttf",
+          "atkinson-hyperlegible-mono/AtkinsonHyperlegibleMono[wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
@@ -1209,7 +1543,17 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "courier-prime",
+        "pack": "mono",
+        "version": "3.018",
+        "license": "OFL-1.1",
+        "files": [
+          "courier-prime/CourierPrime-Bold.ttf",
+          "courier-prime/CourierPrime-BoldItalic.ttf",
+          "courier-prime/CourierPrime-Italic.ttf",
+          "courier-prime/CourierPrime-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
@@ -1237,7 +1581,18 @@
         "archiveSha256": "abe51f3310726bc1b2a3e92a28633263bfe58d053117a1d77c3d762297b3207d"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "compagnon",
+        "pack": "mono",
+        "version": "1.000",
+        "license": "OFL-1.1",
+        "files": [
+          "compagnon/Compagnon-Bold.otf",
+          "compagnon/Compagnon-Light.otf",
+          "compagnon/Compagnon-LightItalic.otf",
+          "compagnon/Compagnon-Medium.otf",
+          "compagnon/Compagnon-Roman.otf"
+        ]
       },
       "qualification": {
         "status": "W04_SOURCE_VERIFIED_Q04_VISUAL_NATIVE_HOLD",
@@ -1264,7 +1619,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "roboto-condensed",
+        "pack": "condensed",
+        "version": "3.008",
+        "license": "OFL-1.1",
+        "files": [
+          "roboto-condensed/RobotoCondensed-Italic[wght].ttf",
+          "roboto-condensed/RobotoCondensed[wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W05_SOURCE_VERIFIED_Q05_VISUAL_NATIVE_HOLD",
@@ -1291,7 +1654,27 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "ibm-plex-sans-condensed",
+        "pack": "condensed",
+        "version": "1.003",
+        "license": "OFL-1.1",
+        "files": [
+          "ibm-plex-sans-condensed/IBMPlexSansCondensed-Bold.ttf",
+          "ibm-plex-sans-condensed/IBMPlexSansCondensed-BoldItalic.ttf",
+          "ibm-plex-sans-condensed/IBMPlexSansCondensed-ExtraLight.ttf",
+          "ibm-plex-sans-condensed/IBMPlexSansCondensed-ExtraLightItalic.ttf",
+          "ibm-plex-sans-condensed/IBMPlexSansCondensed-Italic.ttf",
+          "ibm-plex-sans-condensed/IBMPlexSansCondensed-Light.ttf",
+          "ibm-plex-sans-condensed/IBMPlexSansCondensed-LightItalic.ttf",
+          "ibm-plex-sans-condensed/IBMPlexSansCondensed-Medium.ttf",
+          "ibm-plex-sans-condensed/IBMPlexSansCondensed-MediumItalic.ttf",
+          "ibm-plex-sans-condensed/IBMPlexSansCondensed-Regular.ttf",
+          "ibm-plex-sans-condensed/IBMPlexSansCondensed-SemiBold.ttf",
+          "ibm-plex-sans-condensed/IBMPlexSansCondensed-SemiBoldItalic.ttf",
+          "ibm-plex-sans-condensed/IBMPlexSansCondensed-Thin.ttf",
+          "ibm-plex-sans-condensed/IBMPlexSansCondensed-ThinItalic.ttf"
+        ]
       },
       "qualification": {
         "status": "W05_SOURCE_VERIFIED_Q05_VISUAL_NATIVE_HOLD",
@@ -1318,7 +1701,31 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "fira-sans-condensed",
+        "pack": "condensed",
+        "version": "4.203",
+        "license": "OFL-1.1",
+        "files": [
+          "fira-sans-condensed/FiraSansCondensed-Black.ttf",
+          "fira-sans-condensed/FiraSansCondensed-BlackItalic.ttf",
+          "fira-sans-condensed/FiraSansCondensed-Bold.ttf",
+          "fira-sans-condensed/FiraSansCondensed-BoldItalic.ttf",
+          "fira-sans-condensed/FiraSansCondensed-ExtraBold.ttf",
+          "fira-sans-condensed/FiraSansCondensed-ExtraBoldItalic.ttf",
+          "fira-sans-condensed/FiraSansCondensed-ExtraLight.ttf",
+          "fira-sans-condensed/FiraSansCondensed-ExtraLightItalic.ttf",
+          "fira-sans-condensed/FiraSansCondensed-Italic.ttf",
+          "fira-sans-condensed/FiraSansCondensed-Light.ttf",
+          "fira-sans-condensed/FiraSansCondensed-LightItalic.ttf",
+          "fira-sans-condensed/FiraSansCondensed-Medium.ttf",
+          "fira-sans-condensed/FiraSansCondensed-MediumItalic.ttf",
+          "fira-sans-condensed/FiraSansCondensed-Regular.ttf",
+          "fira-sans-condensed/FiraSansCondensed-SemiBold.ttf",
+          "fira-sans-condensed/FiraSansCondensed-SemiBoldItalic.ttf",
+          "fira-sans-condensed/FiraSansCondensed-Thin.ttf",
+          "fira-sans-condensed/FiraSansCondensed-ThinItalic.ttf"
+        ]
       },
       "qualification": {
         "status": "W05_SOURCE_VERIFIED_Q05_VISUAL_NATIVE_HOLD",
@@ -1345,7 +1752,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "oswald",
+        "pack": "condensed",
+        "version": "4.103",
+        "license": "OFL-1.1",
+        "files": [
+          "oswald/Oswald[wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W05_SOURCE_VERIFIED_Q05_VISUAL_NATIVE_HOLD",
@@ -1372,7 +1786,31 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "barlow-condensed",
+        "pack": "condensed",
+        "version": "1.408",
+        "license": "OFL-1.1",
+        "files": [
+          "barlow-condensed/BarlowCondensed-Black.ttf",
+          "barlow-condensed/BarlowCondensed-BlackItalic.ttf",
+          "barlow-condensed/BarlowCondensed-Bold.ttf",
+          "barlow-condensed/BarlowCondensed-BoldItalic.ttf",
+          "barlow-condensed/BarlowCondensed-ExtraBold.ttf",
+          "barlow-condensed/BarlowCondensed-ExtraBoldItalic.ttf",
+          "barlow-condensed/BarlowCondensed-ExtraLight.ttf",
+          "barlow-condensed/BarlowCondensed-ExtraLightItalic.ttf",
+          "barlow-condensed/BarlowCondensed-Italic.ttf",
+          "barlow-condensed/BarlowCondensed-Light.ttf",
+          "barlow-condensed/BarlowCondensed-LightItalic.ttf",
+          "barlow-condensed/BarlowCondensed-Medium.ttf",
+          "barlow-condensed/BarlowCondensed-MediumItalic.ttf",
+          "barlow-condensed/BarlowCondensed-Regular.ttf",
+          "barlow-condensed/BarlowCondensed-SemiBold.ttf",
+          "barlow-condensed/BarlowCondensed-SemiBoldItalic.ttf",
+          "barlow-condensed/BarlowCondensed-Thin.ttf",
+          "barlow-condensed/BarlowCondensed-ThinItalic.ttf"
+        ]
       },
       "qualification": {
         "status": "W05_SOURCE_VERIFIED_Q05_VISUAL_NATIVE_HOLD",
@@ -1399,7 +1837,15 @@
         "upstreamCommit": "e199c8441e758d6e492cd01ef52c3c67ba4bae26"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "d-din-condensed",
+        "pack": "condensed",
+        "version": "1.000",
+        "license": "OFL-1.1",
+        "files": [
+          "d-din-condensed/D-DINCondensed.otf",
+          "d-din-condensed/D-DINCondensed-Bold.otf"
+        ]
       },
       "qualification": {
         "status": "W05_SOURCE_VERIFIED_Q05_VISUAL_NATIVE_HOLD",
@@ -1427,7 +1873,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "libre-caslon-condensed",
+        "pack": "condensed",
+        "version": "2.000",
+        "license": "OFL-1.1",
+        "files": [
+          "libre-caslon-condensed/LibreCaslonCondensed-Italic[wght].ttf",
+          "libre-caslon-condensed/LibreCaslonCondensed[wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W05_SOURCE_VERIFIED_Q05_VISUAL_NATIVE_HOLD",
@@ -1454,7 +1908,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "caveat",
+        "pack": "handwritten",
+        "version": "2.000",
+        "license": "OFL-1.1",
+        "files": [
+          "caveat/Caveat[wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W06_SOURCE_VERIFIED_Q06_VISUAL_NATIVE_HOLD",
@@ -1481,7 +1942,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "architects-daughter",
+        "pack": "handwritten",
+        "version": "1.003",
+        "license": "OFL-1.1",
+        "files": [
+          "architects-daughter/ArchitectsDaughter-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W06_SOURCE_VERIFIED_Q06_VISUAL_NATIVE_HOLD",
@@ -1508,7 +1976,25 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "mali",
+        "pack": "handwritten",
+        "version": "1.000",
+        "license": "OFL-1.1",
+        "files": [
+          "mali/Mali-Bold.ttf",
+          "mali/Mali-BoldItalic.ttf",
+          "mali/Mali-ExtraLight.ttf",
+          "mali/Mali-ExtraLightItalic.ttf",
+          "mali/Mali-Italic.ttf",
+          "mali/Mali-Light.ttf",
+          "mali/Mali-LightItalic.ttf",
+          "mali/Mali-Medium.ttf",
+          "mali/Mali-MediumItalic.ttf",
+          "mali/Mali-Regular.ttf",
+          "mali/Mali-SemiBold.ttf",
+          "mali/Mali-SemiBoldItalic.ttf"
+        ]
       },
       "qualification": {
         "status": "W06_SOURCE_VERIFIED_Q06_VISUAL_NATIVE_HOLD",
@@ -1535,7 +2021,14 @@
         "upstreamCommit": "673108d52660aaa2edecf3f49257de02808efa06"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "pecita",
+        "pack": "handwritten",
+        "version": "5.400",
+        "license": "OFL-1.1",
+        "files": [
+          "pecita/Pecita.otf"
+        ]
       },
       "qualification": {
         "status": "W06_SOURCE_VERIFIED_Q06_VISUAL_NATIVE_HOLD",
@@ -1562,7 +2055,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "amatic-sc",
+        "pack": "handwritten",
+        "version": "2.505",
+        "license": "OFL-1.1",
+        "files": [
+          "amatic-sc/AmaticSC-Bold.ttf",
+          "amatic-sc/AmaticSC-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W06_SOURCE_VERIFIED_Q06_VISUAL_NATIVE_HOLD",
@@ -1589,7 +2090,16 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "kalam",
+        "pack": "handwritten",
+        "version": "2.001",
+        "license": "OFL-1.1",
+        "files": [
+          "kalam/Kalam-Bold.ttf",
+          "kalam/Kalam-Light.ttf",
+          "kalam/Kalam-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W06_SOURCE_VERIFIED_Q06_VISUAL_NATIVE_HOLD",
@@ -1616,7 +2126,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "shantell-sans",
+        "pack": "handwritten",
+        "version": "1.011",
+        "license": "OFL-1.1",
+        "files": [
+          "shantell-sans/ShantellSans-Italic[BNCE,INFM,SPAC,wght].ttf",
+          "shantell-sans/ShantellSans[BNCE,INFM,SPAC,wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W06_SOURCE_VERIFIED_Q06_VISUAL_NATIVE_HOLD",
@@ -1643,7 +2161,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "playwrite-de-grund",
+        "pack": "handwritten",
+        "version": "1.003",
+        "license": "OFL-1.1",
+        "files": [
+          "playwrite-de-grund/PlaywriteDEGrund[wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W06_SOURCE_VERIFIED_Q06_VISUAL_NATIVE_HOLD",
@@ -1670,7 +2195,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "uncial-antiqua",
+        "pack": "handwritten",
+        "version": "1.000",
+        "license": "OFL-1.1",
+        "files": [
+          "uncial-antiqua/UncialAntiqua-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W06_SOURCE_VERIFIED_Q06_VISUAL_NATIVE_HOLD",
@@ -1697,7 +2229,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "great-vibes",
+        "pack": "script",
+        "version": "1.103",
+        "license": "OFL-1.1",
+        "files": [
+          "great-vibes/GreatVibes-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W07_SOURCE_VERIFIED_Q07_VISUAL_NATIVE_HOLD",
@@ -1724,7 +2263,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "ballet",
+        "pack": "script",
+        "version": "1.100",
+        "license": "OFL-1.1",
+        "files": [
+          "ballet/Ballet[opsz].ttf"
+        ]
       },
       "qualification": {
         "status": "W07_SOURCE_VERIFIED_Q07_VISUAL_NATIVE_HOLD",
@@ -1751,7 +2297,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "pacifico",
+        "pack": "script",
+        "version": "3.001",
+        "license": "OFL-1.1",
+        "files": [
+          "pacifico/Pacifico-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W07_SOURCE_VERIFIED_Q07_VISUAL_NATIVE_HOLD",
@@ -1778,7 +2331,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "sacramento",
+        "pack": "script",
+        "version": "1.000",
+        "license": "OFL-1.1",
+        "files": [
+          "sacramento/Sacramento-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W07_SOURCE_VERIFIED_Q07_VISUAL_NATIVE_HOLD",
@@ -1805,7 +2365,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "tangerine",
+        "pack": "script",
+        "version": "1.301",
+        "license": "OFL-1.1",
+        "files": [
+          "tangerine/Tangerine-Bold.ttf",
+          "tangerine/Tangerine-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W07_SOURCE_VERIFIED_Q07_VISUAL_NATIVE_HOLD",
@@ -1832,7 +2400,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "mrs-saint-delafield",
+        "pack": "script",
+        "version": "1.000",
+        "license": "OFL-1.1",
+        "files": [
+          "mrs-saint-delafield/MrsSaintDelafield-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W07_SOURCE_VERIFIED_Q07_VISUAL_NATIVE_HOLD",
@@ -1859,7 +2434,19 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "comic-neue",
+        "pack": "comic",
+        "version": "2.003",
+        "license": "OFL-1.1",
+        "files": [
+          "comic-neue/ComicNeue-Bold.ttf",
+          "comic-neue/ComicNeue-BoldItalic.ttf",
+          "comic-neue/ComicNeue-Italic.ttf",
+          "comic-neue/ComicNeue-Light.ttf",
+          "comic-neue/ComicNeue-LightItalic.ttf",
+          "comic-neue/ComicNeue-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W08_SOURCE_VERIFIED_Q08_VISUAL_NATIVE_HOLD",
@@ -1886,7 +2473,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "delius",
+        "pack": "comic",
+        "version": "1.001",
+        "license": "OFL-1.1",
+        "files": [
+          "delius/Delius-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W08_SOURCE_VERIFIED_Q08_VISUAL_NATIVE_HOLD",
@@ -1915,7 +2509,14 @@
         "upstreamArchiveURL": "https://www.casper.tw/free-fonts/files/balloon-talk/BalloonTalk-1.000.9a033092.zip"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "balloon-talk",
+        "pack": "comic",
+        "version": "1.000",
+        "license": "OFL-1.1",
+        "files": [
+          "balloon-talk/BalloonTalk-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W08_SOURCE_VERIFIED_Q08_VISUAL_NATIVE_HOLD",
@@ -1943,7 +2544,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "bangers",
+        "pack": "comic",
+        "version": "2.100",
+        "license": "OFL-1.1",
+        "files": [
+          "bangers/Bangers-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W08_SOURCE_VERIFIED_Q08_VISUAL_NATIVE_HOLD",
@@ -1970,7 +2578,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "bubblegum-sans",
+        "pack": "comic",
+        "version": "1.001",
+        "license": "OFL-1.1",
+        "files": [
+          "bubblegum-sans/BubblegumSans-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W08_SOURCE_VERIFIED_Q08_VISUAL_NATIVE_HOLD",
@@ -1997,7 +2612,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "sedgwick-ave",
+        "pack": "graffiti",
+        "version": "1.000",
+        "license": "OFL-1.1",
+        "files": [
+          "sedgwick-ave/SedgwickAve-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W09_SOURCE_VERIFIED_Q09_VISUAL_NATIVE_HOLD",
@@ -2026,7 +2648,15 @@
         "upstreamArchiveURL": "https://ggbot.itch.io/bubblez-graffiti-font/purchase"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "bubblez-graffiti",
+        "pack": "graffiti",
+        "version": "1.000",
+        "license": "OFL-1.1",
+        "files": [
+          "bubblez-graffiti/BubblezGraffiti-Italic.ttf",
+          "bubblez-graffiti/BubblezGraffiti-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W09_SOURCE_VERIFIED_Q09_VISUAL_NATIVE_HOLD",
@@ -2055,7 +2685,16 @@
         "upstreamArchiveURL": "https://dl.dafont.com/dl/?f=graffiti_treat"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "graffiti-treat",
+        "pack": "graffiti",
+        "version": "3.002",
+        "license": "CC0-1.0",
+        "files": [
+          "graffiti-treat/Graffiti Treat.otf",
+          "graffiti-treat/Graffiti Treat Back.otf",
+          "graffiti-treat/Graffiti Treat Front.otf"
+        ]
       },
       "qualification": {
         "status": "W09_SOURCE_VERIFIED_Q09_VISUAL_NATIVE_HOLD",
@@ -2082,7 +2721,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "rubik-spray-paint",
+        "pack": "graffiti",
+        "version": "2.200",
+        "license": "OFL-1.1",
+        "files": [
+          "rubik-spray-paint/RubikSprayPaint-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W09_SOURCE_VERIFIED_Q09_VISUAL_NATIVE_HOLD",
@@ -2109,7 +2755,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "unifrakturmaguntia",
+        "pack": "blackletter",
+        "version": "2010.000",
+        "license": "OFL-1.1",
+        "files": [
+          "unifrakturmaguntia/UnifrakturMaguntia-Book.ttf"
+        ]
       },
       "qualification": {
         "status": "W10_SOURCE_VERIFIED_Q10_VISUAL_NATIVE_HOLD",
@@ -2136,7 +2789,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "pirata-one",
+        "pack": "blackletter",
+        "version": "1.001",
+        "license": "OFL-1.1",
+        "files": [
+          "pirata-one/PirataOne-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W10_SOURCE_VERIFIED_Q10_VISUAL_NATIVE_HOLD",
@@ -2162,7 +2822,14 @@
         "originType": "authorArchive"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "offenbacher-schwabacher-cat",
+        "pack": "blackletter",
+        "version": "1.000",
+        "license": "OFL (embedded author grant; version unspecified)",
+        "files": [
+          "offenbacher-schwabacher-cat/OfenbacherSchwabCAT.ttf"
+        ]
       },
       "qualification": {
         "status": "Q24_SPECIALIST_SOURCE_VERIFIED_NATIVE_EXPORT_HOLD",
@@ -2189,7 +2856,14 @@
         "archiveSha256": "3f3372a86a1e9df736d6c28fa2606fe69d293ccc5cc931594a7a107552e475e9"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "mala-tempora-currunt",
+        "pack": "blackletter",
+        "version": "1.121",
+        "license": "OFL-1.1",
+        "files": [
+          "mala-tempora-currunt/MalaTemporaCurrunt.ttf"
+        ]
       },
       "qualification": {
         "status": "W10_SOURCE_VERIFIED_Q10_VISUAL_NATIVE_HOLD",
@@ -2216,7 +2890,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "unifrakturcook",
+        "pack": "blackletter",
+        "version": "2011.000",
+        "license": "OFL-1.1",
+        "files": [
+          "unifrakturcook/UnifrakturCook-Bold.ttf"
+        ]
       },
       "qualification": {
         "status": "W10_SOURCE_VERIFIED_Q10_VISUAL_NATIVE_HOLD",
@@ -2243,7 +2924,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "germania-one",
+        "pack": "blackletter",
+        "version": "1.001",
+        "license": "OFL-1.1",
+        "files": [
+          "germania-one/GermaniaOne-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W10_SOURCE_VERIFIED_Q10_VISUAL_NATIVE_HOLD",
@@ -2270,7 +2958,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "grenze-gotisch",
+        "pack": "blackletter",
+        "version": "1.002",
+        "license": "OFL-1.1",
+        "files": [
+          "grenze-gotisch/GrenzeGotisch[wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W10_SOURCE_VERIFIED_Q10_VISUAL_NATIVE_HOLD",
@@ -2296,7 +2991,14 @@
         "originType": "texLiveInstalledReceipt"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "missaali",
+        "pack": "blackletter",
+        "version": "2.000",
+        "license": "OFL-1.1",
+        "files": [
+          "missaali/Missaali-Regular.otf"
+        ]
       },
       "qualification": {
         "status": "Q24_SPECIALIST_SOURCE_VERIFIED_NATIVE_EXPORT_HOLD",
@@ -2322,7 +3024,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "archivo-black",
+        "pack": "display",
+        "version": "1.006",
+        "license": "OFL-1.1",
+        "files": [
+          "archivo-black/ArchivoBlack-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W11_SOURCE_VERIFIED_Q11_VISUAL_NATIVE_HOLD",
@@ -2349,7 +3058,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "anton",
+        "pack": "display",
+        "version": "2.116",
+        "license": "OFL-1.1",
+        "files": [
+          "anton/Anton-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W11_SOURCE_VERIFIED_Q11_VISUAL_NATIVE_HOLD",
@@ -2376,7 +3092,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "bebas-neue",
+        "pack": "display",
+        "version": "2.000",
+        "license": "OFL-1.1",
+        "files": [
+          "bebas-neue/BebasNeue-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W11_SOURCE_VERIFIED_Q11_VISUAL_NATIVE_HOLD",
@@ -2403,7 +3126,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "bungee",
+        "pack": "display",
+        "version": "2.000",
+        "license": "OFL-1.1",
+        "files": [
+          "bungee/Bungee-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W11_SOURCE_VERIFIED_Q11_VISUAL_NATIVE_HOLD",
@@ -2430,7 +3160,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "ultra",
+        "pack": "display",
+        "version": "1.001",
+        "license": "Apache-2.0",
+        "files": [
+          "ultra/Ultra-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W11_SOURCE_VERIFIED_Q11_VISUAL_NATIVE_HOLD",
@@ -2457,7 +3194,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "alfa-slab-one",
+        "pack": "display",
+        "version": "2.000",
+        "license": "OFL-1.1",
+        "files": [
+          "alfa-slab-one/AlfaSlabOne-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W11_SOURCE_VERIFIED_Q11_VISUAL_NATIVE_HOLD",
@@ -2484,7 +3228,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "syncopate",
+        "pack": "display",
+        "version": "1.001",
+        "license": "Apache-2.0",
+        "files": [
+          "syncopate/Syncopate-Bold.ttf",
+          "syncopate/Syncopate-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W11_SOURCE_VERIFIED_Q11_VISUAL_NATIVE_HOLD",
@@ -2511,7 +3263,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "playfair-display",
+        "pack": "display",
+        "version": "1.203",
+        "license": "OFL-1.1",
+        "files": [
+          "playfair-display/PlayfairDisplay-Italic[wght].ttf",
+          "playfair-display/PlayfairDisplay[wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W11_SOURCE_VERIFIED_Q11_VISUAL_NATIVE_HOLD",
@@ -2538,7 +3298,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "cinzel",
+        "pack": "display",
+        "version": "2.000",
+        "license": "OFL-1.1",
+        "files": [
+          "cinzel/Cinzel[wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W11_SOURCE_VERIFIED_Q11_VISUAL_NATIVE_HOLD",
@@ -2565,7 +3332,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "libertinus-serif-display",
+        "pack": "display",
+        "version": "7.051",
+        "license": "OFL-1.1",
+        "files": [
+          "libertinus-serif-display/LibertinusSerifDisplay-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W11_SOURCE_VERIFIED_Q11_VISUAL_NATIVE_HOLD",
@@ -2592,7 +3366,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "instrument-serif",
+        "pack": "display",
+        "version": "1.000",
+        "license": "OFL-1.1",
+        "files": [
+          "instrument-serif/InstrumentSerif-Italic.ttf",
+          "instrument-serif/InstrumentSerif-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W11_SOURCE_VERIFIED_Q11_VISUAL_NATIVE_HOLD",
@@ -2619,7 +3401,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "abril-fatface",
+        "pack": "display",
+        "version": "1.001",
+        "license": "OFL-1.1",
+        "files": [
+          "abril-fatface/AbrilFatface-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W11_SOURCE_VERIFIED_Q11_VISUAL_NATIVE_HOLD",
@@ -2645,7 +3434,14 @@
         "originType": "authorExpandedDownload"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "gfs-nicefore",
+        "pack": "display",
+        "version": "1.000",
+        "license": "OFL-1.1",
+        "files": [
+          "gfs-nicefore/GFSNicefore.otf"
+        ]
       },
       "qualification": {
         "status": "Q24_SPECIALIST_SOURCE_VERIFIED_NATIVE_EXPORT_HOLD",
@@ -2671,7 +3467,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "black-ops-one",
+        "pack": "stencil",
+        "version": "1.004",
+        "license": "OFL-1.1",
+        "files": [
+          "black-ops-one/BlackOpsOne-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W12_SOURCE_VERIFIED_Q12_VISUAL_NATIVE_HOLD",
@@ -2698,7 +3501,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "allerta-stencil",
+        "pack": "stencil",
+        "version": "1.000",
+        "license": "OFL-1.1",
+        "files": [
+          "allerta-stencil/AllertaStencil-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W12_SOURCE_VERIFIED_Q12_VISUAL_NATIVE_HOLD",
@@ -2725,7 +3535,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "saira-stencil-one",
+        "pack": "stencil",
+        "version": "1.004",
+        "license": "OFL-1.1",
+        "files": [
+          "saira-stencil-one/SairaStencilOne-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W12_SOURCE_VERIFIED_Q12_VISUAL_NATIVE_HOLD",
@@ -2752,7 +3569,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "stardos-stencil",
+        "pack": "stencil",
+        "version": "1.001",
+        "license": "OFL-1.1",
+        "files": [
+          "stardos-stencil/StardosStencil-Bold.ttf",
+          "stardos-stencil/StardosStencil-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W12_SOURCE_VERIFIED_Q12_VISUAL_NATIVE_HOLD",
@@ -2779,7 +3604,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "big-shoulders-stencil",
+        "pack": "stencil",
+        "version": "2.001",
+        "license": "OFL-1.1",
+        "files": [
+          "big-shoulders-stencil/BigShouldersStencil[opsz,wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W12_SOURCE_VERIFIED_Q12_VISUAL_NATIVE_HOLD",
@@ -2805,7 +3637,14 @@
         "originType": "texLiveInstalledReceipt"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "libertinus-serif-initials",
+        "pack": "ornamental",
+        "version": "7.051",
+        "license": "OFL-1.1",
+        "files": [
+          "libertinus-serif-initials/LibertinusSerifInitials-Regular.otf"
+        ]
       },
       "qualification": {
         "status": "Q24_SPECIALIST_SOURCE_VERIFIED_NATIVE_EXPORT_HOLD",
@@ -2830,7 +3669,16 @@
         "originType": "authorExpandedDownload"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "eb-garamond-initials",
+        "pack": "ornamental",
+        "version": "11.000",
+        "license": "OFL-1.1",
+        "files": [
+          "eb-garamond-initials/EBGaramond-Initials.ttf",
+          "eb-garamond-initials/EBGaramond-InitialsF1.ttf",
+          "eb-garamond-initials/EBGaramond-InitialsF2.ttf"
+        ]
       },
       "qualification": {
         "status": "Q24_SPECIALIST_SOURCE_VERIFIED_NATIVE_EXPORT_HOLD",
@@ -2855,7 +3703,14 @@
         "originType": "authorExpandedDownload"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "gfs-eustace",
+        "pack": "ornamental",
+        "version": "1.000",
+        "license": "OFL-1.1",
+        "files": [
+          "gfs-eustace/GFSEustace.otf"
+        ]
       },
       "qualification": {
         "status": "Q24_SPECIALIST_SOURCE_VERIFIED_NATIVE_EXPORT_HOLD",
@@ -2881,7 +3736,16 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "cinzel-decorative",
+        "pack": "ornamental",
+        "version": "1.002",
+        "license": "OFL-1.1",
+        "files": [
+          "cinzel-decorative/CinzelDecorative-Black.ttf",
+          "cinzel-decorative/CinzelDecorative-Bold.ttf",
+          "cinzel-decorative/CinzelDecorative-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W13_SOURCE_VERIFIED_Q13_VISUAL_NATIVE_HOLD",
@@ -2907,7 +3771,14 @@
         "originType": "authorExpandedDownload"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "morris-jenson-initialen",
+        "pack": "ornamental",
+        "version": "1.000",
+        "license": "Public Domain (author declaration)",
+        "files": [
+          "morris-jenson-initialen/Morris Jenson Initialen.ttf"
+        ]
       },
       "qualification": {
         "status": "Q24_SPECIALIST_SOURCE_VERIFIED_NATIVE_EXPORT_HOLD",
@@ -2933,7 +3804,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "fontdiner-swanky",
+        "pack": "retro",
+        "version": "1.001",
+        "license": "Apache-2.0",
+        "files": [
+          "fontdiner-swanky/FontdinerSwanky-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W14_SOURCE_VERIFIED_Q14_VISUAL_NATIVE_HOLD",
@@ -2960,7 +3838,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "atomic-age",
+        "pack": "retro",
+        "version": "1.008",
+        "license": "OFL-1.1",
+        "files": [
+          "atomic-age/AtomicAge-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W14_SOURCE_VERIFIED_Q14_VISUAL_NATIVE_HOLD",
@@ -2987,7 +3872,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "cherry-cream-soda",
+        "pack": "retro",
+        "version": "1.001",
+        "license": "Apache-2.0",
+        "files": [
+          "cherry-cream-soda/CherryCreamSoda-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W14_SOURCE_VERIFIED_Q14_VISUAL_NATIVE_HOLD",
@@ -3014,7 +3906,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "ranchers",
+        "pack": "retro",
+        "version": "1.000",
+        "license": "OFL-1.1",
+        "files": [
+          "ranchers/Ranchers-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W14_SOURCE_VERIFIED_Q14_VISUAL_NATIVE_HOLD",
@@ -3041,7 +3940,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "carter-one",
+        "pack": "retro",
+        "version": "1.000",
+        "license": "OFL-1.1",
+        "files": [
+          "carter-one/CarterOne.ttf"
+        ]
       },
       "qualification": {
         "status": "W14_SOURCE_VERIFIED_Q14_VISUAL_NATIVE_HOLD",
@@ -3068,7 +3974,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "michroma",
+        "pack": "retro",
+        "version": "1.100",
+        "license": "OFL-1.1",
+        "files": [
+          "michroma/Michroma-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W14_SOURCE_VERIFIED_Q14_VISUAL_NATIVE_HOLD",
@@ -3097,7 +4010,14 @@
         "upstreamArchiveURL": "https://typodermicfonts.com/assets/downloads/cc0-fonts/deftone-stylus.zip"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "deftone-stylus",
+        "pack": "retro",
+        "version": "4.001",
+        "license": "CC0-1.0",
+        "files": [
+          "deftone-stylus/Deftone Stylus.otf"
+        ]
       },
       "qualification": {
         "status": "W14_SOURCE_VERIFIED_Q14_VISUAL_NATIVE_HOLD",
@@ -3124,7 +4044,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "rubik-distressed",
+        "pack": "grunge",
+        "version": "2.200",
+        "license": "OFL-1.1",
+        "files": [
+          "rubik-distressed/RubikDistressed-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W15_SOURCE_VERIFIED_Q15_VISUAL_NATIVE_HOLD",
@@ -3151,7 +4078,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "special-elite",
+        "pack": "grunge",
+        "version": "1.001",
+        "license": "Apache-2.0",
+        "files": [
+          "special-elite/SpecialElite-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W15_SOURCE_VERIFIED_Q15_VISUAL_NATIVE_HOLD",
@@ -3178,7 +4112,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "frijole",
+        "pack": "grunge",
+        "version": "1.000",
+        "license": "OFL-1.1",
+        "files": [
+          "frijole/Frijole-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W15_SOURCE_VERIFIED_Q15_VISUAL_NATIVE_HOLD",
@@ -3205,7 +4146,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "road-rage",
+        "pack": "grunge",
+        "version": "1.010",
+        "license": "OFL-1.1",
+        "files": [
+          "road-rage/RoadRage-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W15_SOURCE_VERIFIED_Q15_VISUAL_NATIVE_HOLD",
@@ -3232,7 +4180,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "oxanium",
+        "pack": "techno",
+        "version": "2.000",
+        "license": "OFL-1.1",
+        "files": [
+          "oxanium/Oxanium[wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W16_SOURCE_VERIFIED_Q16_VISUAL_NATIVE_HOLD",
@@ -3259,7 +4214,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "orbitron",
+        "pack": "techno",
+        "version": "2.001",
+        "license": "OFL-1.1",
+        "files": [
+          "orbitron/Orbitron[wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W16_SOURCE_VERIFIED_Q16_VISUAL_NATIVE_HOLD",
@@ -3286,7 +4248,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "audiowide",
+        "pack": "techno",
+        "version": "1.003",
+        "license": "OFL-1.1",
+        "files": [
+          "audiowide/Audiowide-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W16_SOURCE_VERIFIED_Q16_VISUAL_NATIVE_HOLD",
@@ -3313,7 +4282,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "press-start-2p",
+        "pack": "techno",
+        "version": "3.000",
+        "license": "OFL-1.1",
+        "files": [
+          "press-start-2p/PressStart2P-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W16_SOURCE_VERIFIED_Q16_VISUAL_NATIVE_HOLD",
@@ -3340,7 +4316,15 @@
         "upstreamCommit": "1f124caa614d2d384b1fa1d86693619edb09918a"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "tiny5",
+        "pack": "techno",
+        "version": "2.007",
+        "license": "OFL-1.1",
+        "files": [
+          "tiny5/Tiny5-Italic[BLED,JITT,ROND,wdth,wght].ttf",
+          "tiny5/Tiny5[BLED,JITT,ROND,wdth,wght].ttf"
+        ]
       },
       "qualification": {
         "status": "W16_SOURCE_VERIFIED_Q16_VISUAL_NATIVE_HOLD",
@@ -3367,7 +4351,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "vt323",
+        "pack": "techno",
+        "version": "2.000",
+        "license": "OFL-1.1",
+        "files": [
+          "vt323/VT323-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W16_SOURCE_VERIFIED_Q16_VISUAL_NATIVE_HOLD",
@@ -3396,7 +4387,19 @@
         "upstreamArchiveURL": "https://github.com/keshikan/DSEG/releases/download/v0.46/fonts-DSEG_v046.zip"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "dseg7-classic",
+        "pack": "techno",
+        "version": "0.460",
+        "license": "OFL-1.1",
+        "files": [
+          "dseg7-classic/DSEG7Classic-Bold.ttf",
+          "dseg7-classic/DSEG7Classic-BoldItalic.ttf",
+          "dseg7-classic/DSEG7Classic-Italic.ttf",
+          "dseg7-classic/DSEG7Classic-Light.ttf",
+          "dseg7-classic/DSEG7Classic-LightItalic.ttf",
+          "dseg7-classic/DSEG7Classic-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W16_SOURCE_VERIFIED_Q16_VISUAL_NATIVE_HOLD",
@@ -3423,7 +4426,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "rubik-glitch",
+        "pack": "techno",
+        "version": "2.200",
+        "license": "OFL-1.1",
+        "files": [
+          "rubik-glitch/RubikGlitch-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W16_SOURCE_VERIFIED_Q16_VISUAL_NATIVE_HOLD",
@@ -3450,7 +4460,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "monoton",
+        "pack": "effects",
+        "version": "1.000",
+        "license": "OFL-1.1",
+        "files": [
+          "monoton/Monoton-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W17_SOURCE_VERIFIED_Q17_VISUAL_NATIVE_HOLD",
@@ -3477,7 +4494,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "alumni-sans-inline-one",
+        "pack": "effects",
+        "version": "1.100",
+        "license": "OFL-1.1",
+        "files": [
+          "alumni-sans-inline-one/AlumniSansInlineOne-Italic.ttf",
+          "alumni-sans-inline-one/AlumniSansInlineOne-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W17_SOURCE_VERIFIED_Q17_VISUAL_NATIVE_HOLD",
@@ -3504,7 +4529,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "londrina-outline",
+        "pack": "effects",
+        "version": "1.002",
+        "license": "OFL-1.1",
+        "files": [
+          "londrina-outline/LondrinaOutline-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W17_SOURCE_VERIFIED_Q17_VISUAL_NATIVE_HOLD",
@@ -3531,7 +4563,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "rampart-one",
+        "pack": "effects",
+        "version": "1.100",
+        "license": "OFL-1.1",
+        "files": [
+          "rampart-one/RampartOne-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W17_SOURCE_VERIFIED_Q17_VISUAL_NATIVE_HOLD",
@@ -3558,7 +4597,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "tilt-prism",
+        "pack": "effects",
+        "version": "1.000",
+        "license": "OFL-1.1",
+        "files": [
+          "tilt-prism/TiltPrism[XROT,YROT].ttf"
+        ]
       },
       "qualification": {
         "status": "W17_SOURCE_VERIFIED_Q17_VISUAL_NATIVE_HOLD",
@@ -3585,7 +4631,15 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "codystar",
+        "pack": "effects",
+        "version": "1.000",
+        "license": "OFL-1.1",
+        "files": [
+          "codystar/Codystar-Light.ttf",
+          "codystar/Codystar-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W17_SOURCE_VERIFIED_Q17_VISUAL_NATIVE_HOLD",
@@ -3612,7 +4666,14 @@
         "upstreamCommit": "cadfbf97cc1e28b4515ea1e377ff9eda779ff9d2"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "hovden-stitch",
+        "pack": "effects",
+        "version": "1.000",
+        "license": "OFL-1.1",
+        "files": [
+          "hovden-stitch/HovdenStitch-Regular.otf"
+        ]
       },
       "qualification": {
         "status": "W17_SOURCE_VERIFIED_Q17_VISUAL_NATIVE_HOLD",
@@ -3639,7 +4700,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "faster-one",
+        "pack": "effects",
+        "version": "1.003",
+        "license": "OFL-1.1",
+        "files": [
+          "faster-one/FasterOne-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W17_SOURCE_VERIFIED_Q17_VISUAL_NATIVE_HOLD",
@@ -3666,7 +4734,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "fredericka-the-great",
+        "pack": "effects",
+        "version": "1.001",
+        "license": "OFL-1.1",
+        "files": [
+          "fredericka-the-great/FrederickatheGreat-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W17_SOURCE_VERIFIED_Q17_VISUAL_NATIVE_HOLD",
@@ -3693,7 +4768,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "rye",
+        "pack": "tuscan",
+        "version": "1.001",
+        "license": "OFL-1.1",
+        "files": [
+          "rye/Rye-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W18_SOURCE_VERIFIED_Q18_VISUAL_NATIVE_HOLD",
@@ -3720,7 +4802,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "sancreek",
+        "pack": "tuscan",
+        "version": "1.100",
+        "license": "OFL-1.1",
+        "files": [
+          "sancreek/Sancreek-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W18_SOURCE_VERIFIED_Q18_VISUAL_NATIVE_HOLD",
@@ -3747,7 +4836,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "ewert",
+        "pack": "tuscan",
+        "version": "1.001",
+        "license": "OFL-1.1",
+        "files": [
+          "ewert/Ewert-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W18_SOURCE_VERIFIED_Q18_VISUAL_NATIVE_HOLD",
@@ -3774,7 +4870,14 @@
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "arbutus",
+        "pack": "tuscan",
+        "version": "1.003",
+        "license": "OFL-1.1",
+        "files": [
+          "arbutus/Arbutus-Regular.ttf"
+        ]
       },
       "qualification": {
         "status": "W18_SOURCE_VERIFIED_Q18_VISUAL_NATIVE_HOLD",
@@ -3801,7 +4904,14 @@
         "upstreamCommit": "744a22a4dd626cd14d75728aef34fc8ad7c85db0"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "stix-two-math",
+        "pack": "math",
+        "version": "2.130",
+        "license": "OFL-1.1",
+        "files": [
+          "stix-two-math/STIXTwoMath-Regular.otf"
+        ]
       },
       "qualification": {
         "status": "W19_SOURCE_VERIFIED_Q19_MATH_NATIVE_HOLD",
@@ -3828,7 +4938,14 @@
         "upstreamCommit": "ba3013d72a8419a22c758cc51c44e04ac7ea565b"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "ibm-plex-math",
+        "pack": "math",
+        "version": "1.000",
+        "license": "OFL-1.1",
+        "files": [
+          "ibm-plex-math/IBMPlexMath-Regular.otf"
+        ]
       },
       "qualification": {
         "status": "W19_SOURCE_VERIFIED_Q19_MATH_NATIVE_HOLD",
@@ -3865,7 +4982,14 @@
         "publisherCommit": "9c31f8b436b8ea33dccffbca3972a88d5ff75b0f"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "libertinus-math",
+        "pack": "math",
+        "version": "7.051",
+        "license": "OFL-1.1",
+        "files": [
+          "libertinus-math/LibertinusMath-Regular.otf"
+        ]
       },
       "qualification": {
         "status": "W19_SOURCE_VERIFIED_Q19_MATH_NATIVE_HOLD",
@@ -3973,7 +5097,14 @@
         "upstreamCommit": "556bfbaa231f184618357c5c29c803d2a5a87c98"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "twemoji",
+        "pack": "emoji",
+        "version": "0.700",
+        "license": "CC-BY-4.0 artwork; Apache-2.0 build code (publisher LICENSE.md)",
+        "files": [
+          "twemoji/TwemojiMozilla.ttf"
+        ]
       },
       "qualification": {
         "status": "W20_SOURCE_VERIFIED_Q20_COLOR_NATIVE_HOLD",
@@ -3999,7 +5130,14 @@
         "upstreamCommit": "e20cbc2bbec1926686be9f9bee7d1d2cfa1fea0e"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "noto-3d-emoji",
+        "pack": "emoji",
+        "version": "3.054",
+        "license": "OFL-1.1 font (3D/fonts/LICENSE)",
+        "files": [
+          "noto-3d-emoji/Noto-3D-watch.ttf"
+        ]
       },
       "qualification": {
         "status": "W20_SOURCE_VERIFIED_Q20_COLOR_NATIVE_HOLD",
@@ -4025,7 +5163,14 @@
         "upstreamCommit": "b7fc5ad4ceb3c7d665087040073d4b64490af96f"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "fluent-flat",
+        "pack": "emoji",
+        "version": "1.000",
+        "license": "MIT (both conversion project and Microsoft artwork); preserve both notices",
+        "files": [
+          "fluent-flat/FluentEmojiFlat.ttf"
+        ]
       },
       "qualification": {
         "status": "W20_SOURCE_VERIFIED_Q20_COLOR_NATIVE_HOLD",
@@ -4051,7 +5196,14 @@
         "upstreamCommit": "f9fc506a3f913be9897ab0181d611d4c910a4104"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "openmoji-color",
+        "pack": "emoji",
+        "version": "1.000",
+        "license": "CC-BY-SA-4.0",
+        "files": [
+          "openmoji-color/OpenMoji-color-glyf_colr_0.ttf"
+        ]
       },
       "qualification": {
         "status": "W20_SOURCE_VERIFIED_Q20_COLOR_NATIVE_HOLD",
@@ -4077,7 +5229,14 @@
         "upstreamCommit": "9b35516ab1abc240887b1879b7e4facef16de0cd"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "blobmoji-2",
+        "pack": "emoji",
+        "version": "2.052",
+        "license": "OFL-1.1 font; flag notice retained",
+        "files": [
+          "blobmoji-2/Noto-COLRv1.ttf"
+        ]
       },
       "qualification": {
         "status": "W20_SOURCE_VERIFIED_Q20_COLOR_NATIVE_HOLD",
@@ -4103,7 +5262,21 @@
         "upstreamCommit": "ba3013d72a8419a22c758cc51c44e04ac7ea565b"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "ibm-plex-sans-arabic",
+        "pack": "language",
+        "version": "1.005",
+        "license": "OFL-1.1",
+        "files": [
+          "ibm-plex-sans-arabic/IBMPlexSansArabic-Bold.otf",
+          "ibm-plex-sans-arabic/IBMPlexSansArabic-ExtraLight.otf",
+          "ibm-plex-sans-arabic/IBMPlexSansArabic-Light.otf",
+          "ibm-plex-sans-arabic/IBMPlexSansArabic-Medium.otf",
+          "ibm-plex-sans-arabic/IBMPlexSansArabic-Regular.otf",
+          "ibm-plex-sans-arabic/IBMPlexSansArabic-SemiBold.otf",
+          "ibm-plex-sans-arabic/IBMPlexSansArabic-Text.otf",
+          "ibm-plex-sans-arabic/IBMPlexSansArabic-Thin.otf"
+        ]
       },
       "qualification": {
         "status": "W21_SOURCE_VERIFIED_Q21_LANGUAGE_NATIVE_HOLD",
@@ -4129,7 +5302,21 @@
         "upstreamCommit": "ba3013d72a8419a22c758cc51c44e04ac7ea565b"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "ibm-plex-sans-hebrew",
+        "pack": "language",
+        "version": "1.003",
+        "license": "OFL-1.1",
+        "files": [
+          "ibm-plex-sans-hebrew/IBMPlexSansHebrew-Bold.otf",
+          "ibm-plex-sans-hebrew/IBMPlexSansHebrew-ExtraLight.otf",
+          "ibm-plex-sans-hebrew/IBMPlexSansHebrew-Light.otf",
+          "ibm-plex-sans-hebrew/IBMPlexSansHebrew-Medium.otf",
+          "ibm-plex-sans-hebrew/IBMPlexSansHebrew-Regular.otf",
+          "ibm-plex-sans-hebrew/IBMPlexSansHebrew-SemiBold.otf",
+          "ibm-plex-sans-hebrew/IBMPlexSansHebrew-Text.otf",
+          "ibm-plex-sans-hebrew/IBMPlexSansHebrew-Thin.otf"
+        ]
       },
       "qualification": {
         "status": "W21_SOURCE_VERIFIED_Q21_LANGUAGE_NATIVE_HOLD",
@@ -4155,7 +5342,15 @@
         "upstreamCommit": "6c709ca72d3d7c46ab42ebecc1a26e7d69595a37"
       },
       "runtime": {
-        "status": "HOLD_NOT_ADMITTED"
+        "status": "PACK_PRESENT",
+        "familyId": "adobe-source-han-sans",
+        "pack": "language",
+        "version": "2.005",
+        "license": "OFL-1.1",
+        "files": [
+          "adobe-source-han-sans/SourceHanSans-Bold.ttc",
+          "adobe-source-han-sans/SourceHanSans-Regular.ttc"
+        ]
       },
       "qualification": {
         "status": "W21_SOURCE_VERIFIED_Q21_LANGUAGE_NATIVE_HOLD",

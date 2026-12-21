@@ -50,18 +50,23 @@ private func runtime(_ query: FontCatalogQuery) throws -> (FontRuntimeFamily, Fo
 
 @Test func everyRuntimeFaceVerifiesAgainstItsBytes() throws {
     let catalog = try catalog()
-    let faces = catalog.runtimeFamilies.flatMap(\.faces)
-    #expect(faces.count == 11)
-    for face in faces {
-        let data = try catalog.verify(face)
-        #expect(try catalog.url(of: face).path.hasPrefix(FontLibrary.directory.path))
-        #expect(!data.isEmpty)
+    let families = catalog.runtimeFamilies
+    // 11 core faces plus every face of the 141 packed families; the tests link all packs.
+    #expect(families.count == 146 && families.flatMap(\.faces).count == 378)
+    for family in families {
+        for face in family.faces {
+            let data = try catalog.verify(face)
+            let url = try catalog.url(of: face)
+            if family.pack == nil { #expect(url.path.hasPrefix(FontLibrary.directory.path)) }
+            else { #expect(url.path.contains("FontPack") && url.deletingLastPathComponent().lastPathComponent != "Fonts") }
+            #expect(!data.isEmpty)
+        }
     }
 }
 
 @Test func runtimeProjectionMatchesTheManifestExactly() throws {
     let manifest = try FontLibrary.families()
-    let runtime = try catalog().runtimeFamilies
+    let runtime = try catalog().runtimeFamilies.filter { $0.pack == nil }
     #expect(Set(runtime.map(\.entry.familyID.rawValue)) == Set(manifest.map(\.id)))
     for family in manifest {
         let projected = try #require(runtime.first { $0.entry.familyID.rawValue == family.id })
@@ -82,27 +87,68 @@ private func runtime(_ query: FontCatalogQuery) throws -> (FontRuntimeFamily, Fo
 // MARK: Negative: distinct outcomes, no paths
 
 @Test func knownSourceOnlyFamilyHasNoFaces() throws {
-    guard case .sourceOnly(let entry, .canonicalSelector) = try catalog().lookup(.selector("sans.plex")) else {
-        Issue.record("sans.plex must be source-only")
+    // A pending design proposal is never packed, so it stays source-only.
+    guard case .sourceOnly(let entry, .canonicalSelector) = try catalog().lookup(.selector("effects.highlight")) else {
+        Issue.record("effects.highlight must be source-only")
         return
     }
-    #expect(entry.familyID == "ibm-plex-sans" && entry.resourceKind == .text)
+    #expect(entry.familyID == "zilla-slab-highlight" && entry.resourceKind == .text)
 }
 
-@Test func knownW08AndW09SourcesHaveNoRuntimeFaces() throws {
+@Test func w08AndW09SourcesArePackedExceptTheFaceCollision() throws {
     let c = try catalog()
-    for (id, selector): (FontFamilyID, FontSelector) in [
-        ("comic-neue", "comic.default"), ("sedgwick-ave", "graffiti.default"),
-        ("bubblez-graffiti", "graffiti.bubble"), ("graffiti-treat", "graffiti.angular"),
-        ("rubik-spray-paint", "graffiti.spray")
+    for (id, pack): (FontFamilyID, String) in [
+        ("comic-neue", "comic"), ("sedgwick-ave", "graffiti"), ("bubblez-graffiti", "graffiti"),
+        ("rubik-spray-paint", "graffiti")
     ] {
-        guard case .sourceOnly(let entry, .familyID) = c.lookup(.familyID(id)) else {
-            Issue.record("expected source-only for \(id)")
+        guard case .runtime(let family, .familyID) = c.lookup(.familyID(id)) else {
+            Issue.record("expected packed runtime for \(id)")
             continue
         }
-        #expect(entry.selector == selector)
-        #expect(c.lookup(.selector(selector)) == .sourceOnly(entry, match: .canonicalSelector))
+        #expect(family.pack == pack && family.admission == .candidate)
+        // A WOFF/WOFF2 duplicate of an sfnt stem is never shipped.
+        #expect(family.faces.allSatisfy { !$0.path.hasSuffix(".woff") && !$0.path.hasSuffix(".woff2") })
     }
+    // Front/Back layers share weight and style, so every face is named by its PostScript name.
+    guard case .runtime(let treat, .familyID) = c.lookup(.familyID("graffiti-treat")) else {
+        Issue.record("graffiti-treat must be packed with named faces")
+        return
+    }
+    #expect(treat.faces.map(\.faceID.rawValue) ==
+            ["graffiti-treat/graffititreat-regular", "graffiti-treat/graffititreatback-regular",
+             "graffiti-treat/graffititreatfront-regular"])
+    #expect(Set(treat.faces.map(\.weight)) == [400] && Set(treat.faces.map(\.style)) == [.upright])
+    // A collection contributes every face; the regional cuts are named.
+    guard case .runtime(let han, _) = c.lookup(.familyID("adobe-source-han-sans")) else {
+        Issue.record("Source Han Sans must be packed"); return
+    }
+    #expect(han.faces.count == 20 && Set(han.faces.map(\.faceIndex)) == Set(0...9))
+    #expect(han.face("adobe-source-han-sans/sourcehansanssc-bold")?.faceIndex == 2)
+}
+
+@Test func anUnlinkedPackAnswersPackNotLinkedAndNeverAURL() throws {
+    let data = try Data(contentsOf: FontLibrary.directory.appendingPathComponent("catalog-projection.json"))
+    let coreOnly = try FontCatalog(projection: data, root: FontLibrary.directory)
+    #expect(coreOnly.linkedPacks.isEmpty && coreOnly.runtimeFamilies.count == 5 && coreOnly.allRuntimeFamilies.count == 146)
+    guard case .packNotLinked(let plex, .canonicalSelector) = coreOnly.lookup(.selector("sans.plex")) else {
+        Issue.record("sans.plex must report its unlinked pack")
+        return
+    }
+    #expect(plex.pack == "sans" && plex.faces.count == 2)
+    #expect(throws: FontCatalogError.packNotLinked(plex.faces[0].faceID, pack: "sans")) { try coreOnly.url(of: plex.faces[0]) }
+    // Core families are unaffected.
+    guard case .runtime(let source, _) = coreOnly.lookup(.selector("sans.source")) else {
+        Issue.record("core family must stay runtime")
+        return
+    }
+    #expect(source.pack == nil)
+}
+
+@Test func everyPackIsDiscoveredAndMatchesItsCategory() throws {
+    let c = try catalog()
+    #expect(c.linkedPacks.count == 21)
+    for family in c.allRuntimeFamilies { #expect(family.pack == nil || family.pack == family.entry.category) }
+    #expect(Set(c.allRuntimeFamilies.compactMap(\.pack)) == Set(c.linkedPacks))
 }
 
 @Test func knownCatalogOnlyFamilyIsDistinctFromSourceOnly() throws {

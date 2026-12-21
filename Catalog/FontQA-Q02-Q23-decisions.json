@@ -1,0 +1,1317 @@
+{
+  "wave": "FV-Q02-Q23",
+  "status": "USER_CONFIRMED",
+  "runtimeAdmission": false,
+  "vendorChanged": false,
+  "confirmation": {
+    "date": "2026-12-20",
+    "by": "owner",
+    "scope": "All recommendations as proposed: KEEP / KEEP_RESTRICTED with the measured scope, proposed category defaults; the three design proposals (Monofett, Zilla Slab Highlight, Lete Sans Math) stay out of the runtime."
+  },
+  "method": "Scope measured from the cmap intersection of every shipped face (Swift-Fonts runtime packs, projection 181423c7): broad-probe = Basic Latin + Latin-1 letters + core Latin Extended-A + modern Greek; european-latin = without Greek; western-latin = Latin-1 letters without the Extended-A probe; basic-latin = A-Z, a-z, 0-9 only; restricted-caps = uppercase only. Math, emoji, language and ornament families keep their own profiles.",
+  "policy": {
+    "silentFallback": false,
+    "synthesizeItalic": false,
+    "synthesizeBold": false,
+    "scopeEnforcedByEngine": true
+  },
+  "proposedDefaults": {
+    "serif": "IBM Plex Serif",
+    "slab": "Bitter",
+    "mono": "Cascadia Mono",
+    "condensed": "Roboto Condensed",
+    "handwritten": "Caveat",
+    "script": "Great Vibes",
+    "comic": "Comic Neue (proposed)",
+    "graffiti": null,
+    "blackletter": "UnifrakturMaguntia",
+    "display": "Archivo Black",
+    "stencil": "Black Ops One",
+    "ornamental": "Libertinus Serif Initials",
+    "retro": "Fontdiner Swanky",
+    "grunge": "Rubik Distressed",
+    "techno": "Oxanium",
+    "effects": "Monoton",
+    "tuscan": "Rye",
+    "math": "STIX Two Math",
+    "emoji": "Twemoji",
+    "language": null,
+    "unicode-ornaments": null,
+    "pua-ornaments": null
+  },
+  "families": [
+    {
+      "wave": "Q02",
+      "category": "serif",
+      "selector": "serif.plex",
+      "family": "IBM Plex Serif",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q02",
+      "category": "serif",
+      "selector": "serif.source",
+      "family": "Source Serif 4",
+      "recommendation": "KEEP",
+      "scope": "broad-probe",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q02",
+      "category": "serif",
+      "selector": "serif.libertinus",
+      "family": "Libertinus Serif",
+      "recommendation": "KEEP",
+      "scope": "broad-probe",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q02",
+      "category": "serif",
+      "selector": "serif.roboto",
+      "family": "Roboto Serif",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q02",
+      "category": "serif",
+      "selector": "serif.classical",
+      "family": "EB Garamond",
+      "recommendation": "KEEP",
+      "scope": "broad-probe",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q02",
+      "category": "serif",
+      "selector": "serif.english-oldstyle",
+      "family": "Libre Caslon Text",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q02",
+      "category": "serif",
+      "selector": "serif.transitional",
+      "family": "Libre Baskerville",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q02",
+      "category": "serif",
+      "selector": "serif.didone",
+      "family": "Bodoni Moda",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q02",
+      "category": "serif",
+      "selector": "serif.literary",
+      "family": "Alegreya",
+      "recommendation": "KEEP",
+      "scope": "broad-probe",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q02",
+      "category": "serif",
+      "selector": "serif.humanist",
+      "family": "Gentium",
+      "recommendation": "KEEP",
+      "scope": "broad-probe",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q03",
+      "category": "slab",
+      "selector": "slab.default",
+      "family": "Bitter",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q03",
+      "category": "slab",
+      "selector": "slab.roboto",
+      "family": "Roboto Slab",
+      "recommendation": "KEEP",
+      "scope": "broad-probe",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q03",
+      "category": "slab",
+      "selector": "slab.geometric",
+      "family": "Arvo",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q03",
+      "category": "slab",
+      "selector": "slab.classical",
+      "family": "Besley",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q03",
+      "category": "slab",
+      "selector": "slab.elegant",
+      "family": "Josefin Slab",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q03",
+      "category": "slab",
+      "selector": "slab.expanded",
+      "family": "BioRhyme Expanded",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q04",
+      "category": "mono",
+      "selector": "mono.default",
+      "family": "Cascadia Mono",
+      "recommendation": "KEEP",
+      "scope": "broad-probe",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q04",
+      "category": "mono",
+      "selector": "mono.plex",
+      "family": "IBM Plex Mono",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q04",
+      "category": "mono",
+      "selector": "mono.source",
+      "family": "Source Code Pro",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q04",
+      "category": "mono",
+      "selector": "mono.libertinus",
+      "family": "Libertinus Mono",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q04",
+      "category": "mono",
+      "selector": "mono.roboto",
+      "family": "Roboto Mono",
+      "recommendation": "KEEP",
+      "scope": "broad-probe",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q04",
+      "category": "mono",
+      "selector": "mono.programming",
+      "family": "JetBrains Mono",
+      "recommendation": "KEEP",
+      "scope": "broad-probe",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q04",
+      "category": "mono",
+      "selector": "mono.operators",
+      "family": "Fira Code",
+      "recommendation": "KEEP",
+      "scope": "broad-probe",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q04",
+      "category": "mono",
+      "selector": "mono.compact",
+      "family": "Iosevka Fixed (normal width)",
+      "recommendation": "KEEP",
+      "scope": "broad-probe",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q04",
+      "category": "mono",
+      "selector": "mono.accessible",
+      "family": "Atkinson Hyperlegible Mono",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q04",
+      "category": "mono",
+      "selector": "mono.typewriter",
+      "family": "Courier Prime",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q04",
+      "category": "mono",
+      "selector": "mono.literary",
+      "family": "Compagnon",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin",
+      "nativeQualification": "HOLD",
+      "namedFaces": true,
+      "designCondition": "ACCEPTED_DESIGN_CONDITIONAL"
+    },
+    {
+      "wave": "Q05",
+      "category": "condensed",
+      "selector": "condensed.roboto",
+      "family": "Roboto Condensed",
+      "recommendation": "KEEP",
+      "scope": "broad-probe",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q05",
+      "category": "condensed",
+      "selector": "condensed.plex",
+      "family": "IBM Plex Sans Condensed",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q05",
+      "category": "condensed",
+      "selector": "condensed.humanist",
+      "family": "Fira Sans Condensed",
+      "recommendation": "KEEP",
+      "scope": "broad-probe",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q05",
+      "category": "condensed",
+      "selector": "condensed.editorial",
+      "family": "Oswald",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q05",
+      "category": "condensed",
+      "selector": "condensed.signage",
+      "family": "Barlow Condensed",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q05",
+      "category": "condensed",
+      "selector": "condensed.industrial",
+      "family": "D-DIN Condensed",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin",
+      "nativeQualification": "HOLD",
+      "designCondition": "ACCEPTED_DESIGN_CONDITIONAL"
+    },
+    {
+      "wave": "Q05",
+      "category": "condensed",
+      "selector": "condensed.serif",
+      "family": "Libre Caslon Condensed",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q06",
+      "category": "handwritten",
+      "selector": "handwritten.default",
+      "family": "Caveat",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q06",
+      "category": "handwritten",
+      "selector": "handwritten.sketch",
+      "family": "Architects Daughter",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q06",
+      "category": "handwritten",
+      "selector": "handwritten.playful",
+      "family": "Mali",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q06",
+      "category": "handwritten",
+      "selector": "handwritten.connected",
+      "family": "Pecita",
+      "recommendation": "KEEP",
+      "scope": "broad-probe",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q06",
+      "category": "handwritten",
+      "selector": "handwritten.tall-caps",
+      "family": "Amatic SC",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q06",
+      "category": "handwritten",
+      "selector": "handwritten.pen",
+      "family": "Kalam",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q06",
+      "category": "handwritten",
+      "selector": "handwritten.marker",
+      "family": "Shantell Sans",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q06",
+      "category": "handwritten",
+      "selector": "handwritten.school-grundschrift",
+      "family": "Playwrite DE Grund",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q06",
+      "category": "handwritten",
+      "selector": "handwritten.uncial",
+      "family": "Uncial Antiqua",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q07",
+      "category": "script",
+      "selector": "script.calligraphic",
+      "family": "Great Vibes",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q07",
+      "category": "script",
+      "selector": "script.spencerian",
+      "family": "Ballet",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q07",
+      "category": "script",
+      "selector": "script.brush",
+      "family": "Pacifico",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q07",
+      "category": "script",
+      "selector": "script.monoline",
+      "family": "Sacramento",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q07",
+      "category": "script",
+      "selector": "script.chancery",
+      "family": "Tangerine",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q07",
+      "category": "script",
+      "selector": "script.signature",
+      "family": "Mrs Saint Delafield",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q08",
+      "category": "comic",
+      "selector": "comic.default",
+      "family": "Comic Neue",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q08",
+      "category": "comic",
+      "selector": "comic.dialogue",
+      "family": "Delius",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q08",
+      "category": "comic",
+      "selector": "comic.classic",
+      "family": "Balloon Talk",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD",
+      "designCondition": "ACCEPTED_DESIGN_CONDITIONAL"
+    },
+    {
+      "wave": "Q08",
+      "category": "comic",
+      "selector": "comic.action",
+      "family": "Bangers",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q08",
+      "category": "comic",
+      "selector": "comic.cartoon",
+      "family": "Bubblegum Sans",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q09",
+      "category": "graffiti",
+      "selector": "graffiti.default",
+      "family": "Sedgwick Ave",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q09",
+      "category": "graffiti",
+      "selector": "graffiti.bubble",
+      "family": "Bubblez Graffiti",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "basic-latin",
+      "nativeQualification": "HOLD",
+      "designCondition": "ACCEPTED_DESIGN_CONDITIONAL"
+    },
+    {
+      "wave": "Q09",
+      "category": "graffiti",
+      "selector": "graffiti.angular",
+      "family": "Graffiti Treat",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin",
+      "nativeQualification": "HOLD",
+      "namedFaces": true,
+      "designCondition": "ACCEPTED_DESIGN_CONDITIONAL"
+    },
+    {
+      "wave": "Q09",
+      "category": "graffiti",
+      "selector": "graffiti.spray",
+      "family": "Rubik Spray Paint",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q10",
+      "category": "blackletter",
+      "selector": "blackletter.fraktur",
+      "family": "UnifrakturMaguntia",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q10",
+      "category": "blackletter",
+      "selector": "blackletter.textura",
+      "family": "Pirata One",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q10",
+      "category": "blackletter",
+      "selector": "blackletter.schwabacher",
+      "family": "Offenbacher Schwabacher CAT",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin",
+      "nativeQualification": "HOLD",
+      "designCondition": "ACCEPTED_DESIGN_CONDITIONAL"
+    },
+    {
+      "wave": "Q10",
+      "category": "blackletter",
+      "selector": "blackletter.rotunda",
+      "family": "Mala Tempora Currunt",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "basic-latin",
+      "nativeQualification": "HOLD",
+      "designCondition": "ACCEPTED_DESIGN_CONDITIONAL"
+    },
+    {
+      "wave": "Q10",
+      "category": "blackletter",
+      "selector": "blackletter.heavy",
+      "family": "UnifrakturCook",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q10",
+      "category": "blackletter",
+      "selector": "blackletter.geometric",
+      "family": "Germania One",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q10",
+      "category": "blackletter",
+      "selector": "blackletter.hybrid",
+      "family": "Grenze Gotisch",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q10",
+      "category": "blackletter",
+      "selector": "blackletter.manuscript",
+      "family": "Missaali",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "basic-latin",
+      "nativeQualification": "HOLD",
+      "designCondition": "ACCEPTED_DESIGN_CONDITIONAL"
+    },
+    {
+      "wave": "Q11",
+      "category": "display",
+      "selector": "display.black",
+      "family": "Archivo Black",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q11",
+      "category": "display",
+      "selector": "display.condensed-black",
+      "family": "Anton",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q11",
+      "category": "display",
+      "selector": "display.tall-caps",
+      "family": "Bebas Neue",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q11",
+      "category": "display",
+      "selector": "display.block",
+      "family": "Bungee",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q11",
+      "category": "display",
+      "selector": "display.slab-vintage",
+      "family": "Ultra",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q11",
+      "category": "display",
+      "selector": "display.slab-black",
+      "family": "Alfa Slab One",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q11",
+      "category": "display",
+      "selector": "display.wide-caps",
+      "family": "Syncopate",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q11",
+      "category": "display",
+      "selector": "display.editorial",
+      "family": "Playfair Display",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q11",
+      "category": "display",
+      "selector": "display.inscriptional",
+      "family": "Cinzel",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q11",
+      "category": "display",
+      "selector": "display.libertinus",
+      "family": "Libertinus Serif Display",
+      "recommendation": "KEEP",
+      "scope": "broad-probe",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q11",
+      "category": "display",
+      "selector": "display.fine",
+      "family": "Instrument Serif",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q11",
+      "category": "display",
+      "selector": "display.fatface",
+      "family": "Abril Fatface",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q11",
+      "category": "display",
+      "selector": "display.byzantine",
+      "family": "GFS Nicefore",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "basic-latin",
+      "nativeQualification": "HOLD",
+      "designCondition": "ACCEPTED_DESIGN_CONDITIONAL"
+    },
+    {
+      "wave": "Q12",
+      "category": "stencil",
+      "selector": "stencil.military",
+      "family": "Black Ops One",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q12",
+      "category": "stencil",
+      "selector": "stencil.signage",
+      "family": "Allerta Stencil",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "basic-latin",
+      "nativeQualification": "HOLD",
+      "designCondition": "ACCEPTED_DESIGN_CONDITIONAL"
+    },
+    {
+      "wave": "Q12",
+      "category": "stencil",
+      "selector": "stencil.industrial",
+      "family": "Saira Stencil One",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q12",
+      "category": "stencil",
+      "selector": "stencil.serif",
+      "family": "Stardos Stencil",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q12",
+      "category": "stencil",
+      "selector": "stencil.condensed",
+      "family": "Big Shoulders Stencil",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q13",
+      "category": "ornamental",
+      "selector": "ornamental.libertinus",
+      "family": "Libertinus Serif Initials",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "restricted-caps",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q13",
+      "category": "ornamental",
+      "selector": "ornamental.renaissance",
+      "family": "EB Garamond Initials",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "restricted-caps",
+      "nativeQualification": "HOLD",
+      "namedFaces": true
+    },
+    {
+      "wave": "Q13",
+      "category": "ornamental",
+      "selector": "ornamental.byzantine",
+      "family": "GFS Eustace",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "restricted-caps",
+      "nativeQualification": "HOLD",
+      "designCondition": "ACCEPTED_DESIGN_CONDITIONAL"
+    },
+    {
+      "wave": "Q13",
+      "category": "ornamental",
+      "selector": "ornamental.inscriptional",
+      "family": "Cinzel Decorative",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q13",
+      "category": "ornamental",
+      "selector": "ornamental.floral",
+      "family": "Morris Jenson Initialen",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "basic-latin",
+      "nativeQualification": "HOLD",
+      "designCondition": "ACCEPTED_DESIGN_CONDITIONAL"
+    },
+    {
+      "wave": "Q14",
+      "category": "retro",
+      "selector": "retro.googie",
+      "family": "Fontdiner Swanky",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q14",
+      "category": "retro",
+      "selector": "retro.atomic",
+      "family": "Atomic Age",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q14",
+      "category": "retro",
+      "selector": "retro.diner",
+      "family": "Cherry Cream Soda",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q14",
+      "category": "retro",
+      "selector": "retro.signage",
+      "family": "Ranchers",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q14",
+      "category": "retro",
+      "selector": "retro.pulp",
+      "family": "Carter One",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q14",
+      "category": "retro",
+      "selector": "retro.space-age",
+      "family": "Michroma",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q14",
+      "category": "retro",
+      "selector": "retro.automotive",
+      "family": "Deftone Stylus",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q15",
+      "category": "grunge",
+      "selector": "grunge.distressed",
+      "family": "Rubik Distressed",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q15",
+      "category": "grunge",
+      "selector": "grunge.typewriter",
+      "family": "Special Elite",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q15",
+      "category": "grunge",
+      "selector": "grunge.stamp",
+      "family": "Frijole",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q15",
+      "category": "grunge",
+      "selector": "grunge.dry-brush",
+      "family": "Road Rage",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q16",
+      "category": "techno",
+      "selector": "techno.futuristic",
+      "family": "Oxanium",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q16",
+      "category": "techno",
+      "selector": "techno.sci-fi",
+      "family": "Orbitron",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "basic-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q16",
+      "category": "techno",
+      "selector": "techno.tubular",
+      "family": "Audiowide",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q16",
+      "category": "techno",
+      "selector": "techno.pixel",
+      "family": "Press Start 2P",
+      "recommendation": "KEEP",
+      "scope": "broad-probe",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q16",
+      "category": "techno",
+      "selector": "techno.micro-pixel",
+      "family": "Tiny5",
+      "recommendation": "KEEP",
+      "scope": "broad-probe",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q16",
+      "category": "techno",
+      "selector": "techno.terminal",
+      "family": "VT323",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q16",
+      "category": "techno",
+      "selector": "techno.digital",
+      "family": "DSEG7 Classic",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "basic-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q16",
+      "category": "techno",
+      "selector": "techno.glitch",
+      "family": "Rubik Glitch",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q17",
+      "category": "effects",
+      "selector": "effects.multiline",
+      "family": "Monoton",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q17",
+      "category": "effects",
+      "selector": "effects.inline",
+      "family": "Alumni Sans Inline One",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q17",
+      "category": "effects",
+      "selector": "effects.outline",
+      "family": "Londrina Outline",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q17",
+      "category": "effects",
+      "selector": "effects.extruded",
+      "family": "Rampart One",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin",
+      "nativeQualification": "HOLD",
+      "designCondition": "ACCEPTED_DESIGN_CONDITIONAL"
+    },
+    {
+      "wave": "Q17",
+      "category": "effects",
+      "selector": "effects.wireframe",
+      "family": "Tilt Prism",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q17",
+      "category": "effects",
+      "selector": "effects.dotted",
+      "family": "Codystar",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q17",
+      "category": "effects",
+      "selector": "effects.stitched",
+      "family": "Hovden Stitch",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "restricted-caps",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q17",
+      "category": "effects",
+      "selector": "effects.motion",
+      "family": "Faster One",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q17",
+      "category": "effects",
+      "selector": "effects.sketch",
+      "family": "Fredericka the Great",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q18",
+      "category": "tuscan",
+      "selector": "tuscan.inline",
+      "family": "Rye",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q18",
+      "category": "tuscan",
+      "selector": "tuscan.split",
+      "family": "Sancreek",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q18",
+      "category": "tuscan",
+      "selector": "tuscan.shaded",
+      "family": "Ewert",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "western-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q18",
+      "category": "tuscan",
+      "selector": "tuscan.spiked",
+      "family": "Arbutus",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "european-latin",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q19",
+      "category": "math",
+      "selector": "math.default",
+      "family": "STIX Two Math",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "math-profile",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q19",
+      "category": "math",
+      "selector": "math.plex",
+      "family": "IBM Plex Math",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "math-profile",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q19",
+      "category": "math",
+      "selector": "math.libertinus",
+      "family": "Libertinus Math",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "math-profile",
+      "nativeQualification": "HOLD",
+      "designCondition": "ACCEPTED_DESIGN_CONDITIONAL"
+    },
+    {
+      "wave": "Q19",
+      "category": "math",
+      "selector": "math.sans",
+      "family": "Lete Sans Math",
+      "recommendation": "EXCLUDED_DESIGN_PROPOSAL",
+      "scope": null,
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q17",
+      "category": "effects",
+      "selector": "effects.enclosed",
+      "family": "Monofett",
+      "recommendation": "EXCLUDED_DESIGN_PROPOSAL",
+      "scope": null,
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q17",
+      "category": "effects",
+      "selector": "effects.highlight",
+      "family": "Zilla Slab Highlight",
+      "recommendation": "EXCLUDED_DESIGN_PROPOSAL",
+      "scope": null,
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q20",
+      "category": "emoji",
+      "selector": "emoji.classic",
+      "family": "Twemoji",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "emoji-profile",
+      "nativeQualification": "HOLD",
+      "designCondition": "ACCEPTED_DESIGN_CONDITIONAL"
+    },
+    {
+      "wave": "Q20",
+      "category": "emoji",
+      "selector": "emoji.3d",
+      "family": "Noto 3D Emoji",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "emoji-profile",
+      "nativeQualification": "HOLD",
+      "designCondition": "ACCEPTED_DESIGN_CONDITIONAL"
+    },
+    {
+      "wave": "Q20",
+      "category": "emoji",
+      "selector": "emoji.flat",
+      "family": "Fluent Flat",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "emoji-profile",
+      "nativeQualification": "HOLD",
+      "designCondition": "ACCEPTED_DESIGN_CONDITIONAL"
+    },
+    {
+      "wave": "Q20",
+      "category": "emoji",
+      "selector": "emoji.editorial",
+      "family": "OpenMoji Color",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "emoji-profile",
+      "nativeQualification": "HOLD",
+      "designCondition": "ACCEPTED_DESIGN_CONDITIONAL"
+    },
+    {
+      "wave": "Q20",
+      "category": "emoji",
+      "selector": "emoji.playful",
+      "family": "Blobmoji 2",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "emoji-profile",
+      "nativeQualification": "HOLD",
+      "designCondition": "ACCEPTED_DESIGN_CONDITIONAL"
+    },
+    {
+      "wave": "Q21",
+      "category": "language",
+      "selector": "language.arabic",
+      "family": "IBM Plex Sans Arabic",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "language-profile",
+      "nativeQualification": "HOLD",
+      "designCondition": "ACCEPTED_DESIGN_CONDITIONAL"
+    },
+    {
+      "wave": "Q21",
+      "category": "language",
+      "selector": "language.hebrew",
+      "family": "IBM Plex Sans Hebrew",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "language-profile",
+      "nativeQualification": "HOLD",
+      "designCondition": "ACCEPTED_DESIGN_CONDITIONAL"
+    },
+    {
+      "wave": "Q21",
+      "category": "language",
+      "selector": "language.cjk",
+      "family": "Adobe Source Han Sans",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "language-profile",
+      "nativeQualification": "HOLD",
+      "namedFaces": true,
+      "designCondition": "ACCEPTED_DESIGN_CONDITIONAL"
+    },
+    {
+      "wave": "Q22",
+      "category": "unicode-ornaments",
+      "selector": "ornaments.classic",
+      "family": "Ornaments Classic",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "ornament-resource",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q23",
+      "category": "pua-ornaments",
+      "selector": "ornaments.historical",
+      "family": "Ornaments Historical",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "ornament-resource",
+      "nativeQualification": "HOLD"
+    },
+    {
+      "wave": "Q23",
+      "category": "pua-ornaments",
+      "selector": "ornaments.flourish",
+      "family": "Ornaments Flourish",
+      "recommendation": "KEEP_RESTRICTED",
+      "scope": "ornament-resource",
+      "nativeQualification": "HOLD"
+    }
+  ],
+  "counts": {
+    "KEEP_RESTRICTED": 118,
+    "KEEP": 17,
+    "EXCLUDED_DESIGN_PROPOSAL": 3
+  }
+}

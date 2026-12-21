@@ -1,6 +1,6 @@
 {
   "wave": "FV-Q01",
-  "status": "RECOMMENDATIONS_PENDING_USER_CONFIRMATION",
+  "status": "USER_CONFIRMED",
   "runtimeAdmission": false,
   "vendorChanged": false,
   "policyProposal": {
@@ -99,5 +99,11 @@
     "nunito",
     "inclusivesans",
     "lexend"
-  ]
+  ],
+  "confirmation": {
+    "date": "2026-12-20",
+    "by": "owner",
+    "scope": "All four recommendations as proposed: KEEP broad-probe (6), KEEP_RESTRICTED western-latin-specialist (4), sans.rounded Quicksand to Comfortaa replacement, proposedDefault sans.source with the policy below.",
+    "replacementExecuted": false
+  }
 }

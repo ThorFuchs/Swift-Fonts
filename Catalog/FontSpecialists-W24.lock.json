@@ -1,0 +1,387 @@
+{
+  "schemaVersion": 1,
+  "wave": "W24",
+  "targets": [
+    "blackletter.schwabacher",
+    "blackletter.manuscript",
+    "display.byzantine",
+    "ornamental.libertinus",
+    "ornamental.renaissance",
+    "ornamental.byzantine",
+    "ornamental.floral"
+  ],
+  "holds": {},
+  "families": [
+    {
+      "selector": "blackletter.schwabacher",
+      "family": "Offenbacher Schwabacher CAT",
+      "id": "offenbacher-schwabacher-cat",
+      "category": "blackletter",
+      "license": "OFL (embedded author grant; version unspecified)",
+      "origin": {
+        "type": "authorArchive",
+        "publisherPage": "https://www.dafont.com/offenbacherschwabachercat.font",
+        "authorOFLPage": "https://www.1001fonts.com/offenbacherschwabachercat-font.html",
+        "archive": {
+          "path": "Vendor/SpecialistArchives/W24/offenbacher-schwabacher-cat/offenbacherschwabachercat.zip",
+          "bytes": 45934,
+          "sha256": "7313b5bb8b57dfbf8fe63f99692d224ac327aed310e5683f5f15e6397738e148",
+          "gitBlobSha": "beda90a245cb28982050aee338be9564266c87f5"
+        },
+        "evidence": []
+      },
+      "files": [
+        {
+          "filename": "OfenbacherSchwabCAT.ttf",
+          "kind": "font",
+          "path": "Vendor/Fonts/blackletter/offenbacher-schwabacher-cat/OfenbacherSchwabCAT.ttf",
+          "bytes": 87336,
+          "sha256": "b0218dd9da89d8735c010518b5912e674b16d4a40a7c3509ec5ebf55759a9332",
+          "gitBlobSha": "759611107affab668c249f42e88b79fa5e87eba3",
+          "archiveMember": "OfenbacherSchwabCAT.ttf"
+        },
+        {
+          "filename": "LICENSE-EMBEDDED-OFL-REFERENCE.txt",
+          "kind": "license",
+          "path": "Vendor/Fonts/blackletter/offenbacher-schwabacher-cat/LICENSE-EMBEDDED-OFL-REFERENCE.txt",
+          "bytes": 5215,
+          "sha256": "03b9ccb03a8b35551653a17facedde69585588014ee81a7c0482302e24606bbf",
+          "gitBlobSha": "c6c388cec70b05f130fd713c31653b38c88f172c",
+          "noticeMode": "embeddedGrantPlusCanonicalOFL"
+        }
+      ]
+    },
+    {
+      "selector": "blackletter.manuscript",
+      "family": "Missaali",
+      "id": "missaali",
+      "category": "blackletter",
+      "license": "OFL-1.1",
+      "origin": {
+        "type": "texLiveInstalledReceipt",
+        "packageID": "org.tug.mactex.texlive2025",
+        "package": "missaali",
+        "revision": 61719,
+        "catalogueVersion": "2.0",
+        "publisherPage": "https://ctan.org/pkg/missaali",
+        "archiveVerification": "NOT_RETRIEVED_NOT_CLAIMED",
+        "evidence": [
+          {
+            "path": "Catalog/Provenance/W24/missaali/package.tlpobj",
+            "bytes": 2444,
+            "sha256": "77da9fbaee439e570d3de7a1cf1f1ebd36bcf9a9667f7d1987228df70ee3a4ec",
+            "gitBlobSha": "d129f891a52d5eee20a02cfe87c00f8fe656dd34"
+          },
+          {
+            "path": "Catalog/Provenance/W24/missaali/receipt.json",
+            "bytes": 1550,
+            "sha256": "2e57a98764f7934c8a0dee2bc7f8bbedfd3d277f70767c4307245fbc29edbe62",
+            "gitBlobSha": "7d4a0c9ca876ed7d073c2fb310a30ad5de7aced8"
+          }
+        ]
+      },
+      "files": [
+        {
+          "filename": "Missaali-Regular.otf",
+          "kind": "font",
+          "path": "Vendor/Fonts/blackletter/missaali/Missaali-Regular.otf",
+          "bytes": 134776,
+          "sha256": "cfad8633e8984c0518b7a61a52b7cb53a6fd96da8ac2cd910fca8d494f8d5a90",
+          "gitBlobSha": "2211e043ade1f8331bdcc73e5f7849d61e7ba800"
+        },
+        {
+          "filename": "OFL.txt",
+          "kind": "license",
+          "path": "Vendor/Fonts/blackletter/missaali/OFL.txt",
+          "bytes": 4486,
+          "sha256": "010ff550012d3be32fd5a36341ab876ba8989305de23f01de0172c0d8434cc65",
+          "gitBlobSha": "198c338430b9d4f8a0c69a559a143a4a0e348098"
+        },
+        {
+          "filename": "README",
+          "kind": "notice",
+          "path": "Vendor/Fonts/blackletter/missaali/README",
+          "bytes": 1415,
+          "sha256": "06c655c1c2546fcea236727d4fa3d9bf0edcb0a8c9fe541fd866ed3549aba280",
+          "gitBlobSha": "14d818014a9999b7743dd74dc4e69cdd4039b5a6"
+        }
+      ]
+    },
+    {
+      "selector": "display.byzantine",
+      "family": "GFS Nicefore",
+      "id": "gfs-nicefore",
+      "category": "display",
+      "license": "OFL-1.1",
+      "origin": {
+        "type": "authorExpandedDownload",
+        "publisherPage": "https://www.greekfontsociety-gfs.gr/typefaces/majuscule",
+        "archiveVerification": "EXPANDED_USER_DOWNLOAD_ARCHIVE_NOT_RETAINED",
+        "evidence": []
+      },
+      "files": [
+        {
+          "filename": "GFSNicefore.otf",
+          "kind": "font",
+          "path": "Vendor/Fonts/display/gfs-nicefore/GFSNicefore.otf",
+          "bytes": 28936,
+          "sha256": "1b0c36753c70e4165f72938360350e8d785c3c0c60037ac6aeecd74898a91d68",
+          "gitBlobSha": "3e0b4a130d214555fef5f75ec8bae596a9f37b04"
+        },
+        {
+          "filename": "OFL.txt",
+          "kind": "license",
+          "path": "Vendor/Fonts/display/gfs-nicefore/OFL.txt",
+          "bytes": 4546,
+          "sha256": "c4b2ff94799e47b534ed0fe3b884aa6e40a8584e13df11056209a4db91fb1fdd",
+          "gitBlobSha": "9d65d1bf7d196516965cb06d9482d76aef969cbe"
+        },
+        {
+          "filename": "OFL-FAQ.txt",
+          "kind": "notice",
+          "path": "Vendor/Fonts/display/gfs-nicefore/OFL-FAQ.txt",
+          "bytes": 24049,
+          "sha256": "ce54a3158f136065c8778cd7555a56366843716ebe4260f3c22af932917e0dcb",
+          "gitBlobSha": "7b3e77d94096bcf82bf06c26084a77df237eac8b"
+        }
+      ]
+    },
+    {
+      "selector": "ornamental.libertinus",
+      "family": "Libertinus Serif Initials",
+      "id": "libertinus-serif-initials",
+      "category": "ornamental",
+      "license": "OFL-1.1",
+      "origin": {
+        "type": "texLiveInstalledReceipt",
+        "packageID": "org.tug.mactex.texlive2025",
+        "package": "libertinus-fonts",
+        "revision": 72484,
+        "catalogueVersion": "7.051",
+        "publisherPage": "https://ctan.org/pkg/libertinus-fonts",
+        "archiveVerification": "NOT_RETRIEVED_NOT_CLAIMED",
+        "evidence": [
+          {
+            "path": "Catalog/Provenance/W24/libertinus-serif-initials/package.tlpobj",
+            "bytes": 3429,
+            "sha256": "20e970017ea7871d1a6674fd20721b1ec250d2c7f770a5693b92a83346d526c8",
+            "gitBlobSha": "7791dd893117514aa3fde528458bca502b1d5c76"
+          },
+          {
+            "path": "Catalog/Provenance/W24/libertinus-serif-initials/receipt.json",
+            "bytes": 3010,
+            "sha256": "3c1119ee18783bfa6a8586713ebef5db0a50beccc0ee94f34980938559e8c98d",
+            "gitBlobSha": "3220d99ab898aa601dc7b06df357bad5522a3a88"
+          }
+        ]
+      },
+      "files": [
+        {
+          "filename": "LibertinusSerifInitials-Regular.otf",
+          "kind": "font",
+          "path": "Vendor/Fonts/ornamental/libertinus-serif-initials/LibertinusSerifInitials-Regular.otf",
+          "bytes": 125540,
+          "sha256": "6267da60210292d152dbe21a47ee2ef8c3dc0d368116543d15e99daa975ae7dd",
+          "gitBlobSha": "789b3110647db4fdf108d192d571b74a8e30c8d2"
+        },
+        {
+          "filename": "OFL.txt",
+          "kind": "license",
+          "path": "Vendor/Fonts/ornamental/libertinus-serif-initials/OFL.txt",
+          "bytes": 4426,
+          "sha256": "9aeecc8107c489ec1ec0068b0313e531a760edf3493705b32ab8ab8215a8794e",
+          "gitBlobSha": "e85f1f4c4170ac4844ba066c87a714fa58224430"
+        },
+        {
+          "filename": "AUTHORS.txt",
+          "kind": "notice",
+          "path": "Vendor/Fonts/ornamental/libertinus-serif-initials/AUTHORS.txt",
+          "bytes": 1123,
+          "sha256": "2bb5ea792d2a2d9a5bdb3f215651f7c7ff287aea6edf044b4189772c0001558f",
+          "gitBlobSha": "5d31e1fe9d9167fb145420a8dbc3d141ad77130d"
+        },
+        {
+          "filename": "CONTRIBUTORS.txt",
+          "kind": "notice",
+          "path": "Vendor/Fonts/ornamental/libertinus-serif-initials/CONTRIBUTORS.txt",
+          "bytes": 1230,
+          "sha256": "72237a98f42d8b9608411b2bfd7ca63340170f0f636c8078c897b7d260bc6919",
+          "gitBlobSha": "1398cbd14ab4fb2750cb610e373d489e040a32ec"
+        },
+        {
+          "filename": "FONTLOG.txt",
+          "kind": "notice",
+          "path": "Vendor/Fonts/ornamental/libertinus-serif-initials/FONTLOG.txt",
+          "bytes": 17937,
+          "sha256": "6a2e5afdbd0756540783ffdbf30cbd2b150ab3a4315ff2aab0e667e75f39b31d",
+          "gitBlobSha": "c931826fad83011a4e7036380bc0e47274deba59"
+        },
+        {
+          "filename": "README.md",
+          "kind": "notice",
+          "path": "Vendor/Fonts/ornamental/libertinus-serif-initials/README.md",
+          "bytes": 6650,
+          "sha256": "d5c80604724e154aeaeef68ad31e4943aefd316e04340bc21ee142e3dc2bd222",
+          "gitBlobSha": "5b5e648b233e3c9f839265e13f79fe4e0ae09d1f"
+        }
+      ]
+    },
+    {
+      "selector": "ornamental.renaissance",
+      "family": "EB Garamond Initials",
+      "id": "eb-garamond-initials",
+      "category": "ornamental",
+      "license": "OFL-1.1",
+      "origin": {
+        "type": "authorExpandedDownload",
+        "publisherPage": "https://github.com/georgd/EB-Garamond-Initials/releases/tag/nightly",
+        "archiveVerification": "EXPANDED_USER_DOWNLOAD_ARCHIVE_NOT_RETAINED",
+        "evidence": [],
+        "downloadURL": "https://github.com/georgd/EB-Garamond-Initials/releases/download/nightly/EBGaramond.zip",
+        "releaseID": 98802402,
+        "assetID": 103629918,
+        "assetBytes": 1055552,
+        "assetDigest": null,
+        "publisherCommit": "a11b10a68bc3b55ad16e95af346453702df22b33",
+        "noticeGitBlob": "6049b0c16ca45f6068c8f9ce52ededd44f5fd33e"
+      },
+      "files": [
+        {
+          "filename": "EBGaramond-Initials.otf",
+          "kind": "font",
+          "path": "Vendor/Fonts/ornamental/eb-garamond-initials/EBGaramond-Initials.otf",
+          "bytes": 811984,
+          "sha256": "829258f2ce6074c002aefc9c7171d5677a28bd6df69d7fd2a3f91ccc91b300c3",
+          "gitBlobSha": "2fcd0cb4eb34f12f9ed61c3f3ebe50a624d12eda"
+        },
+        {
+          "filename": "EBGaramond-Initials.ttf",
+          "kind": "font",
+          "path": "Vendor/Fonts/ornamental/eb-garamond-initials/EBGaramond-Initials.ttf",
+          "bytes": 539640,
+          "sha256": "4d70491f14ad2fdd0e01fb7ad1550ab6fcd02d36305e01c0dee2993459bd04ed",
+          "gitBlobSha": "0fd54f3716a5968e4a9aa5426449b4052228edd0"
+        },
+        {
+          "filename": "EBGaramond-InitialsF1.otf",
+          "kind": "font",
+          "path": "Vendor/Fonts/ornamental/eb-garamond-initials/EBGaramond-InitialsF1.otf",
+          "bytes": 389388,
+          "sha256": "ae5de3a6545346c7a5589864f5ffc0b4aa578b05510d14dd9c7b0c7d3e0169bd",
+          "gitBlobSha": "4e183a6cb8bf8a233f560ef2a22091d7cf6ba5f8"
+        },
+        {
+          "filename": "EBGaramond-InitialsF1.ttf",
+          "kind": "font",
+          "path": "Vendor/Fonts/ornamental/eb-garamond-initials/EBGaramond-InitialsF1.ttf",
+          "bytes": 233948,
+          "sha256": "44ec1d25539b2cb6b1e94374aed7bd0447f6c918f3f8068e47314db8a5eeccf6",
+          "gitBlobSha": "7089766c4e50847cc9671ce312047a9e35999d47"
+        },
+        {
+          "filename": "EBGaramond-InitialsF2.otf",
+          "kind": "font",
+          "path": "Vendor/Fonts/ornamental/eb-garamond-initials/EBGaramond-InitialsF2.otf",
+          "bytes": 28704,
+          "sha256": "5fa6d580045252cdebe597fe15e8148103e14bb0d48551547698800339d5df4d",
+          "gitBlobSha": "0e2127ab6ca64a370228990f3cfcc60998f9def3"
+        },
+        {
+          "filename": "EBGaramond-InitialsF2.ttf",
+          "kind": "font",
+          "path": "Vendor/Fonts/ornamental/eb-garamond-initials/EBGaramond-InitialsF2.ttf",
+          "bytes": 20584,
+          "sha256": "9bbbb2cefaece7a1fe6d56eeaf4ef22815d1e74688218a70cc88f5a74e9a4a4e",
+          "gitBlobSha": "e11e655ea7fc44692d96d9331037963dee3988c5"
+        },
+        {
+          "filename": "COPYING",
+          "kind": "license",
+          "path": "Vendor/Fonts/ornamental/eb-garamond-initials/COPYING",
+          "bytes": 4476,
+          "sha256": "3cc1dfb6e7d9d72881010aaafe4d45cab4a6765b837ba4cf8d5aabe535ae8f13",
+          "gitBlobSha": "6049b0c16ca45f6068c8f9ce52ededd44f5fd33e"
+        }
+      ]
+    },
+    {
+      "selector": "ornamental.byzantine",
+      "family": "GFS Eustace",
+      "id": "gfs-eustace",
+      "category": "ornamental",
+      "license": "OFL-1.1",
+      "origin": {
+        "type": "authorExpandedDownload",
+        "publisherPage": "https://www.greekfontsociety-gfs.gr/typefaces/majuscule",
+        "archiveVerification": "EXPANDED_USER_DOWNLOAD_ARCHIVE_NOT_RETAINED",
+        "evidence": [],
+        "independentReferenceGitBlob": "5a4808d3b37157d0bc13bc7682baaa3ca973ad47",
+        "referenceCommit": "bd669955208b137f5ae1281ccaeaba171063a46e"
+      },
+      "files": [
+        {
+          "filename": "GFSEustace.otf",
+          "kind": "font",
+          "path": "Vendor/Fonts/ornamental/gfs-eustace/GFSEustace.otf",
+          "bytes": 52112,
+          "sha256": "139e2b8724e93fb6a335647b1667596b05c2ac26b48ed6664033fd0d28ea123c",
+          "gitBlobSha": "5a4808d3b37157d0bc13bc7682baaa3ca973ad47"
+        },
+        {
+          "filename": "OFL.txt",
+          "kind": "license",
+          "path": "Vendor/Fonts/ornamental/gfs-eustace/OFL.txt",
+          "bytes": 4545,
+          "sha256": "f4c840512314cbb34c9ebed0bdc0428ae0b62230b8c2a96c2aeeb219a3b66d55",
+          "gitBlobSha": "5ec9c35bc29abe1547cb64a46e02e87cd4db8061"
+        },
+        {
+          "filename": "OFL-FAQ.txt",
+          "kind": "notice",
+          "path": "Vendor/Fonts/ornamental/gfs-eustace/OFL-FAQ.txt",
+          "bytes": 24049,
+          "sha256": "ce54a3158f136065c8778cd7555a56366843716ebe4260f3c22af932917e0dcb",
+          "gitBlobSha": "7b3e77d94096bcf82bf06c26084a77df237eac8b"
+        }
+      ]
+    },
+    {
+      "selector": "ornamental.floral",
+      "family": "Morris Jenson Initialen",
+      "id": "morris-jenson-initialen",
+      "category": "ornamental",
+      "license": "Public Domain (author declaration)",
+      "origin": {
+        "type": "authorExpandedDownload",
+        "publisherPage": "https://www.dafont.com/morris-jenson-initialen.font",
+        "archiveVerification": "EXPANDED_USER_DOWNLOAD_ARCHIVE_NOT_RETAINED",
+        "evidence": []
+      },
+      "files": [
+        {
+          "filename": "Morris Jenson Initialen.ttf",
+          "kind": "font",
+          "path": "Vendor/Fonts/ornamental/morris-jenson-initialen/Morris Jenson Initialen.ttf",
+          "bytes": 374076,
+          "sha256": "e636043116ce4e8c5cc70e980b691374248107a95874f933766ca922992ae3ed",
+          "gitBlobSha": "95eed1c461e298b826ef4a47bb6c7563a487e33f"
+        },
+        {
+          "filename": "LICENSE-AUTHOR-DECLARATION.txt",
+          "kind": "license",
+          "path": "Vendor/Fonts/ornamental/morris-jenson-initialen/LICENSE-AUTHOR-DECLARATION.txt",
+          "bytes": 492,
+          "sha256": "5d885521be45303cdc3300f97a10c3e4f75722d44aaf20781c1e62b1c6586aac",
+          "gitBlobSha": "501e9461be205762ee310a77d7c52fd90d118fc9"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "families": 7,
+    "files": 26,
+    "fontFiles": 12,
+    "bytes": 2931663,
+    "fontBytes": 2827024
+  }
+}

@@ -3,7 +3,7 @@
   "catalogRevision": "R1-VENDOR-R0",
   "catalogSource": {
     "path": "Catalog/FontCatalog-R1.json",
-    "commit": "6d96a3b469caa506ffcbc41188710e6172b652b0"
+    "commit": "3576d12a36bf21f71c040cc76f0ff9fbe98ce2c5"
   },
   "aliases": {},
   "families": [
@@ -765,7 +765,7 @@
       "category": "blackletter",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "mala-tempora-currunt",
@@ -810,7 +810,7 @@
       "category": "blackletter",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "archivo-black",
@@ -927,7 +927,7 @@
       "category": "display",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "black-ops-one",
@@ -981,7 +981,7 @@
       "category": "ornamental",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "eb-garamond-initials",
@@ -990,7 +990,7 @@
       "category": "ornamental",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "gfs-eustace",
@@ -999,7 +999,7 @@
       "category": "ornamental",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "cinzel-decorative",
@@ -1017,7 +1017,7 @@
       "category": "ornamental",
       "resourceKind": "text",
       "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
-      "state": "catalogOnly"
+      "state": "sourceOnly"
     },
     {
       "familyID": "fontdiner-swanky",

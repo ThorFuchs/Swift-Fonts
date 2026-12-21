@@ -1,0 +1,35 @@
+{
+  "packageID": "org.tug.mactex.texlive2025",
+  "package": "missaali",
+  "revision": 61719,
+  "members": [
+    {
+      "filename": "Missaali-Regular.otf",
+      "sourcePath": "texmf-dist/fonts/opentype/public/missaali/Missaali-Regular.otf",
+      "bomLine": "./usr/local/texlive/2025/texmf-dist/fonts/opentype/public/missaali/Missaali-Regular.otf\t100644\t0/0\t134776\t167403204",
+      "posixCksum": 167403204,
+      "bytes": 134776,
+      "sha256": "cfad8633e8984c0518b7a61a52b7cb53a6fd96da8ac2cd910fca8d494f8d5a90",
+      "gitBlobSha": "2211e043ade1f8331bdcc73e5f7849d61e7ba800"
+    },
+    {
+      "filename": "OFL.txt",
+      "sourcePath": "texmf-dist/doc/fonts/missaali/OFL.txt",
+      "bomLine": "./usr/local/texlive/2025/texmf-dist/doc/fonts/missaali/OFL.txt\t100644\t0/0\t4486\t1258805890",
+      "posixCksum": 1258805890,
+      "bytes": 4486,
+      "sha256": "010ff550012d3be32fd5a36341ab876ba8989305de23f01de0172c0d8434cc65",
+      "gitBlobSha": "198c338430b9d4f8a0c69a559a143a4a0e348098"
+    },
+    {
+      "filename": "README",
+      "sourcePath": "texmf-dist/doc/fonts/missaali/README",
+      "bomLine": "./usr/local/texlive/2025/texmf-dist/doc/fonts/missaali/README\t100644\t0/0\t1415\t812337074",
+      "posixCksum": 812337074,
+      "bytes": 1415,
+      "sha256": "06c655c1c2546fcea236727d4fa3d9bf0edcb0a8c9fe541fd866ed3549aba280",
+      "gitBlobSha": "14d818014a9999b7743dd74dc4e69cdd4039b5a6"
+    }
+  ],
+  "provenance": "Installed distribution BOM file records, exact POSIX checksum and length; publisher archive not retrieved."
+}

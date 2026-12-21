@@ -22,7 +22,7 @@
       "Noto 2D emoji",
       "monochrome / high-contrast variants",
       "Roboto Flex comparator",
-      "Quicksand → Comfortaa replacement remains proposed; no silent swap"
+      "Quicksand replaced by Comfortaa (Q01, owner-confirmed); Quicksand custody kept under 'replaced', not packed"
     ]
   },
   "categories": [
@@ -478,42 +478,41 @@
       }
     },
     {
-      "id": "quicksand",
+      "id": "comfortaa",
       "selector": "sans.rounded",
       "category": "sans",
-      "family": "Quicksand",
+      "family": "Comfortaa",
       "designStatus": "ACCEPTED_DESIGN",
-      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
-      "designRationale": "Baseline; friendly rounded geometry, display origins; measure small-size suitability",
+      "designEvidence": "Catalog/FontQA-Q01-decisions.json",
+      "designRationale": "Q01 owner-confirmed replacement for Quicksand; rounded geometry with full core probe coverage (Latin, Western Latin, modern Greek)",
       "sourceCustody": {
-        "status": "W01_SOURCE_VERIFIED",
-        "directory": "Vendor/Fonts/sans/quicksand",
-        "lock": "Catalog/FontVendor-W01-sans.lock.json",
+        "status": "W25_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/sans/comfortaa",
+        "lock": "Catalog/FontVendor-W25-sans.lock.json",
         "files": 1,
         "license": "OFL-1.1",
         "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "PACK_PRESENT",
-        "familyId": "quicksand",
+        "familyId": "comfortaa",
         "pack": "sans",
-        "version": "3.006",
+        "version": "3.105",
         "license": "OFL-1.1",
         "files": [
-          "quicksand/Quicksand[wght].ttf"
+          "comfortaa/Comfortaa[wght].ttf"
         ]
       },
       "qualification": {
-        "status": "W01_SOURCE_VERIFIED_Q01_RECOMMENDATION_NATIVE_HOLD",
-        "nextGate": "Q01 decision, native/portable rendering and staged runtime admission",
+        "status": "W25_SOURCE_VERIFIED_Q01_REPLACEMENT_NATIVE_HOLD",
+        "nextGate": "native/portable rendering and staged runtime admission",
         "recommendation": {
           "selector": "sans.rounded",
-          "family": "Quicksand",
-          "recommendation": "REPLACE_PROPOSED",
+          "family": "Comfortaa",
+          "recommendation": "KEEP",
           "scope": "rounded-specialist",
           "nativeQualification": "HOLD",
-          "proposedReplacement": "Comfortaa",
-          "replacementId": "comfortaa"
+          "replaces": "quicksand"
         }
       }
     },
@@ -5473,6 +5472,47 @@
       "language": 3,
       "unicode-ornaments": 1,
       "pua-ornaments": 2
+    },
+    "replacedSourceFamilies": 1
+  },
+  "replaced": [
+    {
+      "id": "quicksand",
+      "selector": "sans.rounded",
+      "category": "sans",
+      "family": "Quicksand",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B01.md",
+      "designRationale": "Baseline; friendly rounded geometry, display origins; measure small-size suitability",
+      "sourceCustody": {
+        "status": "W01_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/sans/quicksand",
+        "lock": "Catalog/FontVendor-W01-sans.lock.json",
+        "files": 1,
+        "license": "OFL-1.1",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
+      },
+      "runtime": {
+        "status": "REPLACED_NOT_PACKED"
+      },
+      "qualification": {
+        "status": "W01_SOURCE_VERIFIED_Q01_REPLACED",
+        "nextGate": "Q01 decision, native/portable rendering and staged runtime admission",
+        "recommendation": {
+          "selector": "sans.rounded",
+          "family": "Quicksand",
+          "recommendation": "REPLACE_PROPOSED",
+          "scope": "rounded-specialist",
+          "nativeQualification": "HOLD",
+          "proposedReplacement": "Comfortaa",
+          "replacementId": "comfortaa"
+        }
+      },
+      "replacement": {
+        "replacedBy": "comfortaa",
+        "decision": "Catalog/FontQA-Q01-decisions.json",
+        "date": "2026-12-20"
+      }
     }
-  }
+  ]
 }

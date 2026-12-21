@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "sourceCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "status": "PASS_SIZE_SHA256_GIT_BLOB",
+  "counts": {
+    "families": 1,
+    "files": 4,
+    "fontFiles": 1,
+    "bytes": 212467,
+    "fontBytes": 201756
+  },
+  "files": [
+    {
+      "path": "Vendor/Fonts/sans/comfortaa/METADATA.pb",
+      "sha": "e3bd16e4c88e3f307675721dc4039fb55ab7d634",
+      "sha256": "70de3bdcdbe33269ad4e584eaa8514ff5e3359307edd534addfdbc199262a539",
+      "bytes": 783,
+      "family": "comfortaa",
+      "kind": "metadata",
+      "ok": true
+    },
+    {
+      "path": "Vendor/Fonts/sans/comfortaa/OFL.txt",
+      "sha": "daa25d00412977db65adcd28d6083e72dcb247ca",
+      "sha256": "bc85bae0b512b799bbfb2b916e4d0a34cfd963d09778cd783e248b479e67760a",
+      "bytes": 4519,
+      "family": "comfortaa",
+      "kind": "license",
+      "ok": true
+    },
+    {
+      "path": "Vendor/Fonts/sans/comfortaa/Comfortaa[wght].ttf",
+      "sha": "8b8e5f81bf740a8154bb6cd9f4eee5ac4bda6b18",
+      "sha256": "0fc3f45dc48b614db9c39181502544b37217ecbf8bee2fb35886992bc96c5bd3",
+      "bytes": 201756,
+      "family": "comfortaa",
+      "kind": "font",
+      "ok": true
+    },
+    {
+      "path": "Vendor/Fonts/sans/comfortaa/upstream_info.md",
+      "sha": "fbc3f51065230e5b3c3b26edb0913fdc5bc6fa24",
+      "sha256": "bca6df00de622907632c03dccc076c256a59e16cf33885ada5d8e3a3d9e9b36d",
+      "bytes": 5409,
+      "family": "comfortaa",
+      "kind": "metadata",
+      "ok": true
+    }
+  ],
+  "sourceRepository": "https://github.com/google/fonts",
+  "method": "Pinned raw.githubusercontent.com download at the W01 source commit; SHA-256 and Git blob computed over the stored bytes. No asset modification."
+}

@@ -74,7 +74,8 @@
       "scope": "rounded-specialist",
       "nativeQualification": "HOLD",
       "proposedReplacement": "Comfortaa",
-      "replacementId": "comfortaa"
+      "replacementId": "comfortaa",
+      "replacementLock": "Catalog/FontVendor-W25-sans.lock.json"
     },
     {
       "selector": "sans.expanded",
@@ -104,6 +105,12 @@
     "date": "2026-12-20",
     "by": "owner",
     "scope": "All four recommendations as proposed: KEEP broad-probe (6), KEEP_RESTRICTED western-latin-specialist (4), sans.rounded Quicksand to Comfortaa replacement, proposedDefault sans.source with the policy below.",
-    "replacementExecuted": false
+    "replacementExecuted": true,
+    "replacementExecution": {
+      "lock": "Catalog/FontVendor-W25-sans.lock.json",
+      "catalogRow": "comfortaa",
+      "replacedRow": "replaced[quicksand]",
+      "greekProbeMissing": ""
+    }
   }
 }

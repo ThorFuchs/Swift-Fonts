@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "wave": "FV-W25",
+  "category": "sans",
+  "status": "VENDORED_Q01_REPLACEMENT",
+  "sourceRepository": "https://github.com/google/fonts",
+  "sourceCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "root": "Vendor/Fonts/sans",
+  "probes": {
+    "latin_basic": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789",
+    "latin_western": "ÄÖÜäöüßẞÀéèêëîïôöùûüÿæœÆŒñçåøÅØŠŽŁł€£¥",
+    "greek": "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋς",
+    "punctuation": "–—‘’“”…•−×÷≤≥"
+  },
+  "replaces": {
+    "id": "quicksand",
+    "lock": "Catalog/FontVendor-W01-sans.lock.json",
+    "decision": "Catalog/FontQA-Q01-decisions.json"
+  },
+  "counts": {
+    "families": 1,
+    "files": 4,
+    "fontFiles": 1,
+    "bytes": 212467,
+    "fontBytes": 201756
+  },
+  "families": [
+    {
+      "id": "comfortaa",
+      "selector": "sans.rounded",
+      "family": "Comfortaa",
+      "license": "OFL-1.1",
+      "sourceDirectory": "ofl/comfortaa",
+      "status": "VENDORED_CANDIDATE",
+      "files": [
+        {
+          "kind": "metadata",
+          "filename": "METADATA.pb",
+          "sourcePath": "ofl/comfortaa/METADATA.pb",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/comfortaa/METADATA.pb",
+          "bytes": 783,
+          "sha256": "70de3bdcdbe33269ad4e584eaa8514ff5e3359307edd534addfdbc199262a539",
+          "gitBlobSha": "e3bd16e4c88e3f307675721dc4039fb55ab7d634"
+        },
+        {
+          "kind": "license",
+          "filename": "OFL.txt",
+          "sourcePath": "ofl/comfortaa/OFL.txt",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/comfortaa/OFL.txt",
+          "bytes": 4519,
+          "sha256": "bc85bae0b512b799bbfb2b916e4d0a34cfd963d09778cd783e248b479e67760a",
+          "gitBlobSha": "daa25d00412977db65adcd28d6083e72dcb247ca"
+        },
+        {
+          "kind": "font",
+          "filename": "Comfortaa[wght].ttf",
+          "sourcePath": "ofl/comfortaa/Comfortaa[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/comfortaa/Comfortaa%5Bwght%5D.ttf",
+          "bytes": 201756,
+          "sha256": "0fc3f45dc48b614db9c39181502544b37217ecbf8bee2fb35886992bc96c5bd3",
+          "gitBlobSha": "8b8e5f81bf740a8154bb6cd9f4eee5ac4bda6b18",
+          "font": {
+            "family": "Comfortaa",
+            "style": "Regular",
+            "postScriptName": "Comfortaa-Regular",
+            "fontRevision": 3.1049957275390625,
+            "fsType": 0,
+            "weightClass": 400,
+            "italic": false,
+            "glyphCount": 874,
+            "axes": [
+              {
+                "tag": "wght",
+                "minimum": 300,
+                "default": 400,
+                "maximum": 700
+              }
+            ],
+            "missingProbeGlyphs": {
+              "latin_basic": "",
+              "latin_western": "",
+              "greek": "",
+              "punctuation": ""
+            }
+          }
+        },
+        {
+          "kind": "metadata",
+          "filename": "upstream_info.md",
+          "sourcePath": "ofl/comfortaa/upstream_info.md",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/comfortaa/upstream_info.md",
+          "bytes": 5409,
+          "sha256": "bca6df00de622907632c03dccc076c256a59e16cf33885ada5d8e3a3d9e9b36d",
+          "gitBlobSha": "fbc3f51065230e5b3c3b26edb0913fdc5bc6fa24"
+        }
+      ]
+    }
+  ]
+}

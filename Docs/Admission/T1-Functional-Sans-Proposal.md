@@ -222,9 +222,9 @@ engine work and evidence, not a rights or custody problem.
 
 ## 4. Open items carried from the handoff
 
-- **Quicksand → Comfortaa** stays `REPLACE_PROPOSED`. It is not a silent replacement:
-  `sans.rounded` keeps resolving to Quicksand's identity (sourceOnly) until the owner
-  decides. Neither family is in T1.
+- **Quicksand → Comfortaa** was confirmed by the owner (Q01) and is executed in W25:
+  `sans.rounded` names Comfortaa; Quicksand keeps its W01 custody as a replaced row.
+  Neither family is in T1.
 - **Lete Sans Math, Monofett, Zilla Slab Highlight** stay `PROPOSED_REVIEW_REQUIRED`.
   Source custody is not design acceptance and not admission.
 - **GFS Nicefore**: external OFL-1.1 text is final, an older embedded 1.1-review1 text

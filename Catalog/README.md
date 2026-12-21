@@ -8,7 +8,7 @@ This is the working family registry for the Docs App Family / Swift Graphics typ
 - **5 existing registered runtime asset families / 11 files**; Source Sans 3 static and Cascadia Mono existing cuts are left unchanged. This branch does not admit new runtime assets.
 - **11 W01 source-vendored families / 44 font binaries / 78 files**, 18,725,120 font bytes (18,840,971 total bytes). The exact W01 source bytes are copied from the original Graphics-Design pinned source custody into Swift-Fonts `Vendor/Fonts/sans/` (not SwiftPM resources). Each copied file's size, SHA-256 and Git blob were checked against the original lock, and the target Git blob identity matched.
 - All W01 source licenses and metadata preserved. Source Sans 3 variable TTFs are source candidates, not replacements for the already shipped static OTFs.
-- W01 Q01 recommendations retained. Quicksand → Comfortaa still a proposed replacement; no silent swap. Native and export acceptance remains HOLD. Specialized Western-Latin scopes are distinguished from core Western Latin + modern Greek.
+- W01 Q01 recommendations confirmed by the owner. Quicksand → Comfortaa is executed (W25, [FontVendor-W25-sans.lock.json](FontVendor-W25-sans.lock.json)): `sans.rounded` now names Comfortaa, which covers the full core probe including modern Greek. Quicksand keeps its W01 custody under the catalogue's `replaced` list and is no longer packed. Native and export acceptance remains HOLD. Specialized Western-Latin scopes are distinguished from core Western Latin + modern Greek.
 - Existing runtime or source custody is not the same as user design selection, native registration, product release approval, or measured shaping.
 
 Files:

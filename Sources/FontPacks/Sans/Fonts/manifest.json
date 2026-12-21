@@ -117,16 +117,16 @@
       ]
     },
     {
-      "id": "quicksand",
-      "displayName": "Quicksand",
-      "version": "3.006",
+      "id": "comfortaa",
+      "displayName": "Comfortaa",
+      "version": "3.105",
       "license": "OFL-1.1",
-      "source": "Vendor/Fonts/sans/quicksand",
+      "source": "Vendor/Fonts/sans/comfortaa",
       "files": [
-        "quicksand/Quicksand[wght].ttf"
+        "comfortaa/Comfortaa[wght].ttf"
       ],
       "notices": [
-        "quicksand/OFL.txt"
+        "comfortaa/OFL.txt"
       ]
     },
     {

@@ -269,3 +269,76 @@ private func runtimeJSON(path: String = "SourceSans3/SourceSans3-Regular.otf", f
     #expect(SHA256Digest.hex(of: Data("abc".utf8)) == "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad")
     #expect(SHA256Digest.hex(of: Data(repeating: 0x61, count: 1_000)) == "41edece42d63e8d9bf515a9ba6932e1c20cbc9f5a5d134645adb5db1b9737ea3")
 }
+
+/// A folder with exactly one packed family, as a host has it after installing that family.
+private func installation(of id: String, pack: FontCatalog) throws -> URL {
+    guard case .runtime(let family, _) = pack.lookup(.familyID(FontFamilyID(id))) else { throw CocoaError(.fileNoSuchFile) }
+    let source = try pack.url(of: family.faces[0]).deletingLastPathComponent()
+    let folder = FileManager.default.temporaryDirectory.appendingPathComponent("fonts-\(UUID().uuidString)")
+    try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+    try FileManager.default.copyItem(at: source, to: folder.appendingPathComponent(id))
+    return folder
+}
+
+private func coreOnlyCatalog(packRoots: [String: URL] = [:]) throws -> FontCatalog {
+    try FontCatalog(projection: Data(contentsOf: FontLibrary.directory.appendingPathComponent("catalog-projection.json")),
+                    root: FontLibrary.directory, packRoots: packRoots)
+}
+
+@Test func anInstalledFamilyResolvesWithoutTheRestOfItsPack() throws {
+    let linked = try catalog()
+    let folder = try installation(of: "arvo", pack: linked)
+    defer { try? FileManager.default.removeItem(at: folder) }
+    let core = try coreOnlyCatalog()
+    // The same folder, handed over as a single family or as an incomplete pack.
+    for c in [core.adding(families: ["arvo": folder]), try coreOnlyCatalog(packRoots: ["slab": folder])] {
+        guard case .runtime(let family, _) = c.lookup(.familyID("arvo")) else { Issue.record("arvo must resolve"); return }
+        for face in family.faces { #expect(try c.verify(face) == linked.verify(face)) }
+        #expect(c.runtimeFamilies.count == 6)
+        for other in c.allRuntimeFamilies where other.pack == "slab" && other.entry.familyID != "arvo" {
+            #expect(c.lookup(.familyID(other.entry.familyID)) == .packNotLinked(other, match: .familyID))
+            #expect(throws: FontCatalogError.packNotLinked(other.faces[0].faceID, pack: "slab")) { try c.url(of: other.faces[0]) }
+        }
+    }
+    // The original value is unchanged.
+    #expect(core.runtimeFamilies.count == 5)
+}
+
+@Test func addedFamiliesNeverReplaceLinkedOnesAndUnknownOnesAreLeftOut() throws {
+    let linked = try catalog()
+    let folder = try installation(of: "arvo", pack: linked)
+    defer { try? FileManager.default.removeItem(at: folder) }
+    let same = linked.adding(families: ["arvo": folder])
+    let face = try #require(linked.allRuntimeFamilies.first { $0.entry.familyID == "arvo" }?.faces.first)
+    #expect(try same.url(of: face) == linked.url(of: face))
+    let core = try coreOnlyCatalog()
+    let odd = core.adding(families: ["not-a-family": folder, "source-sans-3": folder, "inter": folder])
+    #expect(odd.runtimeFamilies.map(\.entry.familyID) == core.runtimeFamilies.map(\.entry.familyID))
+    // Damage inside an installed family is an error about that file, not an absent family.
+    let added = core.adding(families: ["arvo": folder])
+    try Data("other".utf8).write(to: added.url(of: face))
+    #expect(throws: FontCatalogError.hashMismatch(face.faceID)) { try added.verify(face) }
+    try FileManager.default.removeItem(at: added.url(of: face))
+    #expect(throws: FontCatalogError.unreadableFace(face.faceID)) { try added.verify(face) }
+}
+
+@Test func theDeliveryIndexCoversEveryPackedFace() throws {
+    struct Index: Decodable {
+        struct File: Decodable { var path: String; var sha256: String; var bytes: Int; var role: String }
+        struct Pack: Decodable { var id: String; var group: String; var license: String; var files: [File] }
+        var format: String; var provider: String; var catalogRevision: String; var packs: [Pack]
+    }
+    let c = try catalog()
+    let index = try JSONDecoder().decode(Index.self, from: Data(contentsOf: FontLibrary.deliveryIndex))
+    #expect(index.format == "resource-index/1" && index.provider == "swift-fonts" && index.catalogRevision == c.catalogRevision)
+    let packed = c.allRuntimeFamilies.filter { $0.pack != nil }
+    #expect(index.packs.map(\.id) == packed.map(\.entry.familyID.rawValue).sorted())
+    let byID = Dictionary(uniqueKeysWithValues: index.packs.map { ($0.id, $0) })
+    for family in packed {
+        let pack = try #require(byID[family.entry.familyID.rawValue])
+        let fonts = Dictionary(uniqueKeysWithValues: pack.files.filter { $0.role == "font" }.map { ($0.path, $0.sha256) })
+        #expect(pack.group == family.pack && pack.license == family.license)
+        #expect(fonts == Dictionary(family.faces.map { ($0.path, $0.sha256) }) { a, _ in a })
+        #expect(pack.files.contains { $0.role == "notice" }, "\(pack.id) must travel with its licence")
+    }
+}

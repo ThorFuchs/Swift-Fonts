@@ -1,0 +1,4744 @@
+{
+ "format": "resource-index/1",
+ "provider": "swift-fonts",
+ "catalogRevision": "R1-VENDOR-R0",
+ "packs": [
+  {
+   "id": "abril-fatface",
+   "title": "Abril Fatface",
+   "group": "display",
+   "version": "1.001",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "abril-fatface/AbrilFatface-Regular.ttf",
+     "sha256": "5971d4a3758a922a9fedc7f6fb825a96341a2e718c45a4b2c9a6b417c8c4dbe9",
+     "bytes": 67364,
+     "role": "font"
+    },
+    {
+     "path": "abril-fatface/OFL.txt",
+     "sha256": "aba8997e16b1e3888c6e855ba883c70d96bd4375bff8cb9c7ce0f097200f74b8",
+     "bytes": 4415,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "adobe-source-han-sans",
+   "title": "Adobe Source Han Sans",
+   "group": "language",
+   "version": "2.005",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "adobe-source-han-sans/SourceHanSans-Bold.ttc",
+     "sha256": "a5ac8e8f4508e8a1e453946595c804249d37d4ce9919f03b8beee1ca9f951092",
+     "bytes": 20008104,
+     "role": "font"
+    },
+    {
+     "path": "adobe-source-han-sans/SourceHanSans-Regular.ttc",
+     "sha256": "a6c02f75f3b56f36938bcc662eff728d6808d852db4d65835a47b489f042c5f7",
+     "bytes": 19573856,
+     "role": "font"
+    },
+    {
+     "path": "adobe-source-han-sans/LICENSE.txt",
+     "sha256": "fcac737e761ec63dbfbdce11030a1780161920d80315edba9c8beff1c2bac5a2",
+     "bytes": 4463,
+     "role": "notice"
+    },
+    {
+     "path": "adobe-source-han-sans/README.md",
+     "sha256": "922f92018f523e7a1c15f936889875c16a34ddc5065b11c49b6e0bcad70b7f7d",
+     "bytes": 15610,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "alegreya",
+   "title": "Alegreya",
+   "group": "serif",
+   "version": "2.009",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "alegreya/Alegreya-Italic[wght].ttf",
+     "sha256": "fa915eec76227935dc5fb678953c94b71287c360928013cfdb441dfe52f5a391",
+     "bytes": 425852,
+     "role": "font"
+    },
+    {
+     "path": "alegreya/Alegreya[wght].ttf",
+     "sha256": "ba5564634b93a8f8ba57b48cd4f1ae7417d2b4656fbac779028679b00de3cf12",
+     "bytes": 425288,
+     "role": "font"
+    },
+    {
+     "path": "alegreya/FONTLOG.txt",
+     "sha256": "08f56c61a2e1f4d813c68c2928c7c06c35ae3c89dbfe232e55c4f8db5f686237",
+     "bytes": 2016,
+     "role": "notice"
+    },
+    {
+     "path": "alegreya/OFL.txt",
+     "sha256": "f6f60d5d4cf4f4b1fc4e41353c897a2f5a16e6396c0cd8fa8bdfd2f4586a9a68",
+     "bytes": 4395,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "alfa-slab-one",
+   "title": "Alfa Slab One",
+   "group": "display",
+   "version": "2.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "alfa-slab-one/AlfaSlabOne-Regular.ttf",
+     "sha256": "28664afa698a3393bd5a29eec750230a0645c5301d62200e5f2d3a027fb2299d",
+     "bytes": 97376,
+     "role": "font"
+    },
+    {
+     "path": "alfa-slab-one/FONTLOG.txt",
+     "sha256": "fa68de42e9889e40a47bc7f19aa20ee57a6698b2235b99d47bbb1ff7c3bd98d7",
+     "bytes": 1426,
+     "role": "notice"
+    },
+    {
+     "path": "alfa-slab-one/OFL.txt",
+     "sha256": "e315abc82a78710c7242e2f2e6529651fd631d4d50e6ad98ea194f9b54c3d701",
+     "bytes": 4523,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "allerta-stencil",
+   "title": "Allerta Stencil",
+   "group": "stencil",
+   "version": "1.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "allerta-stencil/AllertaStencil-Regular.ttf",
+     "sha256": "8c504d1be20768941ab04251a389ad82d5782d647fa1c4029c811dc5bc2abd59",
+     "bytes": 20260,
+     "role": "font"
+    },
+    {
+     "path": "allerta-stencil/OFL.txt",
+     "sha256": "08fba9df5c9890f3ab00ee63f63e005ad93a23746f7484f5fe9501a1ad32730e",
+     "bytes": 4395,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "alumni-sans-inline-one",
+   "title": "Alumni Sans Inline One",
+   "group": "effects",
+   "version": "1.100",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "alumni-sans-inline-one/AlumniSansInlineOne-Italic.ttf",
+     "sha256": "ba98fe1a9aa70f60417851b357882e0275a3f586ff4039c8f258b4af638171ff",
+     "bytes": 134596,
+     "role": "font"
+    },
+    {
+     "path": "alumni-sans-inline-one/AlumniSansInlineOne-Regular.ttf",
+     "sha256": "e77a9db5e63f9316840cab59d1364cd40334d6cd441c0b43fe2a18b2521e0e7e",
+     "bytes": 133088,
+     "role": "font"
+    },
+    {
+     "path": "alumni-sans-inline-one/OFL.txt",
+     "sha256": "e7ae596600908a4ba9634d03b8096fe3a5445fe692b3f420d7490512ca0e8521",
+     "bytes": 4410,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "amatic-sc",
+   "title": "Amatic SC",
+   "group": "handwritten",
+   "version": "2.505",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "amatic-sc/AmaticSC-Bold.ttf",
+     "sha256": "d367beadee66efbb657d24d3d8f30f3b60633e9d5c8ded7385541cf775cabb4d",
+     "bytes": 156180,
+     "role": "font"
+    },
+    {
+     "path": "amatic-sc/AmaticSC-Regular.ttf",
+     "sha256": "513a76f96d39a5366bd27c258674aaea35ee51c42b8f3060387f74649ee8c8aa",
+     "bytes": 151624,
+     "role": "font"
+    },
+    {
+     "path": "amatic-sc/OFL.txt",
+     "sha256": "301f77908df2b00141b4dcea50cc1a586c3afcee78843bd811088e8263623f9d",
+     "bytes": 4390,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "anton",
+   "title": "Anton",
+   "group": "display",
+   "version": "2.116",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "anton/Anton-Regular.ttf",
+     "sha256": "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab",
+     "bytes": 170812,
+     "role": "font"
+    },
+    {
+     "path": "anton/OFL.txt",
+     "sha256": "ee67e6ee22790b7929f1a3769ca2801d565c64b5a9096942c1adf5596de9c9e4",
+     "bytes": 4484,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "arbutus",
+   "title": "Arbutus",
+   "group": "tuscan",
+   "version": "1.003",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "arbutus/Arbutus-Regular.ttf",
+     "sha256": "6c86e8b86c9eebcdb963f83b382e5ba92764b34c53cd9dd96a00ec5d3c5acfdb",
+     "bytes": 80964,
+     "role": "font"
+    },
+    {
+     "path": "arbutus/FONTLOG.txt",
+     "sha256": "25806178b2b4a985656a8056cfe721467c7b695a9f317c9fa29241aa8f5be14d",
+     "bytes": 1073,
+     "role": "notice"
+    },
+    {
+     "path": "arbutus/OFL.txt",
+     "sha256": "980c2b058d331f3c5ca4a1223e549511b71630e4f4a5533879d436d583cb5665",
+     "bytes": 4397,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "architects-daughter",
+   "title": "Architects Daughter",
+   "group": "handwritten",
+   "version": "1.003",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "architects-daughter/ArchitectsDaughter-Regular.ttf",
+     "sha256": "6159718a08898e34bc1cb7354086141a5f9a70b73e54dbec27ead0d59a697359",
+     "bytes": 43352,
+     "role": "font"
+    },
+    {
+     "path": "architects-daughter/OFL.txt",
+     "sha256": "0e441ae9f18ad0c294cc5b6ae3974c2db1614cab220598578b1b58c4cc334485",
+     "bytes": 4362,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "archivo-black",
+   "title": "Archivo Black",
+   "group": "display",
+   "version": "1.006",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "archivo-black/ArchivoBlack-Regular.ttf",
+     "sha256": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180",
+     "bytes": 90988,
+     "role": "font"
+    },
+    {
+     "path": "archivo-black/FONTLOG.txt",
+     "sha256": "96ad42f259d8f8a1c3bf7a1dab1b461a63cf9e16c4ed3ed42cf7964d139d68a1",
+     "bytes": 1828,
+     "role": "notice"
+    },
+    {
+     "path": "archivo-black/OFL.txt",
+     "sha256": "3173acd82f8c6159b5b1037b539fcbd4edff68e65c2ea8b9412b5a5ca97b08ff",
+     "bytes": 4492,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "arvo",
+   "title": "Arvo",
+   "group": "slab",
+   "version": "1.006",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "arvo/Arvo-Bold.ttf",
+     "sha256": "6239b2edee762db0ab99343137c9ba15ae81fc843da2e76a0a395781748cc21f",
+     "bytes": 37652,
+     "role": "font"
+    },
+    {
+     "path": "arvo/Arvo-BoldItalic.ttf",
+     "sha256": "fc29e57f5558873e41ca9ff9a9c77521565f12c6972756d0fbcc592e1f0f4edb",
+     "bytes": 36872,
+     "role": "font"
+    },
+    {
+     "path": "arvo/Arvo-Italic.ttf",
+     "sha256": "a2eb63a0771b8d13d8e54bf650a02aef813eeaa2e10f6298358e6b15d26c6686",
+     "bytes": 35156,
+     "role": "font"
+    },
+    {
+     "path": "arvo/Arvo-Regular.ttf",
+     "sha256": "f41bd41471ec2db7140351bdde614da5341524503598ff7fe79f3c89c13b605e",
+     "bytes": 38780,
+     "role": "font"
+    },
+    {
+     "path": "arvo/FONTLOG.txt",
+     "sha256": "b270eb66928d52922a820d6b6971abf0b115b5536498d2114c1551ad728b95dc",
+     "bytes": 1010,
+     "role": "notice"
+    },
+    {
+     "path": "arvo/OFL.txt",
+     "sha256": "359671bf16c00cae69cb66d041296b2adc7a4becd73a463cb8c5e101d97c7986",
+     "bytes": 4393,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "atkinson-hyperlegible-mono",
+   "title": "Atkinson Hyperlegible Mono",
+   "group": "mono",
+   "version": "2.001",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "atkinson-hyperlegible-mono/AtkinsonHyperlegibleMono-Italic[wght].ttf",
+     "sha256": "e18f523877530e4abe229df6a36d394326254da488a7f5abb9b7b5ea8f780cd4",
+     "bytes": 56364,
+     "role": "font"
+    },
+    {
+     "path": "atkinson-hyperlegible-mono/AtkinsonHyperlegibleMono[wght].ttf",
+     "sha256": "5ce8b1698d1ded7dff2178c1a3ad159470085a58ea239e8b2cb88f4fb4a6f646",
+     "bytes": 53960,
+     "role": "font"
+    },
+    {
+     "path": "atkinson-hyperlegible-mono/OFL.txt",
+     "sha256": "1ebb31cf7393164f20d10c1d48406cddb5314feff8465531cf1e4ba37e9dd740",
+     "bytes": 4436,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "atkinson-hyperlegible-next",
+   "title": "Atkinson Hyperlegible Next",
+   "group": "sans",
+   "version": "2.001",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "atkinson-hyperlegible-next/AtkinsonHyperlegibleNext-Italic[wght].ttf",
+     "sha256": "ce9cffed32742ad2d9238c561a93220385e5934cdc02b8eb4097a50efa957dc6",
+     "bytes": 123916,
+     "role": "font"
+    },
+    {
+     "path": "atkinson-hyperlegible-next/AtkinsonHyperlegibleNext[wght].ttf",
+     "sha256": "5a455d1cfa099b601ab70751bb9673e8fe1854dc4500c80e1a220d0d75e31745",
+     "bytes": 114552,
+     "role": "font"
+    },
+    {
+     "path": "atkinson-hyperlegible-next/OFL.txt",
+     "sha256": "aca6a428580965d2297d1b718042dd427c2a9443ece3b0d02d758e161e0c4030",
+     "bytes": 4431,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "atomic-age",
+   "title": "Atomic Age",
+   "group": "retro",
+   "version": "1.008",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "atomic-age/AtomicAge-Regular.ttf",
+     "sha256": "5ea6111180af882b0799a1e1c04b7acc557807ff76e0cc24258b259a06f67ed2",
+     "bytes": 62592,
+     "role": "font"
+    },
+    {
+     "path": "atomic-age/FONTLOG.txt",
+     "sha256": "66312badb45d40ee4bfa468ae92ff642393e7b888b285e91b85e7b70d220d998",
+     "bytes": 2084,
+     "role": "notice"
+    },
+    {
+     "path": "atomic-age/OFL.txt",
+     "sha256": "96d82a96abc02fb457ddde0227833dbde9d1d02876c91f0a4e27845ca0d692fa",
+     "bytes": 4404,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "audiowide",
+   "title": "Audiowide",
+   "group": "techno",
+   "version": "1.003",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "audiowide/Audiowide-Regular.ttf",
+     "sha256": "c7c0f2b0f6fad8c623e31772ce79f94a4edb9321ffce9fce978ea892d20ae730",
+     "bytes": 69916,
+     "role": "font"
+    },
+    {
+     "path": "audiowide/FONTLOG.txt",
+     "sha256": "743cf618375921c5366b88105fdf218a7738ddc85c50732658ad3ca70591f0c3",
+     "bytes": 1688,
+     "role": "notice"
+    },
+    {
+     "path": "audiowide/OFL.txt",
+     "sha256": "4fe01b13ffb41faa8f030d84843a95dab32792dfeeca7c072abbfd3f4d6896ad",
+     "bytes": 4430,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "ballet",
+   "title": "Ballet",
+   "group": "script",
+   "version": "1.100",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "ballet/Ballet[opsz].ttf",
+     "sha256": "6500b6abb6dd31c3389e8f32a21ae3c66e3257d0afefecf7688aa23f742cb677",
+     "bytes": 134000,
+     "role": "font"
+    },
+    {
+     "path": "ballet/OFL.txt",
+     "sha256": "f916a0e34635667d5b9828401c10d461bb29780beddd45c30c5dc25c037dffbd",
+     "bytes": 4387,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "balloon-talk",
+   "title": "Balloon Talk",
+   "group": "comic",
+   "version": "1.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "balloon-talk/BalloonTalk-Regular.ttf",
+     "sha256": "679595af1b6343c7ac1c0d19b08b4c5e9fcca3e6a28e3eefe3c1f02c04021fcc",
+     "bytes": 85564,
+     "role": "font"
+    },
+    {
+     "path": "balloon-talk/FONTLOG.txt",
+     "sha256": "f153f06be51f7f0f2fced607ff98900bdf5f1bfb2aa762f29a2ecd5f8d02b4e5",
+     "bytes": 863,
+     "role": "notice"
+    },
+    {
+     "path": "balloon-talk/OFL.txt",
+     "sha256": "ece165bd9f665b9eec4c92adddef7eac9a507a9c81914970fb32bf0c1f3ec4b8",
+     "bytes": 4361,
+     "role": "notice"
+    },
+    {
+     "path": "balloon-talk/README.txt",
+     "sha256": "38fafadd3fc9ea60dff8a3950dfc06f953e76fd6f6f3200f3d55e92dd2652b26",
+     "bytes": 1138,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "bangers",
+   "title": "Bangers",
+   "group": "comic",
+   "version": "2.100",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "bangers/Bangers-Regular.ttf",
+     "sha256": "4160a7311de9342674cce9160cde9fcbb30f48190397d86ff1b70b455af65824",
+     "bytes": 93148,
+     "role": "font"
+    },
+    {
+     "path": "bangers/OFL.txt",
+     "sha256": "630dd5a307c0657b094d324e069b390edf90182fe5003639e06c02a0e5769af7",
+     "bytes": 4479,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "barlow-condensed",
+   "title": "Barlow Condensed",
+   "group": "condensed",
+   "version": "1.408",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "barlow-condensed/BarlowCondensed-Black.ttf",
+     "sha256": "e74b750df582c608f35db467b711b2b60d2217618e85e60b72b42dfd00446cab",
+     "bytes": 110828,
+     "role": "font"
+    },
+    {
+     "path": "barlow-condensed/BarlowCondensed-BlackItalic.ttf",
+     "sha256": "e1ed5d7e50c6a4498454d40509ce2362384a2c7870df3418fdbd010f81dffad3",
+     "bytes": 112592,
+     "role": "font"
+    },
+    {
+     "path": "barlow-condensed/BarlowCondensed-Bold.ttf",
+     "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65",
+     "bytes": 109912,
+     "role": "font"
+    },
+    {
+     "path": "barlow-condensed/BarlowCondensed-BoldItalic.ttf",
+     "sha256": "d8694f65cd70c3e5e600ead37657aab0adb5f63b275d0c1f6f4a7046de222145",
+     "bytes": 112196,
+     "role": "font"
+    },
+    {
+     "path": "barlow-condensed/BarlowCondensed-ExtraBold.ttf",
+     "sha256": "724c9c25952d5f4a2d87185d9767aa006144c5f0d944dc05bf7d5d603551c260",
+     "bytes": 110296,
+     "role": "font"
+    },
+    {
+     "path": "barlow-condensed/BarlowCondensed-ExtraBoldItalic.ttf",
+     "sha256": "331783dae9ec0c398f4d32c9fd5a56d4c602caa0c1628c2b9cbfe93f48eb68c9",
+     "bytes": 113004,
+     "role": "font"
+    },
+    {
+     "path": "barlow-condensed/BarlowCondensed-ExtraLight.ttf",
+     "sha256": "19e3c4a81dc7fcee8c38ab6be3819fcc45d3f3822f011ac7b4bd550e6502b80f",
+     "bytes": 101172,
+     "role": "font"
+    },
+    {
+     "path": "barlow-condensed/BarlowCondensed-ExtraLightItalic.ttf",
+     "sha256": "a58c17c59c226eb0ef411b73696f79374d170f2708acc6d72d8db8c07f333286",
+     "bytes": 107832,
+     "role": "font"
+    },
+    {
+     "path": "barlow-condensed/BarlowCondensed-Italic.ttf",
+     "sha256": "063615da0a64f318397de2afac330dfbfbbf4cdb562a9987cb72bfdcbd37ba7c",
+     "bytes": 109856,
+     "role": "font"
+    },
+    {
+     "path": "barlow-condensed/BarlowCondensed-Light.ttf",
+     "sha256": "2c37e1e6b5feb71d38a42e6180d2e2f4ca1aad22cfecbd017430f3863deba67d",
+     "bytes": 101996,
+     "role": "font"
+    },
+    {
+     "path": "barlow-condensed/BarlowCondensed-LightItalic.ttf",
+     "sha256": "14aabc4936c54a3aae666abccbc4be612e4a33501c9483f7e4ebb249359d0171",
+     "bytes": 108540,
+     "role": "font"
+    },
+    {
+     "path": "barlow-condensed/BarlowCondensed-Medium.ttf",
+     "sha256": "262bd143292ce479ee0cd09a42b47ab173fca8e9c6eb5ed0b5c8a845bc371d17",
+     "bytes": 103360,
+     "role": "font"
+    },
+    {
+     "path": "barlow-condensed/BarlowCondensed-MediumItalic.ttf",
+     "sha256": "e036488bfe3ea1e9f39f006b1237c2931e7cfea7d9ecdccdf17507a5986f73d9",
+     "bytes": 110340,
+     "role": "font"
+    },
+    {
+     "path": "barlow-condensed/BarlowCondensed-Regular.ttf",
+     "sha256": "583cec5da3b84bc4dc7c9c72e2a565c94d34e431518b19d7e250b7830ad5f996",
+     "bytes": 102480,
+     "role": "font"
+    },
+    {
+     "path": "barlow-condensed/BarlowCondensed-SemiBold.ttf",
+     "sha256": "7b619d14bc2327509a9ef32b0890f709626f7ecc9ff61191c2a4314c5499d2d9",
+     "bytes": 109428,
+     "role": "font"
+    },
+    {
+     "path": "barlow-condensed/BarlowCondensed-SemiBoldItalic.ttf",
+     "sha256": "dc83cbbb7545a117ab9e4c10ed07d35eef6f563b77621a1d357f25a3194987d1",
+     "bytes": 112272,
+     "role": "font"
+    },
+    {
+     "path": "barlow-condensed/BarlowCondensed-Thin.ttf",
+     "sha256": "68afe339b8503a9d74b2c3b5b0c521ea5333461f29aeaf7c680141482114d85a",
+     "bytes": 100364,
+     "role": "font"
+    },
+    {
+     "path": "barlow-condensed/BarlowCondensed-ThinItalic.ttf",
+     "sha256": "5b0ff874e3ae64e2b3dc2c761d8ba2eb3eae324d269441f6de0062e8fbff0b8e",
+     "bytes": 107076,
+     "role": "font"
+    },
+    {
+     "path": "barlow-condensed/OFL.txt",
+     "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+     "bytes": 4377,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "bebas-neue",
+   "title": "Bebas Neue",
+   "group": "display",
+   "version": "2.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "bebas-neue/BebasNeue-Regular.ttf",
+     "sha256": "08e4623805102d819f58601e46e345648846075e363b2ceb23313c2d1c83ec73",
+     "bytes": 61400,
+     "role": "font"
+    },
+    {
+     "path": "bebas-neue/OFL.txt",
+     "sha256": "72082f6cb4d04be2ecf7cc7d9e1e7d73787f0af8a5a278a47cade70c16b78341",
+     "bytes": 4337,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "besley",
+   "title": "Besley",
+   "group": "slab",
+   "version": "2.001",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "besley/Besley-Italic[wght].ttf",
+     "sha256": "de502a1ab6b06a63982dce8c9e58b3eee8aada175e78d5a4dc0a7b3721f26562",
+     "bytes": 112792,
+     "role": "font"
+    },
+    {
+     "path": "besley/Besley[wght].ttf",
+     "sha256": "71f352d8859c787631a0978161d48497a72caa69dcae6996d6712a564df86c1e",
+     "bytes": 108640,
+     "role": "font"
+    },
+    {
+     "path": "besley/OFL.txt",
+     "sha256": "e8d81ba3b06080b764626d4385f319344e102ddf2c08bb4209412ac22d695f69",
+     "bytes": 4393,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "big-shoulders-stencil",
+   "title": "Big Shoulders Stencil",
+   "group": "stencil",
+   "version": "2.001",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "big-shoulders-stencil/BigShouldersStencil[opsz,wght].ttf",
+     "sha256": "758ec880296a8bdaf736a31fc57e90fa16673d8c357efc3c36bdb6582d625f0a",
+     "bytes": 329916,
+     "role": "font"
+    },
+    {
+     "path": "big-shoulders-stencil/OFL.txt",
+     "sha256": "fbc746aabf0eb1847dfd92e2efc4596d79fa897d60b8e64062a22f585508fb3f",
+     "bytes": 4397,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "biorhyme-expanded",
+   "title": "BioRhyme Expanded",
+   "group": "slab",
+   "version": "1.001",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "biorhyme-expanded/BioRhymeExpanded-Bold.ttf",
+     "sha256": "b90136544a46250d2c366d8fdb3268419f0433ba6a6c96998baafe0d17319a77",
+     "bytes": 101904,
+     "role": "font"
+    },
+    {
+     "path": "biorhyme-expanded/BioRhymeExpanded-ExtraBold.ttf",
+     "sha256": "3b916880fa74c804153051745376988e856029c86bed1f7facd532cebeee000d",
+     "bytes": 102320,
+     "role": "font"
+    },
+    {
+     "path": "biorhyme-expanded/BioRhymeExpanded-ExtraLight.ttf",
+     "sha256": "16ba12fa8b94712383e5a4eac51d11addba2a8ce44a0c239ee13583cd7c32fc1",
+     "bytes": 92336,
+     "role": "font"
+    },
+    {
+     "path": "biorhyme-expanded/BioRhymeExpanded-Light.ttf",
+     "sha256": "396a934bcfcd29009432f281c5be6ee2d1ed9552ca45eae509af3f9076d511cb",
+     "bytes": 96840,
+     "role": "font"
+    },
+    {
+     "path": "biorhyme-expanded/BioRhymeExpanded-Regular.ttf",
+     "sha256": "e75a7c996c8884d3d26c0823e7cfbf3cf404d27a36ddff715f6dfd95389affa7",
+     "bytes": 100672,
+     "role": "font"
+    },
+    {
+     "path": "biorhyme-expanded/OFL.txt",
+     "sha256": "0b7eae990329ac175a2e1c329060b3a4d6876e4e0cd7e5235511578352f7b191",
+     "bytes": 4468,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "bitter",
+   "title": "Bitter",
+   "group": "slab",
+   "version": "3.021",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "bitter/Bitter-Italic[wght].ttf",
+     "sha256": "5e6e0af503171c9d7b4be7a22c16f474d7a638cf83a80051d825bcc58d664bc3",
+     "bytes": 317652,
+     "role": "font"
+    },
+    {
+     "path": "bitter/Bitter[wght].ttf",
+     "sha256": "ef2b9a711fb02f1e5823b34da1b7450e0fc76793b7d733a8b41006e24916d4a7",
+     "bytes": 328636,
+     "role": "font"
+    },
+    {
+     "path": "bitter/FONTLOG.txt",
+     "sha256": "5f8b11abd43f95970a4a941f7388fe67c5ea30dce43b9bdde6090a5eac3357a1",
+     "bytes": 2163,
+     "role": "notice"
+    },
+    {
+     "path": "bitter/OFL.txt",
+     "sha256": "152a1e283e23b42c4940da4c72f2f5bebaa17969cb77c76d7af05903846006f1",
+     "bytes": 4424,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "black-ops-one",
+   "title": "Black Ops One",
+   "group": "stencil",
+   "version": "1.004",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "black-ops-one/BlackOpsOne-Regular.ttf",
+     "sha256": "282a825b5f294377387e3969f765408157dbea8da0f5d0aae68c6bc704b145b3",
+     "bytes": 166532,
+     "role": "font"
+    },
+    {
+     "path": "black-ops-one/FONTLOG.txt",
+     "sha256": "67c8d65ac380e80470a10f12435c102c59a86baf352ba68d75f1c1c854006e90",
+     "bytes": 2009,
+     "role": "notice"
+    },
+    {
+     "path": "black-ops-one/OFL.txt",
+     "sha256": "f67ca4a200424868ee8fcd5464d7b35ac1cbf7723f6bfdbd19a8524689fab9a8",
+     "bytes": 4411,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "blobmoji-2",
+   "title": "Blobmoji 2",
+   "group": "emoji",
+   "version": "2.052",
+   "license": "OFL-1.1 font; flag notice retained",
+   "files": [
+    {
+     "path": "blobmoji-2/Noto-COLRv1.ttf",
+     "sha256": "16566e4ae79de86a6001ac7aaf90baeb9c7b9c2bb6fecd5ea17c5e103c364718",
+     "bytes": 4280152,
+     "role": "font"
+    },
+    {
+     "path": "blobmoji-2/AUTHORS",
+     "sha256": "451de3fcfd07574e43cb5131f7a6cc688372fa8b1d4f52c26d1a3f7ce03aff32",
+     "bytes": 364,
+     "role": "notice"
+    },
+    {
+     "path": "blobmoji-2/CONTRIBUTORS",
+     "sha256": "21e0f3b1a83662018b1a8929d5e91c1b4dbc0e2864d94b9df6d68fe0ba8dffa1",
+     "bytes": 624,
+     "role": "notice"
+    },
+    {
+     "path": "blobmoji-2/FLAG-LICENSE",
+     "sha256": "73af5be6e2ea006b75bebfd2f463f252c5ce8c94024c639dbdd97f0456272a5a",
+     "bytes": 3479,
+     "role": "notice"
+    },
+    {
+     "path": "blobmoji-2/LICENSE",
+     "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+     "bytes": 4301,
+     "role": "notice"
+    },
+    {
+     "path": "blobmoji-2/README.md",
+     "sha256": "47af0a727ad8c9d198a393901ee2fd26700f7b3712054ebcde3c5865ee2f28b6",
+     "bytes": 2076,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "bodoni-moda",
+   "title": "Bodoni Moda",
+   "group": "serif",
+   "version": "2.005",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "bodoni-moda/BodoniModa-Italic[opsz,wght].ttf",
+     "sha256": "dfff1619f8f6871c6372f8855b67211f9a73b4e93d45aca868cd8f46a48622de",
+     "bytes": 176300,
+     "role": "font"
+    },
+    {
+     "path": "bodoni-moda/BodoniModa[opsz,wght].ttf",
+     "sha256": "550f5e34ee0a828d7941b1fe9bc58b34e5260d3f33a61532e6d0a0114e79a5cf",
+     "bytes": 162104,
+     "role": "font"
+    },
+    {
+     "path": "bodoni-moda/OFL.txt",
+     "sha256": "931dfe2e0cd3c9443295f5c1d754b8a8403bf060df50c1d5900267ade83d0046",
+     "bytes": 4400,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "bubblegum-sans",
+   "title": "Bubblegum Sans",
+   "group": "comic",
+   "version": "1.001",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "bubblegum-sans/BubblegumSans-Regular.ttf",
+     "sha256": "db8d1c71c398266ecabe9ae4923c4feb1323441a4f056a9339e41d8f847bd0c0",
+     "bytes": 38844,
+     "role": "font"
+    },
+    {
+     "path": "bubblegum-sans/FONTLOG.txt",
+     "sha256": "2ec8b6105b6f56ec356a2344aa2e67f43db1342a947b877655505f8e543e2f88",
+     "bytes": 1626,
+     "role": "notice"
+    },
+    {
+     "path": "bubblegum-sans/OFL.txt",
+     "sha256": "26daffa24723bb188643085cfc5423f9d78d22a395df4a7928380e430545a201",
+     "bytes": 4463,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "bubblez-graffiti",
+   "title": "Bubblez Graffiti",
+   "group": "graffiti",
+   "version": "1.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "bubblez-graffiti/BubblezGraffiti-Italic.ttf",
+     "sha256": "8fc18d605913479b3789f24544edb33ccdab01dae2068abc55da27ff9c86f535",
+     "bytes": 191296,
+     "role": "font"
+    },
+    {
+     "path": "bubblez-graffiti/BubblezGraffiti-Regular.ttf",
+     "sha256": "c3cd0ee899384547433c3bc66eed752cfb1a12a7e25113dde7b6d202cf7b4831",
+     "bytes": 172536,
+     "role": "font"
+    },
+    {
+     "path": "bubblez-graffiti/License.txt",
+     "sha256": "7fc551b217af30c2dc5c49b076aab9ae64e4bc12dbc5063f48c600f82948d0e2",
+     "bytes": 4489,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "bungee",
+   "title": "Bungee",
+   "group": "display",
+   "version": "2.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "bungee/Bungee-Regular.ttf",
+     "sha256": "c4f5361ce120af3e6b9156d0bf379fa19cda2ea0cd18ac01fd99596c6bf66e3f",
+     "bytes": 118996,
+     "role": "font"
+    },
+    {
+     "path": "bungee/OFL.txt",
+     "sha256": "d5787a50dde5be6c6daecab9ed459939b1bc37cff0d0e00257eaf1ec2cf4c16c",
+     "bytes": 4473,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "carter-one",
+   "title": "Carter One",
+   "group": "retro",
+   "version": "1.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "carter-one/CarterOne.ttf",
+     "sha256": "9267b32e571924b5977a3bfb068726603a1eecf2af8dadbc4262e943b53959c8",
+     "bytes": 66532,
+     "role": "font"
+    },
+    {
+     "path": "carter-one/OFL.txt",
+     "sha256": "c4afe82f49c05689c40dd4e262803b29c6e611e7b4efd3a0418f574b2be79d9a",
+     "bytes": 4415,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "caveat",
+   "title": "Caveat",
+   "group": "handwritten",
+   "version": "2.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "caveat/Caveat[wght].ttf",
+     "sha256": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988",
+     "bytes": 403648,
+     "role": "font"
+    },
+    {
+     "path": "caveat/OFL.txt",
+     "sha256": "1f9d81d094273d82f3898a1ee8b598a717d050ecbf5ff7bede105b704880157b",
+     "bytes": 4385,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "cherry-cream-soda",
+   "title": "Cherry Cream Soda",
+   "group": "retro",
+   "version": "1.001",
+   "license": "Apache-2.0",
+   "files": [
+    {
+     "path": "cherry-cream-soda/CherryCreamSoda-Regular.ttf",
+     "sha256": "158577b383ce9798384580bd41c35cd0fb4ed550a32fe4a2e41f4f2594337385",
+     "bytes": 50256,
+     "role": "font"
+    },
+    {
+     "path": "cherry-cream-soda/LICENSE.txt",
+     "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+     "bytes": 11358,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "cinzel",
+   "title": "Cinzel",
+   "group": "display",
+   "version": "2.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "cinzel/Cinzel[wght].ttf",
+     "sha256": "f4d83d34d1f6c741193e4acf4b3dff9531e5a67b6aa65228d00a7db72a4e0f34",
+     "bytes": 125468,
+     "role": "font"
+    },
+    {
+     "path": "cinzel/FONTLOG.txt",
+     "sha256": "d8bc6b35d14480bac1c8afcd67e256ab55a6869e5abee873bc93a9c196659c68",
+     "bytes": 1738,
+     "role": "notice"
+    },
+    {
+     "path": "cinzel/OFL.txt",
+     "sha256": "f2b3029aba64c378bf0963b62945eee15e564fe4330b934c8f2eb058282b5e83",
+     "bytes": 4383,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "cinzel-decorative",
+   "title": "Cinzel Decorative",
+   "group": "ornamental",
+   "version": "1.002",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "cinzel-decorative/CinzelDecorative-Black.ttf",
+     "sha256": "a6c1eb3e228f639a98aafd8a8e8a035582dd50ad5f8a84e9dcbc8664e7457114",
+     "bytes": 62692,
+     "role": "font"
+    },
+    {
+     "path": "cinzel-decorative/CinzelDecorative-Bold.ttf",
+     "sha256": "e854e68a388aa50d742a4415c1ae5c17a617ef7956c95a70021d0a4a44f20518",
+     "bytes": 62300,
+     "role": "font"
+    },
+    {
+     "path": "cinzel-decorative/CinzelDecorative-Regular.ttf",
+     "sha256": "5b862be329103ad287a10f0a53e27a40e8cc519999253f1a0223e2dc330b10b8",
+     "bytes": 60408,
+     "role": "font"
+    },
+    {
+     "path": "cinzel-decorative/FONTLOG.txt",
+     "sha256": "e3c9bf26f9133b7565dbfcd93cdcb92e1d67661d1e829778060eb82ea8c6fb30",
+     "bytes": 1794,
+     "role": "notice"
+    },
+    {
+     "path": "cinzel-decorative/OFL.txt",
+     "sha256": "1e5d6660366ddcfca4f2fc10e2acfba9fa4d97d40aec80d7dbfd41d730a420ae",
+     "bytes": 4393,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "codystar",
+   "title": "Codystar",
+   "group": "effects",
+   "version": "1.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "codystar/Codystar-Light.ttf",
+     "sha256": "fa1fcf4f00f3c35b82219320a2322f561bc9e7f5ae6ded498a28958f5c07a3c0",
+     "bytes": 101536,
+     "role": "font"
+    },
+    {
+     "path": "codystar/Codystar-Regular.ttf",
+     "sha256": "99f059a3e31afdaf3fea53d39bc62b15df38a5d882104ae1d1a5ca2df547c10a",
+     "bytes": 106500,
+     "role": "font"
+    },
+    {
+     "path": "codystar/FONTLOG.txt",
+     "sha256": "f282a5f7c6a2e8df2c41ba8cc9abdb5b7daf3dccf9daddb173038054f084625c",
+     "bytes": 1305,
+     "role": "notice"
+    },
+    {
+     "path": "codystar/OFL.txt",
+     "sha256": "35dca6122235851d236bd861124f4a893d409eba021cd8c6a292a19df0f4640d",
+     "bytes": 4391,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "comfortaa",
+   "title": "Comfortaa",
+   "group": "sans",
+   "version": "3.105",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "comfortaa/Comfortaa[wght].ttf",
+     "sha256": "0fc3f45dc48b614db9c39181502544b37217ecbf8bee2fb35886992bc96c5bd3",
+     "bytes": 201756,
+     "role": "font"
+    },
+    {
+     "path": "comfortaa/OFL.txt",
+     "sha256": "bc85bae0b512b799bbfb2b916e4d0a34cfd963d09778cd783e248b479e67760a",
+     "bytes": 4519,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "comic-neue",
+   "title": "Comic Neue",
+   "group": "comic",
+   "version": "2.003",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "comic-neue/ComicNeue-Bold.ttf",
+     "sha256": "3e7e5fccfd7e0788f317b43312151c1bd5cf058c9697a8d83eac3939050bd61e",
+     "bytes": 55716,
+     "role": "font"
+    },
+    {
+     "path": "comic-neue/ComicNeue-BoldItalic.ttf",
+     "sha256": "5c312c2a2fa64eee82f3b87fcfab8f3b12a5e59b043124401d322eb323cfbf16",
+     "bytes": 55928,
+     "role": "font"
+    },
+    {
+     "path": "comic-neue/ComicNeue-Italic.ttf",
+     "sha256": "e06bfd1552f5c9464c5665733ffd69239b0593885dbb9e059688a5900f78cf98",
+     "bytes": 54392,
+     "role": "font"
+    },
+    {
+     "path": "comic-neue/ComicNeue-Light.ttf",
+     "sha256": "efb91c06dccc264f07f800c0691d40c94e8cfce6183daade0709268bec178f76",
+     "bytes": 55816,
+     "role": "font"
+    },
+    {
+     "path": "comic-neue/ComicNeue-LightItalic.ttf",
+     "sha256": "a6d36baee09c7025916ddb517835458d15ef890291507197a54875ccc096b927",
+     "bytes": 54120,
+     "role": "font"
+    },
+    {
+     "path": "comic-neue/ComicNeue-Regular.ttf",
+     "sha256": "a0ee5a37c8b27c4db0700137d928598b1e23b0089e1546a8961909176b779360",
+     "bytes": 57248,
+     "role": "font"
+    },
+    {
+     "path": "comic-neue/OFL.txt",
+     "sha256": "7c38a22e5878e60fe423360553e63dd7be23d29f1f60336034935dbfc96e8320",
+     "bytes": 4390,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "compagnon",
+   "title": "Compagnon",
+   "group": "mono",
+   "version": "1.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "compagnon/Compagnon-Bold.otf",
+     "sha256": "b63098d938935aab22a62372fe900af599385299e8f34af32dacc41eb8ef61c2",
+     "bytes": 33408,
+     "role": "font"
+    },
+    {
+     "path": "compagnon/Compagnon-Light.otf",
+     "sha256": "79fa8d1586b03ba26d039f067a35bf3a1cce4ec66c9238b37a4c9c88908a585b",
+     "bytes": 52068,
+     "role": "font"
+    },
+    {
+     "path": "compagnon/Compagnon-LightItalic.otf",
+     "sha256": "7e02fa86b0e99e3ae5896476f2ca70a9de475576e267d11cb6ecc3bc7bacc416",
+     "bytes": 66192,
+     "role": "font"
+    },
+    {
+     "path": "compagnon/Compagnon-Medium.otf",
+     "sha256": "ff80bed93a5575cdded523a47e5c315848debb9d4be492710a7b53e6025353c1",
+     "bytes": 22568,
+     "role": "font"
+    },
+    {
+     "path": "compagnon/Compagnon-Roman.otf",
+     "sha256": "0750c9f473e03177e5ad966fd2d0de84e21ea9b6086dbd432d43e63566f7131e",
+     "bytes": 54376,
+     "role": "font"
+    },
+    {
+     "path": "compagnon/LICENSE.txt",
+     "sha256": "ee63cdef0af5eb1899d67b5662534cfbce5712536e9bddd9ae6b2619da2b332c",
+     "bytes": 4385,
+     "role": "notice"
+    },
+    {
+     "path": "compagnon/README.md",
+     "sha256": "64e548bdf28176513d73dcbc699e3f12f9e0c3a9de082b2268a59778131012d0",
+     "bytes": 2632,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "courier-prime",
+   "title": "Courier Prime",
+   "group": "mono",
+   "version": "3.018",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "courier-prime/CourierPrime-Bold.ttf",
+     "sha256": "ff1f38786c849d1c41fa8e447960abdb2bd75fdfb0cfcdeb524fad65a5af3638",
+     "bytes": 72856,
+     "role": "font"
+    },
+    {
+     "path": "courier-prime/CourierPrime-BoldItalic.ttf",
+     "sha256": "3355273f3ea6d6362658f9564f4e83d59e156cf1a182e3c1592b5c5943627dcc",
+     "bytes": 80872,
+     "role": "font"
+    },
+    {
+     "path": "courier-prime/CourierPrime-Italic.ttf",
+     "sha256": "f1b9a5829789f7e56432a9f3bc7665ef4531dbba1c112639e48bef39621a006b",
+     "bytes": 79980,
+     "role": "font"
+    },
+    {
+     "path": "courier-prime/CourierPrime-Regular.ttf",
+     "sha256": "72f793376f8e2841656bf21d77a5de010f2929bd6956a22ee848ad0c7eb978af",
+     "bytes": 71188,
+     "role": "font"
+    },
+    {
+     "path": "courier-prime/OFL.txt",
+     "sha256": "9a755af092b494944c99f471be6fddd19b006a448fefdc4717e4ee0aa09a97b0",
+     "bytes": 4403,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "d-din-condensed",
+   "title": "D-DIN Condensed",
+   "group": "condensed",
+   "version": "1.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "d-din-condensed/D-DINCondensed.otf",
+     "sha256": "59315bf81fa3a280d3b65783353cd7e1770846cd5c47d6041ffa52924bfb9ea5",
+     "bytes": 60500,
+     "role": "font"
+    },
+    {
+     "path": "d-din-condensed/D-DINCondensed-Bold.otf",
+     "sha256": "872f4fde8b21d5105a83ba13988aa60224eae251b1708dec3062160b72d30736",
+     "bytes": 58452,
+     "role": "font"
+    },
+    {
+     "path": "d-din-condensed/CC-BY-SA-4.0.txt",
+     "sha256": "9348ddfd44da5a127c59141981954746a860ec8e03e0412cf3af7134af0f97e2",
+     "bytes": 20133,
+     "role": "notice"
+    },
+    {
+     "path": "d-din-condensed/FONTLOG.txt",
+     "sha256": "e1e2e114db6aed0269e7f907bc0b2bd0da18c05b6339a8f712d3645d5d7e043f",
+     "bytes": 1915,
+     "role": "notice"
+    },
+    {
+     "path": "d-din-condensed/OFL-1.1.txt",
+     "sha256": "59e505e11e6da3ac3020eb6b4163f4d0382524183db660bf52a08234c764b2e5",
+     "bytes": 4624,
+     "role": "notice"
+    },
+    {
+     "path": "d-din-condensed/README.md",
+     "sha256": "5403ec74ab2326310ef04d9d96ea8c8d8aea03850617e9f2cd731d6cf3824963",
+     "bytes": 2655,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "deftone-stylus",
+   "title": "Deftone Stylus",
+   "group": "retro",
+   "version": "4.001",
+   "license": "CC0-1.0",
+   "files": [
+    {
+     "path": "deftone-stylus/Deftone Stylus.otf",
+     "sha256": "9b04fa598e86010a22b55147dd4962817c1346d69b3bc48c23078352e5ed8989",
+     "bytes": 45852,
+     "role": "font"
+    },
+    {
+     "path": "deftone-stylus/read-this.html",
+     "sha256": "4e7b5a58c9b26ac66c79b7ea50cd3b73e654c8a46332c67cb12ca71217c8bac3",
+     "bytes": 247814,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "delius",
+   "title": "Delius",
+   "group": "comic",
+   "version": "1.001",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "delius/Delius-Regular.ttf",
+     "sha256": "c0fd66626926b637d64eb13de013b3318dbd72cdf92c33e41a29a03828bab6f6",
+     "bytes": 77488,
+     "role": "font"
+    },
+    {
+     "path": "delius/OFL.txt",
+     "sha256": "d8eb8611f8c98d20cbf18a28425652d6022dc2a5cca15026b920f1f2bc92a612",
+     "bytes": 4500,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "dseg7-classic",
+   "title": "DSEG7 Classic",
+   "group": "techno",
+   "version": "0.460",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "dseg7-classic/DSEG7Classic-Bold.ttf",
+     "sha256": "d16181c4eeae29e695ca547ee9be437d01d4909ac1f8f349f04176dc6858873b",
+     "bytes": 23040,
+     "role": "font"
+    },
+    {
+     "path": "dseg7-classic/DSEG7Classic-BoldItalic.ttf",
+     "sha256": "92a2031f3645b9b02adf5457adddefde47cadd05190514b24ab7a1a7fff20456",
+     "bytes": 23464,
+     "role": "font"
+    },
+    {
+     "path": "dseg7-classic/DSEG7Classic-Italic.ttf",
+     "sha256": "ac657e847d8f6cc2741b2e94c6863207ff349e3a989381dbaaa979fffaf7d22e",
+     "bytes": 23604,
+     "role": "font"
+    },
+    {
+     "path": "dseg7-classic/DSEG7Classic-Light.ttf",
+     "sha256": "8f6bf9cb8980101ee5fd375737cf8377dcb9d69fe45ca0d5bb82db99e631f44a",
+     "bytes": 23088,
+     "role": "font"
+    },
+    {
+     "path": "dseg7-classic/DSEG7Classic-LightItalic.ttf",
+     "sha256": "9e839412848b95879949de1eac6faacfc0d74efeab32bb1bc85815ba315ce5f0",
+     "bytes": 23500,
+     "role": "font"
+    },
+    {
+     "path": "dseg7-classic/DSEG7Classic-Regular.ttf",
+     "sha256": "e3270928ced68082f32d3b62877a6741426116335ac0832919326341a8b5cfaf",
+     "bytes": 23272,
+     "role": "font"
+    },
+    {
+     "path": "dseg7-classic/DSEG-LICENSE.txt",
+     "sha256": "c6ee0567859cb7cc8d992149bbd96ad359ef65fb7355f7feae0547555ffacd23",
+     "bytes": 4487,
+     "role": "notice"
+    },
+    {
+     "path": "dseg7-classic/README.md",
+     "sha256": "92d2963fa77e91c9796534c2972edb531df6f15daaddd45151fdf3893363efce",
+     "bytes": 3668,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "eb-garamond",
+   "title": "EB Garamond",
+   "group": "serif",
+   "version": "1.003",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "eb-garamond/EBGaramond-Italic[wght].ttf",
+     "sha256": "bba2c4499c93c9612b90b9825d32b07da52fce2fe57562a1eb6b833553f93c4e",
+     "bytes": 754468,
+     "role": "font"
+    },
+    {
+     "path": "eb-garamond/EBGaramond[wght].ttf",
+     "sha256": "ef9512f92f6d579e5dc75af59a5a4b1b8b47d2eda89e00b954d44520e5369027",
+     "bytes": 851176,
+     "role": "font"
+    },
+    {
+     "path": "eb-garamond/OFL.txt",
+     "sha256": "0985066662eb755ed3683ae5482a81a9195b49ce3f7e165cc2388b3dbece7dd7",
+     "bytes": 4398,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "eb-garamond-initials",
+   "title": "EB Garamond Initials",
+   "group": "ornamental",
+   "version": "11.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "eb-garamond-initials/EBGaramond-Initials.ttf",
+     "sha256": "4d70491f14ad2fdd0e01fb7ad1550ab6fcd02d36305e01c0dee2993459bd04ed",
+     "bytes": 539640,
+     "role": "font"
+    },
+    {
+     "path": "eb-garamond-initials/EBGaramond-InitialsF1.ttf",
+     "sha256": "44ec1d25539b2cb6b1e94374aed7bd0447f6c918f3f8068e47314db8a5eeccf6",
+     "bytes": 233948,
+     "role": "font"
+    },
+    {
+     "path": "eb-garamond-initials/EBGaramond-InitialsF2.ttf",
+     "sha256": "9bbbb2cefaece7a1fe6d56eeaf4ef22815d1e74688218a70cc88f5a74e9a4a4e",
+     "bytes": 20584,
+     "role": "font"
+    },
+    {
+     "path": "eb-garamond-initials/COPYING",
+     "sha256": "3cc1dfb6e7d9d72881010aaafe4d45cab4a6765b837ba4cf8d5aabe535ae8f13",
+     "bytes": 4476,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "encode-sans-expanded",
+   "title": "Encode Sans Expanded",
+   "group": "sans",
+   "version": "2.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "encode-sans-expanded/EncodeSansExpanded-Black.ttf",
+     "sha256": "5653185aa0df87ebe848f5c76f71a76f6f94efa5d07acc87058c3a173ba30dac",
+     "bytes": 167952,
+     "role": "font"
+    },
+    {
+     "path": "encode-sans-expanded/EncodeSansExpanded-Bold.ttf",
+     "sha256": "01487641e16fd85a457c111d9488a1a1009037437a04b1d318cec51c00282ae5",
+     "bytes": 168296,
+     "role": "font"
+    },
+    {
+     "path": "encode-sans-expanded/EncodeSansExpanded-ExtraBold.ttf",
+     "sha256": "3bc82114be0fd076c27461cb2c5fdc67605844effe63e6042d7692c8fc4fd890",
+     "bytes": 169472,
+     "role": "font"
+    },
+    {
+     "path": "encode-sans-expanded/EncodeSansExpanded-ExtraLight.ttf",
+     "sha256": "f0c3a58ec4fd670dc6ad5bd000d15980967bb4ae64a1fa118e7d17363e9873b1",
+     "bytes": 165756,
+     "role": "font"
+    },
+    {
+     "path": "encode-sans-expanded/EncodeSansExpanded-Light.ttf",
+     "sha256": "ab53ca3cdd5b90ae9803cbef6cab0c20b8080babb3a7f54505512e39633a6f99",
+     "bytes": 168292,
+     "role": "font"
+    },
+    {
+     "path": "encode-sans-expanded/EncodeSansExpanded-Medium.ttf",
+     "sha256": "1394caa3b6da26947b37d0200d02b7f77bf4d63ab4befca5b5f1deef0c53d284",
+     "bytes": 169304,
+     "role": "font"
+    },
+    {
+     "path": "encode-sans-expanded/EncodeSansExpanded-Regular.ttf",
+     "sha256": "525f758bf7d5e5634e459e63d4a8575ca585e2eeed4bec26e2d3e925a266c6ee",
+     "bytes": 167656,
+     "role": "font"
+    },
+    {
+     "path": "encode-sans-expanded/EncodeSansExpanded-SemiBold.ttf",
+     "sha256": "98556bc8405b72ab5cb95cafeadd6eec27cff492a7c828c2ac4ef2f3fff5105b",
+     "bytes": 170192,
+     "role": "font"
+    },
+    {
+     "path": "encode-sans-expanded/EncodeSansExpanded-Thin.ttf",
+     "sha256": "4953ce70b2d7fcb29c01cec357b7c88b5c075d690760542ea1ca7ad097f09fb2",
+     "bytes": 164156,
+     "role": "font"
+    },
+    {
+     "path": "encode-sans-expanded/FONTLOG.txt",
+     "sha256": "c9a8859151796598339eca98b8f26b51323783f7ce76b5f103455fc0335cd638",
+     "bytes": 4314,
+     "role": "notice"
+    },
+    {
+     "path": "encode-sans-expanded/OFL.txt",
+     "sha256": "cc8c0c3e81cf543e190f128b83ba7c30959f15865c14dd972fca4917faeceec1",
+     "bytes": 4502,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "ewert",
+   "title": "Ewert",
+   "group": "tuscan",
+   "version": "1.001",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "ewert/Ewert-Regular.ttf",
+     "sha256": "8a7eb23adce5193b61bc1843d752f37c208c163dd6db2fc1b64791791969f4ab",
+     "bytes": 70752,
+     "role": "font"
+    },
+    {
+     "path": "ewert/FONTLOG.txt",
+     "sha256": "ae2885e2b653904a72c9841547813cbdd9f47f124723c69e3b8fe4c48c5f11eb",
+     "bytes": 1224,
+     "role": "notice"
+    },
+    {
+     "path": "ewert/OFL.txt",
+     "sha256": "9bc1eb1c679510b32d2e3f5f4f3b47726b1657aa121494aa68ba0b124a3c3a53",
+     "bytes": 4452,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "faster-one",
+   "title": "Faster One",
+   "group": "effects",
+   "version": "1.003",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "faster-one/FasterOne-Regular.ttf",
+     "sha256": "382877a3a497c42bfeadfbb6e1b939d5b0f3f5cfd6c1a566c0c0d3d1f9b4bcb5",
+     "bytes": 94044,
+     "role": "font"
+    },
+    {
+     "path": "faster-one/FONTLOG.txt",
+     "sha256": "a368b8c45f0df561b90187083c6624680c78ec6e1f8ab0efb939667950c96e92",
+     "bytes": 975,
+     "role": "notice"
+    },
+    {
+     "path": "faster-one/OFL.txt",
+     "sha256": "4da248dc81a7ea4cf5b23f9cf7a0f8cad900875b3f52a928befb5c51e82e9438",
+     "bytes": 4508,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "fira-code",
+   "title": "Fira Code",
+   "group": "mono",
+   "version": "5.002",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "fira-code/FiraCode[wght].ttf",
+     "sha256": "9335b082b3c7850d98a64b584f3417f65355f3471278bb5eeb8c6c0e8657aeeb",
+     "bytes": 260364,
+     "role": "font"
+    },
+    {
+     "path": "fira-code/OFL.txt",
+     "sha256": "926041dac670e6922505e35ac1661a4e8d20f1ffeabbbcb5edb5544370702369",
+     "bytes": 4391,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "fira-sans",
+   "title": "Fira Sans",
+   "group": "sans",
+   "version": "4.203",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "fira-sans/FiraSans-Black.ttf",
+     "sha256": "0ab27e9178d7f74898dd26e3a5f10eb7922bb2a88a2903e00796c4f7c7e08cc0",
+     "bytes": 507204,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans/FiraSans-BlackItalic.ttf",
+     "sha256": "81bc0f5fac5b1ba562c1625319676e8202fec01b47e1e09b35db88210c30cf68",
+     "bytes": 527560,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans/FiraSans-Bold.ttf",
+     "sha256": "a4d8e149ecdd4874a0726eb0af894488b3b31c423d6b0017c8f415ed1b795b45",
+     "bytes": 489720,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans/FiraSans-BoldItalic.ttf",
+     "sha256": "1b96c16db9819bcaa9d588068bb397bb6e977c4874965d3d50d789a1943757eb",
+     "bytes": 506864,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans/FiraSans-ExtraBold.ttf",
+     "sha256": "0a26cff904d790f7ade2bffaf227b5fecdbeffdac1695fdbd640e086fe4e7152",
+     "bytes": 497028,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans/FiraSans-ExtraBoldItalic.ttf",
+     "sha256": "eb26df1afeec1f817977c8729b4a1ba5ef07d7c821d39cbff6348e491c748f5f",
+     "bytes": 536744,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans/FiraSans-ExtraLight.ttf",
+     "sha256": "f575442d8b863086599208c9b69d0e345a0936f3ec27b12b3fbc41526b56e838",
+     "bytes": 447324,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans/FiraSans-ExtraLightItalic.ttf",
+     "sha256": "f4d66af27c828a269d5df483a488404605957d0f4aeead8ebbc9a20dad24b115",
+     "bytes": 463000,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans/FiraSans-Italic.ttf",
+     "sha256": "a4204f9a8029c1c55daa5385ac95936f74abea3e232770f1fb2862a19d1dfa13",
+     "bytes": 472396,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans/FiraSans-Light.ttf",
+     "sha256": "e2172f4a23e9be22f977c34de3897d890401bbc5e9c47df968dfa2c01fb32235",
+     "bytes": 449660,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans/FiraSans-LightItalic.ttf",
+     "sha256": "ca4228bdd77761e229e74e3e30f3a3786a75275b77e675decb75f7d356d7f7b4",
+     "bytes": 463212,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans/FiraSans-Medium.ttf",
+     "sha256": "cbc1842cbed8c1d1146ba7c9db97d8f28c9bedfd25f41c5b0e1259ca48622328",
+     "bytes": 457248,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans/FiraSans-MediumItalic.ttf",
+     "sha256": "d892b7a6e874d839bc7e712b1d57cf64bcf8013ae143c3eab09e0fd9a0604411",
+     "bytes": 472624,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans/FiraSans-Regular.ttf",
+     "sha256": "c29556a2719bf613ef3d5e070e40d903a8965d9c081beca1375dc1e6e0f93c23",
+     "bytes": 456996,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans/FiraSans-SemiBold.ttf",
+     "sha256": "db0321f83eb3e9f527b8af384a1b3fefdc1039cf2b06fd39b3f61492bda9561c",
+     "bytes": 489028,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans/FiraSans-SemiBoldItalic.ttf",
+     "sha256": "97dc5696fe0aabcabf7e041527e0ca39215661cb8174cd1a92c01d9fe224c73d",
+     "bytes": 506544,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans/FiraSans-Thin.ttf",
+     "sha256": "cd9d582ffae151bc616b26cf84b3c4912d04363b9c5e1b3e599b66e0e7d532a4",
+     "bytes": 442852,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans/FiraSans-ThinItalic.ttf",
+     "sha256": "7275879630990f5bc13a3c3fcd68eea1c902aa8827769de4985390104a71a149",
+     "bytes": 457188,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans/OFL.txt",
+     "sha256": "8f24842e9174beda18a556c2ae7d54f5dc444340c19a3a9ef77e23bca366adbd",
+     "bytes": 4370,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "fira-sans-condensed",
+   "title": "Fira Sans Condensed",
+   "group": "condensed",
+   "version": "4.203",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "fira-sans-condensed/FiraSansCondensed-Black.ttf",
+     "sha256": "44a13b01570201ef0ba67a603f227166485ef93d2e1bd5d6e1b60d0be14d0975",
+     "bytes": 516292,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans-condensed/FiraSansCondensed-BlackItalic.ttf",
+     "sha256": "8ab2cfe67370b7cc37e8ad24619a6b0510e2467a07d6bc41c6b20da4ca2bf963",
+     "bytes": 540484,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans-condensed/FiraSansCondensed-Bold.ttf",
+     "sha256": "b9371052e58ec5b709153dd0fffc60b5205b4d3435cf957c2522705b31b0dbcc",
+     "bytes": 489176,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans-condensed/FiraSansCondensed-BoldItalic.ttf",
+     "sha256": "aebe32d2d821890e0d66443ca2dc59b237ff34a575048696a96516d857ae0da6",
+     "bytes": 514400,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans-condensed/FiraSansCondensed-ExtraBold.ttf",
+     "sha256": "d1e5181a65e04970ef17b83fa518277658217081a032c7f60b7ac0f101347cf2",
+     "bytes": 498104,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans-condensed/FiraSansCondensed-ExtraBoldItalic.ttf",
+     "sha256": "071e6c37e90a3ba2fb53ede9f88fd77d024770503665697187013397002b0c66",
+     "bytes": 536372,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans-condensed/FiraSansCondensed-ExtraLight.ttf",
+     "sha256": "accb6e5b63bcb4abb117f430d516ffb67e3edc164f4119f8a926703e08f2e9d0",
+     "bytes": 445948,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans-condensed/FiraSansCondensed-ExtraLightItalic.ttf",
+     "sha256": "43402ba23f72d0bc54b1583eddbdd23b54d367abe979858db8f9398e385dd923",
+     "bytes": 461372,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans-condensed/FiraSansCondensed-Italic.ttf",
+     "sha256": "57f3b2cfbb07698b9699e613369d33e06b61b827586b63341deaa6c573d264e2",
+     "bytes": 471720,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans-condensed/FiraSansCondensed-Light.ttf",
+     "sha256": "1fdefd76fb773e95d1120db6bc20c576feac1e964da28e28eb4342c8e7730cda",
+     "bytes": 450556,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans-condensed/FiraSansCondensed-LightItalic.ttf",
+     "sha256": "602d1e0b961b2efc0da84d00ea334c0f6fe501912e7965b6ed482c62a6406d3f",
+     "bytes": 463292,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans-condensed/FiraSansCondensed-Medium.ttf",
+     "sha256": "6385967fe921a6ee837221cde461e695e77f8931a3ca4bc82c7c1c1a5fe47f86",
+     "bytes": 456428,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans-condensed/FiraSansCondensed-MediumItalic.ttf",
+     "sha256": "d7de5f62e405f9587f614fde8fb5ae8dfb0511f37b27bec3f8067e9adbc665cd",
+     "bytes": 471860,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans-condensed/FiraSansCondensed-Regular.ttf",
+     "sha256": "c67609f14fc9d328442bfffcc31988b0f76e5575cf460fcc1f3dd8e4912fe257",
+     "bytes": 459804,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans-condensed/FiraSansCondensed-SemiBold.ttf",
+     "sha256": "5a9586bc549d557c415a6a3dc88658b1453d1df661edf811954ebd55776c01cd",
+     "bytes": 488728,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans-condensed/FiraSansCondensed-SemiBoldItalic.ttf",
+     "sha256": "c4f1d1373f1ce1f5219bdc6ff9bf964698ce0bdc9d2f66e0df53741f3f4c0be9",
+     "bytes": 488688,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans-condensed/FiraSansCondensed-Thin.ttf",
+     "sha256": "0b43c691f9a89fe8d06c34584ff9ee697530084403b8590d34594d8a36644fd1",
+     "bytes": 441652,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans-condensed/FiraSansCondensed-ThinItalic.ttf",
+     "sha256": "507b859151c70c7a0383c535b6bfd3649720823f4aa9c9c0718a175a75567025",
+     "bytes": 457016,
+     "role": "font"
+    },
+    {
+     "path": "fira-sans-condensed/OFL.txt",
+     "sha256": "8f24842e9174beda18a556c2ae7d54f5dc444340c19a3a9ef77e23bca366adbd",
+     "bytes": 4370,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "fluent-flat",
+   "title": "Fluent Flat",
+   "group": "emoji",
+   "version": "1.000",
+   "license": "MIT (both conversion project and Microsoft artwork); preserve both notices",
+   "files": [
+    {
+     "path": "fluent-flat/FluentEmojiFlat.ttf",
+     "sha256": "951da552e63bd9e6b4ee375fe711a0cf523553568dd9c203888a43f872ab0dbb",
+     "bytes": 26888932,
+     "role": "font"
+    },
+    {
+     "path": "fluent-flat/LICENSE",
+     "sha256": "fb1246b39d87fbea480a9bca5ed27483fd13b95ee400de3b4277414132f847ee",
+     "bytes": 1075,
+     "role": "notice"
+    },
+    {
+     "path": "fluent-flat/MICROSOFT-LICENSE",
+     "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+     "bytes": 1141,
+     "role": "notice"
+    },
+    {
+     "path": "fluent-flat/README.md",
+     "sha256": "c34fd0d40a45085128294ef807d1c1716c3bdfe485700b422f6990937ec8be96",
+     "bytes": 8318,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "fontdiner-swanky",
+   "title": "Fontdiner Swanky",
+   "group": "retro",
+   "version": "1.001",
+   "license": "Apache-2.0",
+   "files": [
+    {
+     "path": "fontdiner-swanky/FontdinerSwanky-Regular.ttf",
+     "sha256": "847229fbf58c7f7479f93fd7cf9fc269b54c0c9f6465abcb65a206fb261be41b",
+     "bytes": 45524,
+     "role": "font"
+    },
+    {
+     "path": "fontdiner-swanky/LICENSE.txt",
+     "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+     "bytes": 11358,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "fredericka-the-great",
+   "title": "Fredericka the Great",
+   "group": "effects",
+   "version": "1.001",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "fredericka-the-great/FrederickatheGreat-Regular.ttf",
+     "sha256": "33dc0832b5e934f3db79dc683dea5029c22eb418183b69669b047355c0c245a2",
+     "bytes": 486016,
+     "role": "font"
+    },
+    {
+     "path": "fredericka-the-great/FONTLOG.txt",
+     "sha256": "7bb1c684de5022cd7f104a8e82b1492e90f70ce4ec61db2bf75516b7ce6cd69e",
+     "bytes": 1333,
+     "role": "notice"
+    },
+    {
+     "path": "fredericka-the-great/OFL.txt",
+     "sha256": "f8e2b58dd7a8c8e21e5d744b45876bce7e010a647c071c1ed42ff0e618d4ea59",
+     "bytes": 4433,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "frijole",
+   "title": "Frijole",
+   "group": "grunge",
+   "version": "1.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "frijole/Frijole-Regular.ttf",
+     "sha256": "e182bbad0e1ba7eb06d93edb1c97a71f5b7d56e27433fb375f5f7138399ab72c",
+     "bytes": 227860,
+     "role": "font"
+    },
+    {
+     "path": "frijole/FONTLOG.txt",
+     "sha256": "10d1465be5a6ab0aff368803311edbb8a74243520c492988c7cdb4ffe6ba4ca5",
+     "bytes": 1351,
+     "role": "notice"
+    },
+    {
+     "path": "frijole/OFL.txt",
+     "sha256": "c2368518f12463a93cfed44e1460f36085dc60df06f415ee9b0319809987ccce",
+     "bytes": 4415,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "gentium",
+   "title": "Gentium",
+   "group": "serif",
+   "version": "7.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "gentium/Gentium-Bold.ttf",
+     "sha256": "320bcd72a657882adc28a0710affc0314583e7ec1d57c320e61f7c8dd6fd1068",
+     "bytes": 976776,
+     "role": "font"
+    },
+    {
+     "path": "gentium/Gentium-BoldItalic.ttf",
+     "sha256": "edf7f152acf6e069636929a1d2930e028ef7691f9f6e2ec2c9e3202ab34764e8",
+     "bytes": 1048728,
+     "role": "font"
+    },
+    {
+     "path": "gentium/Gentium-ExtraBold.ttf",
+     "sha256": "93188b6221d6993e1455dac6a26cf4f50472b7e67eb92ee89b6fbd50b4ad43af",
+     "bytes": 979264,
+     "role": "font"
+    },
+    {
+     "path": "gentium/Gentium-ExtraBoldItalic.ttf",
+     "sha256": "1f83c5d124fcce5eed0298dfa4ab379245cb419560227caf544569e220bf4c08",
+     "bytes": 1051256,
+     "role": "font"
+    },
+    {
+     "path": "gentium/Gentium-Italic.ttf",
+     "sha256": "577a66d859a9f1219898d8b44662d2bf26658d80d549cc03d33b5f6f244d5188",
+     "bytes": 1028636,
+     "role": "font"
+    },
+    {
+     "path": "gentium/Gentium-Medium.ttf",
+     "sha256": "658ba723e1e76345b5397fabe73456fe65147e7da1ba4aa5751b956ebaf519e4",
+     "bytes": 965936,
+     "role": "font"
+    },
+    {
+     "path": "gentium/Gentium-MediumItalic.ttf",
+     "sha256": "a24a038c5c277c908b2444c6fdab78085d4372cf59791c34ca2bbe058f2689cb",
+     "bytes": 1037552,
+     "role": "font"
+    },
+    {
+     "path": "gentium/Gentium-Regular.ttf",
+     "sha256": "158d89548ef28f62abfc2921878fa253b833111e8d3932da7f501daef6d0eccf",
+     "bytes": 971304,
+     "role": "font"
+    },
+    {
+     "path": "gentium/Gentium-SemiBold.ttf",
+     "sha256": "eb15be9fc15ce06a0cbfaf07fbd8bd1c982de0e1f9973bc8f3948ffe3ee05f63",
+     "bytes": 974052,
+     "role": "font"
+    },
+    {
+     "path": "gentium/Gentium-SemiBoldItalic.ttf",
+     "sha256": "79f052629fc3d39540909b0b16e2414be96a3da849309915e44dfe02b8d43d1c",
+     "bytes": 1039680,
+     "role": "font"
+    },
+    {
+     "path": "gentium/FONTLOG.txt",
+     "sha256": "587bc1c6d552d92745d40a12bda0153ff4832653e88f88d6efa37006d77b3f8d",
+     "bytes": 40983,
+     "role": "notice"
+    },
+    {
+     "path": "gentium/OFL-FAQ.txt",
+     "sha256": "6947faa564be73d705569fe1f1f42f11da0e1bc3d14adc83834faac9a947790e",
+     "bytes": 62071,
+     "role": "notice"
+    },
+    {
+     "path": "gentium/OFL.txt",
+     "sha256": "dcae5818b104b6cb24334bb4c92f7896d1ac988529ca4654ff21361a7b5b94ee",
+     "bytes": 4502,
+     "role": "notice"
+    },
+    {
+     "path": "gentium/README.txt",
+     "sha256": "3ea0e0bd370c1c55baadacd71f9adcb65367bd1563eb4d043d78771e72d4b3a9",
+     "bytes": 1563,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "germania-one",
+   "title": "Germania One",
+   "group": "blackletter",
+   "version": "1.001",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "germania-one/GermaniaOne-Regular.ttf",
+     "sha256": "3ee3d56584bab8c9e3f59cc3360aa8a36e219dcf0a9f3c8928e3da5a19277e3f",
+     "bytes": 33240,
+     "role": "font"
+    },
+    {
+     "path": "germania-one/FONTLOG.txt",
+     "sha256": "eba502b8e32f3de25e6603e9987cd7ff874edb80aa3034fd146c500d72cb3ca0",
+     "bytes": 1654,
+     "role": "notice"
+    },
+    {
+     "path": "germania-one/OFL.txt",
+     "sha256": "b7574cd4c76770e5e3915d16bd93f09663bd77cb041a4ec09d824c52b540529a",
+     "bytes": 4439,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "gfs-eustace",
+   "title": "GFS Eustace",
+   "group": "ornamental",
+   "version": "1.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "gfs-eustace/GFSEustace.otf",
+     "sha256": "139e2b8724e93fb6a335647b1667596b05c2ac26b48ed6664033fd0d28ea123c",
+     "bytes": 52112,
+     "role": "font"
+    },
+    {
+     "path": "gfs-eustace/OFL-FAQ.txt",
+     "sha256": "ce54a3158f136065c8778cd7555a56366843716ebe4260f3c22af932917e0dcb",
+     "bytes": 24049,
+     "role": "notice"
+    },
+    {
+     "path": "gfs-eustace/OFL.txt",
+     "sha256": "f4c840512314cbb34c9ebed0bdc0428ae0b62230b8c2a96c2aeeb219a3b66d55",
+     "bytes": 4545,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "gfs-nicefore",
+   "title": "GFS Nicefore",
+   "group": "display",
+   "version": "1.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "gfs-nicefore/GFSNicefore.otf",
+     "sha256": "1b0c36753c70e4165f72938360350e8d785c3c0c60037ac6aeecd74898a91d68",
+     "bytes": 28936,
+     "role": "font"
+    },
+    {
+     "path": "gfs-nicefore/OFL-FAQ.txt",
+     "sha256": "ce54a3158f136065c8778cd7555a56366843716ebe4260f3c22af932917e0dcb",
+     "bytes": 24049,
+     "role": "notice"
+    },
+    {
+     "path": "gfs-nicefore/OFL.txt",
+     "sha256": "c4b2ff94799e47b534ed0fe3b884aa6e40a8584e13df11056209a4db91fb1fdd",
+     "bytes": 4546,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "graffiti-treat",
+   "title": "Graffiti Treat",
+   "group": "graffiti",
+   "version": "3.002",
+   "license": "CC0-1.0",
+   "files": [
+    {
+     "path": "graffiti-treat/Graffiti Treat.otf",
+     "sha256": "cb71c3e51d846116d5b37700ef8977e198a683cd3453ad1748f1677b18487a76",
+     "bytes": 32320,
+     "role": "font"
+    },
+    {
+     "path": "graffiti-treat/Graffiti Treat Back.otf",
+     "sha256": "f7ff61a8ee7a0a0458e3674a041a00ecdd38bdf7a82408c1076fdd9745996a7d",
+     "bytes": 19568,
+     "role": "font"
+    },
+    {
+     "path": "graffiti-treat/Graffiti Treat Front.otf",
+     "sha256": "0a2dfad9731c1109a6a288eab4d13c6e1cb5f81a4cbb1f09742a195ef6361fd0",
+     "bytes": 21512,
+     "role": "font"
+    },
+    {
+     "path": "graffiti-treat/license.pdf",
+     "sha256": "0fbc3cebad02ec1393131a82a5e5bcadc1cb9a4837dedb996950d452e99951e1",
+     "bytes": 59056,
+     "role": "notice"
+    },
+    {
+     "path": "graffiti-treat/license.txt",
+     "sha256": "e5288a010dd172450da7610696671ba5f93d71f0459020380f3462e5e9257923",
+     "bytes": 536,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "great-vibes",
+   "title": "Great Vibes",
+   "group": "script",
+   "version": "1.103",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "great-vibes/GreatVibes-Regular.ttf",
+     "sha256": "8d509802186f1b51572531ecf313e8098f9a5bfdfaca93f0c9b34467f9982d15",
+     "bytes": 457588,
+     "role": "font"
+    },
+    {
+     "path": "great-vibes/FONTLOG.txt",
+     "sha256": "b29d32007074a5aa3871c77d143a8b51cca4694e1344365c024b8ae4e47cdbea",
+     "bytes": 1258,
+     "role": "notice"
+    },
+    {
+     "path": "great-vibes/OFL.txt",
+     "sha256": "61093a21f5e63dedf54222b3c09997e54c0fe43e3851d21386e02ddcbc246d49",
+     "bytes": 4399,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "grenze-gotisch",
+   "title": "Grenze Gotisch",
+   "group": "blackletter",
+   "version": "1.002",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "grenze-gotisch/GrenzeGotisch[wght].ttf",
+     "sha256": "701b299d8dc002a2b4bea2ff0f1272c0e4081a2835914354804565c410d0c637",
+     "bytes": 193492,
+     "role": "font"
+    },
+    {
+     "path": "grenze-gotisch/OFL.txt",
+     "sha256": "bca29af2c3c9e142d11f523f414902ab8fb9ab8ffa3c34c63b6b72aa4e7d6acc",
+     "bytes": 4402,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "hovden-stitch",
+   "title": "Hovden Stitch",
+   "group": "effects",
+   "version": "1.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "hovden-stitch/HovdenStitch-Regular.otf",
+     "sha256": "f4a7bb04dc3f323dd0a7002d3aaf4b876ecea45a025dc626bc1b4ce3c0e36246",
+     "bytes": 29816,
+     "role": "font"
+    },
+    {
+     "path": "hovden-stitch/LICENSE.txt",
+     "sha256": "a27a04f487059649d1cfe392c5f134166700536e41923d523c117837ee56d443",
+     "bytes": 4357,
+     "role": "notice"
+    },
+    {
+     "path": "hovden-stitch/README.md",
+     "sha256": "11da5e28296ddbb509d320edcd35cb817dd5c4f1698caec7b01c50b962248794",
+     "bytes": 439,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "ibm-plex-math",
+   "title": "IBM Plex Math",
+   "group": "math",
+   "version": "1.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "ibm-plex-math/IBMPlexMath-Regular.otf",
+     "sha256": "55b36d7d83fe8d319c02bb0dc63749e12a96c910c3aab4e7aaa18b7c176e4d2a",
+     "bytes": 747712,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-math/PACKAGE-LICENSE.txt",
+     "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+     "bytes": 4456,
+     "role": "notice"
+    },
+    {
+     "path": "ibm-plex-math/README.md",
+     "sha256": "d116da5bfb29bcaed1944411a8bafed936466f07a56aac0f99f0b17e74b77018",
+     "bytes": 4250,
+     "role": "notice"
+    },
+    {
+     "path": "ibm-plex-math/license.txt",
+     "sha256": "91c25c350d3cac39da2736d74f7ba37ef648f5237a4e330a240615bc8d8c4360",
+     "bytes": 4360,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "ibm-plex-mono",
+   "title": "IBM Plex Mono",
+   "group": "mono",
+   "version": "2.003",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "ibm-plex-mono/IBMPlexMono-Bold.ttf",
+     "sha256": "ac27abd6450a64dd94467580a02fe6235156d5b92f2926ebbc8e7489df64e0be",
+     "bytes": 137784,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-mono/IBMPlexMono-BoldItalic.ttf",
+     "sha256": "af4e05a761e98c1adf064c48a6352c9bec1a6ad70982cd2a544149323391f98e",
+     "bytes": 144512,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-mono/IBMPlexMono-ExtraLight.ttf",
+     "sha256": "826b765bd5173b97d521053330a66277edc224f8cc5f1e0035df1d995d5f003c",
+     "bytes": 135980,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-mono/IBMPlexMono-ExtraLightItalic.ttf",
+     "sha256": "8ae22766094bd04c2808a3c9dec812dcf061786c26ebd25eea211ae685eb2c39",
+     "bytes": 144672,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-mono/IBMPlexMono-Italic.ttf",
+     "sha256": "3362fc791b0652193328b862c1c5f23a789bc7288b1617fa63302f88689a2a34",
+     "bytes": 143920,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-mono/IBMPlexMono-Light.ttf",
+     "sha256": "780bcf65509d72a35ec114b57bcbe220dc6b77d8ea2e9b25e294be3c570c5025",
+     "bytes": 135216,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-mono/IBMPlexMono-LightItalic.ttf",
+     "sha256": "2bb4dd18abb03cb8a0a1ae69a0a10b194e02027b817c7b13126ef4724a7f5c73",
+     "bytes": 143432,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-mono/IBMPlexMono-Medium.ttf",
+     "sha256": "a9b4c49bb299e05b5f6c481e7fb5e78943d2793249a0c8874ab574a2d1ea6755",
+     "bytes": 136704,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-mono/IBMPlexMono-MediumItalic.ttf",
+     "sha256": "de6e0f805a15a2a1538be5d1074741298a07ffcba6fa1f4cd93983ff73155a7d",
+     "bytes": 144004,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-mono/IBMPlexMono-Regular.ttf",
+     "sha256": "6a3412f058c7d8dfd9170c41e85ade48e5156ecb89356110ca57a0a27734af46",
+     "bytes": 135580,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-mono/IBMPlexMono-SemiBold.ttf",
+     "sha256": "d3c38e55c78f5b0f28009fddba4834ec503278936a5986032424c9bd2d23aa46",
+     "bytes": 140216,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-mono/IBMPlexMono-SemiBoldItalic.ttf",
+     "sha256": "391ef0e273eb52571eccaab6a6dbddeec48e1d282cb7bf153043512b797ed6f0",
+     "bytes": 147368,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-mono/IBMPlexMono-Thin.ttf",
+     "sha256": "c44c820c14b4f1b818344e5f5dc189cee98b1d5e56b4e80055496c228f3cc7ea",
+     "bytes": 137900,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-mono/IBMPlexMono-ThinItalic.ttf",
+     "sha256": "3782f01f12b444c62be712676646c552fc23443e8fd02d5b5619c6c4b975516d",
+     "bytes": 146100,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-mono/OFL.txt",
+     "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+     "bytes": 4456,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "ibm-plex-sans",
+   "title": "IBM Plex Sans",
+   "group": "sans",
+   "version": "3.201",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "ibm-plex-sans/IBMPlexSans-Italic[wdth,wght].ttf",
+     "sha256": "0b94c5e981993764db32bf9c610ecc60cbd34ad77ec2f10ba03c64ab75124d8e",
+     "bytes": 599624,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans/IBMPlexSans[wdth,wght].ttf",
+     "sha256": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
+     "bytes": 537244,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans/OFL.txt",
+     "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+     "bytes": 4456,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "ibm-plex-sans-arabic",
+   "title": "IBM Plex Sans Arabic",
+   "group": "language",
+   "version": "1.005",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "ibm-plex-sans-arabic/IBMPlexSansArabic-Bold.otf",
+     "sha256": "daf3c790fddc0e708dffab75de29c31f1f45845ad34454761ed9435a19331f31",
+     "bytes": 181172,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-arabic/IBMPlexSansArabic-ExtraLight.otf",
+     "sha256": "365dce594ab5f0900b88d33334caf54616a30f414ce356e84d2cd881a054e0de",
+     "bytes": 174752,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-arabic/IBMPlexSansArabic-Light.otf",
+     "sha256": "3b42943410c727598f9bafb37ff991e8fd1314b893ad25ea8726c0345ecfdfa5",
+     "bytes": 176464,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-arabic/IBMPlexSansArabic-Medium.otf",
+     "sha256": "2283a80b9afdd52ffbcc33dbeefc0fdef3cc94597cf69f0ab8906c462406290f",
+     "bytes": 178052,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-arabic/IBMPlexSansArabic-Regular.otf",
+     "sha256": "e6e883f90f8feb9bca05186b56b5425f31bb4e21bde7b2111ad981f1f54dbe39",
+     "bytes": 170456,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-arabic/IBMPlexSansArabic-SemiBold.otf",
+     "sha256": "4796e4a97485d7109c5508c6148f721e611411cdd902e23c0c1c05a85ae40dc4",
+     "bytes": 179216,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-arabic/IBMPlexSansArabic-Text.otf",
+     "sha256": "f14fe4bfb9a1231447c62f0d5d5538792e227c07a6c69b35fc50b3b1a4c8d025",
+     "bytes": 176312,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-arabic/IBMPlexSansArabic-Thin.otf",
+     "sha256": "ba647b9573ecc695bc94e073f4d469c6ef741353b0eaa67aafa5659c50bba0ee",
+     "bytes": 168492,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-arabic/PACKAGE-LICENSE.txt",
+     "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+     "bytes": 4456,
+     "role": "notice"
+    },
+    {
+     "path": "ibm-plex-sans-arabic/README.md",
+     "sha256": "7c45234e23c886a388bae6c3fe2fa3c6e0b3e670ce0b96387338c3ba32538d81",
+     "bytes": 5164,
+     "role": "notice"
+    },
+    {
+     "path": "ibm-plex-sans-arabic/license.txt",
+     "sha256": "91c25c350d3cac39da2736d74f7ba37ef648f5237a4e330a240615bc8d8c4360",
+     "bytes": 4360,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "ibm-plex-sans-condensed",
+   "title": "IBM Plex Sans Condensed",
+   "group": "condensed",
+   "version": "1.003",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "ibm-plex-sans-condensed/IBMPlexSansCondensed-Bold.ttf",
+     "sha256": "b65492d86cdd5cd9d43d2671b55d5d36fec36859fc8b08bc6aba78e441d6c849",
+     "bytes": 112228,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-condensed/IBMPlexSansCondensed-BoldItalic.ttf",
+     "sha256": "fe1983c07a086fbee939e5f0f826e5428f7d02666c8e3bbb7295fb3504597a07",
+     "bytes": 117024,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-condensed/IBMPlexSansCondensed-ExtraLight.ttf",
+     "sha256": "4a6ba94e0cc7590c277d5d91674705dd73bbb68ab9016d1460c0e2b0f9ef3350",
+     "bytes": 114064,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-condensed/IBMPlexSansCondensed-ExtraLightItalic.ttf",
+     "sha256": "ab729485a2265722908101226d28c2e6681ce98ad09612b964a005e6ddabee7d",
+     "bytes": 118400,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-condensed/IBMPlexSansCondensed-Italic.ttf",
+     "sha256": "a0320e60c17926c4e210dfdb3b1a346991f35f83b471daf55537ee79cbcb7c7f",
+     "bytes": 117128,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-condensed/IBMPlexSansCondensed-Light.ttf",
+     "sha256": "3836ed1e1f5c870ddf9fd6a0ed7d74a4385a2ca194fa68782c6a10e609379cc8",
+     "bytes": 112100,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-condensed/IBMPlexSansCondensed-LightItalic.ttf",
+     "sha256": "4ff9689e3b8b3c2532e6ce6dfdba0bb5beb3d073c3b7b775a079b03cc2e561f3",
+     "bytes": 117032,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-condensed/IBMPlexSansCondensed-Medium.ttf",
+     "sha256": "426350c298277f7f9d1a93956572799ca3d16e2d43e7f60eec8382bcd795ec30",
+     "bytes": 111176,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-condensed/IBMPlexSansCondensed-MediumItalic.ttf",
+     "sha256": "ab8931c7274aff5b0315b798ac68149f92a667d9647cb9d6263f5f44403e5452",
+     "bytes": 115728,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-condensed/IBMPlexSansCondensed-Regular.ttf",
+     "sha256": "e7437c072eef2ef592ae6f2beb0000446287385907abb57ac1cf07bcbaa2aa33",
+     "bytes": 111236,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-condensed/IBMPlexSansCondensed-SemiBold.ttf",
+     "sha256": "a081ca60548aea14100757a2d6fe71ca60fd90ebce779c9a8ae5a0c8fb4526d4",
+     "bytes": 111476,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-condensed/IBMPlexSansCondensed-SemiBoldItalic.ttf",
+     "sha256": "d98d8fb38a3cd725632900188b146c0ba72eabd515a03788bd895bbf365086ae",
+     "bytes": 116012,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-condensed/IBMPlexSansCondensed-Thin.ttf",
+     "sha256": "fe67e17fdc8b55731d88d92294030f7cd8086cdbdc37aaaa993b31d147eba0f7",
+     "bytes": 115048,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-condensed/IBMPlexSansCondensed-ThinItalic.ttf",
+     "sha256": "8122c78b19fea475ac9aed5e5d0db831f74b820604bd7a389353de7adf20cb97",
+     "bytes": 119360,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-condensed/OFL.txt",
+     "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+     "bytes": 4456,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "ibm-plex-sans-hebrew",
+   "title": "IBM Plex Sans Hebrew",
+   "group": "language",
+   "version": "1.003",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "ibm-plex-sans-hebrew/IBMPlexSansHebrew-Bold.otf",
+     "sha256": "f8b3da40a6faf0acb890c8f4b6087a77eea6a421e1902a492ec999f8b7817dbf",
+     "bytes": 63260,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-hebrew/IBMPlexSansHebrew-ExtraLight.otf",
+     "sha256": "3c1c8be751ac1b91531f72f7b49b07cf13666880f25c8c8ceb951ebd1ab8d675",
+     "bytes": 62776,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-hebrew/IBMPlexSansHebrew-Light.otf",
+     "sha256": "3f5fac91c20e0604be8b487512201807fa7061610eebbc3723843965b7775213",
+     "bytes": 62640,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-hebrew/IBMPlexSansHebrew-Medium.otf",
+     "sha256": "f5c4e523179d12f851dd055dfc2df635ff122bde4fe3f4f279f1cfa884b65012",
+     "bytes": 63036,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-hebrew/IBMPlexSansHebrew-Regular.otf",
+     "sha256": "1802e70e675f120aedfff98abc8160058e0c4ccbcf7020f500f33d028bae6725",
+     "bytes": 60900,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-hebrew/IBMPlexSansHebrew-SemiBold.otf",
+     "sha256": "d72d9f87523be9a639ccbbf54b88c0a571e001c57b38e3e970f5f20ea68e44b5",
+     "bytes": 63880,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-hebrew/IBMPlexSansHebrew-Text.otf",
+     "sha256": "5f79e492ec41f2d080de745b40aad9bf47fe000c89194b98ab1ed1f33176e732",
+     "bytes": 62192,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-hebrew/IBMPlexSansHebrew-Thin.otf",
+     "sha256": "2fe62339d910ca3406ecd06f7ea479906f4105a730e779ef499bfab4737d80ae",
+     "bytes": 61480,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-sans-hebrew/PACKAGE-LICENSE.txt",
+     "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+     "bytes": 4456,
+     "role": "notice"
+    },
+    {
+     "path": "ibm-plex-sans-hebrew/README.md",
+     "sha256": "39db60c0b888d70ccb3f6bbffa737adf0992f65e2341760d8a5239fc6fc0cd40",
+     "bytes": 5165,
+     "role": "notice"
+    },
+    {
+     "path": "ibm-plex-sans-hebrew/license.txt",
+     "sha256": "91c25c350d3cac39da2736d74f7ba37ef648f5237a4e330a240615bc8d8c4360",
+     "bytes": 4360,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "ibm-plex-serif",
+   "title": "IBM Plex Serif",
+   "group": "serif",
+   "version": "2.006",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "ibm-plex-serif/IBMPlexSerif-Bold.ttf",
+     "sha256": "534c02c295999dd86e770457ece1d43db0de9256dd98bf741426f63ae904209e",
+     "bytes": 163800,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-serif/IBMPlexSerif-BoldItalic.ttf",
+     "sha256": "2a32b76ac19c1942bf5942dbbd2a1566e5f1ae9833e421ebcf36d3522715e153",
+     "bytes": 173032,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-serif/IBMPlexSerif-ExtraLight.ttf",
+     "sha256": "e70801926e16dd77c41f4a7c1099f6bab7140f489f03fb80856ec678820be60d",
+     "bytes": 163956,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-serif/IBMPlexSerif-ExtraLightItalic.ttf",
+     "sha256": "f45aca4b4a1402c0c07c4a4665b278eb01aced90b6b719af29e8ae1a2a8bdc43",
+     "bytes": 172260,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-serif/IBMPlexSerif-Italic.ttf",
+     "sha256": "4b75b38be4673527231f49c48818d090c913d5042dd5c747b525bf6185d29ecb",
+     "bytes": 173004,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-serif/IBMPlexSerif-Light.ttf",
+     "sha256": "698bad1d5e52004cb1d504249bd704cf0aed03740d7ef22d7a533db2bc020f69",
+     "bytes": 162748,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-serif/IBMPlexSerif-LightItalic.ttf",
+     "sha256": "f4e4364e8fb60d9a0a4ed41e5bbe757672b042cdf2a963215035951782de8060",
+     "bytes": 171364,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-serif/IBMPlexSerif-Medium.ttf",
+     "sha256": "32925e73e5b4a441df9d23e847f2b8c4046c1fc3db094e90bad8883157811509",
+     "bytes": 164104,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-serif/IBMPlexSerif-MediumItalic.ttf",
+     "sha256": "a3b5c5b291db0b88abf833bd02864adcaa4ba994d9f7d9b790f552e2fd0cbabd",
+     "bytes": 173212,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-serif/IBMPlexSerif-Regular.ttf",
+     "sha256": "e882efa9c41949a528ac2369079ec5ef050c1c996bbd0bacce3c3326d44cf80d",
+     "bytes": 163068,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-serif/IBMPlexSerif-SemiBold.ttf",
+     "sha256": "27ce4d105591b48f666b228e1e399838a704594efea22b730000951bea700a60",
+     "bytes": 164528,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-serif/IBMPlexSerif-SemiBoldItalic.ttf",
+     "sha256": "15f4e3974b83b2459a6a1b252caa356a9a11316deeba45adbc89b46fb4aab820",
+     "bytes": 173748,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-serif/IBMPlexSerif-Thin.ttf",
+     "sha256": "1b4df73116dad2432f2d13337ae347fff71a03b8c1ba2b3e1c06cc98aadba72b",
+     "bytes": 161232,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-serif/IBMPlexSerif-ThinItalic.ttf",
+     "sha256": "772397765d3842e375712a277609783dc1c753653157de3c807c5390d6a1513d",
+     "bytes": 168660,
+     "role": "font"
+    },
+    {
+     "path": "ibm-plex-serif/OFL.txt",
+     "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+     "bytes": 4456,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "instrument-serif",
+   "title": "Instrument Serif",
+   "group": "display",
+   "version": "1.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "instrument-serif/InstrumentSerif-Italic.ttf",
+     "sha256": "08939b8bdf534afec24ae0ef5e03f948940cd9a8fe08e7fecbad040e62327385",
+     "bytes": 71592,
+     "role": "font"
+    },
+    {
+     "path": "instrument-serif/InstrumentSerif-Regular.ttf",
+     "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88",
+     "bytes": 70012,
+     "role": "font"
+    },
+    {
+     "path": "instrument-serif/OFL.txt",
+     "sha256": "129ed7618959716959f2941fdd5b49e0ad6e6c1d78726761786a00253d865521",
+     "bytes": 4405,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "inter",
+   "title": "Inter",
+   "group": "sans",
+   "version": "4.001",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "inter/Inter-Italic[opsz,wght].ttf",
+     "sha256": "acd98e64795781b2058f07b18475e0ecee2a0fe2b42a49e2f9e37d0d6bf66ce6",
+     "bytes": 906596,
+     "role": "font"
+    },
+    {
+     "path": "inter/Inter[opsz,wght].ttf",
+     "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+     "bytes": 876576,
+     "role": "font"
+    },
+    {
+     "path": "inter/OFL.txt",
+     "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+     "bytes": 4377,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "iosevka-fixed-normal-width",
+   "title": "Iosevka Fixed (normal width)",
+   "group": "mono",
+   "version": "34.090",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "iosevka-fixed-normal-width/IosevkaFixed-Bold.ttf",
+     "sha256": "640abfe16c4a4c5ee6ea6693fb885a1f09a088ec547509cafffb61392d8c65cf",
+     "bytes": 9859704,
+     "role": "font"
+    },
+    {
+     "path": "iosevka-fixed-normal-width/IosevkaFixed-BoldItalic.ttf",
+     "sha256": "78e45461e94250f8cb86b71c3c921b2f00507bbba808dd9a723312ba68331acc",
+     "bytes": 10324192,
+     "role": "font"
+    },
+    {
+     "path": "iosevka-fixed-normal-width/IosevkaFixed-Italic.ttf",
+     "sha256": "03f80695a39e2534110b5cb25b48811af9e10e5527f082432377795fb0cc2851",
+     "bytes": 10245540,
+     "role": "font"
+    },
+    {
+     "path": "iosevka-fixed-normal-width/IosevkaFixed-Regular.ttf",
+     "sha256": "164189c92ed0c7f0b6937bb044aa40f0d5385528710e727359baa514aac8b693",
+     "bytes": 9771488,
+     "role": "font"
+    },
+    {
+     "path": "iosevka-fixed-normal-width/LICENSE.md",
+     "sha256": "4ba53c7c1cb39279aae5f8d7d22054c485c71169920e5a36ed098b115e2e3c5d",
+     "bytes": 4493,
+     "role": "notice"
+    },
+    {
+     "path": "iosevka-fixed-normal-width/README.md",
+     "sha256": "74ff7ce913ebe4c699e28da57bf814234ed41f82ee7adfe769c4c1b8a3d8ea17",
+     "bytes": 10686,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "jetbrains-mono",
+   "title": "JetBrains Mono",
+   "group": "mono",
+   "version": "2.211",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "jetbrains-mono/JetBrainsMono-Italic[wght].ttf",
+     "sha256": "85ae2a5cd3f56baf1ce1c21a851322c58e3d8fbe8e8ad4a4d090a820dd7fe558",
+     "bytes": 191556,
+     "role": "font"
+    },
+    {
+     "path": "jetbrains-mono/JetBrainsMono[wght].ttf",
+     "sha256": "48715a42ec242c21e9f02692891e147d022299a52e48d5e413e1a942193ffeda",
+     "bytes": 187208,
+     "role": "font"
+    },
+    {
+     "path": "jetbrains-mono/OFL.txt",
+     "sha256": "b2fe5e8987594e9ffd1d2ca52a2f5d73eb8335243893c5d6254b5ad69269591d",
+     "bytes": 4399,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "josefin-slab",
+   "title": "Josefin Slab",
+   "group": "slab",
+   "version": "2.100",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "josefin-slab/JosefinSlab-Italic[wght].ttf",
+     "sha256": "2629d8e5c81bf652f096179d89e525c3d02824307cdd10852053979fe72c8ee9",
+     "bytes": 51020,
+     "role": "font"
+    },
+    {
+     "path": "josefin-slab/JosefinSlab[wght].ttf",
+     "sha256": "52f8addf239848d129cfde96c3290b78e271ad657ef5645068d4f08046c2d1b8",
+     "bytes": 48792,
+     "role": "font"
+    },
+    {
+     "path": "josefin-slab/OFL.txt",
+     "sha256": "40be94683ce097454926ce71af843ceebf8a5eb01dc196f58063d65951cc5dae",
+     "bytes": 4578,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "kalam",
+   "title": "Kalam",
+   "group": "handwritten",
+   "version": "2.001",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "kalam/Kalam-Bold.ttf",
+     "sha256": "2f6576601db015d4f6c08678120277fc8510b98c06e932ce7a6a9cbff4cbdded",
+     "bytes": 460896,
+     "role": "font"
+    },
+    {
+     "path": "kalam/Kalam-Light.ttf",
+     "sha256": "2b8f2c0208d397a1823688783da3317d6af18ea007a9a1b56ddb17e27820507e",
+     "bytes": 437512,
+     "role": "font"
+    },
+    {
+     "path": "kalam/Kalam-Regular.ttf",
+     "sha256": "57cecb63d4608019371954274ae1d8c397764debd5b19d4a33c1efa4dc923c0b",
+     "bytes": 427360,
+     "role": "font"
+    },
+    {
+     "path": "kalam/OFL.txt",
+     "sha256": "f62ef357d3a1c3d27edd35a6e1ba350e8a8d13499797964eeadefbf0b3b15d1f",
+     "bytes": 4373,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "libertinus-math",
+   "title": "Libertinus Math",
+   "group": "math",
+   "version": "7.051",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "libertinus-math/LibertinusMath-Regular.otf",
+     "sha256": "e81bd44acbb7119c8f00128b36fecc5d980e10d2450a226ba52402ccf4da9d32",
+     "bytes": 588848,
+     "role": "font"
+    },
+    {
+     "path": "libertinus-math/AUTHORS.txt",
+     "sha256": "2bb5ea792d2a2d9a5bdb3f215651f7c7ff287aea6edf044b4189772c0001558f",
+     "bytes": 1123,
+     "role": "notice"
+    },
+    {
+     "path": "libertinus-math/CONTRIBUTORS.txt",
+     "sha256": "72237a98f42d8b9608411b2bfd7ca63340170f0f636c8078c897b7d260bc6919",
+     "bytes": 1230,
+     "role": "notice"
+    },
+    {
+     "path": "libertinus-math/FONTLOG.txt",
+     "sha256": "6a2e5afdbd0756540783ffdbf30cbd2b150ab3a4315ff2aab0e667e75f39b31d",
+     "bytes": 17937,
+     "role": "notice"
+    },
+    {
+     "path": "libertinus-math/OFL.txt",
+     "sha256": "9aeecc8107c489ec1ec0068b0313e531a760edf3493705b32ab8ab8215a8794e",
+     "bytes": 4426,
+     "role": "notice"
+    },
+    {
+     "path": "libertinus-math/README.md",
+     "sha256": "d5c80604724e154aeaeef68ad31e4943aefd316e04340bc21ee142e3dc2bd222",
+     "bytes": 6650,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "libertinus-mono",
+   "title": "Libertinus Mono",
+   "group": "mono",
+   "version": "7.051",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "libertinus-mono/LibertinusMono-Regular.ttf",
+     "sha256": "98e3326985108f7d427d1f447d4fa00c93f6787bc53b5c15150c115c5b9d9b9a",
+     "bytes": 153480,
+     "role": "font"
+    },
+    {
+     "path": "libertinus-mono/OFL.txt",
+     "sha256": "543bbe3d066d7ee6b062b6911220355c72720dc16003e5086885d6f543a6f376",
+     "bytes": 4993,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "libertinus-sans",
+   "title": "Libertinus Sans",
+   "group": "sans",
+   "version": "7.051",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "libertinus-sans/LibertinusSans-Bold.ttf",
+     "sha256": "92e1e56b0d949241c400e3bca9a772a5318d3b49de7c5f7ccff0413d1a4cc339",
+     "bytes": 489576,
+     "role": "font"
+    },
+    {
+     "path": "libertinus-sans/LibertinusSans-Italic.ttf",
+     "sha256": "44527ec77f40df4a9f5b306ca4db46d973ddf90929e7e875f8dde0084754ef38",
+     "bytes": 631960,
+     "role": "font"
+    },
+    {
+     "path": "libertinus-sans/LibertinusSans-Regular.ttf",
+     "sha256": "2d261d21add710a08b2ffbd89072d7fd2f29a19582e872da4b8f8f6d622cd78b",
+     "bytes": 460756,
+     "role": "font"
+    },
+    {
+     "path": "libertinus-sans/OFL.txt",
+     "sha256": "229c8ecbad9dd2407784a35b396c2f1f186662a3c0c69add913a5cdbf3882e78",
+     "bytes": 4399,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "libertinus-serif",
+   "title": "Libertinus Serif",
+   "group": "serif",
+   "version": "7.051",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "libertinus-serif/LibertinusSerif-Bold.ttf",
+     "sha256": "dc5c00822f0d248256dbbe9fea8e68153e90c0dd7f95c906ed667b2ce053b415",
+     "bytes": 510796,
+     "role": "font"
+    },
+    {
+     "path": "libertinus-serif/LibertinusSerif-BoldItalic.ttf",
+     "sha256": "8d7406b1e84e4ee1a658289139d16de75ee4380a2309dce2e4d68704b1d8cfe8",
+     "bytes": 506340,
+     "role": "font"
+    },
+    {
+     "path": "libertinus-serif/LibertinusSerif-Italic.ttf",
+     "sha256": "c8d62202ff921968c491bbbd05f9794213e98e1317c8cbf5edc1d8043f4a21d6",
+     "bytes": 605956,
+     "role": "font"
+    },
+    {
+     "path": "libertinus-serif/LibertinusSerif-Regular.ttf",
+     "sha256": "81ea17858245163742c9f5ddf19e9c54667ee5e026708556fb1bf5dce7f92fae",
+     "bytes": 603444,
+     "role": "font"
+    },
+    {
+     "path": "libertinus-serif/LibertinusSerif-SemiBold.ttf",
+     "sha256": "1f6d00f88c709b0babeaaf78fdc4da6c8d5ddb619d7799c5f6a1d7ae05576966",
+     "bytes": 497840,
+     "role": "font"
+    },
+    {
+     "path": "libertinus-serif/LibertinusSerif-SemiBoldItalic.ttf",
+     "sha256": "24f97903c512561e8a2499ca755afa45db89721c15c7ff62f728f0a1530e334d",
+     "bytes": 616600,
+     "role": "font"
+    },
+    {
+     "path": "libertinus-serif/OFL.txt",
+     "sha256": "543bbe3d066d7ee6b062b6911220355c72720dc16003e5086885d6f543a6f376",
+     "bytes": 4993,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "libertinus-serif-display",
+   "title": "Libertinus Serif Display",
+   "group": "display",
+   "version": "7.051",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "libertinus-serif-display/LibertinusSerifDisplay-Regular.ttf",
+     "sha256": "5d2b119fe718b6420953a8ca747cc2d83f42e8b5739798d3d6d27430dde75486",
+     "bytes": 733352,
+     "role": "font"
+    },
+    {
+     "path": "libertinus-serif-display/OFL.txt",
+     "sha256": "3015cc23074c8f6e3fa8b3a09a9c4707bb6ba481e1f21138cb06e5ef539840a0",
+     "bytes": 4408,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "libertinus-serif-initials",
+   "title": "Libertinus Serif Initials",
+   "group": "ornamental",
+   "version": "7.051",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "libertinus-serif-initials/LibertinusSerifInitials-Regular.otf",
+     "sha256": "6267da60210292d152dbe21a47ee2ef8c3dc0d368116543d15e99daa975ae7dd",
+     "bytes": 125540,
+     "role": "font"
+    },
+    {
+     "path": "libertinus-serif-initials/AUTHORS.txt",
+     "sha256": "2bb5ea792d2a2d9a5bdb3f215651f7c7ff287aea6edf044b4189772c0001558f",
+     "bytes": 1123,
+     "role": "notice"
+    },
+    {
+     "path": "libertinus-serif-initials/CONTRIBUTORS.txt",
+     "sha256": "72237a98f42d8b9608411b2bfd7ca63340170f0f636c8078c897b7d260bc6919",
+     "bytes": 1230,
+     "role": "notice"
+    },
+    {
+     "path": "libertinus-serif-initials/FONTLOG.txt",
+     "sha256": "6a2e5afdbd0756540783ffdbf30cbd2b150ab3a4315ff2aab0e667e75f39b31d",
+     "bytes": 17937,
+     "role": "notice"
+    },
+    {
+     "path": "libertinus-serif-initials/OFL.txt",
+     "sha256": "9aeecc8107c489ec1ec0068b0313e531a760edf3493705b32ab8ab8215a8794e",
+     "bytes": 4426,
+     "role": "notice"
+    },
+    {
+     "path": "libertinus-serif-initials/README.md",
+     "sha256": "d5c80604724e154aeaeef68ad31e4943aefd316e04340bc21ee142e3dc2bd222",
+     "bytes": 6650,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "libre-baskerville",
+   "title": "Libre Baskerville",
+   "group": "serif",
+   "version": "2.005",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "libre-baskerville/LibreBaskerville-Italic[wght].ttf",
+     "sha256": "223959683dc73ec4437bd61fabaa4b3f22209e22855ffd3aee36ba61a5116e97",
+     "bytes": 167456,
+     "role": "font"
+    },
+    {
+     "path": "libre-baskerville/LibreBaskerville[wght].ttf",
+     "sha256": "05a95421961341c5b2556285e8415df9db27dab4f4abe22b446b3c6a8b916c5d",
+     "bytes": 171900,
+     "role": "font"
+    },
+    {
+     "path": "libre-baskerville/FONTLOG.txt",
+     "sha256": "a1e5d14cb3d220547d9444763f42523908021b4cf7c7d11f693fbea2e4a98140",
+     "bytes": 2465,
+     "role": "notice"
+    },
+    {
+     "path": "libre-baskerville/OFL.txt",
+     "sha256": "3624eddd4c8f8a908130a417ae7cd089c9da69899c4e0ca1a5217d0a6fae16fd",
+     "bytes": 4542,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "libre-caslon-condensed",
+   "title": "Libre Caslon Condensed",
+   "group": "condensed",
+   "version": "2.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "libre-caslon-condensed/LibreCaslonCondensed-Italic[wght].ttf",
+     "sha256": "9f21d07e9e3bd8b341afdabde67e48425482c1a909dff608fbdc25b193e2d062",
+     "bytes": 214476,
+     "role": "font"
+    },
+    {
+     "path": "libre-caslon-condensed/LibreCaslonCondensed[wght].ttf",
+     "sha256": "b73d8ad2f728d7be5276073055cc2b50e90fd3a76bd03d5b4c1660162e613a79",
+     "bytes": 169304,
+     "role": "font"
+    },
+    {
+     "path": "libre-caslon-condensed/OFL.txt",
+     "sha256": "e5f6b462a66cbde9050f99afd15909ecf669a1bf02573d295133e9f4b25b20a6",
+     "bytes": 4416,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "libre-caslon-text",
+   "title": "Libre Caslon Text",
+   "group": "serif",
+   "version": "2.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "libre-caslon-text/LibreCaslonText-Italic[wght].ttf",
+     "sha256": "60ca1a3aade61c8c381800ca85b9b2f0fb341d89ebe065e12cd6ec2ee2e53e54",
+     "bytes": 176200,
+     "role": "font"
+    },
+    {
+     "path": "libre-caslon-text/LibreCaslonText[wght].ttf",
+     "sha256": "c11809dbfd5445886293d89b32bfc2584075c80e77750cf1c284113e36b8b3f4",
+     "bytes": 126876,
+     "role": "font"
+    },
+    {
+     "path": "libre-caslon-text/OFL.txt",
+     "sha256": "a294245c822c5aa9fd9a9f3189418e99415428be5fecadf797793d5d8f6a3ad3",
+     "bytes": 4404,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "londrina-outline",
+   "title": "Londrina Outline",
+   "group": "effects",
+   "version": "1.002",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "londrina-outline/LondrinaOutline-Regular.ttf",
+     "sha256": "773c655bc6a2e9b699cfa8c4a5f615c6348686d018281bb8e6cdc470b2f05f4d",
+     "bytes": 167112,
+     "role": "font"
+    },
+    {
+     "path": "londrina-outline/FONTLOG.txt",
+     "sha256": "1fcda6763a1055ce1c93670903fae1904dba4f97924f8ee3c4590b6cff87201c",
+     "bytes": 1580,
+     "role": "notice"
+    },
+    {
+     "path": "londrina-outline/OFL.txt",
+     "sha256": "9551ade371e7bcb1f6d9959273bbf1fed3bdf398efb5c57cc1fd85d6a13e9e5e",
+     "bytes": 4441,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "mala-tempora-currunt",
+   "title": "Mala Tempora Currunt",
+   "group": "blackletter",
+   "version": "1.121",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "mala-tempora-currunt/MalaTemporaCurrunt.ttf",
+     "sha256": "93d141db376d46c47dbfd2090b48723352e0d82bd6fee415280f2041439bb879",
+     "bytes": 71964,
+     "role": "font"
+    },
+    {
+     "path": "mala-tempora-currunt/OFL.txt",
+     "sha256": "6b552e740ff39c8695bd3c7d9da9771260bfa86b59cb688d6c48e9fd6b68a944",
+     "bytes": 4433,
+     "role": "notice"
+    },
+    {
+     "path": "mala-tempora-currunt/README.md",
+     "sha256": "962c93f990ea51b0380a200496fe099dfc625ef715337af474152457bfca1d17",
+     "bytes": 1605,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "mali",
+   "title": "Mali",
+   "group": "handwritten",
+   "version": "1.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "mali/Mali-Bold.ttf",
+     "sha256": "3e2f421036c3f91eb5ef34650a5cd2116c737a542147769437a9856a455d4462",
+     "bytes": 112176,
+     "role": "font"
+    },
+    {
+     "path": "mali/Mali-BoldItalic.ttf",
+     "sha256": "ed51d1fa721e4dc4a43dba34926442a007f8a300543c1171887810a547e5b23b",
+     "bytes": 115724,
+     "role": "font"
+    },
+    {
+     "path": "mali/Mali-ExtraLight.ttf",
+     "sha256": "1ee5ea883fde78e4ec8b66ba3606348cd48171cc42072090df8f7500a82e3f33",
+     "bytes": 112596,
+     "role": "font"
+    },
+    {
+     "path": "mali/Mali-ExtraLightItalic.ttf",
+     "sha256": "0295ac94b941c9ee00997aaf83459f100a99986b3f4e2f2c19d211961e3986b4",
+     "bytes": 115592,
+     "role": "font"
+    },
+    {
+     "path": "mali/Mali-Italic.ttf",
+     "sha256": "feb2808bbd3827949b5eda93179d5820b0fbbb2bfd6154866b0d05e1b8f25f8c",
+     "bytes": 115980,
+     "role": "font"
+    },
+    {
+     "path": "mali/Mali-Light.ttf",
+     "sha256": "0cd365c361b4a394583746ae222b136ca627b344a35cf84c6a65c2cf4ba7a97c",
+     "bytes": 112788,
+     "role": "font"
+    },
+    {
+     "path": "mali/Mali-LightItalic.ttf",
+     "sha256": "47e58abc37bbd0279d2e349956a529a069fc08866b2cdb97e17131aeb05d39a3",
+     "bytes": 115752,
+     "role": "font"
+    },
+    {
+     "path": "mali/Mali-Medium.ttf",
+     "sha256": "aa3320845e281de05d7076aed9be5a09df4bf11e6c46165027a0b57a0c8f5dc9",
+     "bytes": 112880,
+     "role": "font"
+    },
+    {
+     "path": "mali/Mali-MediumItalic.ttf",
+     "sha256": "2c37d78ccf7e6095526f13ee020c7e48c15e91cf42a8b115a22467ff68fc2eca",
+     "bytes": 115992,
+     "role": "font"
+    },
+    {
+     "path": "mali/Mali-Regular.ttf",
+     "sha256": "e3212f0f9be130743d32a4f174b7d79628daa5db0d72ca4c63c799ae465597bb",
+     "bytes": 112756,
+     "role": "font"
+    },
+    {
+     "path": "mali/Mali-SemiBold.ttf",
+     "sha256": "0ba6d92b46369ec5040d119f87a17586be96364fac743fbf510b54a3ead1adcc",
+     "bytes": 112924,
+     "role": "font"
+    },
+    {
+     "path": "mali/Mali-SemiBoldItalic.ttf",
+     "sha256": "3a83a53f2b88e8464a09f8788cd4ad4e96ae3008e3bb2128de34693bd2ad6ed1",
+     "bytes": 116020,
+     "role": "font"
+    },
+    {
+     "path": "mali/OFL.txt",
+     "sha256": "bc1175730d609233043cde47e48f69831f012e85537c5ec1a2cf4836757c1540",
+     "bytes": 4381,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "michroma",
+   "title": "Michroma",
+   "group": "retro",
+   "version": "1.100",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "michroma/Michroma-Regular.ttf",
+     "sha256": "b62301163788bc5b7f8fcac0b74b184e34e1827e577b499ecb724da065098f87",
+     "bytes": 64344,
+     "role": "font"
+    },
+    {
+     "path": "michroma/OFL.txt",
+     "sha256": "33c39ce59a45bfb0dae3280e98bdb46be59d6d68efc62d4dc5fae90a26d2f393",
+     "bytes": 4395,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "missaali",
+   "title": "Missaali",
+   "group": "blackletter",
+   "version": "2.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "missaali/Missaali-Regular.otf",
+     "sha256": "cfad8633e8984c0518b7a61a52b7cb53a6fd96da8ac2cd910fca8d494f8d5a90",
+     "bytes": 134776,
+     "role": "font"
+    },
+    {
+     "path": "missaali/OFL.txt",
+     "sha256": "010ff550012d3be32fd5a36341ab876ba8989305de23f01de0172c0d8434cc65",
+     "bytes": 4486,
+     "role": "notice"
+    },
+    {
+     "path": "missaali/README",
+     "sha256": "06c655c1c2546fcea236727d4fa3d9bf0edcb0a8c9fe541fd866ed3549aba280",
+     "bytes": 1415,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "monoton",
+   "title": "Monoton",
+   "group": "effects",
+   "version": "1.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "monoton/Monoton-Regular.ttf",
+     "sha256": "951c4cea65ffede784a7c9672feec5d329a7e1e12216c42d53ecf36c90d04dea",
+     "bytes": 51604,
+     "role": "font"
+    },
+    {
+     "path": "monoton/OFL.txt",
+     "sha256": "585c6d2da8bcd8ffa651e0016f2e992a6891b625143a46a1dacf00699a817d9a",
+     "bytes": 4401,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "montserrat",
+   "title": "Montserrat",
+   "group": "sans",
+   "version": "9.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "montserrat/Montserrat-Italic[wght].ttf",
+     "sha256": "51607f316bc020e59f03cbf51543eecffbea501c0b31d73e5b82927c5cca442c",
+     "bytes": 762376,
+     "role": "font"
+    },
+    {
+     "path": "montserrat/Montserrat[wght].ttf",
+     "sha256": "0f7b311b2f3279e4eef9b2f968bcdbab6e28f4daeb1f049f4f278a902bcd82f7",
+     "bytes": 744936,
+     "role": "font"
+    },
+    {
+     "path": "montserrat/OFL.txt",
+     "sha256": "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e",
+     "bytes": 4400,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "morris-jenson-initialen",
+   "title": "Morris Jenson Initialen",
+   "group": "ornamental",
+   "version": "1.000",
+   "license": "Public Domain (author declaration)",
+   "files": [
+    {
+     "path": "morris-jenson-initialen/Morris Jenson Initialen.ttf",
+     "sha256": "e636043116ce4e8c5cc70e980b691374248107a95874f933766ca922992ae3ed",
+     "bytes": 374076,
+     "role": "font"
+    },
+    {
+     "path": "morris-jenson-initialen/LICENSE-AUTHOR-DECLARATION.txt",
+     "sha256": "5d885521be45303cdc3300f97a10c3e4f75722d44aaf20781c1e62b1c6586aac",
+     "bytes": 492,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "mrs-saint-delafield",
+   "title": "Mrs Saint Delafield",
+   "group": "script",
+   "version": "1.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "mrs-saint-delafield/MrsSaintDelafield-Regular.ttf",
+     "sha256": "67a7abc298ce9d368b2c00fcbff52ec54be948889b8a59032ae80ca3322e5b34",
+     "bytes": 49140,
+     "role": "font"
+    },
+    {
+     "path": "mrs-saint-delafield/OFL.txt",
+     "sha256": "f354ef1e7256644b320c5e1d9a07a819c2e2b930166003c96680894f9fba81be",
+     "bytes": 4409,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "noto-3d-emoji",
+   "title": "Noto 3D Emoji",
+   "group": "emoji",
+   "version": "3.054",
+   "license": "OFL-1.1 font (3D/fonts/LICENSE)",
+   "files": [
+    {
+     "path": "noto-3d-emoji/Noto-3D-watch.ttf",
+     "sha256": "d5934469c144a951d26be9ae7173a702a6231418e18bfb395fbda3683891838c",
+     "bytes": 35598452,
+     "role": "font"
+    },
+    {
+     "path": "noto-3d-emoji/LICENSE",
+     "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+     "bytes": 4301,
+     "role": "notice"
+    },
+    {
+     "path": "noto-3d-emoji/README.md",
+     "sha256": "1ae0343308fe8c7e6e679cd12688df7586aa87df286be19d8bb2969b8abcac64",
+     "bytes": 2495,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "offenbacher-schwabacher-cat",
+   "title": "Offenbacher Schwabacher CAT",
+   "group": "blackletter",
+   "version": "1.000",
+   "license": "OFL (embedded author grant; version unspecified)",
+   "files": [
+    {
+     "path": "offenbacher-schwabacher-cat/OfenbacherSchwabCAT.ttf",
+     "sha256": "b0218dd9da89d8735c010518b5912e674b16d4a40a7c3509ec5ebf55759a9332",
+     "bytes": 87336,
+     "role": "font"
+    },
+    {
+     "path": "offenbacher-schwabacher-cat/LICENSE-EMBEDDED-OFL-REFERENCE.txt",
+     "sha256": "03b9ccb03a8b35551653a17facedde69585588014ee81a7c0482302e24606bbf",
+     "bytes": 5215,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "openmoji-color",
+   "title": "OpenMoji Color",
+   "group": "emoji",
+   "version": "1.000",
+   "license": "CC-BY-SA-4.0",
+   "files": [
+    {
+     "path": "openmoji-color/OpenMoji-color-glyf_colr_0.ttf",
+     "sha256": "8376fee074649ece235faba0d157d851f3d93632f0540ad1165feba1aba9ba37",
+     "bytes": 2681320,
+     "role": "font"
+    },
+    {
+     "path": "openmoji-color/CITATION.cff",
+     "sha256": "452869ec80113f34741d4f7d0ba450c16f95ce604bfd1fa39d236520860321bb",
+     "bytes": 1034,
+     "role": "notice"
+    },
+    {
+     "path": "openmoji-color/FONT-README.md",
+     "sha256": "b77464e6e252032e189af14f8427bea909b72b705f29aac82d34e893f818af06",
+     "bytes": 7945,
+     "role": "notice"
+    },
+    {
+     "path": "openmoji-color/LICENSE.txt",
+     "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39",
+     "bytes": 20137,
+     "role": "notice"
+    },
+    {
+     "path": "openmoji-color/README.md",
+     "sha256": "20ad1969e2dcf0a7ce0a7b6147927efa70126aced212fbb082d7236c2ce3fe7c",
+     "bytes": 6128,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "orbitron",
+   "title": "Orbitron",
+   "group": "techno",
+   "version": "2.001",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "orbitron/Orbitron[wght].ttf",
+     "sha256": "f42db2dd16e642258e35782916eceb1dcdbea06fb958d77ad71dc5963587e8fd",
+     "bytes": 38576,
+     "role": "font"
+    },
+    {
+     "path": "orbitron/OFL.txt",
+     "sha256": "ab609b0e110d622435ff337cdf233288556e011bbf9bd0550be98846c0630819",
+     "bytes": 4426,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "oswald",
+   "title": "Oswald",
+   "group": "condensed",
+   "version": "4.103",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "oswald/Oswald[wght].ttf",
+     "sha256": "5b38c246e255a12f5712d640d56bcced0472466fc68983d2d0410ec0457c2817",
+     "bytes": 172088,
+     "role": "font"
+    },
+    {
+     "path": "oswald/FONTLOG.txt",
+     "sha256": "3e66a14ae7f40444be856c219523c6c19277a8f4f11d7354099aba57f5979c0d",
+     "bytes": 2585,
+     "role": "notice"
+    },
+    {
+     "path": "oswald/OFL.txt",
+     "sha256": "0fd731a904b729a4e02eaf5e8ebd06783edd9abe400e8882760160230675b652",
+     "bytes": 4483,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "oxanium",
+   "title": "Oxanium",
+   "group": "techno",
+   "version": "2.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "oxanium/Oxanium[wght].ttf",
+     "sha256": "2ce01d946e1e1ffc8d7eecfffbda8623bedd63eaf811a20488c4b69af45babb0",
+     "bytes": 43536,
+     "role": "font"
+    },
+    {
+     "path": "oxanium/OFL.txt",
+     "sha256": "fe17c0f2581d71b4e1ea7e636e7f4877c29223e11bb1dd1a871e8c3f2a86336b",
+     "bytes": 4384,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "pacifico",
+   "title": "Pacifico",
+   "group": "script",
+   "version": "3.001",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "pacifico/Pacifico-Regular.ttf",
+     "sha256": "5b6c0d5334a7bf77dea52b975c5a0c408878c0f7115ed5b6fb151f634b7bf701",
+     "bytes": 329380,
+     "role": "font"
+    },
+    {
+     "path": "pacifico/OFL.txt",
+     "sha256": "a47e5daeda73568969395c656823102678f2eefb0d7d7ecb47aac4cc17e42204",
+     "bytes": 4389,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "pecita",
+   "title": "Pecita",
+   "group": "handwritten",
+   "version": "5.400",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "pecita/Pecita.otf",
+     "sha256": "0fd219fa9e1414750db7d99eec3e2fbf4c7aacc2bd21a56228f962084c97eade",
+     "bytes": 863636,
+     "role": "font"
+    },
+    {
+     "path": "pecita/AUTHORS.txt",
+     "sha256": "ae4446a9ba3cacb1744fee985cdb08478250da49cbf69d527d6b7b159833d93d",
+     "bytes": 261,
+     "role": "notice"
+    },
+    {
+     "path": "pecita/CONTRIBUTORS.txt",
+     "sha256": "f5b3c7981d4fb2f42ee54af83bc691a801e29a803858455a8f89efa879c07ed1",
+     "bytes": 566,
+     "role": "notice"
+    },
+    {
+     "path": "pecita/OFL.txt",
+     "sha256": "e49936d10b6d81dbf07907e334fb31eb5e0f861af001a46701e3bce92876e0ce",
+     "bytes": 4370,
+     "role": "notice"
+    },
+    {
+     "path": "pecita/README.md",
+     "sha256": "ccb5ea78ba27530cce6a1c478033c7726ae421f1e5711666cefd2cbd5268e0dd",
+     "bytes": 1510,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "pirata-one",
+   "title": "Pirata One",
+   "group": "blackletter",
+   "version": "1.001",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "pirata-one/PirataOne-Regular.ttf",
+     "sha256": "5347a2e155589ecf667d4b766613c8ee003edde9f83717fd24c09599a4b1ecc0",
+     "bytes": 56316,
+     "role": "font"
+    },
+    {
+     "path": "pirata-one/FONTLOG.txt",
+     "sha256": "72234287f66d780d8b580f35bf5fd5bd61b7ead497e2dad19e5b1be467727ef5",
+     "bytes": 1451,
+     "role": "notice"
+    },
+    {
+     "path": "pirata-one/OFL.txt",
+     "sha256": "e8ad3f3de5baeff6bac6e711d8c406e0a6b8a61d2944741532d8965d893a2681",
+     "bytes": 4427,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "playfair-display",
+   "title": "Playfair Display",
+   "group": "display",
+   "version": "1.203",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "playfair-display/PlayfairDisplay-Italic[wght].ttf",
+     "sha256": "a5e26dc5e2e77fb2803a0bf02fd4f81ee136ec8dea863ccdb0c59a263b21378b",
+     "bytes": 278688,
+     "role": "font"
+    },
+    {
+     "path": "playfair-display/PlayfairDisplay[wght].ttf",
+     "sha256": "c40f2293766a503bc70cce9e512ef844a4ccb7cbcde792fe2ea31d191917d8d6",
+     "bytes": 300724,
+     "role": "font"
+    },
+    {
+     "path": "playfair-display/FONTLOG.txt",
+     "sha256": "5bdf831796b209470b531bba8de75c7db8c2c28b473b350d6e0c1195f3d8f86e",
+     "bytes": 3005,
+     "role": "notice"
+    },
+    {
+     "path": "playfair-display/OFL.txt",
+     "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+     "bytes": 4449,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "playwrite-de-grund",
+   "title": "Playwrite DE Grund",
+   "group": "handwritten",
+   "version": "1.003",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "playwrite-de-grund/PlaywriteDEGrund[wght].ttf",
+     "sha256": "47cc063ac4253f46e7e63eec0909004526db4eb863dce601e8632e4a37a72c86",
+     "bytes": 340728,
+     "role": "font"
+    },
+    {
+     "path": "playwrite-de-grund/OFL.txt",
+     "sha256": "0370f5946020846b0ca65e44950d11411ea3bd3c4c0d755916470f9f96cd8cb8",
+     "bytes": 4393,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "press-start-2p",
+   "title": "Press Start 2P",
+   "group": "techno",
+   "version": "3.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "press-start-2p/PressStart2P-Regular.ttf",
+     "sha256": "034c77f1f05ec89421e4a63f0e3a4ca1ecf852cc6d2bf611f126f275728e017d",
+     "bytes": 118204,
+     "role": "font"
+    },
+    {
+     "path": "press-start-2p/FONTLOG.txt",
+     "sha256": "0dadb567c03f885bf44fbd2d71102021afce9490dc4a921c42c6d3b3734c858d",
+     "bytes": 3091,
+     "role": "notice"
+    },
+    {
+     "path": "press-start-2p/OFL.txt",
+     "sha256": "705960c3281a5765ecc0b59bd4ed7ca59eed165748076bc2fc3e8fdbfeb944b0",
+     "bytes": 4413,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "rampart-one",
+   "title": "Rampart One",
+   "group": "effects",
+   "version": "1.100",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "rampart-one/RampartOne-Regular.ttf",
+     "sha256": "a4c60ee835175fa147eb483fac0dd8ff9007c37884ef77af86b0a868fa554d49",
+     "bytes": 3722352,
+     "role": "font"
+    },
+    {
+     "path": "rampart-one/OFL.txt",
+     "sha256": "1286896706738557c1fb98f0f66006d4ca675e475d681ca85976fd0da9daa353",
+     "bytes": 4484,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "ranchers",
+   "title": "Ranchers",
+   "group": "retro",
+   "version": "1.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "ranchers/Ranchers-Regular.ttf",
+     "sha256": "19568aba8965664d1bc6f5a48c24d269c97501eed87af26b912f42b6e6f22adc",
+     "bytes": 167420,
+     "role": "font"
+    },
+    {
+     "path": "ranchers/FONTLOG.txt",
+     "sha256": "dfa598a1f35fbb7a81043f4f7503ab67ef67984a592fbe87ec12ee7445939d22",
+     "bytes": 2566,
+     "role": "notice"
+    },
+    {
+     "path": "ranchers/OFL.txt",
+     "sha256": "0fc8e6675568c02aac6b41dd3cccaf2264fc5969601effe68e09b26635879b2c",
+     "bytes": 4566,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "road-rage",
+   "title": "Road Rage",
+   "group": "grunge",
+   "version": "1.010",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "road-rage/RoadRage-Regular.ttf",
+     "sha256": "b25b8113340bd83520f92a32a13d8d2e39c46fcc595cf39e8ae9e9a4b6332eb8",
+     "bytes": 427472,
+     "role": "font"
+    },
+    {
+     "path": "road-rage/OFL.txt",
+     "sha256": "b926569d7ff2c695dab9d771f3d9c3ded162f7a5bbac4aaf390d89f1ce0e1a5c",
+     "bytes": 4392,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "roboto",
+   "title": "Roboto",
+   "group": "sans",
+   "version": "3.015",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "roboto/Roboto-Italic[wdth,wght].ttf",
+     "sha256": "9725a847af6b460ffca162ae66d20dad48b01876137947180b42d7dcd7887182",
+     "bytes": 530944,
+     "role": "font"
+    },
+    {
+     "path": "roboto/Roboto[wdth,wght].ttf",
+     "sha256": "d7598e12c5dbef095ff8272cfc55da0250bd07fbdecbac8a530b9b277872a134",
+     "bytes": 488584,
+     "role": "font"
+    },
+    {
+     "path": "roboto/OFL.txt",
+     "sha256": "061402327a96aadb0bfb694a960ed289ecd38d383e396243831ab81feb109c41",
+     "bytes": 4394,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "roboto-condensed",
+   "title": "Roboto Condensed",
+   "group": "condensed",
+   "version": "3.008",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "roboto-condensed/RobotoCondensed-Italic[wght].ttf",
+     "sha256": "78f643b1923008b00dfc9b371a2ecd4d80a017722925f1a3fac9940be56d1b7d",
+     "bytes": 388124,
+     "role": "font"
+    },
+    {
+     "path": "roboto-condensed/RobotoCondensed[wght].ttf",
+     "sha256": "dace262afcee68a5276f200d8026c57221735c0118ab5fda8c2c0d3dc409a8d0",
+     "bytes": 371616,
+     "role": "font"
+    },
+    {
+     "path": "roboto-condensed/OFL.txt",
+     "sha256": "0e4cc6ece88573545be2ed25835363662a6182ba4a4c1b5c8feda52add30e8a6",
+     "bytes": 4393,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "roboto-mono",
+   "title": "Roboto Mono",
+   "group": "mono",
+   "version": "3.001",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "roboto-mono/RobotoMono-Italic[wght].ttf",
+     "sha256": "49ac343bb7b070071e53f0a8a501d68d140ed98ebd0a43b6b8fb96cf22f09ff7",
+     "bytes": 196792,
+     "role": "font"
+    },
+    {
+     "path": "roboto-mono/RobotoMono[wght].ttf",
+     "sha256": "66a80e79d17e4c7cabd162e2916578a4cc08fd19eef6e2a643305eae9c567b2b",
+     "bytes": 183700,
+     "role": "font"
+    },
+    {
+     "path": "roboto-mono/OFL.txt",
+     "sha256": "50ab8dd54680d3473f649c9db86fece88434d097c7834475c1c72d2f8c429215",
+     "bytes": 4395,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "roboto-serif",
+   "title": "Roboto Serif",
+   "group": "serif",
+   "version": "1.008",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "roboto-serif/RobotoSerif-Italic[GRAD,opsz,wdth,wght].ttf",
+     "sha256": "695ffbe6bfd0893a8de90b1ea13632e7e838bc7427b818584e1daf82b36b99de",
+     "bytes": 4680368,
+     "role": "font"
+    },
+    {
+     "path": "roboto-serif/RobotoSerif[GRAD,opsz,wdth,wght].ttf",
+     "sha256": "351ced75f3851806aa6d846b669361521eb1925cfc530396df9c1a1b77061ddb",
+     "bytes": 3944924,
+     "role": "font"
+    },
+    {
+     "path": "roboto-serif/OFL.txt",
+     "sha256": "34dbfbb43e0b4fdeef445d77b9ac0b988e5ad7a9bbf16808c97b66c66d51f553",
+     "bytes": 4489,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "roboto-slab",
+   "title": "Roboto Slab",
+   "group": "slab",
+   "version": "2.002",
+   "license": "Apache-2.0",
+   "files": [
+    {
+     "path": "roboto-slab/RobotoSlab[wght].ttf",
+     "sha256": "786ae192477447d33c6672c3055fba7cbfe45184c9a79e77a14f15716ca05b16",
+     "bytes": 251880,
+     "role": "font"
+    },
+    {
+     "path": "roboto-slab/COPYRIGHT.txt",
+     "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+     "bytes": 11358,
+     "role": "notice"
+    },
+    {
+     "path": "roboto-slab/LICENSE.txt",
+     "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+     "bytes": 11358,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "rubik-distressed",
+   "title": "Rubik Distressed",
+   "group": "grunge",
+   "version": "2.200",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "rubik-distressed/RubikDistressed-Regular.ttf",
+     "sha256": "64a9962c862451507b5d8dbc1c4bf023ddbcad701bc73d277eae46723718327a",
+     "bytes": 892544,
+     "role": "font"
+    },
+    {
+     "path": "rubik-distressed/OFL.txt",
+     "sha256": "f9e2d4498ea80d38bac7b8841d68af68c132fa67e1552e7c05717e6987de1d74",
+     "bytes": 4406,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "rubik-glitch",
+   "title": "Rubik Glitch",
+   "group": "techno",
+   "version": "2.200",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "rubik-glitch/RubikGlitch-Regular.ttf",
+     "sha256": "260245012483d56956269100ebece747aa95b4b67e5a9411a81a36e91f55e653",
+     "bytes": 407304,
+     "role": "font"
+    },
+    {
+     "path": "rubik-glitch/OFL.txt",
+     "sha256": "f9e2d4498ea80d38bac7b8841d68af68c132fa67e1552e7c05717e6987de1d74",
+     "bytes": 4406,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "rubik-spray-paint",
+   "title": "Rubik Spray Paint",
+   "group": "graffiti",
+   "version": "2.200",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "rubik-spray-paint/RubikSprayPaint-Regular.ttf",
+     "sha256": "e608af93c514f2ba78c9ecfb08e90a206a6f5fd4fc3afbd2db1e65bc65129ca1",
+     "bytes": 941576,
+     "role": "font"
+    },
+    {
+     "path": "rubik-spray-paint/OFL.txt",
+     "sha256": "f9e2d4498ea80d38bac7b8841d68af68c132fa67e1552e7c05717e6987de1d74",
+     "bytes": 4406,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "rye",
+   "title": "Rye",
+   "group": "tuscan",
+   "version": "1.001",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "rye/Rye-Regular.ttf",
+     "sha256": "b7edee5e615ae1b6b07e9d030c1309152bf3672a0e8a2a46293e273730f5adba",
+     "bytes": 183244,
+     "role": "font"
+    },
+    {
+     "path": "rye/FONTLOG.txt",
+     "sha256": "97c597dab046b95d1dad4fbfe325b1e967d1f156534c6e79ef635fa62b939ab1",
+     "bytes": 1655,
+     "role": "notice"
+    },
+    {
+     "path": "rye/OFL.txt",
+     "sha256": "399b33eb38cdfc76b8665defa5f81d52e8193d630ad5858c893db6bc20031bc9",
+     "bytes": 4393,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "sacramento",
+   "title": "Sacramento",
+   "group": "script",
+   "version": "1.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "sacramento/Sacramento-Regular.ttf",
+     "sha256": "9341fda10adbfeb7efc94302b34507a3e227d7e7f5c432df3f5ac8753ff73d24",
+     "bytes": 79696,
+     "role": "font"
+    },
+    {
+     "path": "sacramento/FONTLOG.txt",
+     "sha256": "cb218892d08342175888380ca5a366c263b200ffb7e10ee3ef5d16e6119cdd2f",
+     "bytes": 1537,
+     "role": "notice"
+    },
+    {
+     "path": "sacramento/OFL.txt",
+     "sha256": "2e2cb5a98da665f2ab82a9fd01fb18c2337f845761b0c163f690ed65f3b94677",
+     "bytes": 4431,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "saira-stencil-one",
+   "title": "Saira Stencil One",
+   "group": "stencil",
+   "version": "1.004",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "saira-stencil-one/SairaStencilOne-Regular.ttf",
+     "sha256": "781496fdaf8e04cf6741b31025f6b4ba84f66021b097a8e0d85cbea2180cf223",
+     "bytes": 109944,
+     "role": "font"
+    },
+    {
+     "path": "saira-stencil-one/OFL.txt",
+     "sha256": "fc7c16a0d286a351a7de245a0bd661275e9d393de8955c7fa37ef3c8b85b7e3e",
+     "bytes": 4405,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "sancreek",
+   "title": "Sancreek",
+   "group": "tuscan",
+   "version": "1.100",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "sancreek/Sancreek-Regular.ttf",
+     "sha256": "8f87c42f6e6ba97125cd975c3d7d48902fc227d805948e678d5293a300e3fe55",
+     "bytes": 93252,
+     "role": "font"
+    },
+    {
+     "path": "sancreek/OFL.txt",
+     "sha256": "69f01b79c1be37a734736a94a12c55cb28d09ee93e4febc9db109cec608f9ae7",
+     "bytes": 4390,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "sedgwick-ave",
+   "title": "Sedgwick Ave",
+   "group": "graffiti",
+   "version": "1.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "sedgwick-ave/SedgwickAve-Regular.ttf",
+     "sha256": "9c3633e56a8a104e0d10debb70907b66bb3cf32b03137fae7d5392712b253efa",
+     "bytes": 145332,
+     "role": "font"
+    },
+    {
+     "path": "sedgwick-ave/OFL.txt",
+     "sha256": "f323edc1e5a6d8fa16120aa15367cdfb15468474cc621f9bda1a2f73c5d08d73",
+     "bytes": 4396,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "shantell-sans",
+   "title": "Shantell Sans",
+   "group": "handwritten",
+   "version": "1.011",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "shantell-sans/ShantellSans-Italic[BNCE,INFM,SPAC,wght].ttf",
+     "sha256": "269eb72414b3e7eb66fe5159ce507a61266485c41dbcbc1b44a25fadeb4a2c71",
+     "bytes": 1532432,
+     "role": "font"
+    },
+    {
+     "path": "shantell-sans/ShantellSans[BNCE,INFM,SPAC,wght].ttf",
+     "sha256": "d98a7913853f78d71aa0b86daf66b5eddb5a3266c07bfd51ef70632b88c41084",
+     "bytes": 1284736,
+     "role": "font"
+    },
+    {
+     "path": "shantell-sans/OFL.txt",
+     "sha256": "ebfce7d104d597c385b71e9fbf8f0e2034e73320f857086105dc265b82c05caa",
+     "bytes": 4397,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "source-code-pro",
+   "title": "Source Code Pro",
+   "group": "mono",
+   "version": "1.026",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "source-code-pro/SourceCodePro-Italic[wght].ttf",
+     "sha256": "6db77d25aa7b30eff449305b5c998e475694c74d398421127ea5a60f536413cd",
+     "bytes": 174852,
+     "role": "font"
+    },
+    {
+     "path": "source-code-pro/SourceCodePro[wght].ttf",
+     "sha256": "b400fc584e10aff25d0e775ce181b4fc1c5ea1b5dc37b81aeb2084375b945790",
+     "bytes": 212340,
+     "role": "font"
+    },
+    {
+     "path": "source-code-pro/OFL.txt",
+     "sha256": "cb30d3086a8b3ce0b9e3690bf48d6620402b61160bc658076f95180ccd9e9dae",
+     "bytes": 4622,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "source-serif-4",
+   "title": "Source Serif 4",
+   "group": "serif",
+   "version": "4.004",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "source-serif-4/SourceSerif4-Italic[opsz,wght].ttf",
+     "sha256": "15fbc7e4679489a501998c3669272637a6646388ef7e4bd77eebb5bf967a1f42",
+     "bytes": 855432,
+     "role": "font"
+    },
+    {
+     "path": "source-serif-4/SourceSerif4[opsz,wght].ttf",
+     "sha256": "97b2d4da6e3cb494b5a1e66ae176914d852ccabef49e0c02c0df25f3e39aca0b",
+     "bytes": 1209508,
+     "role": "font"
+    },
+    {
+     "path": "source-serif-4/OFL.txt",
+     "sha256": "5f94c3fd3a23131a417ab5a0c8452de57e70c3cfb9f604d88241f7065ebf9fd9",
+     "bytes": 4400,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "space-grotesk",
+   "title": "Space Grotesk",
+   "group": "sans",
+   "version": "2.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "space-grotesk/SpaceGrotesk[wght].ttf",
+     "sha256": "acad6de1fc93436f5c0f1f4137751ef04f1aea3063e7036535970ffcfbd79f72",
+     "bytes": 136676,
+     "role": "font"
+    },
+    {
+     "path": "space-grotesk/OFL.txt",
+     "sha256": "564ce565c371c5e5bbf286006565a7c9aa55a9f56e7ca58d56e05d649dd61a72",
+     "bytes": 4495,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "special-elite",
+   "title": "Special Elite",
+   "group": "grunge",
+   "version": "1.001",
+   "license": "Apache-2.0",
+   "files": [
+    {
+     "path": "special-elite/SpecialElite-Regular.ttf",
+     "sha256": "a776fcb4ceb8bdf03e2967688ebdad42680de5b91a7e62c17e718ae212d14bc4",
+     "bytes": 166180,
+     "role": "font"
+    },
+    {
+     "path": "special-elite/LICENSE.txt",
+     "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+     "bytes": 11358,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "stardos-stencil",
+   "title": "Stardos Stencil",
+   "group": "stencil",
+   "version": "1.001",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "stardos-stencil/StardosStencil-Bold.ttf",
+     "sha256": "6b15f50b1b358512d922b5f11937af17e90704587e1d7fb009f1715d2d5dfa74",
+     "bytes": 33044,
+     "role": "font"
+    },
+    {
+     "path": "stardos-stencil/StardosStencil-Regular.ttf",
+     "sha256": "208b13d15387c282a1c0c439a8e4c38809243d15c361b31da440b25a7e4f39ae",
+     "bytes": 42624,
+     "role": "font"
+    },
+    {
+     "path": "stardos-stencil/OFL.txt",
+     "sha256": "88d3abd47414e7912d0d2eb44ca89e0b1bd7c43cc2ebe58a8a75281ad75a0f60",
+     "bytes": 4424,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "stix-two-math",
+   "title": "STIX Two Math",
+   "group": "math",
+   "version": "2.130",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "stix-two-math/STIXTwoMath-Regular.otf",
+     "sha256": "3a5f3f26f40d5698b3c62dd085d48d6663696a3f80825aab8b553d5097518e8c",
+     "bytes": 838652,
+     "role": "font"
+    },
+    {
+     "path": "stix-two-math/AUTHORS.txt",
+     "sha256": "90b935aecac16c23d142cb96cbd06b4e9d505fffddb17ec9fe38c41c05608ad7",
+     "bytes": 647,
+     "role": "notice"
+    },
+    {
+     "path": "stix-two-math/CONTRIBUTORS.txt",
+     "sha256": "4d458695d7166bc7100bfa3d7936390504304eff7e4defa3d98452d77a6677cb",
+     "bytes": 484,
+     "role": "notice"
+    },
+    {
+     "path": "stix-two-math/FONTLOG.txt",
+     "sha256": "72370ec269d5a7941ab4d45b3057599db771d119e3546ee516ddee8c3bff4204",
+     "bytes": 42578,
+     "role": "notice"
+    },
+    {
+     "path": "stix-two-math/OFL.txt",
+     "sha256": "0c8825913b60d858aacdb33c4ca6660a7d64b0d6464702efbb19313f5765861a",
+     "bytes": 4519,
+     "role": "notice"
+    },
+    {
+     "path": "stix-two-math/README.md",
+     "sha256": "97f947cf9613cf9feb6ceb72b9f548aec3ff5f48704d2c0e66ddd7d3c6e76438",
+     "bytes": 13722,
+     "role": "notice"
+    },
+    {
+     "path": "stix-two-math/TRADEMARKS.txt",
+     "sha256": "ca9b6efa4ba532c4bbd16a012220c511df75cedaf4f2b28bfc270ba5b0dba0a4",
+     "bytes": 92,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "syncopate",
+   "title": "Syncopate",
+   "group": "display",
+   "version": "1.001",
+   "license": "Apache-2.0",
+   "files": [
+    {
+     "path": "syncopate/Syncopate-Bold.ttf",
+     "sha256": "c71f5a40a83115518443c13474e5132804f4a91ce26e26fd9718cd3814ad4b2e",
+     "bytes": 63964,
+     "role": "font"
+    },
+    {
+     "path": "syncopate/Syncopate-Regular.ttf",
+     "sha256": "fcbb10798b80c981afabaa1055bde2ee29b283069b44cdfc68457e903a056ac1",
+     "bytes": 174132,
+     "role": "font"
+    },
+    {
+     "path": "syncopate/LICENSE.txt",
+     "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+     "bytes": 11358,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "tangerine",
+   "title": "Tangerine",
+   "group": "script",
+   "version": "1.301",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "tangerine/Tangerine-Bold.ttf",
+     "sha256": "a35368c814c71c15928ffc60cbac32bc81461f03b895a4a607df9c64b3d1548b",
+     "bytes": 65464,
+     "role": "font"
+    },
+    {
+     "path": "tangerine/Tangerine-Regular.ttf",
+     "sha256": "3f5db6010de48f7173939f16621c0e0e794b589eec04e3b04e0a81be848dfab9",
+     "bytes": 60648,
+     "role": "font"
+    },
+    {
+     "path": "tangerine/OFL.txt",
+     "sha256": "adadb8d5d34fe2218dca0f4a4919a9b6f81dfaebb289e5446ac7b3063d6965e9",
+     "bytes": 4354,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "tilt-prism",
+   "title": "Tilt Prism",
+   "group": "effects",
+   "version": "1.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "tilt-prism/TiltPrism[XROT,YROT].ttf",
+     "sha256": "28e96351753e177dc6e097f7f089c6942cdf26416e861f4ab9d6ee0bc57c7515",
+     "bytes": 1049672,
+     "role": "font"
+    },
+    {
+     "path": "tilt-prism/OFL.txt",
+     "sha256": "97941703cd5fb1d5e86a062c9463ed12a613dbfbab9961c333699bdb2d277321",
+     "bytes": 4387,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "tiny5",
+   "title": "Tiny5",
+   "group": "techno",
+   "version": "2.007",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "tiny5/Tiny5-Italic[BLED,JITT,ROND,wdth,wght].ttf",
+     "sha256": "00eb68099a020e38e33bbea65f4c0e31abdbbafc1d67e1135f995641773e5078",
+     "bytes": 433828,
+     "role": "font"
+    },
+    {
+     "path": "tiny5/Tiny5[BLED,JITT,ROND,wdth,wght].ttf",
+     "sha256": "9d9197719a91de46bdb45a352e9fe82931e1709411a6a2062d6dba7cb9f4c544",
+     "bytes": 433432,
+     "role": "font"
+    },
+    {
+     "path": "tiny5/AUTHORS.txt",
+     "sha256": "569876c0e727325072905b0b5a6eea8ad21bbf7c70c82ef26d0586937c642376",
+     "bytes": 439,
+     "role": "notice"
+    },
+    {
+     "path": "tiny5/CONTRIBUTORS.txt",
+     "sha256": "4b8a69ba82411868dbfb176caa789616ec261e2f630d47f154d078c5d0c041bf",
+     "bytes": 510,
+     "role": "notice"
+    },
+    {
+     "path": "tiny5/OFL.txt",
+     "sha256": "6e24408062bb54fdc755e7701306f4e8bdc115d472c0e8b2f789e063038fa836",
+     "bytes": 4384,
+     "role": "notice"
+    },
+    {
+     "path": "tiny5/README.md",
+     "sha256": "7d6a5df865ed1e3e361057ac2d13d1611f608b0c18b5a98ca8e6adabaaad4314",
+     "bytes": 6423,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "twemoji",
+   "title": "Twemoji",
+   "group": "emoji",
+   "version": "0.700",
+   "license": "CC-BY-4.0 artwork; Apache-2.0 build code (publisher LICENSE.md)",
+   "files": [
+    {
+     "path": "twemoji/TwemojiMozilla.ttf",
+     "sha256": "e74a3527fede4cb21948db5c36f4faabf98b2102cffe934e7d2b21e5f3b53807",
+     "bytes": 2678572,
+     "role": "font"
+    },
+    {
+     "path": "twemoji/ARTWORK-LICENSE",
+     "sha256": "8ae9438818c26e4873b91d8c6ad620526c011e27e125677f13031eda903f007c",
+     "bytes": 18524,
+     "role": "notice"
+    },
+    {
+     "path": "twemoji/ARTWORK-README.md",
+     "sha256": "15103e6888388c6a07b729a7d5bbd69c4c5ae71adb5d6f45288d1e7c014e8db8",
+     "bytes": 11932,
+     "role": "notice"
+    },
+    {
+     "path": "twemoji/LICENSE.md",
+     "sha256": "ea5138a6e364fdade5595653e919d0d64e1a4950fd00b9b259a7d8e58d1b9719",
+     "bytes": 2170,
+     "role": "notice"
+    },
+    {
+     "path": "twemoji/README.md",
+     "sha256": "861632a4aee4df2816058a14830e1e898d5bec8c28817212e28e5d7450562269",
+     "bytes": 1707,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "ultra",
+   "title": "Ultra",
+   "group": "display",
+   "version": "1.001",
+   "license": "Apache-2.0",
+   "files": [
+    {
+     "path": "ultra/Ultra-Regular.ttf",
+     "sha256": "9ee63cffbc379e5d4eb5fed6a0b94b770da919497e5cba4a227a6393dae0939e",
+     "bytes": 52472,
+     "role": "font"
+    },
+    {
+     "path": "ultra/LICENSE.txt",
+     "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+     "bytes": 11358,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "uncial-antiqua",
+   "title": "Uncial Antiqua",
+   "group": "handwritten",
+   "version": "1.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "uncial-antiqua/UncialAntiqua-Regular.ttf",
+     "sha256": "33a5128b59d1c95d4f3788164f4ab3a1196f0a982263cb2cd278c47418366766",
+     "bytes": 63404,
+     "role": "font"
+    },
+    {
+     "path": "uncial-antiqua/FONTLOG.txt",
+     "sha256": "7f7d51212e23893b82182767ac060f4ae10b385d69828b0cc1f20b0d11bd9c72",
+     "bytes": 1571,
+     "role": "notice"
+    },
+    {
+     "path": "uncial-antiqua/OFL.txt",
+     "sha256": "244ca4ef7b106d8c660e9a00cecf5d581b6a222f447d7d59a8f61711b2ad3400",
+     "bytes": 4437,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "unifrakturcook",
+   "title": "UnifrakturCook",
+   "group": "blackletter",
+   "version": "2011.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "unifrakturcook/UnifrakturCook-Bold.ttf",
+     "sha256": "ea002fa9c65f1a612af100e00d87ab65f16381f450020ec3d021f3dbf79a6dcd",
+     "bytes": 42688,
+     "role": "font"
+    },
+    {
+     "path": "unifrakturcook/FONTLOG.txt",
+     "sha256": "1621cacaf4aba0f1886a03ddb87e8f195bfa8f58a859211d019b3b69f8f8617e",
+     "bytes": 5786,
+     "role": "notice"
+    },
+    {
+     "path": "unifrakturcook/OFL.txt",
+     "sha256": "99d2f30e282d6174af8ff68597f58bb53c0dcb2b104a4c1b8d19da49021d00d3",
+     "bytes": 4413,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "unifrakturmaguntia",
+   "title": "UnifrakturMaguntia",
+   "group": "blackletter",
+   "version": "2010.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "unifrakturmaguntia/UnifrakturMaguntia-Book.ttf",
+     "sha256": "d64afc0547059dd2e4a78da48bda0aba0a9901be58c7f8c201a8b2b6b4492cc8",
+     "bytes": 88508,
+     "role": "font"
+    },
+    {
+     "path": "unifrakturmaguntia/OFL.txt",
+     "sha256": "96199bf9ff12dd471a66911dee95440737b437e7f5a6fd30e9e950c16d66e8df",
+     "bytes": 4511,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "vt323",
+   "title": "VT323",
+   "group": "techno",
+   "version": "2.000",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "vt323/VT323-Regular.ttf",
+     "sha256": "cf4de751ada78ceac033dbe16a687742939995b77bc2a052ae17a4957958594d",
+     "bytes": 153116,
+     "role": "font"
+    },
+    {
+     "path": "vt323/OFL.txt",
+     "sha256": "27d9af34210253e7ca1251fbace86c6f65b40031d6ce1a75493a1b2093631298",
+     "bytes": 4367,
+     "role": "notice"
+    }
+   ]
+  }
+ ]
+}

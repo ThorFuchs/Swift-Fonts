@@ -155,8 +155,9 @@ public enum FontCatalogLookup: Hashable, Sendable {
     case sourceOnly(FontCatalogEntry, match: FontCatalogMatch)
     /// Files ship in this package and are linked into this process.
     case runtime(FontRuntimeFamily, match: FontCatalogMatch)
-    /// Files ship in the opt-in pack `family.pack`, which this process does not link.
-    /// Link the `FontPack…` product of that category; nothing is substituted.
+    /// Files ship in the opt-in pack `family.pack`, and this process has none for this family.
+    /// Link the `FontPack…` product of that category, or install the family and add it with
+    /// `adding(families:)`; nothing is substituted.
     case packNotLinked(FontRuntimeFamily, match: FontCatalogMatch)
 
     public var entry: FontCatalogEntry? {
@@ -197,6 +198,9 @@ public struct FontCatalog: Sendable {
     private let root: URL
     /// `Fonts` folders of the opt-in packs linked into this process, by pack name.
     private let packRoots: [String: URL]
+    /// The folder a packed family's face paths are relative to, for every packed family this
+    /// process has files for: from a linked pack, or added by the host.
+    private var familyRoots: [FontFamilyID: URL]
 
     enum Row: Hashable, Sendable {
         case catalogOnly(FontCatalogEntry), sourceOnly(FontCatalogEntry), runtime(FontRuntimeFamily)
@@ -213,9 +217,9 @@ public struct FontCatalog: Sendable {
     public var linkedPacks: [String] { packRoots.keys.sorted() }
 
     /// Decode and validate a projection whose core face paths are relative to `root` and
-    /// whose pack face paths are relative to `packRoots[pack]`. A runtime family of a pack
-    /// missing from `packRoots` answers `.packNotLinked`. Structural checks only; byte
-    /// checks are `verify(_:)`.
+    /// whose pack face paths are relative to `packRoots[pack]`. A runtime family answers
+    /// `.packNotLinked` when its pack is missing from `packRoots` or the pack folder there does
+    /// not hold the family. Structural checks only; byte checks are `verify(_:)`.
     public init(projection data: Data, root: URL, packRoots: [String: URL] = [:]) throws {
         struct Version: Decodable { var schemaVersion: Int }
         guard let version = try? JSONDecoder().decode(Version.self, from: data) else {
@@ -271,6 +275,37 @@ public struct FontCatalog: Sendable {
         self.bySelector = bySelector
         self.root = root
         self.packRoots = packRoots
+        self.familyRoots = [:]
+        for case .runtime(let family) in rows.values {
+            if let pack = family.pack, let packRoot = packRoots[pack], Self.holds(family, in: packRoot) {
+                familyRoots[family.entry.familyID] = packRoot
+            }
+        }
+    }
+
+    /// This catalogue plus single packed families the host installed itself, for example after a
+    /// download. Each URL is the folder the family's face paths are relative to, so it holds a
+    /// folder named after the family.
+    ///
+    /// A family from a linked pack keeps its linked files. An ID that is not a packed family of
+    /// this projection, or whose folder is absent, is left out: an installation may come from
+    /// another catalogue version. Nothing is trusted by location; `verify(_:)` checks the bytes.
+    public func adding(families: [FontFamilyID: URL]) -> FontCatalog {
+        var copy = self
+        for (id, folder) in families where copy.familyRoots[id] == nil {
+            guard case .runtime(let family)? = rows[id], family.pack != nil, Self.holds(family, in: folder) else { continue }
+            copy.familyRoots[id] = folder
+        }
+        return copy
+    }
+
+    /// Whether `folder` has a folder for the family. A file missing inside it is a damaged
+    /// installation and is reported by `verify(_:)`, not as an absent family.
+    private static func holds(_ family: FontRuntimeFamily, in folder: URL) -> Bool {
+        guard let first = family.faces.first?.path.split(separator: "/").first else { return false }
+        var isDirectory: ObjCBool = false
+        return FileManager.default.fileExists(atPath: folder.appendingPathComponent(String(first)).path,
+                                              isDirectory: &isDirectory) && isDirectory.boolValue
     }
 
     /// Resolve a query. Pure and deterministic: no file access, no fallback.
@@ -296,14 +331,14 @@ public struct FontCatalog: Sendable {
         case .catalogOnly(let entry): return .catalogOnly(entry, match: match)
         case .sourceOnly(let entry): return .sourceOnly(entry, match: match)
         case .runtime(let family):
-            if let pack = family.pack, packRoots[pack] == nil { return .packNotLinked(family, match: match) }
+            if family.pack != nil, familyRoots[id] == nil { return .packNotLinked(family, match: match) }
             return .runtime(family, match: match)
         }
     }
 
     /// Every runtime-present family whose files this process can read, in catalog order.
     public var runtimeFamilies: [FontRuntimeFamily] {
-        allRuntimeFamilies.filter { $0.pack.map { packRoots[$0] != nil } ?? true }
+        allRuntimeFamilies.filter { $0.pack == nil || familyRoots[$0.entry.familyID] != nil }
     }
 
     /// Every runtime-present family, linked or not, in catalog order.
@@ -315,8 +350,10 @@ public struct FontCatalog: Sendable {
     public func url(of face: FontFaceDescriptor) throws -> URL {
         guard let family = runtimeFamily(of: face) else { throw FontCatalogError.faceNotInCatalog(face.faceID) }
         guard let pack = family.pack else { return root.appendingPathComponent(face.path) }
-        guard let packRoot = packRoots[pack] else { throw FontCatalogError.packNotLinked(face.faceID, pack: pack) }
-        return packRoot.appendingPathComponent(face.path)
+        guard let folder = familyRoots[family.entry.familyID] else {
+            throw FontCatalogError.packNotLinked(face.faceID, pack: pack)
+        }
+        return folder.appendingPathComponent(face.path)
     }
 
     /// Read the face's bytes and check SHA-256, unitsPerEm, glyph count, weight,

@@ -34,6 +34,11 @@ public enum FontLibrary {
         Bundle.module.resourceURL!.appendingPathComponent("Fonts", isDirectory: true)
     }
 
+    /// The index of the packed families a host can fetch one at a time: each family's files with
+    /// path, size and SHA-256 (format `resource-index/1`). It names no server.
+    /// See `Docs/Delivery.md`.
+    public static var deliveryIndex: URL { directory.appendingPathComponent("delivery-index.json") }
+
     /// Every vendored family, in manifest order.
     public static func families() throws -> [FontFamilyAsset] {
         let data = try Data(contentsOf: directory.appendingPathComponent("manifest.json"))

@@ -32,6 +32,9 @@ Swift-Fonts depends on nothing.
 
 A test checks that every file the manifest names exists.
 
+Packed families can also be fetched one at a time instead of linked; see
+[Docs/Delivery.md](Docs/Delivery.md).
+
 ## Status
 
 Ornament vendor candidate (R0), plus the two UI families that the widget engine in

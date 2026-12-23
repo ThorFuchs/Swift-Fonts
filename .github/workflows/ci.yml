@@ -74,3 +74,5 @@ jobs:
         run: python3 Tools/build_runtime_packs.py verify
       - name: Verify projection against bundled bytes and manifest
         run: python3 Tools/project_runtime_catalog.py verify --catalog Catalog/FontCatalog-R1.json
+      - name: Verify delivery index against the packs
+        run: python3 Tools/build_delivery_index.py verify

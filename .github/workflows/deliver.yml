@@ -1,0 +1,54 @@
+# SPDX-License-Identifier: Apache-2.0
+#
+# Puts the OFL-1.1 families on the configured file server. Runs only by hand and on main, and
+# uploads only when "upload" is ticked. Without the settings in Docs/Delivery.md it stops.
+name: Deliver fonts
+
+on:
+  workflow_dispatch:
+    inputs:
+      upload:
+        description: Upload the files (otherwise only list what would be uploaded)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deliver
+  cancel-in-progress: false
+
+jobs:
+  deliver:
+    name: Upload and check
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    environment: delivery
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Lay out the OFL-1.1 families
+        run: python3 Tools/build_delivery_index.py export "$RUNNER_TEMP/served"
+      - name: Install rclone
+        run: sudo apt-get update -q && sudo apt-get install -qy rclone
+      - name: Upload
+        env:
+          DELIVERY_ENDPOINT: ${{ vars.DELIVERY_ENDPOINT }}
+          DELIVERY_BUCKET: ${{ vars.DELIVERY_BUCKET }}
+          DELIVERY_ACCESS_KEY_ID: ${{ secrets.DELIVERY_ACCESS_KEY_ID }}
+          DELIVERY_SECRET_ACCESS_KEY: ${{ secrets.DELIVERY_SECRET_ACCESS_KEY }}
+          MODE: ${{ inputs.upload && 'upload' || 'list' }}
+        run: |
+          if [ "$MODE" = upload ]; then
+            Tools/upload_delivery.sh "$RUNNER_TEMP/served"
+          else
+            Tools/upload_delivery.sh "$RUNNER_TEMP/served" --dry-run
+          fi
+      - name: Fetch every file from the public address
+        if: inputs.upload
+        env:
+          DELIVERY_BASE: ${{ vars.DELIVERY_BASE }}
+        run: python3 Tools/check_delivery.py "${DELIVERY_BASE:?}"

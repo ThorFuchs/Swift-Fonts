@@ -36,3 +36,30 @@ python3 Tools/build_delivery_index.py export <directory> [--family gentium]
 recorded as `OFL-1.1`. Every other licence must be named with `--license` after its terms have been
 checked. Fonts are not subset, converted or renamed: with a Reserved Font Name that would be a
 modified version.
+
+## File server
+
+One server can hold the files of several providers. Every address contains the file's digest, so
+they can't collide, and a host needs one base for all of them.
+
+```sh
+Tools/upload_delivery.sh <directory> [--dry-run]       # add an exported tree to an S3-compatible bucket
+python3 Tools/check_delivery.py <base> [--index <file>]  # fetch every file, compare it with the index
+```
+
+The upload only adds files. It stops if an address already holds other bytes, and it never deletes.
+The check also reads the index of another provider, and fails if a font whose licence is not selected
+is served. It uses `OFL-1.1` like `export` unless other licences are named.
+
+The workflow **Deliver fonts** runs both by hand on `main`. It needs the environment `delivery` with
+
+| Kind | Name | Value |
+| --- | --- | --- |
+| Variable | `DELIVERY_ENDPOINT` | S3 endpoint, for Cloudflare R2 `https://<account id>.r2.cloudflarestorage.com` |
+| Variable | `DELIVERY_BUCKET` | Bucket name |
+| Variable | `DELIVERY_BASE` | Public address, for example `https://assets.example.org` |
+| Secret | `DELIVERY_ACCESS_KEY_ID` | Key that may read and write objects in this bucket only |
+| Secret | `DELIVERY_SECRET_ACCESS_KEY` | Its secret |
+
+Add a required reviewer to the environment, so that no run starts without approval. The bucket needs
+a CORS rule that allows `GET` and `HEAD` from every origin; web pages can't use the fonts without it.

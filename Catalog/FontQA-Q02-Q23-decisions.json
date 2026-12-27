@@ -1,6 +1,7 @@
 {
   "wave": "FV-Q02-Q23",
   "status": "USER_CONFIRMED",
+  "amendedBy": "Catalog/FontQA-Q25-licence-decisions.json",
   "runtimeAdmission": false,
   "vendorChanged": false,
   "confirmation": {

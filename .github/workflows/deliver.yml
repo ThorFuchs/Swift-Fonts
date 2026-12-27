@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: Apache-2.0
 #
-# Puts the OFL-1.1 families on the configured file server. Runs only by hand and on main, and
+# Puts the packed families on the configured file server. Runs only by hand and on main, and
 # uploads only when "upload" is ticked. Without the settings in Docs/Delivery.md it stops.
 name: Deliver fonts
 
@@ -30,7 +30,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: Lay out the OFL-1.1 families
+      - name: Lay out the families with checked licences
         run: python3 Tools/build_delivery_index.py export "$RUNNER_TEMP/served"
       - name: Install rclone
         run: sudo apt-get update -q && sudo apt-get install -qy rclone

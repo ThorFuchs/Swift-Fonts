@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 2,
+  "sources": [
+    {
+      "type": "convertedPackage",
+      "repository": "https://ctan.org/pkg/initials",
+      "archiveURL": "https://mirrors.ctan.org/fonts/initials.zip",
+      "archiveSha256": "61255c341995213261d9ddfe49694ea1aac78fa121f137f013d44e7f168d4dca",
+      "archiveBytes": 3181092,
+      "converter": "Tools/convert_goudy_initials.py",
+      "convertedFrom": "GoudyIn.pfb"
+    }
+  ],
+  "status": "PASS_SIZE_SHA256_GIT_BLOB",
+  "method": "Package members copied unchanged from the archive with the recorded digest; the OpenType font is built from GoudyIn.pfb by the converter.",
+  "counts": {
+    "families": 1,
+    "files": 6,
+    "fontFiles": 1,
+    "bytes": 730384,
+    "fontBytes": 289808
+  },
+  "files": [
+    {
+      "path": "Vendor/Fonts/ornamental/goudy-initialen/CHANGES.txt",
+      "sha": "3ed0e9a30128a07e01f5e0251ce29fca6e79b18b",
+      "sha256": "efc3f780d4416c5b12a713c58fbf85b1b2e1ff89d6fabf76d6f17c4598a2673c",
+      "bytes": 1537,
+      "family": "goudy-initialen",
+      "kind": "notice",
+      "originType": "maintainerNotice",
+      "ok": true
+    },
+    {
+      "path": "Vendor/Fonts/ornamental/goudy-initialen/GoudyIn.afm",
+      "sha": "20560b6dfe6a748a473407f6c97ec33823da9844",
+      "sha256": "e1025a23644611ce5f5d47a3473a56f986a43e1c71628410f8098bea9efa0b15",
+      "bytes": 1868,
+      "family": "goudy-initialen",
+      "kind": "metadata",
+      "originType": "packageMember",
+      "ok": true
+    },
+    {
+      "path": "Vendor/Fonts/ornamental/goudy-initialen/GoudyIn.pfb",
+      "sha": "8df9b33f802e5bd3892abdeb6f86a893eac89802",
+      "sha256": "497cbb61c76d86a64ffa71b0ff6af41f4937de7dee72ad7b4e3eb6e3328e1e18",
+      "bytes": 414220,
+      "family": "goudy-initialen",
+      "kind": "source",
+      "originType": "packageMember",
+      "ok": true
+    },
+    {
+      "path": "Vendor/Fonts/ornamental/goudy-initialen/GoudyInitialenOT-Regular.otf",
+      "sha": "71ee0ce062140945b2b77590c22de703a9e7260d",
+      "sha256": "b9c342d6ee045864ec5d33a6fda44b71780f9b8fa2e7564b45447867245fb26d",
+      "bytes": 289808,
+      "family": "goudy-initialen",
+      "kind": "font",
+      "originType": "converted",
+      "ok": true
+    },
+    {
+      "path": "Vendor/Fonts/ornamental/goudy-initialen/LPPL-1.3c.txt",
+      "sha": "352a3e659c970cf7f86cc3819d0e47036d02477e",
+      "sha256": "c1ae6e179a6d28bbd5c483fbacc744acc75e922d598281dc3390aab26126e163",
+      "bytes": 19036,
+      "family": "goudy-initialen",
+      "kind": "license",
+      "originType": "licenseText",
+      "ok": true
+    },
+    {
+      "path": "Vendor/Fonts/ornamental/goudy-initialen/README",
+      "sha": "172c46f16da946e6ceebf3fa6384e0f31986188b",
+      "sha256": "f56642840566abd3fb6699227f7af860393617599d91caab164c32f1fcafaade",
+      "bytes": 3915,
+      "family": "goudy-initialen",
+      "kind": "license",
+      "originType": "packageMember",
+      "ok": true
+    }
+  ]
+}

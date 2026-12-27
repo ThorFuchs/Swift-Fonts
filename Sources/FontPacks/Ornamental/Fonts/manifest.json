@@ -65,16 +65,18 @@
       ]
     },
     {
-      "id": "morris-jenson-initialen",
-      "displayName": "Morris Jenson Initialen",
-      "version": "1.000",
-      "license": "Public Domain (author declaration)",
-      "source": "Vendor/Fonts/ornamental/morris-jenson-initialen",
+      "id": "goudy-initialen",
+      "displayName": "Goudy Initialen OT",
+      "version": "1.101",
+      "license": "LPPL-1.3c",
+      "source": "Vendor/Fonts/ornamental/goudy-initialen",
       "files": [
-        "morris-jenson-initialen/Morris Jenson Initialen.ttf"
+        "goudy-initialen/GoudyInitialenOT-Regular.otf"
       ],
       "notices": [
-        "morris-jenson-initialen/LICENSE-AUTHOR-DECLARATION.txt"
+        "goudy-initialen/CHANGES.txt",
+        "goudy-initialen/LPPL-1.3c.txt",
+        "goudy-initialen/README"
       ]
     }
   ],

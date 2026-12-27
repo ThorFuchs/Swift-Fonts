@@ -38,7 +38,7 @@ Packed families can also be fetched one at a time instead of linked; see
 ## Status
 
 Ornament vendor candidate (R0), plus the two UI families that the widget engine in
-Swift-Composition-Graphics draws with. Other families remain to be admitted. The [R1 working registry and source custody](Catalog/README.md) records the 149-family target and separates source-candidate files from the existing runtime manifest.
+Swift-Composition-Graphics draws with. Other families remain to be admitted. The [R1 working registry and source custody](Catalog/README.md) records the 148-family target and separates source-candidate files from the existing runtime manifest.
 
 ## UI families
 
@@ -82,9 +82,9 @@ or general font fallback logic belongs in Swift-Fonts.
 
 This is the asset authority for text, math, symbol and emoji fonts, with
 pinned upstream releases, redistribution notices, exact digests and QA.
-The agreed emoji slots are `emoji.classic` (Twemoji default),
-`emoji.3d` (Noto 3D), `emoji.flat` (Fluent Flat), `emoji.editorial`
-(OpenMoji Color) and `emoji.playful` (Blobmoji 2). These are a selection
+The agreed emoji slots are `emoji.classic` (Noto Color Emoji,
+default), `emoji.3d` (Noto 3D), `emoji.flat` (Fluent Flat) and
+`emoji.playful` (Blobmoji 2). These are a selection
 plan, not vendored/qualified font files in this change. Each must still pass
 provenance, license, format, Unicode 17 sequence coverage and platform QA;
 do not infer the font binary's license from the artwork license. No generic

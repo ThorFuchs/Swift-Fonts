@@ -14,7 +14,6 @@ TARGETS = {
     "ornamental.libertinus": ("ornamental", "libertinus-serif-initials"),
     "ornamental.renaissance": ("ornamental", "eb-garamond-initials"),
     "ornamental.byzantine": ("ornamental", "gfs-eustace"),
-    "ornamental.floral": ("ornamental", "morris-jenson-initialen"),
 }
 
 def require(ok, message):
@@ -127,11 +126,10 @@ def verify_specialists(root, rows, custody):
                         require(f["kind"]=="license" and f.get("noticeMode") in ("embeddedGrantPlusCanonicalOFL","authorPublicDomainDeclaration"),f"Unpinned archive member {selector}/{f['filename']}")
                 require(all(f.get("archiveMember") for f in files if f["kind"]=="font"),"All W24 font binaries must be original archive members")
         else:
-            require(selector in ("display.byzantine","ornamental.byzantine","ornamental.renaissance","ornamental.floral"),"Unexpected expanded publisher acquisition")
+            require(selector in ("display.byzantine","ornamental.byzantine","ornamental.renaissance"),"Unexpected expanded publisher acquisition")
             require(origin["archiveVerification"]=="EXPANDED_USER_DOWNLOAD_ARCHIVE_NOT_RETAINED" and "archive" not in origin,"Expanded member intake falsely claims archive verification")
             names={"display.byzantine":{"GFSNicefore.otf","OFL.txt","OFL-FAQ.txt"},
-                   "ornamental.byzantine":{"GFSEustace.otf","OFL.txt","OFL-FAQ.txt"},
-                   "ornamental.floral":{"Morris Jenson Initialen.ttf","LICENSE-AUTHOR-DECLARATION.txt"}}.get(selector)
+                   "ornamental.byzantine":{"GFSEustace.otf","OFL.txt","OFL-FAQ.txt"}}.get(selector)
             if selector=="ornamental.renaissance":
                 names={f"EBGaramond-Initials{layer}.{ext}" for layer in ("","F1","F2") for ext in ("otf","ttf")}|{"COPYING"}
                 require(origin["publisherCommit"]=="a11b10a68bc3b55ad16e95af346453702df22b33" and origin["releaseID"]==98802402 and origin["assetID"]==103629918,"EB Initials publisher receipt mismatch")

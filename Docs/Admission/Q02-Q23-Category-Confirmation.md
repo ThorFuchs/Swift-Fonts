@@ -2,6 +2,8 @@
 
 **Status: CONFIRMED by the owner on 2026-12-20.** Same shape as Q01 (`Catalog/FontQA-Q01-decisions.json`, also confirmed 2026-12-20). The confirmation closes gate G1 for every family below except the three excluded design proposals. It does not admit, release or change a default by itself.
 
+**Amended on 2026-12-27** (`Catalog/FontQA-Q25-licence-decisions.json`): Noto Color Emoji replaces Twemoji and OpenMoji Color, and Goudy Initialen OT replaces Morris Jenson Initialen. The tables below keep the state of 2026-12-20.
+
 Machine-readable: `Catalog/FontQA-Q02-Q23-decisions.json`. Scope measured from the cmap intersection of every shipped face (Swift-Fonts runtime packs, projection 181423c7): broad-probe = Basic Latin + Latin-1 letters + core Latin Extended-A + modern Greek; european-latin = without Greek; western-latin = Latin-1 letters without the Extended-A probe; basic-latin = A-Z, a-z, 0-9 only; restricted-caps = uppercase only. Math, emoji, language and ornament families keep their own profiles.
 
 Policy for every category: no silent fallback, no synthesized italic or bold, and the engine enforces the stated scope (a scalar outside it is a typed failure). Families marked *named faces* have several faces with the same weight and style; each face is selected by its PostScript-derived name.

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "sourceRepository": "https://github.com/google/fonts",
+  "sourceCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "status": "PASS_SIZE_SHA256_GIT_BLOB",
+  "method": "Pinned raw.githubusercontent.com download at the W01 source commit; SHA-256 and Git blob computed over the stored bytes. No asset modification.",
+  "counts": {
+    "families": 1,
+    "files": 5,
+    "fontFiles": 1,
+    "bytes": 25350484,
+    "fontBytes": 25332736
+  },
+  "files": [
+    {
+      "path": "Vendor/Fonts/emoji/noto-color-emoji/DESCRIPTION.en_us.html",
+      "sha": "408c933d5d5ce86229b1e15d5e7228403a5aa3b1",
+      "sha256": "466d2b43fd15a2d582efed1725060959772fb6f86c70f03c8640c207bdd05b56",
+      "bytes": 411,
+      "family": "noto-color-emoji",
+      "kind": "metadata",
+      "ok": true
+    },
+    {
+      "path": "Vendor/Fonts/emoji/noto-color-emoji/METADATA.pb",
+      "sha": "4149ef0c88df1c0fd445a3ce5a6c69642b1206bf",
+      "sha256": "8d8707d7a6130961e63f9567cb039180d0f39104f73e163b55d68bf5da12e3dd",
+      "bytes": 12196,
+      "family": "noto-color-emoji",
+      "kind": "metadata",
+      "ok": true
+    },
+    {
+      "path": "Vendor/Fonts/emoji/noto-color-emoji/NotoColorEmoji-Regular.ttf",
+      "sha": "35b58811aeb4ca6f6723d904cc0754bffa0c841d",
+      "sha256": "4d82a18d8d95f60ba883ce242bbadbf84a576e987745dd7ba38d71c67cff2d73",
+      "bytes": 25332736,
+      "family": "noto-color-emoji",
+      "kind": "font",
+      "ok": true
+    },
+    {
+      "path": "Vendor/Fonts/emoji/noto-color-emoji/OFL.txt",
+      "sha": "9730955288e10dd1a30c23305a0c772d3407ce23",
+      "sha256": "ac564676d10054a8445923dfc2dfb13c042d97888bd27c1b6ec6dfe89a9d8d62",
+      "bytes": 4386,
+      "family": "noto-color-emoji",
+      "kind": "license",
+      "ok": true
+    },
+    {
+      "path": "Vendor/Fonts/emoji/noto-color-emoji/upstream_info.md",
+      "sha": "2f1d06a32f9e118e7e79409e68b873d48073f8cd",
+      "sha256": "be035c584d4c13e95b1843963ca3b0a4767e17c0a2ce8a8438a21d4706d503ff",
+      "bytes": 755,
+      "family": "noto-color-emoji",
+      "kind": "metadata",
+      "ok": true
+    }
+  ]
+}

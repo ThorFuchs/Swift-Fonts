@@ -51,8 +51,8 @@ private func runtime(_ query: FontCatalogQuery) throws -> (FontRuntimeFamily, Fo
 @Test func everyRuntimeFaceVerifiesAgainstItsBytes() throws {
     let catalog = try catalog()
     let families = catalog.runtimeFamilies
-    // 11 core faces plus every face of the 141 packed families; the tests link all packs.
-    #expect(families.count == 146 && families.flatMap(\.faces).count == 378)
+    // 11 core faces plus every face of the 140 packed families; the tests link all packs.
+    #expect(families.count == 145 && families.flatMap(\.faces).count == 377)
     for family in families {
         for face in family.faces {
             let data = try catalog.verify(face)
@@ -129,7 +129,7 @@ private func runtime(_ query: FontCatalogQuery) throws -> (FontRuntimeFamily, Fo
 @Test func anUnlinkedPackAnswersPackNotLinkedAndNeverAURL() throws {
     let data = try Data(contentsOf: FontLibrary.directory.appendingPathComponent("catalog-projection.json"))
     let coreOnly = try FontCatalog(projection: data, root: FontLibrary.directory)
-    #expect(coreOnly.linkedPacks.isEmpty && coreOnly.runtimeFamilies.count == 5 && coreOnly.allRuntimeFamilies.count == 146)
+    #expect(coreOnly.linkedPacks.isEmpty && coreOnly.runtimeFamilies.count == 5 && coreOnly.allRuntimeFamilies.count == 145)
     guard case .packNotLinked(let plex, .canonicalSelector) = coreOnly.lookup(.selector("sans.plex")) else {
         Issue.record("sans.plex must report its unlinked pack")
         return
@@ -175,11 +175,11 @@ private func runtime(_ query: FontCatalogQuery) throws -> (FontRuntimeFamily, Fo
 
 @Test func selectorsAndIDsAreUniqueAndKindsAreTyped() throws {
     let entries = try catalog().entries
-    #expect(entries.count == 149)
+    #expect(entries.count == 148)
     #expect(Set(entries.map(\.familyID)).count == entries.count)
     #expect(Set(entries.map(\.selector)).count == entries.count)
     #expect(entries.filter { $0.resourceKind == .math }.count == 4)
-    #expect(entries.filter { $0.resourceKind == .emoji }.count == 5)
+    #expect(entries.filter { $0.resourceKind == .emoji }.count == 4)
 }
 
 // MARK: Projection validation

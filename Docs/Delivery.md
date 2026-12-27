@@ -14,7 +14,7 @@ ones. `verify(_:)` checks the bytes of both alike.
 ## Index
 
 `FontLibrary.deliveryIndex` is a JSON file in the base bundle (`resource-index/1`). It lists the
-141 packed families with their font files, licence and notices: path, size, SHA-256 and role. The
+140 packed families with their font files, licence and notices: path, size, SHA-256 and role. The
 host therefore knows size, licence and digests before it contacts anyone. The five base families
 are always bundled and not listed.
 
@@ -32,10 +32,12 @@ python3 Tools/build_delivery_index.py verify    # in CI
 python3 Tools/build_delivery_index.py export <directory> [--family gentium]
 ```
 
-`export` lays out unchanged files for a file server and uploads nothing. It selects only families
-recorded as `OFL-1.1`. Every other licence must be named with `--license` after its terms have been
-checked. Fonts are not subset, converted or renamed: with a Reserved Font Name that would be a
-modified version.
+`export` lays out unchanged files for a file server and uploads nothing. It selects the
+licences whose terms have been checked for hosting: `OFL-1.1`, `Apache-2.0`, `CC0-1.0`, `MIT` and
+`LPPL-1.3c` ([record](../Catalog/FontQA-Q25-licence-decisions.json)). Every other licence must be
+named with `--license` after the same check. Fonts are not subset, converted or renamed here: with a
+Reserved Font Name that would be a modified version. Goudy Initialen OT is a conversion with its own
+name, and its `CHANGES.txt` travels with it.
 
 ## File server
 
@@ -49,7 +51,7 @@ python3 Tools/check_delivery.py <base> [--index <file>]  # fetch every file, com
 
 The upload only adds files. It stops if an address already holds other bytes, and it never deletes.
 The check also reads the index of another provider, and fails if a font whose licence is not selected
-is served. It uses `OFL-1.1` like `export` unless other licences are named.
+is served. It uses the same licences as `export` unless others are named.
 
 The workflow **Deliver fonts** runs both by hand on `main`. It needs the environment `delivery` with
 

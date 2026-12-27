@@ -5,7 +5,8 @@
 A pack holds byte-identical copies of custodied font files from `Vendor/Fonts`, plus
 the family's licence and notice files, under `Sources/FontPacks/<Pack>/Fonts/<family-id>/`.
 Git stores identical blobs once, so a pack adds no download size, only checkout size.
-Nothing is instanced, subset, converted or renamed.
+Nothing is instanced, subset, converted or renamed here. One custodied font is itself a
+documented conversion (`goudy-initialen`, see Tools/convert_goudy_initials.py).
 
 A family enters a pack only when every rule below holds; otherwise the pack manifest
 records a typed hold and the family stays `sourceOnly`:
@@ -49,6 +50,8 @@ PACK_CATEGORIES = [
 ]
 SFNT_PREFERENCE = [".ttf", ".otf", ".ttc"]
 WEB = {".woff", ".woff2"}
+# The Type 1 original of a converted font. Its CHANGES.txt says where to obtain it.
+TYPE1 = {".pfb", ".afm"}
 # Upstream packaging metadata that is neither a font, a licence nor a notice.
 NOT_SHIPPED = {"METADATA.pb", "config.yaml", "upstream_info.md", "package.json", "fontmanifest.json"}
 
@@ -69,7 +72,7 @@ def shipped_notice(path):
     name = path.name
     if name in NOT_SHIPPED or name.startswith("DESCRIPTION.") or name.endswith((".URL", ".metainfo.xml")):
         return False
-    return path.suffix.lower() not in set(SFNT_PREFERENCE) | WEB
+    return path.suffix.lower() not in set(SFNT_PREFERENCE) | WEB | TYPE1
 
 
 def choose_fonts(files):

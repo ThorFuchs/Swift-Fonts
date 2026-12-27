@@ -818,7 +818,7 @@
    "title": "Blobmoji 2",
    "group": "emoji",
    "version": "2.052",
-   "license": "OFL-1.1 font; flag notice retained",
+   "license": "OFL-1.1",
    "files": [
     {
      "path": "blobmoji-2/Noto-COLRv1.ttf",
@@ -1889,7 +1889,7 @@
    "title": "Fluent Flat",
    "group": "emoji",
    "version": "1.000",
-   "license": "MIT (both conversion project and Microsoft artwork); preserve both notices",
+   "license": "MIT",
    "files": [
     {
      "path": "fluent-flat/FluentEmojiFlat.ttf",
@@ -2162,6 +2162,39 @@
      "path": "gfs-nicefore/OFL.txt",
      "sha256": "c4b2ff94799e47b534ed0fe3b884aa6e40a8584e13df11056209a4db91fb1fdd",
      "bytes": 4546,
+     "role": "notice"
+    }
+   ]
+  },
+  {
+   "id": "goudy-initialen",
+   "title": "Goudy Initialen OT",
+   "group": "ornamental",
+   "version": "1.101",
+   "license": "LPPL-1.3c",
+   "files": [
+    {
+     "path": "goudy-initialen/GoudyInitialenOT-Regular.otf",
+     "sha256": "b9c342d6ee045864ec5d33a6fda44b71780f9b8fa2e7564b45447867245fb26d",
+     "bytes": 289808,
+     "role": "font"
+    },
+    {
+     "path": "goudy-initialen/CHANGES.txt",
+     "sha256": "efc3f780d4416c5b12a713c58fbf85b1b2e1ff89d6fabf76d6f17c4598a2673c",
+     "bytes": 1537,
+     "role": "notice"
+    },
+    {
+     "path": "goudy-initialen/LPPL-1.3c.txt",
+     "sha256": "c1ae6e179a6d28bbd5c483fbacc744acc75e922d598281dc3390aab26126e163",
+     "bytes": 19036,
+     "role": "notice"
+    },
+    {
+     "path": "goudy-initialen/README",
+     "sha256": "f56642840566abd3fb6699227f7af860393617599d91caab164c32f1fcafaade",
+     "bytes": 3915,
      "role": "notice"
     }
    ]
@@ -3514,27 +3547,6 @@
    ]
   },
   {
-   "id": "morris-jenson-initialen",
-   "title": "Morris Jenson Initialen",
-   "group": "ornamental",
-   "version": "1.000",
-   "license": "Public Domain (author declaration)",
-   "files": [
-    {
-     "path": "morris-jenson-initialen/Morris Jenson Initialen.ttf",
-     "sha256": "e636043116ce4e8c5cc70e980b691374248107a95874f933766ca922992ae3ed",
-     "bytes": 374076,
-     "role": "font"
-    },
-    {
-     "path": "morris-jenson-initialen/LICENSE-AUTHOR-DECLARATION.txt",
-     "sha256": "5d885521be45303cdc3300f97a10c3e4f75722d44aaf20781c1e62b1c6586aac",
-     "bytes": 492,
-     "role": "notice"
-    }
-   ]
-  },
-  {
    "id": "mrs-saint-delafield",
    "title": "Mrs Saint Delafield",
    "group": "script",
@@ -3560,7 +3572,7 @@
    "title": "Noto 3D Emoji",
    "group": "emoji",
    "version": "3.054",
-   "license": "OFL-1.1 font (3D/fonts/LICENSE)",
+   "license": "OFL-1.1",
    "files": [
     {
      "path": "noto-3d-emoji/Noto-3D-watch.ttf",
@@ -3583,11 +3595,32 @@
    ]
   },
   {
+   "id": "noto-color-emoji",
+   "title": "Noto Color Emoji",
+   "group": "emoji",
+   "version": "2.055",
+   "license": "OFL-1.1",
+   "files": [
+    {
+     "path": "noto-color-emoji/NotoColorEmoji-Regular.ttf",
+     "sha256": "4d82a18d8d95f60ba883ce242bbadbf84a576e987745dd7ba38d71c67cff2d73",
+     "bytes": 25332736,
+     "role": "font"
+    },
+    {
+     "path": "noto-color-emoji/OFL.txt",
+     "sha256": "ac564676d10054a8445923dfc2dfb13c042d97888bd27c1b6ec6dfe89a9d8d62",
+     "bytes": 4386,
+     "role": "notice"
+    }
+   ]
+  },
+  {
    "id": "offenbacher-schwabacher-cat",
    "title": "Offenbacher Schwabacher CAT",
    "group": "blackletter",
    "version": "1.000",
-   "license": "OFL (embedded author grant; version unspecified)",
+   "license": "OFL-1.1",
    "files": [
     {
      "path": "offenbacher-schwabacher-cat/OfenbacherSchwabCAT.ttf",
@@ -3599,45 +3632,6 @@
      "path": "offenbacher-schwabacher-cat/LICENSE-EMBEDDED-OFL-REFERENCE.txt",
      "sha256": "03b9ccb03a8b35551653a17facedde69585588014ee81a7c0482302e24606bbf",
      "bytes": 5215,
-     "role": "notice"
-    }
-   ]
-  },
-  {
-   "id": "openmoji-color",
-   "title": "OpenMoji Color",
-   "group": "emoji",
-   "version": "1.000",
-   "license": "CC-BY-SA-4.0",
-   "files": [
-    {
-     "path": "openmoji-color/OpenMoji-color-glyf_colr_0.ttf",
-     "sha256": "8376fee074649ece235faba0d157d851f3d93632f0540ad1165feba1aba9ba37",
-     "bytes": 2681320,
-     "role": "font"
-    },
-    {
-     "path": "openmoji-color/CITATION.cff",
-     "sha256": "452869ec80113f34741d4f7d0ba450c16f95ce604bfd1fa39d236520860321bb",
-     "bytes": 1034,
-     "role": "notice"
-    },
-    {
-     "path": "openmoji-color/FONT-README.md",
-     "sha256": "b77464e6e252032e189af14f8427bea909b72b705f29aac82d34e893f818af06",
-     "bytes": 7945,
-     "role": "notice"
-    },
-    {
-     "path": "openmoji-color/LICENSE.txt",
-     "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39",
-     "bytes": 20137,
-     "role": "notice"
-    },
-    {
-     "path": "openmoji-color/README.md",
-     "sha256": "20ad1969e2dcf0a7ce0a7b6147927efa70126aced212fbb082d7236c2ce3fe7c",
-     "bytes": 6128,
      "role": "notice"
     }
    ]
@@ -4580,45 +4574,6 @@
      "path": "tiny5/README.md",
      "sha256": "7d6a5df865ed1e3e361057ac2d13d1611f608b0c18b5a98ca8e6adabaaad4314",
      "bytes": 6423,
-     "role": "notice"
-    }
-   ]
-  },
-  {
-   "id": "twemoji",
-   "title": "Twemoji",
-   "group": "emoji",
-   "version": "0.700",
-   "license": "CC-BY-4.0 artwork; Apache-2.0 build code (publisher LICENSE.md)",
-   "files": [
-    {
-     "path": "twemoji/TwemojiMozilla.ttf",
-     "sha256": "e74a3527fede4cb21948db5c36f4faabf98b2102cffe934e7d2b21e5f3b53807",
-     "bytes": 2678572,
-     "role": "font"
-    },
-    {
-     "path": "twemoji/ARTWORK-LICENSE",
-     "sha256": "8ae9438818c26e4873b91d8c6ad620526c011e27e125677f13031eda903f007c",
-     "bytes": 18524,
-     "role": "notice"
-    },
-    {
-     "path": "twemoji/ARTWORK-README.md",
-     "sha256": "15103e6888388c6a07b729a7d5bbd69c4c5ae71adb5d6f45288d1e7c014e8db8",
-     "bytes": 11932,
-     "role": "notice"
-    },
-    {
-     "path": "twemoji/LICENSE.md",
-     "sha256": "ea5138a6e364fdade5595653e919d0d64e1a4950fd00b9b259a7d8e58d1b9719",
-     "bytes": 2170,
-     "role": "notice"
-    },
-    {
-     "path": "twemoji/README.md",
-     "sha256": "861632a4aee4df2816058a14830e1e898d5bec8c28817212e28e5d7450562269",
-     "bytes": 1707,
      "role": "notice"
     }
    ]

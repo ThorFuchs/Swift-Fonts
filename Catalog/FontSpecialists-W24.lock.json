@@ -7,8 +7,7 @@
     "display.byzantine",
     "ornamental.libertinus",
     "ornamental.renaissance",
-    "ornamental.byzantine",
-    "ornamental.floral"
+    "ornamental.byzantine"
   ],
   "holds": {},
   "families": [
@@ -17,7 +16,8 @@
       "family": "Offenbacher Schwabacher CAT",
       "id": "offenbacher-schwabacher-cat",
       "category": "blackletter",
-      "license": "OFL (embedded author grant; version unspecified)",
+      "license": "OFL-1.1",
+      "licenseNote": "The author grant embedded in the font names the OFL without a version; the 1.1 text is included.",
       "origin": {
         "type": "authorArchive",
         "publisherPage": "https://www.dafont.com/offenbacherschwabachercat.font",
@@ -344,44 +344,13 @@
           "gitBlobSha": "7b3e77d94096bcf82bf06c26084a77df237eac8b"
         }
       ]
-    },
-    {
-      "selector": "ornamental.floral",
-      "family": "Morris Jenson Initialen",
-      "id": "morris-jenson-initialen",
-      "category": "ornamental",
-      "license": "Public Domain (author declaration)",
-      "origin": {
-        "type": "authorExpandedDownload",
-        "publisherPage": "https://www.dafont.com/morris-jenson-initialen.font",
-        "archiveVerification": "EXPANDED_USER_DOWNLOAD_ARCHIVE_NOT_RETAINED",
-        "evidence": []
-      },
-      "files": [
-        {
-          "filename": "Morris Jenson Initialen.ttf",
-          "kind": "font",
-          "path": "Vendor/Fonts/ornamental/morris-jenson-initialen/Morris Jenson Initialen.ttf",
-          "bytes": 374076,
-          "sha256": "e636043116ce4e8c5cc70e980b691374248107a95874f933766ca922992ae3ed",
-          "gitBlobSha": "95eed1c461e298b826ef4a47bb6c7563a487e33f"
-        },
-        {
-          "filename": "LICENSE-AUTHOR-DECLARATION.txt",
-          "kind": "license",
-          "path": "Vendor/Fonts/ornamental/morris-jenson-initialen/LICENSE-AUTHOR-DECLARATION.txt",
-          "bytes": 492,
-          "sha256": "5d885521be45303cdc3300f97a10c3e4f75722d44aaf20781c1e62b1c6586aac",
-          "gitBlobSha": "501e9461be205762ee310a77d7c52fd90d118fc9"
-        }
-      ]
     }
   ],
   "counts": {
-    "families": 7,
-    "files": 26,
-    "fontFiles": 12,
-    "bytes": 2931663,
-    "fontBytes": 2827024
+    "families": 6,
+    "files": 24,
+    "fontFiles": 11,
+    "bytes": 2557095,
+    "fontBytes": 2452948
   }
 }

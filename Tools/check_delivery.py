@@ -17,6 +17,8 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
+from build_delivery_index import HOSTED_LICENSES
+
 INDEX = pathlib.Path(__file__).resolve().parents[1] / "Sources/Fonts/Resources/Fonts/delivery-index.json"
 ORIGIN = "https://example.org"
 LOCAL = {"127.0.0.1", "localhost", "::1"}
@@ -87,7 +89,7 @@ def main():
     index = json.loads(args.index.read_text(encoding="utf-8"))
     if index["format"] != "resource-index/1":
         raise SystemExit(f"delivery FAIL: unknown index format {index['format']}")
-    licenses = set(args.license or ["OFL-1.1"])
+    licenses = set(args.license or HOSTED_LICENSES)
     admitted = [p for p in index["packs"] if p["license"] in licenses]
     if unknown := set(args.family) - {p["id"] for p in admitted}:
         raise SystemExit(f"delivery FAIL: unknown or not selected {sorted(unknown)}")

@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "wave": "FV-W26",
+  "category": "emoji",
+  "status": "VENDORED_Q25_REPLACEMENT",
+  "sourceRepository": "https://github.com/google/fonts",
+  "sourceCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb",
+  "root": "Vendor/Fonts/emoji",
+  "replaces": [
+    {
+      "id": "twemoji",
+      "lock": "Catalog/FontVendor-W20-emoji.lock.json",
+      "decision": "Catalog/FontQA-Q25-licence-decisions.json"
+    },
+    {
+      "id": "openmoji-color",
+      "lock": "Catalog/FontVendor-W20-emoji.lock.json",
+      "decision": "Catalog/FontQA-Q25-licence-decisions.json"
+    }
+  ],
+  "counts": {
+    "families": 1,
+    "files": 5,
+    "fontFiles": 1,
+    "bytes": 25350484,
+    "fontBytes": 25332736
+  },
+  "families": [
+    {
+      "id": "noto-color-emoji",
+      "selector": "emoji.classic",
+      "family": "Noto Color Emoji",
+      "license": "OFL-1.1",
+      "sourceDirectory": "ofl/notocoloremoji",
+      "status": "VENDORED_CANDIDATE",
+      "files": [
+        {
+          "kind": "metadata",
+          "filename": "DESCRIPTION.en_us.html",
+          "sourcePath": "ofl/notocoloremoji/DESCRIPTION.en_us.html",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notocoloremoji/DESCRIPTION.en_us.html",
+          "bytes": 411,
+          "sha256": "466d2b43fd15a2d582efed1725060959772fb6f86c70f03c8640c207bdd05b56",
+          "gitBlobSha": "408c933d5d5ce86229b1e15d5e7228403a5aa3b1"
+        },
+        {
+          "kind": "metadata",
+          "filename": "METADATA.pb",
+          "sourcePath": "ofl/notocoloremoji/METADATA.pb",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notocoloremoji/METADATA.pb",
+          "bytes": 12196,
+          "sha256": "8d8707d7a6130961e63f9567cb039180d0f39104f73e163b55d68bf5da12e3dd",
+          "gitBlobSha": "4149ef0c88df1c0fd445a3ce5a6c69642b1206bf"
+        },
+        {
+          "kind": "font",
+          "filename": "NotoColorEmoji-Regular.ttf",
+          "sourcePath": "ofl/notocoloremoji/NotoColorEmoji-Regular.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notocoloremoji/NotoColorEmoji-Regular.ttf",
+          "bytes": 25332736,
+          "sha256": "4d82a18d8d95f60ba883ce242bbadbf84a576e987745dd7ba38d71c67cff2d73",
+          "gitBlobSha": "35b58811aeb4ca6f6723d904cc0754bffa0c841d",
+          "font": {
+            "family": "Noto Color Emoji",
+            "style": "Regular",
+            "postScriptName": "NotoColorEmoji",
+            "fontRevision": 2.05499267578125,
+            "fsType": 0,
+            "weightClass": 400,
+            "italic": false,
+            "unitsPerEm": 1024,
+            "glyphCount": 42352,
+            "cmapMappedScalars": 1508,
+            "axes": [],
+            "colorTables": [
+              "COLR",
+              "SVG"
+            ]
+          }
+        },
+        {
+          "kind": "license",
+          "filename": "OFL.txt",
+          "sourcePath": "ofl/notocoloremoji/OFL.txt",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notocoloremoji/OFL.txt",
+          "bytes": 4386,
+          "sha256": "ac564676d10054a8445923dfc2dfb13c042d97888bd27c1b6ec6dfe89a9d8d62",
+          "gitBlobSha": "9730955288e10dd1a30c23305a0c772d3407ce23"
+        },
+        {
+          "kind": "metadata",
+          "filename": "upstream_info.md",
+          "sourcePath": "ofl/notocoloremoji/upstream_info.md",
+          "url": "https://raw.githubusercontent.com/google/fonts/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl/notocoloremoji/upstream_info.md",
+          "bytes": 755,
+          "sha256": "be035c584d4c13e95b1843963ca3b0a4767e17c0a2ce8a8438a21d4706d503ff",
+          "gitBlobSha": "2f1d06a32f9e118e7e79409e68b873d48073f8cd"
+        }
+      ]
+    }
+  ]
+}

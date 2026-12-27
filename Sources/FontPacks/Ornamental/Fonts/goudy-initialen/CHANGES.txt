@@ -1,0 +1,26 @@
+Goudy Initialen OT 1.101: a modified version, not the original work
+
+Original work: the font GoudyInitialen 1.1 (GoudyIn.pfb) by Dieter Steffmann,
+Typographer Mediengestaltung, 2000, after initials by Frederic W. Goudy. It is part of
+the CTAN package "initials", compiled by Maurizio Loreti, whose README is included here.
+The README states the author's permission to redistribute and modify the fonts under the
+LaTeX Project Public License. LPPL-1.3c.txt holds that license.
+
+A complete, unmodified copy of the original work is available at
+    https://ctan.org/pkg/initials
+    https://mirrors.ctan.org/fonts/initials.zip
+
+Changes, 2026-12-27, by the maintainers of Swift-Fonts:
+  * Converted from PostScript Type 1 to OpenType with CFF outlines. Curves with no
+    curvature became straight lines. Shapes, glyph set and advance widths are unchanged.
+  * Renamed from "Goudy Initialen" to "Goudy Initialen OT" (PostScript name
+    GoudyInitialenOT-Regular), so that it is not taken for the original.
+  * Dropped the Type 1 UniqueID and hinting values. Added the vertical metrics and
+    name entries OpenType needs.
+  * Set the embedding field to "installable" (fsType 0; the original has FSType 2), to
+    match the permission in the README.
+  * Left out the other fonts, the metrics and the LaTeX files of the package.
+
+The original author and the package maintainer do not support this version. Report
+problems at https://github.com/ThorFuchs/Swift-Fonts/issues
+The conversion is Tools/convert_goudy_initials.py in that repository.

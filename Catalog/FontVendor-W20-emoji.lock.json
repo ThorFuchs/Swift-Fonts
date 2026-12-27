@@ -1433,7 +1433,8 @@
       "id": "fluent-flat",
       "selector": "emoji.flat",
       "family": "Fluent Flat",
-      "license": "MIT (both conversion project and Microsoft artwork); preserve both notices",
+      "license": "MIT",
+      "licenseNote": "Two MIT notices: the conversion project and the Microsoft artwork. Keep both.",
       "origin": {
         "type": "emojiPinned",
         "artifact": {
@@ -3737,7 +3738,8 @@
       "id": "noto-3d-emoji",
       "selector": "emoji.3d",
       "family": "Noto 3D Emoji",
-      "license": "OFL-1.1 font (3D/fonts/LICENSE)",
+      "license": "OFL-1.1",
+      "licenseNote": "Font files only: 3D/fonts/LICENSE of the pinned commit.",
       "origin": {
         "type": "emojiPinned",
         "artifact": {
@@ -4728,7 +4730,8 @@
       "id": "blobmoji-2",
       "selector": "emoji.playful",
       "family": "Blobmoji 2",
-      "license": "OFL-1.1 font; flag notice retained",
+      "license": "OFL-1.1",
+      "licenseNote": "The separate notice for the regional flags is kept with the font.",
       "origin": {
         "type": "emojiPinned",
         "artifact": {

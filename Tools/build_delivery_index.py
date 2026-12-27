@@ -11,8 +11,8 @@ server; a file's address is `<base>/files/<sha256>/<file name>`, which never cha
     python3 Tools/build_delivery_index.py export <directory> [--license <id> ...] [--family <id> ...]
 
 Run `build` after Tools/build_runtime_packs.py. `export` copies unchanged files; by default only
-families whose recorded licence is exactly OFL-1.1. Other licences must be named, after their
-terms have been checked for hosting. It uploads nothing.
+families whose recorded licence is exactly one of HOSTED_LICENSES. Other licences must be named,
+after their terms have been checked for hosting. It uploads nothing.
 """
 import argparse
 import hashlib
@@ -26,6 +26,9 @@ PACKS = ROOT / "Sources/FontPacks"
 FONTS = ROOT / "Sources/Fonts/Resources/Fonts"
 INDEX = FONTS / "delivery-index.json"
 FORMAT = "resource-index/1"
+# Checked for hosting: each allows redistribution of unchanged files together with their notices,
+# which the index lists for every family. See Catalog/FontQA-Q25-licence-decisions.json.
+HOSTED_LICENSES = ("OFL-1.1", "Apache-2.0", "CC0-1.0", "MIT", "LPPL-1.3c")
 
 
 def manifests():
@@ -94,7 +97,7 @@ def main():
     out.add_argument("--family", action="append", default=[])
     args = parser.parse_args()
     if args.command == "export":
-        export(args.directory, set(args.license or ["OFL-1.1"]), args.family)
+        export(args.directory, set(args.license or HOSTED_LICENSES), args.family)
         return
     value = index()
     if args.command == "build":

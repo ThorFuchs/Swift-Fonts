@@ -15,14 +15,15 @@
     "core": "Western Latin + modern Greek; specialized families may have explicit restricted coverage; Cyrillic not a core gate",
     "fontAssetAuthority": "Swift-Fonts; semantic selectors in design tokens, shaping and registration in Swift-Typography",
     "licenses": "Exact artifact notices and redistribution terms; no ASCII glyph substitution or unscoped PUA fallback",
-    "counts": "149 working family identities, not individual weight/face files. Includes three explicitly pending design proposals and three separate ornament resource families. No quota promotion.",
+    "counts": "148 working family identities, not individual weight/face files. Includes three explicitly pending design proposals and three separate ornament resource families. No quota promotion.",
     "exclusions": [
       "Deco Stamp rights hold / excluded",
       "New Computer Modern Math reserve",
-      "Noto 2D emoji",
       "monochrome / high-contrast variants",
       "Roboto Flex comparator",
-      "Quicksand replaced by Comfortaa (Q01, owner-confirmed); Quicksand custody kept under 'replaced', not packed"
+      "Quicksand replaced by Comfortaa (Q01, owner-confirmed); Quicksand custody kept under 'replaced', not packed",
+      "Twemoji and OpenMoji Color replaced by Noto Color Emoji (Q25, owner-confirmed); custody kept under 'replaced', not packed",
+      "Morris Jenson Initialen replaced by Goudy Initialen OT (Q25, owner-confirmed); files removed, rights unclear"
     ]
   },
   "categories": [
@@ -124,7 +125,7 @@
     {
       "id": "emoji",
       "intent": "Full-color emoji",
-      "defaultCandidate": "Twemoji"
+      "defaultCandidate": "Noto Color Emoji"
     },
     {
       "id": "language",
@@ -2817,7 +2818,7 @@
         "directory": "Vendor/Fonts/blackletter/offenbacher-schwabacher-cat",
         "lock": "Catalog/FontSpecialists-W24.lock.json",
         "files": 1,
-        "license": "OFL (embedded author grant; version unspecified)",
+        "license": "OFL-1.1",
         "originType": "authorArchive"
       },
       "runtime": {
@@ -2825,7 +2826,7 @@
         "familyId": "offenbacher-schwabacher-cat",
         "pack": "blackletter",
         "version": "1.000",
-        "license": "OFL (embedded author grant; version unspecified)",
+        "license": "OFL-1.1",
         "files": [
           "offenbacher-schwabacher-cat/OfenbacherSchwabCAT.ttf"
         ]
@@ -3754,35 +3755,43 @@
       }
     },
     {
-      "id": "morris-jenson-initialen",
+      "id": "goudy-initialen",
       "selector": "ornamental.floral",
       "category": "ornamental",
-      "family": "Morris Jenson Initialen",
-      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
-      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
-      "designRationale": "Designer Typo-Graf states public domain; William Morris / Kelmscott Press initials, floral/botanical Arts-and-Crafts book art. Conditional on exact download/archive and author declaration, source-scan provenance and codepoint mapping (lowercase/other keys may select decorative variants rather than lowercase letters)",
+      "family": "Goudy Initialen OT",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "Catalog/FontQA-Q25-licence-decisions.json",
+      "designRationale": "Q25 owner decision: replaces Morris Jenson Initialen. Floral square initials with stated terms.",
       "sourceCustody": {
-        "status": "W24_SOURCE_VERIFIED",
-        "directory": "Vendor/Fonts/ornamental/morris-jenson-initialen",
-        "lock": "Catalog/FontSpecialists-W24.lock.json",
+        "status": "W27_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/ornamental/goudy-initialen",
+        "lock": "Catalog/FontVendor-W27-ornamental.lock.json",
         "files": 1,
-        "license": "Public Domain (author declaration)",
-        "originType": "authorExpandedDownload"
+        "license": "LPPL-1.3c",
+        "upstreamRepository": "https://ctan.org/pkg/initials",
+        "archiveSha256": "61255c341995213261d9ddfe49694ea1aac78fa121f137f013d44e7f168d4dca"
       },
       "runtime": {
         "status": "PACK_PRESENT",
-        "familyId": "morris-jenson-initialen",
+        "familyId": "goudy-initialen",
         "pack": "ornamental",
-        "version": "1.000",
-        "license": "Public Domain (author declaration)",
+        "version": "1.101",
+        "license": "LPPL-1.3c",
         "files": [
-          "morris-jenson-initialen/Morris Jenson Initialen.ttf"
+          "goudy-initialen/GoudyInitialenOT-Regular.otf"
         ]
       },
       "qualification": {
-        "status": "Q24_SPECIALIST_SOURCE_VERIFIED_NATIVE_EXPORT_HOLD",
-        "qcEvidence": "Catalog/FontQA-Q24-specialists-intake.json",
-        "nextGate": "Explicit specialist selection only; no automatic fallback or runtime admission. Native consumer rendering, semantic mapping, export/accessibility and final license disposition HOLD. Never treat lowercase-key capital variants as semantic lowercase or other key ornaments as punctuation/digits. Stable explicit variant/ornament selection; no ASCII glyph substitution in semantic text. Scan provenance and exact variant mapping final review."
+        "status": "W27_SOURCE_VERIFIED_Q25_REPLACEMENT_NATIVE_HOLD",
+        "nextGate": "Native rendering. A to Z only: no lowercase, digits or punctuation, and no fallback for them.",
+        "recommendation": {
+          "selector": "ornamental.floral",
+          "family": "Goudy Initialen OT",
+          "recommendation": "KEEP_RESTRICTED",
+          "scope": "restricted-caps",
+          "nativeQualification": "HOLD",
+          "replaces": "morris-jenson-initialen"
+        }
       }
     },
     {
@@ -5079,36 +5088,45 @@
       }
     },
     {
-      "id": "twemoji",
+      "id": "noto-color-emoji",
       "selector": "emoji.classic",
       "category": "emoji",
-      "family": "Twemoji",
-      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
-      "designEvidence": "https://github.com/ThorFuchs/Swift-Fonts/blob/d7ea8b18820b9f7ec47a8f9b4ada144568e5847a/README.md",
-      "designRationale": "Latest user decision: default classic; exact font build and license required.",
+      "family": "Noto Color Emoji",
+      "designStatus": "ACCEPTED_DESIGN",
+      "designEvidence": "Catalog/FontQA-Q25-licence-decisions.json",
+      "designRationale": "Q25 owner decision: replaces Twemoji as the default and OpenMoji Color, so that no emoji family needs attribution in documents.",
       "sourceCustody": {
-        "status": "W20_SOURCE_VERIFIED",
-        "directory": "Vendor/Fonts/emoji/twemoji",
-        "lock": "Catalog/FontVendor-W20-emoji.lock.json",
+        "status": "W26_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/emoji/noto-color-emoji",
+        "lock": "Catalog/FontVendor-W26-emoji.lock.json",
         "files": 1,
-        "license": "CC-BY-4.0 artwork; Apache-2.0 build code (publisher LICENSE.md)",
-        "upstreamRepository": "https://github.com/poppingmoon/twemoji-colr",
-        "upstreamCommit": "556bfbaa231f184618357c5c29c803d2a5a87c98"
+        "license": "OFL-1.1",
+        "upstreamCommit": "9710da1eacb3be272583c3224dcb70f9da6eadbb"
       },
       "runtime": {
         "status": "PACK_PRESENT",
-        "familyId": "twemoji",
+        "familyId": "noto-color-emoji",
         "pack": "emoji",
-        "version": "0.700",
-        "license": "CC-BY-4.0 artwork; Apache-2.0 build code (publisher LICENSE.md)",
+        "version": "2.055",
+        "license": "OFL-1.1",
         "files": [
-          "twemoji/TwemojiMozilla.ttf"
+          "noto-color-emoji/NotoColorEmoji-Regular.ttf"
         ]
       },
       "qualification": {
-        "status": "W20_SOURCE_VERIFIED_Q20_COLOR_NATIVE_HOLD",
-        "qcEvidence": "Catalog/FontQA-Q20-emoji-intake.json",
-        "nextGate": "Native CoreText/Swift Typography and Linux renderer parity for color paints/layers and grapheme runs, explicit VS15 text-font routing, missing sequence policy, no system fallback during diagnostic, PDF/EPUB/HTML fidelity and license/size review. COLRv0, exact release digest and art submodule license. Emoji 18 cracked-face absent; VS15 and potential missing space inside isolated-font mixed text require explicit routing. CC BY attribution and font-build notice; default design remains conditional."
+        "status": "W26_SOURCE_VERIFIED_Q25_REPLACEMENT_NATIVE_HOLD",
+        "nextGate": "Colour rendering in Swift-Typography, which reads COLR version 0 only: this font has COLR version 1 and SVG. PostScript name NotoColorEmoji is shared with Noto 3D Emoji and Blobmoji 2; select by exact identity, never by name.",
+        "recommendation": {
+          "selector": "emoji.classic",
+          "family": "Noto Color Emoji",
+          "recommendation": "KEEP_RESTRICTED",
+          "scope": "emoji-profile",
+          "nativeQualification": "HOLD",
+          "replaces": [
+            "twemoji",
+            "openmoji-color"
+          ]
+        }
       }
     },
     {
@@ -5124,7 +5142,7 @@
         "directory": "Vendor/Fonts/emoji/noto-3d-emoji",
         "lock": "Catalog/FontVendor-W20-emoji.lock.json",
         "files": 1,
-        "license": "OFL-1.1 font (3D/fonts/LICENSE)",
+        "license": "OFL-1.1",
         "upstreamRepository": "https://github.com/googlefonts/noto-emoji",
         "upstreamCommit": "e20cbc2bbec1926686be9f9bee7d1d2cfa1fea0e"
       },
@@ -5133,7 +5151,7 @@
         "familyId": "noto-3d-emoji",
         "pack": "emoji",
         "version": "3.054",
-        "license": "OFL-1.1 font (3D/fonts/LICENSE)",
+        "license": "OFL-1.1",
         "files": [
           "noto-3d-emoji/Noto-3D-watch.ttf"
         ]
@@ -5157,7 +5175,7 @@
         "directory": "Vendor/Fonts/emoji/fluent-flat",
         "lock": "Catalog/FontVendor-W20-emoji.lock.json",
         "files": 1,
-        "license": "MIT (both conversion project and Microsoft artwork); preserve both notices",
+        "license": "MIT",
         "upstreamRepository": "https://github.com/tetunori/fluent-emoji-webfont",
         "upstreamCommit": "b7fc5ad4ceb3c7d665087040073d4b64490af96f"
       },
@@ -5166,7 +5184,7 @@
         "familyId": "fluent-flat",
         "pack": "emoji",
         "version": "1.000",
-        "license": "MIT (both conversion project and Microsoft artwork); preserve both notices",
+        "license": "MIT",
         "files": [
           "fluent-flat/FluentEmojiFlat.ttf"
         ]
@@ -5175,39 +5193,6 @@
         "status": "W20_SOURCE_VERIFIED_Q20_COLOR_NATIVE_HOLD",
         "qcEvidence": "Catalog/FontQA-Q20-emoji-intake.json",
         "nextGate": "Native CoreText/Swift Typography and Linux renderer parity for color paints/layers and grapheme runs, explicit VS15 text-font routing, missing sequence policy, no system fallback during diagnostic, PDF/EPUB/HTML fidelity and license/size review. COLRv1 plus single 109-ppem CBDT strike and 522 SVG documents. 21/28 single-color sequences; family/mixed-tone handshake split, two country flags and three recent faces absent. Explicit fallback on complete grapheme; no forced synthetic join; compare color-table precedence across platforms. fsType=4 preview-and-print flag; separate embedding/distribution review of both MIT notices."
-      }
-    },
-    {
-      "id": "openmoji-color",
-      "selector": "emoji.editorial",
-      "category": "emoji",
-      "family": "OpenMoji Color",
-      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
-      "designEvidence": "https://github.com/ThorFuchs/Swift-Fonts/blob/d7ea8b18820b9f7ec47a8f9b4ada144568e5847a/README.md",
-      "designRationale": "Outlined editorial; license/attribution for actual font and artwork.",
-      "sourceCustody": {
-        "status": "W20_SOURCE_VERIFIED",
-        "directory": "Vendor/Fonts/emoji/openmoji-color",
-        "lock": "Catalog/FontVendor-W20-emoji.lock.json",
-        "files": 1,
-        "license": "CC-BY-SA-4.0",
-        "upstreamRepository": "https://github.com/hfg-gmuend/openmoji",
-        "upstreamCommit": "f9fc506a3f913be9897ab0181d611d4c910a4104"
-      },
-      "runtime": {
-        "status": "PACK_PRESENT",
-        "familyId": "openmoji-color",
-        "pack": "emoji",
-        "version": "1.000",
-        "license": "CC-BY-SA-4.0",
-        "files": [
-          "openmoji-color/OpenMoji-color-glyf_colr_0.ttf"
-        ]
-      },
-      "qualification": {
-        "status": "W20_SOURCE_VERIFIED_Q20_COLOR_NATIVE_HOLD",
-        "qcEvidence": "Catalog/FontQA-Q20-emoji-intake.json",
-        "nextGate": "Native CoreText/Swift Typography and Linux renderer parity for color paints/layers and grapheme runs, explicit VS15 text-font routing, missing sequence policy, no system fallback during diagnostic, PDF/EPUB/HTML fidelity and license/size review. CC BY-SA attribution/share-alike and fsType=4 preview-and-print flag; separate editable embedding, app distribution and export review. Emoji 18 cracked-face absent (17.0 source)."
       }
     },
     {
@@ -5223,7 +5208,7 @@
         "directory": "Vendor/Fonts/emoji/blobmoji-2",
         "lock": "Catalog/FontVendor-W20-emoji.lock.json",
         "files": 1,
-        "license": "OFL-1.1 font; flag notice retained",
+        "license": "OFL-1.1",
         "upstreamRepository": "https://github.com/DavidBerdik/blobmoji2",
         "upstreamCommit": "9b35516ab1abc240887b1879b7e4facef16de0cd"
       },
@@ -5232,7 +5217,7 @@
         "familyId": "blobmoji-2",
         "pack": "emoji",
         "version": "2.052",
-        "license": "OFL-1.1 font; flag notice retained",
+        "license": "OFL-1.1",
         "files": [
           "blobmoji-2/Noto-COLRv1.ttf"
         ]
@@ -5443,11 +5428,11 @@
     }
   ],
   "counts": {
-    "targetFamilies": 149,
-    "acceptedDesignOrAsset": 146,
+    "targetFamilies": 148,
+    "acceptedDesignOrAsset": 145,
     "proposals": 3,
     "registeredRuntime": 5,
-    "vendoredSourceFamilies": 146,
+    "vendoredSourceFamilies": 145,
     "categoryCounts": {
       "sans": 11,
       "serif": 10,
@@ -5468,12 +5453,12 @@
       "effects": 11,
       "tuscan": 4,
       "math": 4,
-      "emoji": 5,
+      "emoji": 4,
       "language": 3,
       "unicode-ornaments": 1,
       "pua-ornaments": 2
     },
-    "replacedSourceFamilies": 1
+    "replacedSourceFamilies": 4
   },
   "replaced": [
     {
@@ -5512,6 +5497,94 @@
         "replacedBy": "comfortaa",
         "decision": "Catalog/FontQA-Q01-decisions.json",
         "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "morris-jenson-initialen",
+      "selector": "ornamental.floral",
+      "category": "ornamental",
+      "family": "Morris Jenson Initialen",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Graphics-Design/blob/15d27ccc569bb18cfa3be6450ecacc14c1fdacab/Design/Typography-Catalog-Review-B05.md",
+      "designRationale": "Designer Typo-Graf states public domain; William Morris / Kelmscott Press initials, floral/botanical Arts-and-Crafts book art. Conditional on exact download/archive and author declaration, source-scan provenance and codepoint mapping (lowercase/other keys may select decorative variants rather than lowercase letters)",
+      "sourceCustody": {
+        "status": "REMOVED_RIGHTS_UNCLEAR",
+        "license": "Public Domain (author declaration)"
+      },
+      "runtime": {
+        "status": "REPLACED_NOT_PACKED"
+      },
+      "qualification": {
+        "status": "Q25_REPLACED",
+        "nextGate": "None. The files are removed; do not add them again without a licence from the rights holder."
+      },
+      "replacement": {
+        "replacedBy": "goudy-initialen",
+        "decision": "Catalog/FontQA-Q25-licence-decisions.json",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "twemoji",
+      "selector": "emoji.classic",
+      "category": "emoji",
+      "family": "Twemoji",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Fonts/blob/d7ea8b18820b9f7ec47a8f9b4ada144568e5847a/README.md",
+      "designRationale": "Latest user decision: default classic; exact font build and license required.",
+      "sourceCustody": {
+        "status": "W20_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/emoji/twemoji",
+        "lock": "Catalog/FontVendor-W20-emoji.lock.json",
+        "files": 1,
+        "license": "CC-BY-4.0 artwork; Apache-2.0 build code (publisher LICENSE.md)",
+        "upstreamRepository": "https://github.com/poppingmoon/twemoji-colr",
+        "upstreamCommit": "556bfbaa231f184618357c5c29c803d2a5a87c98"
+      },
+      "runtime": {
+        "status": "REPLACED_NOT_PACKED"
+      },
+      "qualification": {
+        "status": "W20_SOURCE_VERIFIED_Q20_COLOR_NATIVE_HOLD",
+        "qcEvidence": "Catalog/FontQA-Q20-emoji-intake.json",
+        "nextGate": "Native CoreText/Swift Typography and Linux renderer parity for color paints/layers and grapheme runs, explicit VS15 text-font routing, missing sequence policy, no system fallback during diagnostic, PDF/EPUB/HTML fidelity and license/size review. COLRv0, exact release digest and art submodule license. Emoji 18 cracked-face absent; VS15 and potential missing space inside isolated-font mixed text require explicit routing. CC BY attribution and font-build notice; default design remains conditional."
+      },
+      "replacement": {
+        "replacedBy": "noto-color-emoji",
+        "decision": "Catalog/FontQA-Q25-licence-decisions.json",
+        "date": "2026-12-27"
+      }
+    },
+    {
+      "id": "openmoji-color",
+      "selector": "emoji.editorial",
+      "category": "emoji",
+      "family": "OpenMoji Color",
+      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "designEvidence": "https://github.com/ThorFuchs/Swift-Fonts/blob/d7ea8b18820b9f7ec47a8f9b4ada144568e5847a/README.md",
+      "designRationale": "Outlined editorial; license/attribution for actual font and artwork.",
+      "sourceCustody": {
+        "status": "W20_SOURCE_VERIFIED",
+        "directory": "Vendor/Fonts/emoji/openmoji-color",
+        "lock": "Catalog/FontVendor-W20-emoji.lock.json",
+        "files": 1,
+        "license": "CC-BY-SA-4.0",
+        "upstreamRepository": "https://github.com/hfg-gmuend/openmoji",
+        "upstreamCommit": "f9fc506a3f913be9897ab0181d611d4c910a4104"
+      },
+      "runtime": {
+        "status": "REPLACED_NOT_PACKED"
+      },
+      "qualification": {
+        "status": "W20_SOURCE_VERIFIED_Q20_COLOR_NATIVE_HOLD",
+        "qcEvidence": "Catalog/FontQA-Q20-emoji-intake.json",
+        "nextGate": "Native CoreText/Swift Typography and Linux renderer parity for color paints/layers and grapheme runs, explicit VS15 text-font routing, missing sequence policy, no system fallback during diagnostic, PDF/EPUB/HTML fidelity and license/size review. CC BY-SA attribution/share-alike and fsType=4 preview-and-print flag; separate editable embedding, app distribution and export review. Emoji 18 cracked-face absent (17.0 source)."
+      },
+      "replacement": {
+        "replacedBy": "noto-color-emoji",
+        "decision": "Catalog/FontQA-Q25-licence-decisions.json",
+        "date": "2026-12-27",
+        "retiredSelector": true
       }
     }
   ]

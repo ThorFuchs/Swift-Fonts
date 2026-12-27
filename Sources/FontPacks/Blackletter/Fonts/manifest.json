@@ -33,7 +33,7 @@
       "id": "offenbacher-schwabacher-cat",
       "displayName": "Offenbacher Schwabacher CAT",
       "version": "1.000",
-      "license": "OFL (embedded author grant; version unspecified)",
+      "license": "OFL-1.1",
       "source": "Vendor/Fonts/blackletter/offenbacher-schwabacher-cat",
       "files": [
         "offenbacher-schwabacher-cat/OfenbacherSchwabCAT.ttf"

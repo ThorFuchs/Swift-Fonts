@@ -9,8 +9,7 @@ import Testing
         ("gfs-nicefore", "display.byzantine"),
         ("libertinus-serif-initials", "ornamental.libertinus"),
         ("eb-garamond-initials", "ornamental.renaissance"),
-        ("gfs-eustace", "ornamental.byzantine"),
-        ("morris-jenson-initialen", "ornamental.floral")
+        ("gfs-eustace", "ornamental.byzantine")
     ] {
         guard case .runtime(let family, .familyID) = c.lookup(.familyID(id)) else {
             Issue.record("Expected packed runtime: \(id)")
@@ -25,7 +24,7 @@ import Testing
     }
     #expect(initials.faces.map(\.faceID.rawValue) == ["eb-garamond-initials/ebgaramondinitials",
             "eb-garamond-initials/ebgaramondinitialsf1", "eb-garamond-initials/ebgaramondinitialsf2"])
-    #expect(c.entries.count == 149)
-    #expect(c.allRuntimeFamilies.count == 146 && c.allRuntimeFamilies.filter { $0.pack == nil }.count == 5)
+    #expect(c.entries.count == 148)
+    #expect(c.allRuntimeFamilies.count == 145 && c.allRuntimeFamilies.filter { $0.pack == nil }.count == 5)
     #expect(c.allRuntimeFamilies.filter { $0.pack == nil }.flatMap(\.faces).count == 11)
 }

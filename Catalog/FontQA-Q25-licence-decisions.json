@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "wave": "Q25",
+  "date": "2026-12-27",
+  "by": "owner",
+  "status": "USER_CONFIRMED",
+  "goal": "Every packed family has stated terms that allow bundling, hosting and use in documents without attribution there.",
+  "decisions": [
+    {
+      "selector": "ornamental.floral",
+      "replaced": "morris-jenson-initialen",
+      "replacement": "goudy-initialen",
+      "lock": "Catalog/FontVendor-W27-ornamental.lock.json",
+      "filesRemoved": true,
+      "reason": "The font declares public domain, but its lowercase set matches \"Morris Initialen\" (copyright Typographer Mediengestaltung, 2000): equal contour counts for all 12 letters compared, 94 to 98 percent raster agreement. The declaration cannot be relied on."
+    },
+    {
+      "selector": "emoji.classic",
+      "replaced": "twemoji",
+      "replacement": "noto-color-emoji",
+      "lock": "Catalog/FontVendor-W26-emoji.lock.json",
+      "filesRemoved": false,
+      "reason": "CC BY 4.0 artwork requires attribution, also in shared documents."
+    },
+    {
+      "selector": "emoji.editorial",
+      "replaced": "openmoji-color",
+      "replacement": "noto-color-emoji",
+      "selectorRetired": true,
+      "lock": "Catalog/FontVendor-W26-emoji.lock.json",
+      "filesRemoved": false,
+      "reason": "CC BY-SA 4.0 requires attribution and the same licence for adapted versions. No equivalent outlined colour font under simpler terms was found."
+    }
+  ],
+  "hosting": {
+    "licences": [
+      "OFL-1.1",
+      "Apache-2.0",
+      "CC0-1.0",
+      "MIT",
+      "LPPL-1.3c"
+    ],
+    "basis": "Each allows redistribution of unchanged files together with their notices, which the delivery index lists for every family.",
+    "normalisedLabels": {
+      "noto-3d-emoji": {
+        "license": "OFL-1.1",
+        "note": "Font files only: 3D/fonts/LICENSE of the pinned commit."
+      },
+      "blobmoji-2": {
+        "license": "OFL-1.1",
+        "note": "The separate notice for the regional flags is kept with the font."
+      },
+      "fluent-flat": {
+        "license": "MIT",
+        "note": "Two MIT notices: the conversion project and the Microsoft artwork. Keep both."
+      },
+      "offenbacher-schwabacher-cat": {
+        "license": "OFL-1.1",
+        "note": "The author grant embedded in the font names the OFL without a version; the 1.1 text is included."
+      }
+    }
+  },
+  "notChecked": [
+    "trademarks",
+    "design rights",
+    "whether each app shows the licence texts"
+  ]
+}

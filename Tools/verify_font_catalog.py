@@ -187,6 +187,19 @@ def verify_emoji_pinned_origin(origin, source, sources, family, selector):
         require(pointer==expected and "upstreamGitBlobSha" not in art and art["pointerGitBlobSha"]!=art["gitBlobSha"],f"Emoji LFS object identity mismatch {selector}")
     else:require(False,f"Unknown emoji source type {selector}")
 
+def verify_converted_package(origin, source, sources, family, selector):
+    """W27: one font converted from a member of a pinned package. The unmodified member, the
+    package notice, the licence text and a change log stay beside the converted font."""
+    require(selector=="ornamental.floral" and origin in sources,f"Unexpected converted origin {selector}")
+    require(set(origin)=={"type","repository","archiveURL","archiveSha256","archiveBytes","converter","convertedFrom"},f"Converted origin fields mismatch {selector}")
+    require(hashformat(origin["archiveSha256"],64) and origin["archiveBytes"]>0 and origin["archiveURL"].startswith("https://") and contained(origin["converter"]).is_file(),f"Invalid converted origin {selector}")
+    require(source["upstreamRepository"]==origin["repository"] and source["archiveSha256"]==origin["archiveSha256"],f"Converted origin mismatch {selector}")
+    kinds={f["filename"]:(f["kind"],f["originType"]) for f in family["files"]}
+    require(kinds.get(origin["convertedFrom"])==("source","packageMember"),f"Original of the converted font missing {selector}")
+    require([k for k in kinds.values() if k[0]=="font"]==[("font","converted")],f"Converted font mismatch {selector}")
+    require(kinds.get("CHANGES.txt")==("notice","maintainerNotice") and ("license","licenseText") in kinds.values(),f"Change log or licence text missing {selector}")
+    require(all(("archiveMember" in f)==(f["originType"]=="packageMember") for f in family["files"]),f"Package member reference mismatch {selector}")
+
 def verify_wave(lock_path, custody, supplemental_paths=frozenset()):
     lock = read(lock_path)
     wave = lock["wave"]
@@ -201,6 +214,7 @@ def verify_wave(lock_path, custody, supplemental_paths=frozenset()):
     else:
         require(lock["sourceCommit"]==transfer["sourceCommit"],f"Source commit mismatch {wave}")
     expected={}
+    origins={}
     selectors=set()
     font_count=total_bytes=font_bytes=0
     for family in lock["families"]:
@@ -224,6 +238,8 @@ def verify_wave(lock_path, custody, supplemental_paths=frozenset()):
                 verify_emoji_pinned_origin(origin,source,lock["sources"],family,selector)
             elif origin["type"]=="publisherArchive":
                 verify_publisher_archive(origin,source,lock["sources"],category,fid,family,selector)
+            elif origin["type"]=="convertedPackage":
+                verify_converted_package(origin,source,lock["sources"],family,selector)
             elif origin["type"]=="texLiveInstalledPackage":
                 verify_texlive_installed_package(origin,source,lock["sources"],family,selector)
             else:
@@ -239,12 +255,13 @@ def verify_wave(lock_path, custody, supplemental_paths=frozenset()):
             relative=f"{lock['root']}/{fid}/{part(f['filename'])}"
             require(relative not in expected,f"Duplicate file {relative}")
             expected[relative]=f
+            origins[relative]=family.get("origin",{}).get("type")
             data=contained(relative).read_bytes()
             git_header=f"blob {len(data)}\0".encode()
             require(len(data)==f["bytes"],f"Size mismatch {relative}")
             require(hashlib.sha256(data).hexdigest()==f["sha256"],f"SHA256 mismatch {relative}")
             require(hashlib.sha1(git_header+data).hexdigest()==f["gitBlobSha"],f"Git blob mismatch {relative}")
-            if lock["version"]==2 and origin["type"]!="emojiPinned":
+            if lock["version"]==2 and origin["type"] not in ("emojiPinned","convertedPackage"):
                 notice_origin=origin.get("noticeSource")
                 if f["originType"]=="gitTree" and origin["type"]=="releaseArchive":
                     require(f["kind"] in ("license","metadata","notice") and notice_origin is not None, f"Unexpected tree-origin file in archive {relative}")
@@ -280,6 +297,8 @@ def verify_wave(lock_path, custody, supplemental_paths=frozenset()):
                 require(el["archiveSha256"]==f["archiveSha256"],f"Transfer archive mismatch {path}")
                 if f["originType"]=="publisherArchive":
                     require(el["archiveMember"]==f["archiveMember"],f"Transfer publisher member mismatch {path}")
+            elif origins[path]=="convertedPackage":
+                pass # digests and originType are compared above; the member is pinned by the archive digest
             elif f["originType"]=="texLiveInstalledPackage":
                 require(el["posixCksum"]==f["posixCksum"] and el["sourcePath"]==f["sourcePath"],f"Transfer receipt mismatch {path}")
             else:require(el["upstreamGitBlobSha"]==f["upstreamGitBlobSha"],f"Transfer upstream blob mismatch {path}")
@@ -291,17 +310,27 @@ def verify_wave(lock_path, custody, supplemental_paths=frozenset()):
     return selectors,counts,set(expected)
 
 def verify_replaced(cat,rows):
-    """Rows superseded by an owner decision keep their custody but leave the runtime."""
+    """Rows superseded by an owner decision leave the runtime. They keep their custody, except
+    where the rights are unclear: then the files are gone and only the record stays."""
     replaced=cat.get("replaced",[])
     active={x["id"]:x for x in rows}
     require(len({x["id"] for x in replaced})==len(replaced) and not {x["id"] for x in replaced}&set(active),"Replaced family duplicates an active family")
     for x in replaced:
         r=x["replacement"]; successor=active.get(r["replacedBy"])
-        require(successor is not None and successor["selector"]==x["selector"] and successor["category"]==x["category"],f"Replacement target mismatch {x['id']}")
+        require(successor is not None and successor["category"]==x["category"],f"Replacement target mismatch {x['id']}")
         require(x["runtime"]=={"status":"REPLACED_NOT_PACKED"},f"Replaced family still has a runtime role {x['id']}")
-        require(contained(r["decision"]).is_file() and re.fullmatch(r"W\d\d_SOURCE_VERIFIED",x["sourceCustody"]["status"]),f"Replacement evidence missing {x['id']}")
+        if r.get("retiredSelector",False):
+            require(x["selector"] not in {row["selector"] for row in rows},f"Retired selector is still active {x['id']}")
+        else:
+            require(successor["selector"]==x["selector"],f"Replacement selector mismatch {x['id']}")
+        require(contained(r["decision"]).is_file(),f"Replacement evidence missing {x['id']}")
+        source=x["sourceCustody"]
+        if source["status"]=="REMOVED_RIGHTS_UNCLEAR":
+            require("directory" not in source and "lock" not in source and not [p for top in ("Vendor","Sources") for p in (ROOT/top).rglob(x["id"])],f"Removed family still has files {x['id']}")
+        else:
+            require(re.fullmatch(r"W\d\d_SOURCE_VERIFIED",source["status"]),f"Replacement evidence missing {x['id']}")
     require(cat["counts"].get("replacedSourceFamilies",0)==len(replaced),"Replaced count mismatch")
-    return {(x["selector"],x["family"]):x for x in replaced}
+    return {(x["selector"],x["family"]):x for x in replaced if x["sourceCustody"]["status"]!="REMOVED_RIGHTS_UNCLEAR"}
 
 def verify_alternatives(rows):
     references={r["qualification"]["preferredAlternative"]["lock"]:r for r in rows if "preferredAlternative" in r["qualification"]}

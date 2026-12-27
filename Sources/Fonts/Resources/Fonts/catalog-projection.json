@@ -3,7 +3,7 @@
   "catalogRevision": "R1-VENDOR-R0",
   "catalogSource": {
     "path": "Catalog/FontCatalog-R1.json",
-    "commit": "2631dc216c8e21182fac8f427bc725b940acaa2a"
+    "commit": "268bd86c85468aa5d486d532ecd69ec2abe38797"
   },
   "aliases": {},
   "families": [
@@ -4839,7 +4839,7 @@
         "admission": "candidate",
         "pack": "blackletter",
         "version": "1.000",
-        "license": "OFL (embedded author grant; version unspecified)",
+        "license": "OFL-1.1",
         "scope": null,
         "faces": [
           {
@@ -5805,30 +5805,30 @@
       }
     },
     {
-      "familyID": "morris-jenson-initialen",
+      "familyID": "goudy-initialen",
       "selector": "ornamental.floral",
-      "displayName": "Morris Jenson Initialen",
+      "displayName": "Goudy Initialen OT",
       "category": "ornamental",
       "resourceKind": "text",
-      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "designStatus": "ACCEPTED_DESIGN",
       "state": "runtime",
       "runtime": {
         "admission": "candidate",
         "pack": "ornamental",
-        "version": "1.000",
-        "license": "Public Domain (author declaration)",
-        "scope": null,
+        "version": "1.101",
+        "license": "LPPL-1.3c",
+        "scope": "restricted-caps",
         "faces": [
           {
-            "faceID": "morris-jenson-initialen/regular",
-            "path": "morris-jenson-initialen/Morris Jenson Initialen.ttf",
-            "sha256": "e636043116ce4e8c5cc70e980b691374248107a95874f933766ca922992ae3ed",
+            "faceID": "goudy-initialen/regular",
+            "path": "goudy-initialen/GoudyInitialenOT-Regular.otf",
+            "sha256": "b9c342d6ee045864ec5d33a6fda44b71780f9b8fa2e7564b45447867245fb26d",
             "faceIndex": 0,
-            "postScriptName": "MorrisJensonInitialen-Regular",
+            "postScriptName": "GoudyInitialenOT-Regular",
             "weight": 400,
             "style": "upright",
             "unitsPerEm": 1000,
-            "glyphCount": 83,
+            "glyphCount": 28,
             "variationAxes": []
           }
         ]
@@ -7097,30 +7097,30 @@
       "state": "sourceOnly"
     },
     {
-      "familyID": "twemoji",
+      "familyID": "noto-color-emoji",
       "selector": "emoji.classic",
-      "displayName": "Twemoji",
+      "displayName": "Noto Color Emoji",
       "category": "emoji",
       "resourceKind": "emoji",
-      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
+      "designStatus": "ACCEPTED_DESIGN",
       "state": "runtime",
       "runtime": {
         "admission": "candidate",
         "pack": "emoji",
-        "version": "0.700",
-        "license": "CC-BY-4.0 artwork; Apache-2.0 build code (publisher LICENSE.md)",
-        "scope": null,
+        "version": "2.055",
+        "license": "OFL-1.1",
+        "scope": "emoji-profile",
         "faces": [
           {
-            "faceID": "twemoji/regular",
-            "path": "twemoji/TwemojiMozilla.ttf",
-            "sha256": "e74a3527fede4cb21948db5c36f4faabf98b2102cffe934e7d2b21e5f3b53807",
+            "faceID": "noto-color-emoji/regular",
+            "path": "noto-color-emoji/NotoColorEmoji-Regular.ttf",
+            "sha256": "4d82a18d8d95f60ba883ce242bbadbf84a576e987745dd7ba38d71c67cff2d73",
             "faceIndex": 0,
-            "postScriptName": "TwemojiMozilla",
+            "postScriptName": "NotoColorEmoji",
             "weight": 400,
             "style": "upright",
-            "unitsPerEm": 512,
-            "glyphCount": 14581,
+            "unitsPerEm": 1024,
+            "glyphCount": 42352,
             "variationAxes": []
           }
         ]
@@ -7138,7 +7138,7 @@
         "admission": "candidate",
         "pack": "emoji",
         "version": "3.054",
-        "license": "OFL-1.1 font (3D/fonts/LICENSE)",
+        "license": "OFL-1.1",
         "scope": null,
         "faces": [
           {
@@ -7168,7 +7168,7 @@
         "admission": "candidate",
         "pack": "emoji",
         "version": "1.000",
-        "license": "MIT (both conversion project and Microsoft artwork); preserve both notices",
+        "license": "MIT",
         "scope": null,
         "faces": [
           {
@@ -7187,36 +7187,6 @@
       }
     },
     {
-      "familyID": "openmoji-color",
-      "selector": "emoji.editorial",
-      "displayName": "OpenMoji Color",
-      "category": "emoji",
-      "resourceKind": "emoji",
-      "designStatus": "ACCEPTED_DESIGN_CONDITIONAL",
-      "state": "runtime",
-      "runtime": {
-        "admission": "candidate",
-        "pack": "emoji",
-        "version": "1.000",
-        "license": "CC-BY-SA-4.0",
-        "scope": null,
-        "faces": [
-          {
-            "faceID": "openmoji-color/regular",
-            "path": "openmoji-color/OpenMoji-color-glyf_colr_0.ttf",
-            "sha256": "8376fee074649ece235faba0d157d851f3d93632f0540ad1165feba1aba9ba37",
-            "faceIndex": 0,
-            "postScriptName": "OpenMojiColor",
-            "weight": 400,
-            "style": "upright",
-            "unitsPerEm": 1024,
-            "glyphCount": 41369,
-            "variationAxes": []
-          }
-        ]
-      }
-    },
-    {
       "familyID": "blobmoji-2",
       "selector": "emoji.playful",
       "displayName": "Blobmoji 2",
@@ -7228,7 +7198,7 @@
         "admission": "candidate",
         "pack": "emoji",
         "version": "2.052",
-        "license": "OFL-1.1 font; flag notice retained",
+        "license": "OFL-1.1",
         "scope": null,
         "faces": [
           {
